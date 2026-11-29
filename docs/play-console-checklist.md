@@ -9,16 +9,16 @@ Claude는 로그인, 비밀번호 입력, 약관 동의, 업로드, 제출을 �
 - 테스터에게 보낼 글, 14일 일정, 정식 출시 신청서 초안은 [closed-test-plan.md](closed-test-plan.md)에 있습니다.
 
 ## 지금 어디까지 왔나 (2026-11-29)
-- 끝남: 개발자 계정(개인, 이름 "EasyModeKorea", 사업용 지메일, 등록비 결제). **본인 확인(운영자가 끝냈다고 알려 줌)**. 스토어 문구 5개 언어·스크린샷 8장·대표 이미지. 출시 노트는 등록정보와 같은 5개 언어([store/release-notes.md](../store/release-notes.md), 11-29). 앱 파일(서명 전, 아래 3번).
-- 확인 안 됨: 안드로이드 기기 확인과 전화번호 인증이 끝났는지, "앱 만들기" 버튼이 켜졌는지. Claude는 플레이 콘솔에 들어가지 않으므로 운영자 화면으로만 알 수 있습니다.
-- 이 PC 상태(11-29 확인): 자바 없음, 서명 키 없음(처음 서명할 때 만들어짐), 서명 전 앱 파일 있음.
+- 끝남: 개발자 계정(개인, 이름 "EasyModeKorea", 사업용 지메일, 등록비 결제). 스토어 문구 5개 언어·스크린샷 8장·대표 이미지. 출시 노트는 등록정보와 같은 5개 언어([store/release-notes.md](../store/release-notes.md), 11-29). 자바 설치와 **앱 파일 서명(11-29 21:34)**: `내 사용자 폴더\.emk-android\out\easymodekorea-20261129-2134.aab`. Claude가 서명을 검사함(EasyModeKorea 키, 내용은 11-25 파일과 같음, 업로드 키 지문 `EA:44:7A:F5:0C:10:C5:13:B1:57:58:EF:B6:89:D0:B5:1A:1A:BC:6E:33:F6:1B:3B:A4:24:10:20:63:9B:24:BE`, 공개해도 되는 값).
+- **막힌 곳(11-29 21시 40분쯤 운영자 화면)**: 홈에 "앱을 만들려면 계정 확인을 완료하세요". 세 가지 모두 "조치 필요": ① 본인 확인(신분증 올리기, 며칠 걸릴 수 있음) ② 안드로이드 휴대기기 액세스 확인 ③ 전화번호 인증(①② 뒤). 셋 다 끝나야 "앱 만들기"가 켜집니다. 앞서 적었던 "본인 확인 끝남"은 틀린 기록이었습니다.
+- 이 PC 상태(11-29 21:34 뒤): 자바 17 있음, 서명 키 `emk-upload.jks` 있음(비밀번호와 함께 따로 보관), 서명된 앱 파일 있음.
 - 규칙 다시 확인(11-29, 구글 공식 안내): 개인 계정은 **비공개 테스트에 12명 이상이 14일 연속** 참여해야 정식 출시 신청 가능([안내](https://support.google.com/googleplay/android-developer/answer/14151465)). 새 앱은 **API 36 이상**이어야 하는데 우리 앱이 36이라 그대로 됩니다([안내](https://developer.android.com/google/play/requirements/target-sdk)). 기기 확인은 플레이 콘솔 앱으로, 안드로이드 10 이상 실제 폰에서 합니다([안내](https://support.google.com/googleplay/android-developer/answer/14316361)). 패키지 이름 등록(안드로이드 개발자 인증)은 플레이에 올린 앱 대부분을 구글이 자동으로 합니다([안내](https://developer.android.com/developer-verification)).
 
 - **2026-11-25: 앱을 설치할 이유가 있게 다시 만들었습니다**(SOS 위치번호, 음식 카드, 거절당했을 때 3번 누르기, 여행 날짜별 할 일, 앱 아이콘 바로가기 4개). PR #13으로 사이트에 반영했고 앱 파일도 다시 만들었습니다(아래 3번).
 - **개인 계정은 건강 기능이 있는 앱을 낼 수 없습니다**([구글 안내](https://support.google.com/googleplay/android-developer/answer/13634885), 2026-11-25 확인). 그래서 병력·약·혈액형 카드는 이번 버전에서 뺐습니다. 자세한 이유는 listing.md의 "Health question".
 
 ## 1. 계정 확인 (운영자, 순서대로)
-- [x] **본인 확인**: 끝남(운영자).
+- [ ] **본인 확인**: 크롬에서 플레이 콘솔 홈 > "본인 확인" > 시작하기 > 신분증(여권 등) 사진 올리기 > 제출. 고치거나 자른 사진은 반려됩니다. 승인까지 며칠 걸릴 수 있습니다.
 - [ ] **안드로이드 기기 확인**: 플레이 콘솔 홈의 QR 코드를 갤럭시(안드로이드 10 이상)로 찍기 > "Google Play Console" 앱 설치 > 같은 사업용 지메일로 로그인. 1분이면 끝납니다.
 - [ ] **전화번호 인증**: 홈에 열려 있으면 문자로 온 번호 입력.
 - [ ] 세 가지가 끝나 "앱 만들기"가 파랗게 바뀌면 지휘 창에 한마디. 그 뒤 칸 채우기(붙여 넣기)는 피클에게 슬랙 #피클-오더로 맡기고, 동의 체크·파일 올리기·제출만 운영자가 누릅니다.
@@ -34,9 +34,9 @@ Claude는 로그인, 비밀번호 입력, 약관 동의, 업로드, 제출을 �
 
 ## 3. 앱 파일 만들기와 서명 (이 PC에서 한 번)
 개발자 계정 인증을 기다리는 동안 해 둘 수 있습니다.
-- [ ] 자바 설치(무료, 약 180MB). PowerShell에서 `winget install EclipseAdoptium.Temurin.17.JDK`
+- [x] 자바 설치(11-29 끝남. 무료, 약 180MB). PowerShell에서 `winget install EclipseAdoptium.Temurin.17.JDK`
 - [x] main 기준 앱 파일 다시 빌드: 버전 1.0.0, 코드 1, 목표 API 36(2026-11-25 20:19, PR #13 머지 뒤. 11-29 확인: 그 뒤로 앱 설정 파일은 바뀌지 않아 다시 만들 필요 없음). 바로가기 4개와 위치 권한 없음을 파일 안에서 확인. 서명할 파일: `내 사용자 폴더\.emk-android\out\main-1.0.0\easymodekorea-unsigned.aab` (옛 파일은 `old-2026-11-22-do-not-sign` 폴더)
-- [ ] 새 PowerShell 창에서 실행(서명 스크립트 사본도 같은 폴더에 있습니다): `powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\.emk-android\sign-aab.ps1" -Aab "$env:USERPROFILE\.emk-android\out\main-1.0.0\easymodekorea-unsigned.aab"`
+- [x] (11-29 21:34 끝남) 새 PowerShell 창에서 실행(서명 스크립트 사본도 같은 폴더에 있습니다): `powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\.emk-android\sign-aab.ps1" -Aab "$env:USERPROFILE\.emk-android\out\main-1.0.0\easymodekorea-unsigned.aab"`
   - 처음 한 번은 **새 비밀번호를 직접 정해 두 번 입력**합니다. 이 비밀번호와 `내 사용자 폴더\.emk-android\emk-upload.jks` 파일은 꼭 따로 보관하세요. 둘 다 잃으면 구글에 재설정을 요청해야 합니다.
   - 끝나면 서명된 파일(`easymodekorea-날짜.aab`)이 있는 폴더가 열리고, "지문(SHA-256)" 한 줄이 나옵니다.
 
