@@ -1,6 +1,7 @@
 # Release notes ("What's new" in Play Console)
 
-Play limit: 500 characters per language. Paste the whole block below into the release's "Release notes" box; Play reads the language tags.
+Play limit: 500 characters per language (keep each under 480 in case line breaks count twice). Paste the whole block below into the release's "Release notes" box; Play reads the language tags.
+The tags are the five store listing languages (see [listing.md](listing.md)), so every tag has a listing to belong to. There is no Korean tag because there is no Korean listing; Korean testers get the Korean message in [closed-test-plan.md](../docs/closed-test-plan.md) and see the English notes on Play.
 
 ## 1.0.0 (version code 1): first closed test
 
@@ -17,18 +18,54 @@ First test version.
 Please do not call or text 119 or 112 to test.
 Something wrong? Tap 'Send feedback' on any guide.
 </en-US>
-<ko-KR>
-첫 테스트 버전입니다.
-• SOS: 인터넷 없이 내 위치번호, 보여 주거나 문자로 보낼 한국어
-• 내 음식 카드: 직원이 답을 누르면 내 언어로 보임
-• 거절당했을 때 3번 눌러 다음 할 일
-• 여행 날짜별 오늘 할 일, 달력 알람
-• Korea Ready 점검과 날짜 있는 가이드
-• 보여 줄 한국어 카드(전체 화면)
-• 한 번 열면 오프라인에서도 작동
-시험할 때 119·112에 실제로 전화하거나 문자를 보내지 마세요.
-이상한 점은 가이드 아래 'Send feedback'으로 알려 주세요.
-</ko-KR>
+<ja-JP>
+最初のテスト版です。
+• SOS:通信なしで位置番号、見せる・送る韓国語つき
+• 食事カード:スタッフが答えを押し、あなたは日本語で読む
+• 断られたら3タップで次の一手
+• 旅行日程:その日にやること、カレンダーで通知
+• Korea Readyチェックと確認日つきのガイド
+• 見せる韓国語カード(全画面)
+• 一度開けばオフラインでも使える
+テストで119や112に電話・メッセージをしないでください。
+おかしな点は各ガイドの「ご意見を送る」から。
+</ja-JP>
+<zh-TW>
+第一個測試版本。
+• SOS:不用網路也有位置編號,附可出示或傳送的韓文
+• 我的飲食卡:店員點回答,你用中文看
+• 被拒絕?點三下知道下一步
+• 旅程日期:當天要做的事,行事曆提醒
+• Korea Ready檢查與附確認日期的指南
+• 給人看的韓文卡(全螢幕)
+• 打開一次後離線也能用
+測試時請不要真的撥打或傳簡訊給119、112。
+有問題請按指南下方的「提供意見」。
+</zh-TW>
+<zh-CN>
+第一个测试版本。
+• SOS:不用网络也有位置编号,附可出示或发送的韩文
+• 我的饮食卡:店员点回答,你用中文看
+• 被拒绝?点三下知道下一步
+• 行程日期:当天要做的事,日历提醒
+• Korea Ready检查与附确认日期的指南
+• 给人看的韩语卡(全屏)
+• 打开一次后离线也能用
+测试时请不要真的拨打或发短信给119、112。
+有问题请点指南下方的“提供意见”。
+</zh-CN>
+<vi>
+Bản thử nghiệm đầu tiên.
+• SOS: mã vị trí không cần mạng, câu tiếng Hàn để cho xem hoặc nhắn
+• Thẻ ăn uống: nhân viên chạm câu trả lời, bạn đọc bằng tiếng Việt
+• Bị từ chối? 3 lần chạm ra bước tiếp theo
+• Ngày đi: việc của hôm nay, nhắc bằng lịch
+• Kiểm tra Korea Ready và cẩm nang có ngày kiểm tra
+• Thẻ tiếng Hàn toàn màn hình
+• Mở một lần là dùng được không cần mạng
+Khi thử, đừng gọi hay nhắn tin thật tới 119, 112.
+Có gì sai? Chạm "Gửi góp ý" dưới mỗi cẩm nang.
+</vi>
 ```
 
 Release name (only you see it): `1.0.0 (1) closed test`
