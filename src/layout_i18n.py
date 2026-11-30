@@ -42,7 +42,8 @@ for cid, _, _, m in CARDS: m.update(CARD_TX[cid])
 AT_TX = {
     "entry": [{"ja": "公式サイトのみ: k-eta.go.kr と e-arrivalcard.go.kr", "zh-tw": "只用官方網站:k-eta.go.kr 和 e-arrivalcard.go.kr", "vi": "Chỉ dùng trang chính thức: k-eta.go.kr và e-arrivalcard.go.kr"},
               {"ja": "K-ETAは1万ウォン。e-Arrival Cardは無料。", "zh-tw": "K-ETA 1萬韓元。e-Arrival Card免費。", "vi": "K-ETA 10.000 won. e-Arrival Card miễn phí."},
-              {"ja": "e-Arrival Card: 到着前72時間以内に提出", "zh-tw": "e-Arrival Card:抵達前72小時內填寫", "vi": "e-Arrival Card: nộp trong vòng 72 giờ trước khi đến"}],
+              {"ja": "e-Arrival Card: 到着前72時間以内に提出", "zh-tw": "e-Arrival Card:抵達前72小時內填寫", "vi": "e-Arrival Card: nộp trong vòng 72 giờ trước khi đến"},
+              {"ja": "K-ETA免除: 2027年12月31日まで(2026年11月23日の公式発表)", "zh-tw": "K-ETA免除:到2027年12月31日(2026年11月23日官方公告)", "vi": "Miễn K-ETA: đến 31/12/2027 (thông báo chính thức ngày 23/11/2026)"}],
     "data": [{"ja": "出発前にネットでeSIM、または空港の通信会社カウンター", "zh-tw": "出發前在網路買eSIM,或到機場電信櫃台", "vi": "Mua eSIM trên mạng trước chuyến bay, hoặc ở quầy nhà mạng tại sân bay"},
              {"ja": "データ専用eSIMでは韓国のSMS認証コードを受け取れません", "zh-tw": "純上網eSIM收不到韓國的簡訊驗證碼", "vi": "eSIM chỉ có dữ liệu không nhận được mã SMS Hàn Quốc"}],
     "airport": [{"ja": "到着フロアから空港鉄道(AREX)へ。「Train」の案内に従う", "zh-tw": "從入境樓層搭機場鐵路(AREX),跟著「Train」指標走", "vi": "Đi tàu AREX từ tầng đến; theo biển Train"},

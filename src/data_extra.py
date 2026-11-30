@@ -29,6 +29,7 @@ X = {
         "changes_title": "What changed in 2026",
         "changes_lead": "Korean apps change often, and old guides don't update. This is our public log of changes we've applied.",
         "changes": [
+            ["2026-11-23", "The temporary K-ETA exemption was extended to 31 Dec 2027 for the countries exempt now."],
             ["2026-10-01", "KTX tickets now open two months ahead."],
             ["2026-09-01", "SRT was folded into KORAIL. All high-speed trains are now sold as KTX."],
             ["2026-09-01", "The 30-day Climate Card was replaced by K-Pass. The 1 to 7-day tourist passes are still sold."],
@@ -70,6 +71,7 @@ X = {
         "changes_title": "2026年の変更点",
         "changes_lead": "韓国のアプリはよく変わり、古いガイドは更新されません。私たちが反映した変更を公開しています。",
         "changes": [
+            ["2026-11-23", "K-ETAの一時免除が、今免除されている国について2027年12月31日まで延長。"],
             ["2026-10-01", "KTXの予約が2か月前から可能に。"],
             ["2026-09-01", "SRTがKORAILに統合され、高速列車はすべてKTXとして販売。"],
             ["2026-09-01", "30日券のクライメートカードがK-Passに移行。1〜7日の観光客向けパスは引き続き販売。"],
@@ -111,6 +113,7 @@ X = {
         "changes_title": "2026年的變動",
         "changes_lead": "韓國App常常變,舊指南卻不會更新。這是我們已反映的變動公開紀錄。",
         "changes": [
+            ["2026-11-23", "K-ETA暫時免除延長到2027年12月31日,適用目前免申請的國家。"],
             ["2026-10-01", "KTX改為提前兩個月開放訂票。"],
             ["2026-09-01", "SRT併入KORAIL,所有高鐵列車都以KTX名義販售。"],
             ["2026-09-01", "30日氣候同行卡改由K-Pass取代,1至7日觀光客票券仍在販售。"],

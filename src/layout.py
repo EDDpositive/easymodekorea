@@ -42,12 +42,13 @@ CARDS = [
      {"en": ["Day trips", "Busan, Jeju, the DMZ, rail passes."]}),
 ]
 
-D17, D20 = "2026-11-17", "2026-11-20"
+D17, D20, D30 = "2026-11-17", "2026-11-20", "2026-11-30"
 
 AT = {
     "entry": [["where", {"en": "Official sites only: k-eta.go.kr and e-arrivalcard.go.kr"}, D20],
               ["cost", {"en": "K-ETA 10,000 won. The e-Arrival Card is free."}, D20],
-              ["time", {"en": "e-Arrival Card: within 72 hours before you land"}, D20]],
+              ["time", {"en": "e-Arrival Card: within 72 hours before you land"}, D20],
+              ["note", {"en": "K-ETA exemption: to 31 Dec 2027 (official notice of 23 Nov 2026)"}, D30]],
     "data": [["where", {"en": "eSIM online before you fly, or a telecom counter at the airport"}, D17],
              ["note", {"en": "A data-only eSIM can't receive Korean SMS codes"}, D17]],
     "airport": [["where", {"en": "AREX train from the arrivals floor; follow the Train signs"}, D17],
