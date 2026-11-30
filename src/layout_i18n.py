@@ -67,7 +67,7 @@ AT_TX = {
             {"ja": "ソウル〜釜山: 最速の列車で約2時間半", "zh-tw": "首爾到釜山:最快的車約2.5小時", "vi": "Seoul đến Busan: khoảng 2,5 giờ trên tàu nhanh nhất"},
             {"ja": "2026年9月1日から高速列車はすべてKTXとして販売", "zh-tw": "2026年9月1日起高速列車都以KTX販售", "vi": "Từ 1/9/2026, mọi tàu cao tốc đều bán dưới tên KTX"}],
     "busan": [{"ja": "KTXでソウル〜釜山 約2時間半", "zh-tw": "KTX首爾到釜山約2.5小時", "vi": "KTX Seoul đến Busan: khoảng 2,5 giờ"},
-              {"ja": "K-Tour Passの試行は2026年12月31日まで", "zh-tw": "K-Tour Pass試辦到2026年12月31日", "vi": "K-Tour Pass thí điểm đến 31/12/2026"}],
+              {"ja": "K-Tour Pass: 15,000ウォン。2026年10月1日の公式発表に終了日なし", "zh-tw": "K-Tour Pass:15,000韓元,2026年10月1日官方公告未寫結束日", "vi": "K-Tour Pass: 15.000 won; thông báo chính thức ngày 1/10/2026 không ghi ngày kết thúc"}],
     "krpass": [{"ja": "KORAILの列車が対象。AREXと地下鉄は対象外", "zh-tw": "適用KORAIL列車,不含AREX和地鐵", "vi": "Dùng cho tàu KORAIL, không gồm AREX hay tàu điện ngầm"},
                {"ja": "パス購入後も座席は1本ずつ予約が必要", "zh-tw": "買了通票後還是要逐班訂位", "vi": "Mua thẻ xong vẫn phải đặt từng chỗ ngồi"}],
     "dmz": [{"ja": "ガイドツアーのみ。事前予約", "zh-tw": "只能參加導覽團,需事先預約", "vi": "Chỉ đi tour có hướng dẫn, đặt trước"},

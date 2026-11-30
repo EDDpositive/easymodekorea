@@ -29,6 +29,7 @@ X = {
         "changes_title": "What changed in 2026",
         "changes_lead": "Korean apps change often, and old guides don't update. This is our public log of changes we've applied.",
         "changes": [
+            ["2026-11-24", "Chinese tour groups of 3 or more can keep entering visa-free for up to 15 days until 31 Dec 2027."],
             ["2026-11-23", "The temporary K-ETA exemption was extended to 31 Dec 2027 for the countries exempt now."],
             ["2026-10-01", "KTX tickets now open two months ahead."],
             ["2026-09-01", "SRT was folded into KORAIL. All high-speed trains are now sold as KTX."],
@@ -71,6 +72,7 @@ X = {
         "changes_title": "2026年の変更点",
         "changes_lead": "韓国のアプリはよく変わり、古いガイドは更新されません。私たちが反映した変更を公開しています。",
         "changes": [
+            ["2026-11-24", "中国人の3人以上の団体ツアーは、2027年12月31日までビザなしで最長15日入国できることに。"],
             ["2026-11-23", "K-ETAの一時免除が、今免除されている国について2027年12月31日まで延長。"],
             ["2026-10-01", "KTXの予約が2か月前から可能に。"],
             ["2026-09-01", "SRTがKORAILに統合され、高速列車はすべてKTXとして販売。"],
@@ -113,6 +115,7 @@ X = {
         "changes_title": "2026年的變動",
         "changes_lead": "韓國App常常變,舊指南卻不會更新。這是我們已反映的變動公開紀錄。",
         "changes": [
+            ["2026-11-24", "中國大陸3人以上團體免簽入境(最長15天)延長到2027年12月31日。"],
             ["2026-11-23", "K-ETA暫時免除延長到2027年12月31日,適用目前免申請的國家。"],
             ["2026-10-01", "KTX改為提前兩個月開放訂票。"],
             ["2026-09-01", "SRT併入KORAIL,所有高鐵列車都以KTX名義販售。"],

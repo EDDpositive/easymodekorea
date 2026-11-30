@@ -72,7 +72,7 @@ AT = {
             ["time", {"en": "Seoul to Busan: about 2.5 hours on the fastest trains"}, D17],
             ["note", {"en": "Since 1 Sep 2026, all high-speed trains are sold as KTX"}, D17]],
     "busan": [["time", {"en": "KTX Seoul to Busan: about 2.5 hours"}, D17],
-              ["note", {"en": "K-Tour Pass pilot runs until 31 Dec 2026"}, D17]],
+              ["note", {"en": "K-Tour Pass: 15,000 won; the official notice of 1 Oct 2026 gives no end date"}, D30]],
     "krpass": [["note", {"en": "Covers KORAIL trains, not AREX or the subway"}, D17],
                ["where", {"en": "You still book each seat after buying the pass"}, D17]],
     "dmz": [["where", {"en": "Guided tours only, booked in advance"}, D17],
