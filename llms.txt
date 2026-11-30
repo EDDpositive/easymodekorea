@@ -53,6 +53,8 @@
 - [Missed the last train](https://easymodekorea.com/missed-last-train-seoul.html): Three ways home in Seoul after the subway stops, cheapest first. (checked 2026-11-22)
 - [Card refused](https://easymodekorea.com/foreign-card-declined-korea.html): What to try at the till, in order, and how to keep paying if the card stays blocked. (checked 2026-11-22)
 - [Taxi problem](https://easymodekorea.com/taxi-problem-overcharge-korea.html): What to keep, what the fare should look like, and where to report. (checked 2026-11-22)
+- [K-ETA or e-Arrival Card not working](https://easymodekorea.com/k-eta-e-arrival-card-not-working.html): Photo won't upload, no email, a button does nothing: what the official sites say to do. (checked 2026-12-01)
+- [K-ETA and e-Arrival Card: the official sites](https://easymodekorea.com/k-eta-e-arrival-card-official-site.html): Which one you need, what each costs, and how to tell a copy site. (checked 2026-12-01)
 
 ## Public holidays that affect a visit (table updated each December)
 - Seollal (Lunar New Year) holiday: 2027-02-06 to 2027-02-09. Public holiday from Sat 6 to Tue 9 Feb 2027. Seollal itself is Sun 7 Feb. Government offices and banks are closed.
@@ -71,6 +73,8 @@
 - [Egg and milk allergy card in Korean](https://easymodekorea.com/egg-milk-allergy-card-korean.html): Egg and milk allergy cards in Korean, and one for people who can't have dairy. Staff tap a Korean answer you can read. The label words to look for. Korean: 저는 계란과 우유 알레르기가 있어요. (checked 2026-11-25)
 - [Sesame allergy card in Korean](https://easymodekorea.com/sesame-allergy-card-korean.html): A sesame allergy card in Korean. Sesame is not on Korea's allergen label list, so the card matters more than the label. With the sentence that asks to leave out sesame oil. Korean: 저는 참깨 알레르기가 있어요. 참기름도 못 먹어요. (checked 2026-11-25)
 - [Korea Ready check](https://easymodekorea.com/ready.html): seven tap questions (Korean number, phone, payment, airport, cities, food rule, dates) give a personal plan built from the dated answers on this site: which apps work with that setup, what to do before the flight, and a readiness score. No account; answers stay on the phone.
+- [Korea entry rules by passport (2027)](https://easymodekorea.com/korea-entry-by-passport.html): pick passport, age and trip (visiting, transit inside the airport, transit through immigration) to see K-ETA, arrival card or visa and the visa-free stay, from the official K-ETA list checked 2026-12-01; pages for United States, United Kingdom, Canada, Australia, Singapore, Malaysia, Philippines, India, Vietnam, China, Japan, Taiwan passports.
+- [Korea public holidays 2027](https://easymodekorea.com/korea-public-holidays-2027.html): the 24 public holidays and 10 long weekends of 2027 from the official calendar, marked against the visitor's trip dates, with a phone calendar file.
 - [Korean cards to show staff and drivers](https://easymodekorea.com/phrases.html): full-screen Korean sentences, place names to copy, the visitor's own cards.
 - [Emergency help in Korea](https://easymodekorea.com/help.html): 112, 119, 1330 and Korean sentences to show.
 - [About: how answers are checked](https://easymodekorea.com/about.html) · [Contact](https://easymodekorea.com/contact.html) · [Privacy](https://easymodekorea.com/privacy.html)
