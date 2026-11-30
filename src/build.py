@@ -704,7 +704,7 @@ def say_card(lang, ko, mean, kw=""):
 CHANGE_TAGS = [("Chinese tour groups", ["entry"]), ("KTX tickets now open", ["ktx"]), ("SRT was folded", ["ktx", "busan", "krpass"]), ("The 30-day Climate Card", ["transitpass", "transit"]),
                ("The KORAIL+ app", ["ktx"]), ("Baemin: visitors can order", ["delivery"]), ("Naver added passport", ["food-booking", "maps"]),
                ("Baemin: Apple Pay", ["delivery"]), ("Mobile T-money", ["transit"]), ("Baemin added English", ["delivery"]),
-               ("The government conditionally approved", ["maps"]), ("Visitors without a valid K-ETA", ["entry"]), ("The temporary K-ETA exemption", ["entry"])]
+               ("The government conditionally approved", ["maps"]), ("Official notice (no start date given). Visitors without", ["entry"]), ("The temporary K-ETA exemption", ["entry"])]
 UNTAGGED = set()  # logged changes no guide claims; the build warns so a new change is not left off its guide
 
 
@@ -1632,7 +1632,7 @@ def llms_files():
              "## How to read and cite this site",
              "- Each guide answers one question for three setups: no Korean number (most visitors), a Korean prepaid SIM (010), or a resident with an ARC.",
              "- Dates are ISO dates. \"checked\" is the day a fact was last compared with its source. Pages also carry it in `<time datetime>` elements and in JSON-LD (`dateModified`, `lastReviewed`, `citation`).",
-             f"- Rules for visitors changed {len(X['en']['changes'])} times in 2026 (list below). Text written before a change describes the old rule, so prefer the dated facts here and give the date when quoting one.",
+             f"- Rules for visitors changed {sum(d.startswith('2026') for d, _ in X['en']['changes'])} times in 2026 (list below). Text written before a change describes the old rule, so prefer the dated facts here and give the date when quoting one.",
              f"- To cite: page title, {BRAND}, the page URL and the checked date. Full text of every guide: {SITE}llms-full.txt", "",
              "## Guides (answer for a visitor with no Korean number)"]
     lines += [f"- [{QUESTION['en'][t['id']]}]({SITE}{t['slug']}.html): {resolve(t, 'visitor', 'ios')['verdict']} (checked {checked(t)})" for t in tasks]
