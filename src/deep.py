@@ -267,7 +267,8 @@ DEEP["entry"] = {
     "cites": [["K-ETA (official site)", "https://www.k-eta.go.kr"],
               ["e-Arrival Card (official site)", "https://www.e-arrivalcard.go.kr"],
               ["Korean Ministry of Foreign Affairs: K-ETA notice", "https://overseas.mofa.go.kr/ie-en/brd/m_23773/view.do?seq=761699"],
-              ["Korean Ministry of Foreign Affairs: e-Arrival Card notice", "https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761304"]],
+              ["Korean Ministry of Foreign Affairs: e-Arrival Card notice", "https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761304"],
+              ["Consulate General of Korea in Qingdao: visa-free entry for Chinese tour groups extended to 31 Dec 2027 (24 Nov 2026)", "https://www.mofa.go.kr/cn-qingdao-ko/brd/m_24477/view.do?seq=1357062"]],
     "en": {
         "steps": [["Check your passport country on the official K-ETA site, www.k-eta.go.kr. Some countries are exempt until 31 Dec 2027 (extended on 23 Nov 2026); the rest need a K-ETA.", "keta-site"],
                   "If you need a K-ETA, apply only on the official site or the official K-ETA app. The fee is 10,000 won per person. The government has not appointed any agents, and agent sites charge more.",
@@ -283,7 +284,8 @@ DEEP["entry"] = {
         "faq": [["My country is exempt. Do I still need anything?", "Yes: the e-Arrival Card. You can also apply for a K-ETA voluntarily (the fee applies), and then you skip the e-Arrival Card."],
                 ["How long does K-ETA approval take?", "Often within 72 hours, but it can take longer, so apply a week or more before you fly."],
                 ["Does each child need a K-ETA?", "Yes. Each traveller applies separately, including children."],
-                ["What happens in 2027?", "On 23 Nov 2026 the Ministry of Justice extended the exemption to 31 Dec 2027 for the countries that are exempt now. A K-ETA you already have stays valid until it expires; its fee is not refunded."]],
+                ["What happens in 2027?", "On 23 Nov 2026 the Ministry of Justice extended the exemption to 31 Dec 2027 for the countries that are exempt now. A K-ETA you already have stays valid until it expires; its fee is not refunded."],
+                ["I have a Chinese passport. Do I need K-ETA?", "No, K-ETA is not for Chinese passports: you need a visa. The exception is a tour group of 3 or more booked through a designated travel agency, which can enter visa-free for up to 15 days anywhere in Korea; on 24 Nov 2026 this was extended to 31 Dec 2027. Jeju Island has its own rule: Chinese citizens can stay there visa-free for up to 30 days."]],
     },
     "ja": {
         "steps": [["公式のK-ETAサイト(www.k-eta.go.kr)でパスポートの国を確認します。2027年12月31日まで免除の国もあり(2026年11月23日に延長)、それ以外の国はK-ETAが必要です。", "keta-site"],
@@ -300,7 +302,8 @@ DEEP["entry"] = {
         "faq": [["自分の国は免除です。何か必要ですか?", "電子到着カードが必要です。任意でK-ETAを申請することもでき(手数料あり)、その場合は電子到着カードが不要になります。"],
                 ["K-ETAの承認にはどれくらいかかりますか?", "72時間以内のことが多いですが、もっとかかる場合もあるので、出発の1週間以上前に申請しましょう。"],
                 ["子どもにもK-ETAは必要ですか?", "必要です。子どもを含め、1人ずつ申請します。"],
-                ["2027年はどうなりますか?", "2026年11月23日、法務部が今免除されている国の免除を2027年12月31日まで延長しました。取得済みのK-ETAは有効期限まで使えます。手数料は返金されません。"]],
+                ["2027年はどうなりますか?", "2026年11月23日、法務部が今免除されている国の免除を2027年12月31日まで延長しました。取得済みのK-ETAは有効期限まで使えます。手数料は返金されません。"],
+                ["中国のパスポートです。K-ETAは必要ですか?", "いいえ、中国のパスポートはK-ETAの対象外で、ビザが必要です。例外は、指定旅行会社が集める3人以上の団体ツアーで、ビザなしで最長15日、韓国全土を旅行できます。2026年11月24日に2027年12月31日まで延長されました。済州島は別のルールで、中国国民はビザなしで最長30日滞在できます。"]],
     },
     "zh-tw": {
         "steps": [["到K-ETA官方網站 www.k-eta.go.kr 確認你的護照國家。部分國家在2027年12月31日前免申請(2026年11月23日宣布延長),其他國家需要K-ETA。", "keta-site"],
@@ -317,7 +320,8 @@ DEEP["entry"] = {
         "faq": [["我的國家免K-ETA,還需要辦什麼嗎?", "需要電子入境卡。你也可以自願申請K-ETA(需付費),這樣就不用填電子入境卡。"],
                 ["K-ETA審核要多久?", "通常在72小時內,但也可能更久,建議出發前一週以上申請。"],
                 ["小孩也要申請K-ETA嗎?", "要。包括小孩在內,每個人都要各自申請。"],
-                ["2027年會怎樣?", "2026年11月23日,法務部宣布把目前免申請國家的免除延長到2027年12月31日。已經拿到的K-ETA可以用到有效期限,手續費不退。"]],
+                ["2027年會怎樣?", "2026年11月23日,法務部宣布把目前免申請國家的免除延長到2027年12月31日。已經拿到的K-ETA可以用到有效期限,手續費不退。"],
+                ["我拿中國大陸護照,需要K-ETA嗎?", "不需要,K-ETA不適用中國大陸護照,你需要簽證。例外是指定旅行社招募的3人以上團體,可免簽入境,最長15天,可遊韓國全境;2026年11月24日已延長到2027年12月31日。濟州島另有規定:中國公民可免簽停留最長30天。"]],
     },
     "vi": {
         "steps": [["Kiểm tra quốc gia trên hộ chiếu của bạn ở trang K-ETA chính thức, www.k-eta.go.kr. Một số nước được miễn đến 31/12/2027 (gia hạn ngày 23/11/2026); các nước còn lại cần K-ETA.", "keta-site"],
@@ -334,7 +338,8 @@ DEEP["entry"] = {
         "faq": [["Nước tôi được miễn. Tôi còn cần gì không?", "Có: e-Arrival Card. Bạn cũng có thể tự nguyện xin K-ETA (có tính phí), khi đó không cần e-Arrival Card."],
                 ["Duyệt K-ETA mất bao lâu?", "Thường trong 72 giờ, nhưng có thể lâu hơn, nên hãy nộp trước khi bay một tuần trở lên."],
                 ["Trẻ em có cần K-ETA riêng không?", "Có. Mỗi người, kể cả trẻ em, nộp đơn riêng."],
-                ["Năm 2027 thì sao?", "Ngày 23/11/2026, Bộ Tư pháp gia hạn diện miễn đến 31/12/2027 cho các nước đang được miễn. K-ETA bạn đã có vẫn dùng được đến khi hết hạn; lệ phí không được hoàn lại."]],
+                ["Năm 2027 thì sao?", "Ngày 23/11/2026, Bộ Tư pháp gia hạn diện miễn đến 31/12/2027 cho các nước đang được miễn. K-ETA bạn đã có vẫn dùng được đến khi hết hạn; lệ phí không được hoàn lại."],
+                ["Tôi có hộ chiếu Trung Quốc. Tôi có cần K-ETA không?", "Không, K-ETA không dành cho hộ chiếu Trung Quốc: bạn cần visa. Ngoại lệ là đoàn du lịch từ 3 người đặt qua công ty lữ hành được chỉ định, được nhập cảnh miễn visa đến 15 ngày và đi khắp Hàn Quốc; ngày 24/11/2026 diện này đã được gia hạn đến 31/12/2027. Đảo Jeju có quy định riêng: công dân Trung Quốc được ở lại miễn visa đến 30 ngày."]],
     },
 }
 

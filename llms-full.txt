@@ -250,18 +250,18 @@ Sources
 
 ## How do I get from Seoul to Busan, and what is the K-Tour Pass?
 URL: https://easymodekorea.com/seoul-to-busan-k-tour-pass.html
-Last checked: 2026-11-17
+Last checked: 2026-11-30
 
 ### All visitors
-Take the KTX and buy the K-Tour Pass pilot online first. It gives free entry to one Busan attraction and discounts on the way there, until 31 Dec 2026.
+Take the KTX and buy the K-Tour Pass online first. For 15,000 won it gives free entry to one Busan attraction and a discount on the trip there.
 1. Book your KTX to Busan on KORAIL's English site. Tickets open two months ahead, so book early for weekends and holidays.
-2. Buy the K-Tour Pass online before you go. It costs 15,000 won and is sold through travel sites such as Klook. It includes free entry to one of about 35 Busan attractions.
-3. The pass also carries discount coupons for transport to Busan, reported as 40% off rail. Read the coupon terms before you book.
-If that fails: The pass is a pilot that runs only to 31 Dec 2026. If it is sold out or has ended, a normal KTX ticket still gets you there.
+2. Buy the K-Tour Pass on Klook or HopnHop before you go. Both types cost 15,000 won: Pass 1 gives up to 40% off one trip to Busan by train or bus, Pass 2 a discount on a 2 to 5-day Korail Pass. Both include free entry to one of 35 Busan attractions.
+3. Buy the pass first, then book the trip to Busan, so the discount applies. Want a card too? A free card from kiosks at Incheon, Gimpo and Gimhae airports and Seoul and Busan stations pays the subway and city buses; top it up with won cash or a foreign credit card.
+If that fails: If the pass is sold out or off sale, a normal KTX ticket still gets you there. The official notice gave no end date for the pilot.
 
 Key facts
 - KTX Seoul to Busan: about 2.5 hours (checked 2026-11-17)
-- K-Tour Pass pilot runs until 31 Dec 2026 (checked 2026-11-17)
+- K-Tour Pass: 15,000 won; the official notice of 1 Oct 2026 gives no end date (checked 2026-11-30)
 
 Changed in 2026
 - 2026-09-01: SRT was folded into KORAIL. All high-speed trains are now sold as KTX.
@@ -275,6 +275,7 @@ Questions
 Sources
 - Ministry of Culture, Sports and Tourism: K-Tour Pass: https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=668
 - Korea Times: new K-Tour Pass (1 Oct 2026): https://www.koreatimes.co.kr/lifestyle/travel-food/20261001/koreas-new-k-tour-pass-offers-foreign-travelers-gateway-beyond-seoul
+- Korea.net: pilot K-Tour Pass, the two types and where to get the card (1 Oct 2026): https://www.korea.net/NewsFocus/FoodTravel/view?articleId=300427
 - JoongAng Daily: Busan gets K-Tour Pass: https://www.koreajoongangdaily.com/lifestyle/busan-gets-ktour-pass-with-transit-discounts-free-attractions/12899918
 
 ## Is the KR Pass (Korail pass) worth it?
@@ -579,6 +580,7 @@ Key facts
 - K-ETA exemption: to 31 Dec 2027 (official notice of 23 Nov 2026) (checked 2026-11-30)
 
 Changed in 2026
+- 2026-11-24: Chinese tour groups of 3 or more can keep entering visa-free for up to 15 days until 31 Dec 2027.
 - 2026-11-23: The temporary K-ETA exemption was extended to 31 Dec 2027 for the countries exempt now.
 - 2026-01-01: Foreign visitors, including those exempt from K-ETA, must submit the e-Arrival Card within 72 hours before arrival.
 
@@ -587,12 +589,14 @@ Questions
 - How long does K-ETA approval take? Often within 72 hours, but it can take longer, so apply a week or more before you fly.
 - Does each child need a K-ETA? Yes. Each traveller applies separately, including children.
 - What happens in 2027? On 23 Nov 2026 the Ministry of Justice extended the exemption to 31 Dec 2027 for the countries that are exempt now. A K-ETA you already have stays valid until it expires; its fee is not refunded.
+- I have a Chinese passport. Do I need K-ETA? No, K-ETA is not for Chinese passports: you need a visa. The exception is a tour group of 3 or more booked through a designated travel agency, which can enter visa-free for up to 15 days anywhere in Korea; on 24 Nov 2026 this was extended to 31 Dec 2027. Jeju Island has its own rule: Chinese citizens can stay there visa-free for up to 30 days.
 
 Sources
 - K-ETA (official site): https://www.k-eta.go.kr
 - e-Arrival Card (official site): https://www.e-arrivalcard.go.kr
 - Korean Ministry of Foreign Affairs: K-ETA notice: https://overseas.mofa.go.kr/ie-en/brd/m_23773/view.do?seq=761699
 - Korean Ministry of Foreign Affairs: e-Arrival Card notice: https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761304
+- Consulate General of Korea in Qingdao: visa-free entry for Chinese tour groups extended to 31 Dec 2027 (24 Nov 2026): https://www.mofa.go.kr/cn-qingdao-ko/brd/m_24477/view.do?seq=1357062
 
 ## Can I withdraw cash in Korea with a foreign card?
 URL: https://easymodekorea.com/atm-foreign-card-cash.html

@@ -699,7 +699,7 @@ def say_card(lang, ko, mean, kw=""):
 
 
 # Which guides each logged change belongs to, matched on the start of its English text in data_extra.X["en"]["changes"].
-CHANGE_TAGS = [("KTX tickets now open", ["ktx"]), ("SRT was folded", ["ktx", "busan", "krpass"]), ("The 30-day Climate Card", ["transitpass", "transit"]),
+CHANGE_TAGS = [("Chinese tour groups", ["entry"]), ("KTX tickets now open", ["ktx"]), ("SRT was folded", ["ktx", "busan", "krpass"]), ("The 30-day Climate Card", ["transitpass", "transit"]),
                ("The KORAIL+ app", ["ktx"]), ("Baemin: visitors can order", ["delivery"]), ("Naver added passport", ["food-booking", "maps"]),
                ("Baemin: Apple Pay", ["delivery"]), ("Mobile T-money", ["transit"]), ("Baemin added English", ["delivery"]),
                ("The government conditionally approved", ["maps"]), ("Foreign visitors, including", ["entry"]), ("The temporary K-ETA exemption", ["entry"])]
