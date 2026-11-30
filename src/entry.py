@@ -10,6 +10,7 @@ Rules for this file:
 """
 import datetime
 import json
+import os
 
 import app_shell as A
 import trouble as TR
@@ -466,7 +467,8 @@ def build_holidays(B, lang):
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": B.SITE + path, "url": B.SITE + path, "name": t["title"], "inLanguage": L["html_lang"], "lastReviewed": CHK,
           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq],
           "citation": [{"@type": "WebPage", "name": TR.SRC["kasa27"][0], "url": TR.SRC["kasa27"][1]}]}
-    B.write(L["dir"] + HOL_SLUG + ".ics", ics(lang))
+    # Calendar files need CRLF line ends on every OS; text-mode B.write would double the CR on Windows, so write as is.
+    with open(os.path.join(B.ROOT, L["dir"] + HOL_SLUG + ".ics"), "w", encoding="utf-8", newline="") as f: f.write(ics(lang))
     return B.app_page(lang, HOL_SLUG, (t["title"], t["lede"]), t["seo"], t["desc"], inner, "help", HOL_JS, ld=ld, back_to="help.html")
 
 
