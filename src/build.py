@@ -702,7 +702,7 @@ def say_card(lang, ko, mean, kw=""):
 CHANGE_TAGS = [("KTX tickets now open", ["ktx"]), ("SRT was folded", ["ktx", "busan", "krpass"]), ("The 30-day Climate Card", ["transitpass", "transit"]),
                ("The KORAIL+ app", ["ktx"]), ("Baemin: visitors can order", ["delivery"]), ("Naver added passport", ["food-booking", "maps"]),
                ("Baemin: Apple Pay", ["delivery"]), ("Mobile T-money", ["transit"]), ("Baemin added English", ["delivery"]),
-               ("The government conditionally approved", ["maps"]), ("Foreign visitors, including", ["entry"])]
+               ("The government conditionally approved", ["maps"]), ("Foreign visitors, including", ["entry"]), ("The temporary K-ETA exemption", ["entry"])]
 UNTAGGED = set()  # logged changes no guide claims; the build warns so a new change is not left off its guide
 
 

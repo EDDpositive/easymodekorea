@@ -269,7 +269,7 @@ DEEP["entry"] = {
               ["Korean Ministry of Foreign Affairs: K-ETA notice", "https://overseas.mofa.go.kr/ie-en/brd/m_23773/view.do?seq=761699"],
               ["Korean Ministry of Foreign Affairs: e-Arrival Card notice", "https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761304"]],
     "en": {
-        "steps": [["Check your passport country on the official K-ETA site, www.k-eta.go.kr. Some countries are exempt until 31 Dec 2026; the rest need a K-ETA.", "keta-site"],
+        "steps": [["Check your passport country on the official K-ETA site, www.k-eta.go.kr. Some countries are exempt until 31 Dec 2027 (extended on 23 Nov 2026); the rest need a K-ETA.", "keta-site"],
                   "If you need a K-ETA, apply only on the official site or the official K-ETA app. The fee is 10,000 won per person. The government has not appointed any agents, and agent sites charge more.",
                   "Apply at least 72 hours before you board; a week or more ahead is safer. Have your passport, an email address, a recent face photo and your trip details ready.",
                   "An approved K-ETA is valid for 3 years, or until your passport expires if that is sooner, and covers repeat trips. With it, you don't need the e-Arrival Card.",
@@ -283,10 +283,10 @@ DEEP["entry"] = {
         "faq": [["My country is exempt. Do I still need anything?", "Yes: the e-Arrival Card. You can also apply for a K-ETA voluntarily (the fee applies), and then you skip the e-Arrival Card."],
                 ["How long does K-ETA approval take?", "Often within 72 hours, but it can take longer, so apply a week or more before you fly."],
                 ["Does each child need a K-ETA?", "Yes. Each traveller applies separately, including children."],
-                ["What happens in 2027?", "The exemption runs to 31 Dec 2026. Rules for 2027 had not been announced at our last check; we will update this page."]],
+                ["What happens in 2027?", "On 23 Nov 2026 the Ministry of Justice extended the exemption to 31 Dec 2027 for the countries that are exempt now. A K-ETA you already have stays valid until it expires; its fee is not refunded."]],
     },
     "ja": {
-        "steps": [["公式のK-ETAサイト(www.k-eta.go.kr)でパスポートの国を確認します。2026年12月31日まで免除の国もあり、それ以外の国はK-ETAが必要です。", "keta-site"],
+        "steps": [["公式のK-ETAサイト(www.k-eta.go.kr)でパスポートの国を確認します。2027年12月31日まで免除の国もあり(2026年11月23日に延長)、それ以外の国はK-ETAが必要です。", "keta-site"],
                   "K-ETAが必要なら、公式サイトか公式のK-ETAアプリだけで申請します。手数料は1人1万ウォン。政府は代行業者を指定しておらず、代行サイトは高い料金を取ります。",
                   "搭乗の72時間前までに申請します。1週間以上前なら安心です。パスポート、メールアドレス、最近の顔写真、旅行の情報を用意します。",
                   "承認されたK-ETAは3年間(パスポートの有効期限がそれより早ければその日まで)有効で、何度でも使えます。K-ETAがあれば電子到着カードは不要です。",
@@ -300,10 +300,10 @@ DEEP["entry"] = {
         "faq": [["自分の国は免除です。何か必要ですか?", "電子到着カードが必要です。任意でK-ETAを申請することもでき(手数料あり)、その場合は電子到着カードが不要になります。"],
                 ["K-ETAの承認にはどれくらいかかりますか?", "72時間以内のことが多いですが、もっとかかる場合もあるので、出発の1週間以上前に申請しましょう。"],
                 ["子どもにもK-ETAは必要ですか?", "必要です。子どもを含め、1人ずつ申請します。"],
-                ["2027年はどうなりますか?", "免除は2026年12月31日までです。最後の確認時点で2027年の扱いは未発表でした。発表があればこのページを更新します。"]],
+                ["2027年はどうなりますか?", "2026年11月23日、法務部が今免除されている国の免除を2027年12月31日まで延長しました。取得済みのK-ETAは有効期限まで使えます。手数料は返金されません。"]],
     },
     "zh-tw": {
-        "steps": [["到K-ETA官方網站 www.k-eta.go.kr 確認你的護照國家。部分國家在2026年12月31日前免申請,其他國家需要K-ETA。", "keta-site"],
+        "steps": [["到K-ETA官方網站 www.k-eta.go.kr 確認你的護照國家。部分國家在2027年12月31日前免申請(2026年11月23日宣布延長),其他國家需要K-ETA。", "keta-site"],
                   "需要K-ETA的話,只在官方網站或官方K-ETA App申請。每人費用1萬韓元。政府沒有指定任何代辦業者,代辦網站會收更高的費用。",
                   "最晚在登機前72小時申請,提早一週以上比較保險。準備好護照、電子郵件、近期的臉部照片和行程資料。",
                   "核准後的K-ETA有效期3年(護照較早到期的話,到護照到期日為止),可以多次入境。有K-ETA就不需要電子入境卡。",
@@ -317,10 +317,10 @@ DEEP["entry"] = {
         "faq": [["我的國家免K-ETA,還需要辦什麼嗎?", "需要電子入境卡。你也可以自願申請K-ETA(需付費),這樣就不用填電子入境卡。"],
                 ["K-ETA審核要多久?", "通常在72小時內,但也可能更久,建議出發前一週以上申請。"],
                 ["小孩也要申請K-ETA嗎?", "要。包括小孩在內,每個人都要各自申請。"],
-                ["2027年會怎樣?", "免除期間到2026年12月31日。我們最後確認時,2027年的規定尚未公布,公布後會更新本頁。"]],
+                ["2027年會怎樣?", "2026年11月23日,法務部宣布把目前免申請國家的免除延長到2027年12月31日。已經拿到的K-ETA可以用到有效期限,手續費不退。"]],
     },
     "vi": {
-        "steps": [["Kiểm tra quốc gia trên hộ chiếu của bạn ở trang K-ETA chính thức, www.k-eta.go.kr. Một số nước được miễn đến 31/12/2026; các nước còn lại cần K-ETA.", "keta-site"],
+        "steps": [["Kiểm tra quốc gia trên hộ chiếu của bạn ở trang K-ETA chính thức, www.k-eta.go.kr. Một số nước được miễn đến 31/12/2027 (gia hạn ngày 23/11/2026); các nước còn lại cần K-ETA.", "keta-site"],
                   "Nếu cần K-ETA, chỉ nộp trên trang chính thức hoặc ứng dụng K-ETA chính thức. Phí là 10.000 won mỗi người. Chính phủ không chỉ định đại lý nào, và các trang đại lý thu phí cao hơn.",
                   "Nộp ít nhất 72 giờ trước khi lên máy bay; nộp trước một tuần trở lên thì an toàn hơn. Chuẩn bị hộ chiếu, email, ảnh chân dung gần đây và thông tin chuyến đi.",
                   "K-ETA được duyệt có hiệu lực 3 năm, hoặc đến ngày hộ chiếu hết hạn nếu sớm hơn, và dùng được cho nhiều chuyến. Có K-ETA thì không cần tờ khai đến điện tử (e-Arrival Card).",
@@ -334,7 +334,7 @@ DEEP["entry"] = {
         "faq": [["Nước tôi được miễn. Tôi còn cần gì không?", "Có: e-Arrival Card. Bạn cũng có thể tự nguyện xin K-ETA (có tính phí), khi đó không cần e-Arrival Card."],
                 ["Duyệt K-ETA mất bao lâu?", "Thường trong 72 giờ, nhưng có thể lâu hơn, nên hãy nộp trước khi bay một tuần trở lên."],
                 ["Trẻ em có cần K-ETA riêng không?", "Có. Mỗi người, kể cả trẻ em, nộp đơn riêng."],
-                ["Năm 2027 thì sao?", "Thời gian miễn kéo dài đến 31/12/2026. Đến lần kiểm tra gần nhất, quy định cho năm 2027 chưa được công bố; chúng tôi sẽ cập nhật trang này."]],
+                ["Năm 2027 thì sao?", "Ngày 23/11/2026, Bộ Tư pháp gia hạn diện miễn đến 31/12/2027 cho các nước đang được miễn. K-ETA bạn đã có vẫn dùng được đến khi hết hạn; lệ phí không được hoàn lại."]],
     },
 }
 

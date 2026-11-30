@@ -563,28 +563,30 @@ Sources
 
 ## Do I need K-ETA to visit Korea?
 URL: https://easymodekorea.com/k-eta-entry-requirements.html
-Last checked: 2026-11-20
+Last checked: 2026-11-30
 
 ### All visitors
-Many passports are exempt from K-ETA through 31 Dec 2026, but not all. Check your own country on the official site before you fly.
-1. Check your passport country on the official K-ETA site (k-eta.go.kr). The temporary exemption for eligible countries runs from 1 Jan to 31 Dec 2026.
+Many passports are exempt from K-ETA through 31 Dec 2027, but not all. Check your own country on the official site before you fly.
+1. Check your passport country on the official K-ETA site (k-eta.go.kr). On 23 Nov 2026 the temporary exemption for eligible countries was extended to 31 Dec 2027.
 2. If you are not exempt, apply for K-ETA before you fly, not at check-in.
 3. Since 1 Jan 2026, foreign visitors, including those exempt from K-ETA, must submit the e-Arrival Card online within 72 hours before arrival. If you already hold an approved K-ETA, you don't need it.
-If that fails: Unsure? Ask your airline or the nearest Korean embassy before you book. Rules for 2027 had not been announced at our last check.
+If that fails: Unsure? Ask your airline or the nearest Korean embassy before you book.
 
 Key facts
 - Official sites only: k-eta.go.kr and e-arrivalcard.go.kr (checked 2026-11-20)
 - K-ETA 10,000 won. The e-Arrival Card is free. (checked 2026-11-20)
 - e-Arrival Card: within 72 hours before you land (checked 2026-11-20)
+- K-ETA exemption: to 31 Dec 2027 (official notice of 23 Nov 2026) (checked 2026-11-30)
 
 Changed in 2026
+- 2026-11-23: The temporary K-ETA exemption was extended to 31 Dec 2027 for the countries exempt now.
 - 2026-01-01: Foreign visitors, including those exempt from K-ETA, must submit the e-Arrival Card within 72 hours before arrival.
 
 Questions
 - My country is exempt. Do I still need anything? Yes: the e-Arrival Card. You can also apply for a K-ETA voluntarily (the fee applies), and then you skip the e-Arrival Card.
 - How long does K-ETA approval take? Often within 72 hours, but it can take longer, so apply a week or more before you fly.
 - Does each child need a K-ETA? Yes. Each traveller applies separately, including children.
-- What happens in 2027? The exemption runs to 31 Dec 2026. Rules for 2027 had not been announced at our last check; we will update this page.
+- What happens in 2027? On 23 Nov 2026 the Ministry of Justice extended the exemption to 31 Dec 2027 for the countries that are exempt now. A K-ETA you already have stays valid until it expires; its fee is not refunded.
 
 Sources
 - K-ETA (official site): https://www.k-eta.go.kr
