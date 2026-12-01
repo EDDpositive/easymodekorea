@@ -1,0 +1,2 @@
+# Calendar files keep CRLF line ends exactly as built (RFC 5545), on every OS.
+*.ics -text

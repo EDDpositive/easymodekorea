@@ -22,6 +22,7 @@ import landing as LD  # noqa: E402
 import landing_ui as LU  # noqa: E402
 import jp_refund as JP  # noqa: E402
 import won as WON  # noqa: E402
+import entry as EN  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 B = sys.modules[__name__]  # handed to moments_ui.py, which reuses this module's helpers
@@ -606,6 +607,7 @@ def build_topic(lang, t):
   {names_html}
   {addr_html}
   {arrival_card(lang) if t['id'] == 'entry' else ''}
+  {EN.entry_links(B, lang) if t['id'] == 'entry' else ''}
   {deep}
   <p class="fb-line"><button type="button" class="linkbtn" data-feedback="{t['id']}">💬 {e(FEEDBACK[lang]['open'])}</button></p>
   <details class="more"><summary>{e(S['details'])}</summary><div class="in notes"><p>{e(t['intro'])}</p><ul><li>{e(U['checked'])} {e(CHECKED[lang])}</li>{notes}{srcs}</ul></div></details>
@@ -702,7 +704,7 @@ def say_card(lang, ko, mean, kw=""):
 CHANGE_TAGS = [("Chinese tour groups", ["entry"]), ("KTX tickets now open", ["ktx"]), ("SRT was folded", ["ktx", "busan", "krpass"]), ("The 30-day Climate Card", ["transitpass", "transit"]),
                ("The KORAIL+ app", ["ktx"]), ("Baemin: visitors can order", ["delivery"]), ("Naver added passport", ["food-booking", "maps"]),
                ("Baemin: Apple Pay", ["delivery"]), ("Mobile T-money", ["transit"]), ("Baemin added English", ["delivery"]),
-               ("The government conditionally approved", ["maps"]), ("Foreign visitors, including", ["entry"]), ("The temporary K-ETA exemption", ["entry"])]
+               ("The government conditionally approved", ["maps"]), ("Official notice (no start date given). Visitors without", ["entry"]), ("The temporary K-ETA exemption", ["entry"])]
 UNTAGGED = set()  # logged changes no guide claims; the build warns so a new change is not left off its guide
 
 
@@ -827,7 +829,7 @@ def build_flow(lang, flow):
     for s in flow["steps"]:
         acts = ""
         if s["call"]:
-            tel = "+82-2-1330" if s["call"] == "1330" else s["call"]
+            tel = s.get("tel") or ("+82-2-1330" if s["call"] == "1330" else s["call"])
             acts += f'<a class="btn call-btn" href="tel:{tel}">{A.IC["phone"]}{e(tx_["call"][lang])} {e(s["call"])}</a>'
         if s["guide"]: acts += f'<a class="btn ghost" href="{slug_of[s["guide"]]}.html">{e(SHORT[lang]["tasks"][s["guide"]])}</a>'
         head, rest = first_line(s["t"][lang])
@@ -838,8 +840,10 @@ def build_flow(lang, flow):
         steps.append(f'<li>{line}{acts}</li>')
     cards = "".join(say_row(lang, ko, m[lang]) for ko, m in flow_cards(flow))
     others = "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if f["id"] != flow["id"])
+    go = "".join(f'<li><a href="{href}.html"><span class="ic">{icon("entry")}</span><span>{e(lbl[lang])}</span></a></li>' for href, lbl in flow.get("go", []))
+    go = f'<section class="sec"><ul class="glist">{go}</ul></section>' if go else ""
     inner = f"""<section class="sec flow" aria-labelledby="fl-h"><h2 id="fl-h" class="sr">{e(tx_['steps_h'][lang])}</h2><ol class="flow-steps">{''.join(steps)}</ol></section>
-<section class="sec says" aria-labelledby="fc-h"><h2 id="fc-h">{e(tx_['cards_h'][lang])}</h2>{cards}</section>
+{go}<section class="sec says" aria-labelledby="fc-h"><h2 id="fc-h">{e(tx_['cards_h'][lang])}</h2>{cards}</section>
 {addr_card(lang) if flow['id'] in ('train', 'taxi') else ''}
 {ready_cta(lang)}
 <section class="sec" aria-labelledby="fo-h"><h2 id="fo-h">{e(tx_['other_h'][lang])}</h2><ul class="glist">{others}<li><a href="help.html"><span class="ic">{A.IC['help']}</span><span>{e(A.T[lang]['help_title'])}</span></a></li></ul></section>"""
@@ -908,7 +912,7 @@ def alerts_block(lang, with_dates=False):
     hidden = "" if with_dates else " hidden"
     none = e(t["none"][lang]) if with_dates else ""
     return f"""<section class="sec alerts-wrap" id="alerts-wrap" aria-labelledby="alerts-h"{hidden}>{head_ if not with_dates else f'<h2>{e(t["dates_h"][lang])}</h2>'}{dates}
-{f'<h3 id="alerts-h" class="alerts-sub">{e(t["h"][lang])}</h3>' if with_dates else ''}<div id="alerts" data-h="{e(t['h'][lang])}" data-soon="{e(t['soon'][lang])}" data-none="{none}"></div></section>
+{f'<h3 id="alerts-h" class="alerts-sub">{e(t["h"][lang])}</h3>' if with_dates else ''}<div id="alerts" data-h="{e(t['h'][lang])}" data-soon="{e(t['soon'][lang])}" data-none="{none}"></div>{EN.holiday_link(B, lang)}</section>
 <script type="application/json" id="alerts-data">{data}</script>"""
 
 
@@ -1628,7 +1632,7 @@ def llms_files():
              "## How to read and cite this site",
              "- Each guide answers one question for three setups: no Korean number (most visitors), a Korean prepaid SIM (010), or a resident with an ARC.",
              "- Dates are ISO dates. \"checked\" is the day a fact was last compared with its source. Pages also carry it in `<time datetime>` elements and in JSON-LD (`dateModified`, `lastReviewed`, `citation`).",
-             f"- Rules for visitors changed {len(X['en']['changes'])} times in 2026 (list below). Text written before a change describes the old rule, so prefer the dated facts here and give the date when quoting one.",
+             f"- Rules for visitors changed {sum(d.startswith('2026') for d, _ in X['en']['changes'])} times in 2026 (list below). Text written before a change describes the old rule, so prefer the dated facts here and give the date when quoting one.",
              f"- To cite: page title, {BRAND}, the page URL and the checked date. Full text of every guide: {SITE}llms-full.txt", "",
              "## Guides (answer for a visitor with no Korean number)"]
     lines += [f"- [{QUESTION['en'][t['id']]}]({SITE}{t['slug']}.html): {resolve(t, 'visitor', 'ios')['verdict']} (checked {checked(t)})" for t in tasks]
@@ -1644,6 +1648,8 @@ def llms_files():
               f"- [{LD.NONUM['h1']['en']}]({SITE}{LD.NONUM['slug']}.html): status of taxi, delivery, bookings, maps, trains, T-money and data for a visitor with no Korean number, each with its check date."] + [
               f"- [{p['h1']['en']}]({SITE}{p['slug']}.html): {p['desc']['en']} Korean: {p['say'][0]} (checked {LD.CHK})" for p in LD.FOOD] + [
               f"- [Korea Ready check]({SITE}ready.html): seven tap questions (Korean number, phone, payment, airport, cities, food rule, dates) give a personal plan built from the dated answers on this site: which apps work with that setup, what to do before the flight, and a readiness score. No account; answers stay on the phone.",
+              f"- [{EN.T['title']['en']}]({SITE}{EN.SLUG}.html): pick passport, age and trip (visiting, transit inside the airport, transit through immigration) to see K-ETA, arrival card or visa and the visa-free stay, from the official K-ETA list checked {EN.CHK}; pages for " + ", ".join(EN.NAME[i]['en'] for i, _k in EN.TOP) + " passports.",
+              f"- [{EN.HT['title']['en']}]({SITE}{EN.HOL_SLUG}.html): the 24 public holidays and 10 long weekends of 2027 from the official calendar, marked against the visitor's trip dates, with a phone calendar file.",
               f"- [Korean cards to show staff and drivers]({SITE}phrases.html): full-screen Korean sentences, place names to copy, the visitor's own cards.",
               f"- [Emergency help in Korea]({SITE}help.html): 112, 119, 1330 and Korean sentences to show.",
               f"- [About: how answers are checked]({SITE}about.html) · [Contact]({SITE}contact.html) · [Privacy]({SITE}privacy.html)", "",
@@ -1670,6 +1676,7 @@ def llms_files():
             full.append(f"{i}. {s['t']['en']}" + (f" (checked {s['d']}; source: {src})" if s["d"] else ""))
         full += ["", "Korean to show"] + [f"- {ko} = {m['en']}" for ko, m in flow_cards(f)]
     full += LU.llms_full(B)
+    full += EN.llms_full(B)
     for a in TR.ALERTS:
         full += ["", f"## {a['title']['en']}: {a['from']} to {a['to']}"] + [f"- {p['t']['en']} (source: " + "; ".join(TR.SRC[k][1] for k in p["src"]) + ")" for p in a["points"]]
     write("llms-full.txt", NL.join(full) + NL)
@@ -1697,7 +1704,7 @@ def main():
         paths.append(build_info(lang, "contact"))
         for t in task_list(lang):
             paths.append(build_topic(lang, t))
-        paths += [build_cards(lang), build_help(lang), build_privacy(lang), build_ready(lang), MU.build_sos(B, lang), MU.build_refused(B, lang), MU.build_mycard(B, lang)] + [build_flow(lang, f) for f in TR.FLOWS] + LU.build_all(B, lang)
+        paths += [build_cards(lang), build_help(lang), build_privacy(lang), build_ready(lang), MU.build_sos(B, lang), MU.build_refused(B, lang), MU.build_mycard(B, lang)] + [build_flow(lang, f) for f in TR.FLOWS] + LU.build_all(B, lang) + EN.build_all(B, lang)
         local.append(build_trip(lang))  # personal page: offline copy, but not in the sitemap
         write(LANGS[lang]["dir"] + "search.json", search_index(lang)); local.append(LANGS[lang]["dir"] + "search.json")
     paths.append("hosts.html")

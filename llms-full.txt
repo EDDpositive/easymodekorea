@@ -564,36 +564,38 @@ Sources
 
 ## Do I need K-ETA to visit Korea?
 URL: https://easymodekorea.com/k-eta-entry-requirements.html
-Last checked: 2026-11-30
+Last checked: 2026-12-01
 
 ### All visitors
 Many passports are exempt from K-ETA through 31 Dec 2027, but not all. Check your own country on the official site before you fly.
 1. Check your passport country on the official K-ETA site (k-eta.go.kr). On 23 Nov 2026 the temporary exemption for eligible countries was extended to 31 Dec 2027.
 2. If you are not exempt, apply for K-ETA before you fly, not at check-in.
-3. Since 1 Jan 2026, foreign visitors, including those exempt from K-ETA, must submit the e-Arrival Card online within 72 hours before arrival. If you already hold an approved K-ETA, you don't need it.
+3. Visitors without an approved K-ETA, including those exempt from it, hand in an arrival card. The free e-Arrival Card can be sent online from 3 days before you land; if you didn't, fill it in, or a paper card, before immigration.
 If that fails: Unsure? Ask your airline or the nearest Korean embassy before you book.
 
 Key facts
 - Official sites only: k-eta.go.kr and e-arrivalcard.go.kr (checked 2026-11-20)
 - K-ETA 10,000 won. The e-Arrival Card is free. (checked 2026-11-20)
-- e-Arrival Card: within 72 hours before you land (checked 2026-11-20)
+- e-Arrival Card: online from 72 hours before you land, or on paper before immigration (checked 2026-12-01)
 - K-ETA exemption: to 31 Dec 2027 (official notice of 23 Nov 2026) (checked 2026-11-30)
 
 Changed in 2026
 - 2026-11-24: Chinese tour groups of 3 or more can keep entering visa-free for up to 15 days until 31 Dec 2027.
 - 2026-11-23: The temporary K-ETA exemption was extended to 31 Dec 2027 for the countries exempt now.
-- 2026-01-01: Foreign visitors, including those exempt from K-ETA, must submit the e-Arrival Card within 72 hours before arrival.
+- 2025-01-08: Official notice (no start date given). Visitors without a valid K-ETA, including those exempt from it, hand in an arrival card: the free e-Arrival Card online from 72 hours before landing, or a paper card before immigration (e-Arrival Card notice and FAQ, read 1 Dec 2026).
 
 Questions
 - My country is exempt. Do I still need anything? Yes: the e-Arrival Card. You can also apply for a K-ETA voluntarily (the fee applies), and then you skip the e-Arrival Card.
 - How long does K-ETA approval take? Often within 72 hours, but it can take longer, so apply a week or more before you fly.
-- Does each child need a K-ETA? Yes. Each traveller applies separately, including children.
+- Does each child need a K-ETA? Not if they are 17 or younger on the day they arrive: visa-free visitors aged 17 or younger, or 65 or older, don't apply. A child who turns 18 on the arrival day does. Everyone else applies separately, one per person.
 - What happens in 2027? On 23 Nov 2026 the Ministry of Justice extended the exemption to 31 Dec 2027 for the countries that are exempt now. A K-ETA you already have stays valid until it expires; its fee is not refunded.
 - I have a Chinese passport. Do I need K-ETA? No, K-ETA is not for Chinese passports: you need a visa. The exception is a tour group of 3 or more booked through a designated travel agency, which can enter visa-free for up to 15 days anywhere in Korea; on 24 Nov 2026 this was extended to 31 Dec 2027. Jeju Island has its own rule: Chinese citizens can stay there visa-free for up to 30 days.
 
 Sources
 - K-ETA (official site): https://www.k-eta.go.kr
+- K-ETA official FAQ: visa-free visitors aged 17 or younger, or 65 or older, on the entry date don't apply (read 1 Dec 2026): https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN
 - e-Arrival Card (official site): https://www.e-arrivalcard.go.kr
+- e-Arrival Card official FAQ: online from 3 days before arrival, or on paper before immigration (read 1 Dec 2026): https://www.e-arrivalcard.go.kr/portal/board/boardList.do?eacBbsKndCd=2
 - Korean Ministry of Foreign Affairs: K-ETA notice: https://overseas.mofa.go.kr/ie-en/brd/m_23773/view.do?seq=761699
 - Korean Ministry of Foreign Affairs: e-Arrival Card notice: https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761304
 - Consulate General of Korea in Qingdao: visa-free entry for Chinese tour groups extended to 31 Dec 2027 (24 Nov 2026): https://www.mofa.go.kr/cn-qingdao-ko/brd/m_24477/view.do?seq=1357062
@@ -773,6 +775,46 @@ Korean to show
 - 여기서 내려 주세요. = Please let me out here.
 - 기사님, 이 주소로 가 주세요. = Please take me to this address.
 
+## K-ETA or e-Arrival Card not working
+URL: https://easymodekorea.com/k-eta-e-arrival-card-not-working.html
+Last checked: 2026-12-01
+
+1. A button does nothing, or you can't pick a date on K-ETA? In the app, delete it and install it again. On a computer, reload without the cache: Ctrl+Shift+R (Windows) or Cmd+Shift+R (Mac), or clear your browsing data. (checked 2026-12-01; source: K-ETA official notice: how to fix errors when applying (16 Mar 2025) https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=268391&locale=EN)
+2. Photo won't upload to K-ETA? It must be a colour JPG under 20 MB: your full face from the front, eyes open, no hat, scarf or sunglasses. It doesn't have to be your passport photo. The K-ETA app resizes it for you, so try the app if the website refuses it. (checked 2026-12-01; source: K-ETA official FAQ https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN)
+3. Passport scan fails on the e-Arrival Card? Type the details in by hand, as on your passport (an unknown day or month of birth is entered as 00). There is no e-Arrival Card app: use an up-to-date Chrome, Safari, Firefox, Opera or Edge. (checked 2026-12-01; source: e-Arrival Card official FAQ https://www.e-arrivalcard.go.kr/portal/board/boardList.do?eacBbsKndCd=2)
+4. No email? Both official sites say mail to Gmail, Outlook.com and Hotmail.com can come late (the e-Arrival Card also names QQ.com), so use another address if you can. You don't need the email: see your K-ETA under Application Results on k-eta.go.kr or in the app, and save the e-Arrival Card PDF as soon as you submit. (checked 2026-12-01; source: K-ETA official notice: Gmail emails delayed (11 Mar 2026) https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=307497&locale=EN; e-Arrival Card official notice: late emails to Gmail, Outlook, Hotmail and QQ (13 Mar 2026) https://www.e-arrivalcard.go.kr/portal/board/viewBoardDetail.do?bbsId=0000012531&eacBbsKndCd=1&pageIndex=1&flId=; K-ETA official FAQ https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN)
+5. K-ETA still under review? Results usually come within 72 hours but can take longer when many people apply. If your passport needs K-ETA, you need the approval before you board. (checked 2026-12-01; source: K-ETA official FAQ https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN; K-ETA official site: fee, review time and Ask Us https://www.k-eta.go.kr/portal/newapply/index.do)
+6. Card payment fails with a 3DS error? Call your card company. K-ETA takes international debit and credit cards (Visa, Mastercard, JCB, AMEX, UnionPay, Diners Club, Discover) and Alipay+. (checked 2026-12-01; source: K-ETA official FAQ https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN)
+7. Typed something wrong? K-ETA passport details can't be changed after you submit: apply again with the right details (the first fee is not refunded). Your address or length of stay can be changed under Update Travel Information. On the e-Arrival Card you can edit until immigration, with the issue number or your email. (checked 2026-12-01; source: K-ETA official FAQ https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN; e-Arrival Card official FAQ https://www.e-arrivalcard.go.kr/portal/board/boardList.do?eacBbsKndCd=2)
+8. Landed without an arrival card? You can still fill in the e-Arrival Card, or a paper arrival card, before immigration. (checked 2026-12-01; source: e-Arrival Card official FAQ https://www.e-arrivalcard.go.kr/portal/board/boardList.do?eacBbsKndCd=2)
+9. Still stuck? K-ETA answers in writing through Ask Us on k-eta.go.kr, not by phone. For the e-Arrival Card, email earrivalcard@korea.kr (Korean or English) or call the Immigration Contact Center: 1345 in Korea, +82-2-1345 from abroad (weekdays 9:00 to 22:00). (checked 2026-12-01; source: K-ETA official site: fee, review time and Ask Us https://www.k-eta.go.kr/portal/newapply/index.do; e-Arrival Card official notice: where to ask (8 Jan 2025) https://www.e-arrivalcard.go.kr/portal/board/viewBoardDetail.do?bbsId=0000000007&eacBbsKndCd=1&pageIndex=1&flId=)
+
+Korean to show
+- 전자입국신고서를 미리 냈어요. = I sent the e-Arrival Card online.
+- K-ETA 승인을 받았어요. = My K-ETA is approved.
+- 종이 입국신고서는 어디에 있어요? = Where are the paper arrival cards?
+- 입국신고서 쓰는 것을 도와주시겠어요? = Could you help me fill in the arrival card?
+- 환승객이에요. 짐을 찾아야 해요. = I'm in transit. I need to collect my bags.
+
+## K-ETA and e-Arrival Card: the official sites
+URL: https://easymodekorea.com/k-eta-e-arrival-card-official-site.html
+Last checked: 2026-12-01
+
+1. The only official places: www.k-eta.go.kr or the K-ETA app, and www.e-arrivalcard.go.kr. Both addresses end in .go.kr. (checked 2026-12-01; source: K-ETA official notice: beware of non-official sites and agencies (16 Dec 2022) https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=114771&locale=EN; e-Arrival Card official notice: free of charge, beware of look-alike sites (8 Jan 2025) https://www.e-arrivalcard.go.kr/portal/board/viewBoardDetail.do?bbsId=0000000005&eacBbsKndCd=1&pageIndex=1&flId=)
+2. K-ETA costs 10,000 won (about US$7 to 8) plus a 3% card fee, and is not refunded if refused. The e-Arrival Card is free. (checked 2026-12-01; source: K-ETA official site: fee, review time and Ask Us https://www.k-eta.go.kr/portal/newapply/index.do; K-ETA official FAQ https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN; e-Arrival Card official notice: free of charge, beware of look-alike sites (8 Jan 2025) https://www.e-arrivalcard.go.kr/portal/board/viewBoardDetail.do?bbsId=0000000005&eacBbsKndCd=1&pageIndex=1&flId=)
+3. A site that charges more, or sells a 'fast' K-ETA, is not the government: Korea has not handed K-ETA applications to any agency. The e-Arrival Card site says any site asking for payment details is not official. (checked 2026-12-01; source: K-ETA official notice: beware of non-official sites and agencies (16 Dec 2022) https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=114771&locale=EN; e-Arrival Card official site https://www.e-arrivalcard.go.kr/portal/main/index.do?locale=en)
+4. K-ETA is a travel permission for passports that can enter without a visa. It lasts 3 years, or until your passport expires if sooner, and covers repeat trips. (checked 2026-12-01; source: K-ETA official FAQ https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN)
+5. The arrival card is the entry form, used once each time you enter. You don't need it with a valid K-ETA, a Korean residence card or a group tourist e-visa. (checked 2026-12-01; source: e-Arrival Card official notice: who must submit it (8 Jan 2025) https://www.e-arrivalcard.go.kr/portal/board/viewBoardDetail.do?bbsId=0000000008&eacBbsKndCd=1&pageIndex=1&flId=; e-Arrival Card official FAQ https://www.e-arrivalcard.go.kr/portal/board/boardList.do?eacBbsKndCd=2)
+6. Until 31 Dec 2027, 22 countries and regions (the US, the UK, Japan, Taiwan and others) can skip K-ETA. They hand in the arrival card instead, or get a K-ETA, which replaces it. (checked 2026-12-01; source: K-ETA official notice: exemption extended to 31 Dec 2027 (23 Nov 2026) https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN; VISITKOREA: the 22 countries and regions exempt from K-ETA (24 Nov 2026) https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082)
+7. Timing: the e-Arrival Card opens 3 days before you land (Korea time) and lapses after 72 hours if you don't arrive. Apply for K-ETA well before you fly: results usually take up to 72 hours. (checked 2026-12-01; source: e-Arrival Card official FAQ https://www.e-arrivalcard.go.kr/portal/board/boardList.do?eacBbsKndCd=2; K-ETA official FAQ https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN)
+
+Korean to show
+- 전자입국신고서를 미리 냈어요. = I sent the e-Arrival Card online.
+- K-ETA 승인을 받았어요. = My K-ETA is approved.
+- 종이 입국신고서는 어디에 있어요? = Where are the paper arrival cards?
+- 입국신고서 쓰는 것을 도와주시겠어요? = Could you help me fill in the arrival card?
+- 환승객이에요. 짐을 찾아야 해요. = I'm in transit. I need to collect my bags.
+
 ## Nut allergy card in Korean
 URL: https://easymodekorea.com/nut-allergy-card-korean.html
 Last checked: 2026-11-25
@@ -888,6 +930,55 @@ Last checked: 2026-11-17
 - KTX trains: Book on KORAIL's English website with a foreign card. It's the most reliable channel. (checked 2026-11-17)
 - Subway & bus: iPhone: On iPhone, Mobile T-money can now top up with some foreign cards. Not every card brand is supported. Android: Foreign-card top-up in the Android T-money app was not available at our last check. (checked 2026-11-17)
 - Phone & data: Data works anywhere. Apps that send a Korean SMS code will not reach you. (checked 2026-11-17)
+
+## Korea entry rules by passport (2027)
+URL: https://easymodekorea.com/korea-entry-by-passport.html
+Last checked: 2026-12-01
+From the official K-ETA list of eligible countries and the exemption notice, read on 1 Dec 2026. A passport that is not on the list needs a visa, apart from the exceptions shown.
+Exempt from K-ETA until 31 Dec 2027: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Hong Kong, Italy, Japan, Macao, Netherlands, New Zealand, Norway, Poland, Singapore, Spain, Sweden, Taiwan, United Kingdom, United States (source: https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN)
+Apply only on k-eta.go.kr or the K-ETA app: 10,000 won, results usually within 72 hours. It lasts 3 years, or until your passport expires. (source: https://www.k-eta.go.kr/portal/newapply/index.do)
+Visa-free visitors aged 17 or younger, or 65 or older, on the day they arrive don't apply. Turning 18 on the arrival day means you do. (source: https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN)
+Needed unless you hold a valid K-ETA: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. (source: https://www.e-arrivalcard.go.kr/portal/board/boardList.do?eacBbsKndCd=2)
+Also exempt from applying for K-ETA: holders of a valid Korean visa or residence card, diplomatic, official and UN passports, US forces under SOFA, airline crew and seafarers, APEC card holders with Korea on the card, cruise passengers, and transit passengers who stay inside the airport. (source: https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&locale=EN)
+- [Korea entry rules for United States passports (2027)](https://easymodekorea.com/korea-entry-us-passport.html): No K-ETA needed until 31 Dec 2027. Hand in the arrival card. Your passport is on the official list of 22 countries and regions exempt until 31 Dec 2027. You may still apply (10,000 won) to skip the arrival card. Needed unless you hold a valid K-ETA: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Up to 90 days without a visa.
+- [Korea entry rules for United Kingdom passports (2027)](https://easymodekorea.com/korea-entry-uk-passport.html): No K-ETA needed until 31 Dec 2027. Hand in the arrival card. Your passport is on the official list of 22 countries and regions exempt until 31 Dec 2027. You may still apply (10,000 won) to skip the arrival card. Needed unless you hold a valid K-ETA: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Up to 90 days without a visa.
+- [Korea entry rules for Canada passports (2027)](https://easymodekorea.com/korea-entry-canada-passport.html): No K-ETA needed until 31 Dec 2027. Hand in the arrival card. Your passport is on the official list of 22 countries and regions exempt until 31 Dec 2027. You may still apply (10,000 won) to skip the arrival card. Needed unless you hold a valid K-ETA: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Up to 6 months without a visa.
+- [Korea entry rules for Australia passports (2027)](https://easymodekorea.com/korea-entry-australia-passport.html): No K-ETA needed until 31 Dec 2027. Hand in the arrival card. Your passport is on the official list of 22 countries and regions exempt until 31 Dec 2027. You may still apply (10,000 won) to skip the arrival card. Needed unless you hold a valid K-ETA: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Up to 90 days without a visa.
+- [Korea entry rules for Singapore passports (2027)](https://easymodekorea.com/korea-entry-singapore-passport.html): No K-ETA needed until 31 Dec 2027. Hand in the arrival card. Your passport is on the official list of 22 countries and regions exempt until 31 Dec 2027. You may still apply (10,000 won) to skip the arrival card. Needed unless you hold a valid K-ETA: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Up to 90 days without a visa.
+- [Korea entry rules for Malaysia passports (2027)](https://easymodekorea.com/korea-entry-malaysia-passport.html): Apply for K-ETA before you fly. Apply only on k-eta.go.kr or the K-ETA app: 10,000 won, results usually within 72 hours. It lasts 3 years, or until your passport expires. Not needed once your K-ETA is approved. Up to 3 months without a visa.
+- [Korea entry rules for Philippines passports (2027)](https://easymodekorea.com/korea-entry-philippines-passport.html): You need a visa. Apply at the nearest Korean embassy or consulate, or see the official Korea Visa Portal, visa.go.kr. Not for your passport: K-ETA is only for passports that can enter without a visa. Needed: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Group tourist e-visa holders don't need it. Set by your visa.
+- [Korea entry rules for India passports (2027)](https://easymodekorea.com/korea-entry-india-passport.html): You need a visa. Apply at the nearest Korean embassy or consulate, or see the official Korea Visa Portal, visa.go.kr. Not for your passport: K-ETA is only for passports that can enter without a visa. Needed: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Group tourist e-visa holders don't need it. Set by your visa.
+- [Korea entry rules for Vietnam passports (2027)](https://easymodekorea.com/korea-entry-vietnam-passport.html): You need a visa. Apply at the nearest Korean embassy or consulate, or see the official Korea Visa Portal, visa.go.kr. Not for your passport: K-ETA is only for passports that can enter without a visa. Needed: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Group tourist e-visa holders don't need it. Set by your visa.
+- [Korea entry rules for China passports (2027)](https://easymodekorea.com/korea-entry-china-passport.html): You need a visa. Apply at the nearest Korean embassy or consulate, or see the official Korea Visa Portal, visa.go.kr. Not for your passport: K-ETA is only for passports that can enter without a visa. Needed: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Group tourist e-visa holders don't need it. Set by your visa. Two exceptions: a tour group of 3 or more booked through a designated travel agency can enter visa-free for up to 15 days until 31 Dec 2027, and Jeju Island lets Chinese citizens stay there visa-free for up to 30 days.
+- [Korea entry rules for Japan passports (2027)](https://easymodekorea.com/korea-entry-japan-passport.html): No K-ETA needed until 31 Dec 2027. Hand in the arrival card. Your passport is on the official list of 22 countries and regions exempt until 31 Dec 2027. You may still apply (10,000 won) to skip the arrival card. Needed unless you hold a valid K-ETA: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Up to 90 days without a visa.
+- [Korea entry rules for Taiwan passports (2027)](https://easymodekorea.com/korea-entry-taiwan-passport.html): No K-ETA needed until 31 Dec 2027. Hand in the arrival card. Your passport is on the official list of 22 countries and regions exempt until 31 Dec 2027. You may still apply (10,000 won) to skip the arrival card. Needed unless you hold a valid K-ETA: free online at e-arrivalcard.go.kr from 3 days before you land, or on paper before immigration. Up to 90 days without a visa.
+
+## Korea public holidays 2027
+URL: https://easymodekorea.com/korea-public-holidays-2027.html
+Last checked: 2026-12-01 (source: https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474)
+- 2027-01-01: New Year's Day
+- 2027-02-06 to 2027-02-08: Seollal (Lunar New Year)
+- 2027-02-09: Substitute holiday (Seollal (Lunar New Year))
+- 2027-03-01: Independence Movement Day
+- 2027-05-01: Labor Day
+- 2027-05-03: Substitute holiday (Labor Day)
+- 2027-05-05: Children's Day
+- 2027-05-13: Buddha's Birthday
+- 2027-06-06: Memorial Day
+- 2027-07-17: Constitution Day
+- 2027-07-19: Substitute holiday (Constitution Day)
+- 2027-08-15: Liberation Day
+- 2027-08-16: Substitute holiday (Liberation Day)
+- 2027-09-14 to 2027-09-16: Chuseok
+- 2027-10-03: National Foundation Day
+- 2027-10-04: Substitute holiday (National Foundation Day)
+- 2027-10-09: Hangeul Day
+- 2027-10-11: Substitute holiday (Hangeul Day)
+- 2027-12-25: Christmas Day
+- 2027-12-27: Substitute holiday (Christmas Day)
+Government offices close on all 24 days. A holiday that falls on a weekend usually moves to the next weekday, a substitute holiday: 7 times in 2027. Memorial Day, Sunday 6 June, does not move.
+Labor Day (1 May) and Constitution Day (17 July) became public holidays in April 2026, so 2027 has 2 more days off than the old rules gave.
+Only in some places, local government offices also close: 3 April in Jeju (Jeju 4.3 Memorial Day), 11 May in Jeongeup (Donghak Peasant Revolution Day) and 18 May in Gwangju (5.18 Democratic Movement Day).
 
 ## Seollal (Lunar New Year) holiday: 2027-02-06 to 2027-02-09
 - Public holiday from Sat 6 to Tue 9 Feb 2027. Seollal itself is Sun 7 Feb. Government offices and banks are closed. (source: https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474)

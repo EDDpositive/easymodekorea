@@ -245,6 +245,35 @@ def main():
             if f'href="{s}.html"' not in rd(d + ("refused.html" if s == LD.NONUM["slug"] else "my-card.html")): probs.append(page + ": no link to it inside the site")
     check(not probs and all(s in rd("llms.txt") for s in LD.SLUGS), f"{len(LD.SLUGS)} search pages: all languages, sourced, linked, on the offline list, no two titles alike", "; ".join(probs[:4]))
 
+    # Entry rules by passport and holidays 2027 (33차): five languages, no Korean in the text, every source in the one table,
+    # the 22 exempt passports inside the official list, each page on the offline list and the sitemap and reachable inside the site.
+    import entry as EN
+    probs = []
+    five(EN.T, "entry text"); five(EN.HT, "holiday text"); five(EN.STAY, "stay"); five(EN.NAME, "names"); five(EN.HN, "holiday names")
+    probs += [f"entry source {k} not in trouble.SRC" for ks in EN.SRCS.values() for k in ks if k not in TR.SRC]
+    if not (set(EN.EXEMPT) <= set(EN.KETA) and len(EN.EXEMPT) == 22 and len(EN.DAYS) == 24): probs.append("exempt list or holiday count wrong")
+    for k in ("exempt", "keta", "gbx", "cn", "visa"):
+        for age in ("u18", "mid", "o65"):
+            for trip in ("visit", "air", "out"):
+                v, s, rows = EN.answer(k, age, trip)
+                if s not in ("ok", "warn", "bad") or v not in EN.T or not all(x in EN.T and x in EN.SRCS for _l, x in rows): probs.append(f"answer {k}/{age}/{trip}")
+    entry_slug = next(sl for tid, sl, _ in __import__("data").TASK_META if tid == "entry")
+    for d in LANG_DIRS:
+        pages = [EN.SLUG, EN.HOL_SLUG] + [EN.page_of(k) for _i, k in EN.TOP]
+        for s in pages:
+            page = d + s + ".html"
+            if not has(page): probs.append("missing " + page); continue
+            h = rd(page); ti = re.search("<title>(.*?)</title>", h).group(1)
+            if ti in titles: probs.append(f"{page}: same title as {titles[ti]}")
+            titles[ti] = page
+            if page not in files or f"easymodekorea.com/{page}</loc>" not in sm: probs.append(page + ": not in the offline list or the sitemap")
+            if '"lastReviewed"' not in h or 'class="fact-src"' not in h or h.count('rel="alternate"') < 5: probs.append(page + ": check date, sources or language links missing")
+        if f'href="{EN.SLUG}.html"' not in rd(d + entry_slug + ".html"): probs.append(d + ": the K-ETA guide does not link the passport check")
+        if not all(f'href="{EN.page_of(k)}.html"' in rd(d + EN.SLUG + ".html") for _i, k in EN.TOP): probs.append(d + ": the passport check does not link every country page")
+        if f'href="{EN.HOL_SLUG}.html"' not in rd(d + "saved.html") or not has(d + EN.HOL_SLUG + ".ics"): probs.append(d + ": holiday page not linked from My trip, or no calendar file")
+        if 'id="en-data"' not in rd(d + EN.SLUG + ".html"): probs.append(d + ": passport check has no data")
+    check(not probs and EN.SLUG in rd("llms.txt") and EN.HOL_SLUG in rd("llms.txt"), f"passport check, {len(EN.TOP)} passport pages and holidays 2027: five languages, sourced and dated, linked, offline, no two titles alike", "; ".join(probs[:4]))
+
     # Web manifest.
     m = json.loads(rd("manifest.webmanifest")); probs = []
     for k in ("id", "name", "short_name", "start_url", "scope", "display", "icons", "theme_color", "background_color"):
