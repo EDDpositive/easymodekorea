@@ -8,7 +8,7 @@ Facts were read on CHK from the pages in SRC. build.py calls build().
 """
 import hashlib, html, json
 
-CHK = "2026-11-25"
+CHK = "2026-12-01"
 SLUG = "japan-tax-refund"
 PATH = f"ko/{SLUG}.html"
 START = "2026-11-01"      # sales from this day use the refund method (NTA Q&A 8: sale date, not departure date)
@@ -347,7 +347,7 @@ def build(B):
         {"@type": "FAQPage", "inLanguage": "ko", "lastReviewed": CHK, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a, _s in FAQ]}]}
     js = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
     title = "일본 면세 환급 도우미: 되는지, 언제까지, 공항 몇 층 (2026년 11월 새 제도)"
-    desc = "영수증마다 환급이 되는지, 90일 마감이 언제인지, 나리타·간사이·후쿠오카 공항 단말기가 몇 층인지 바로 알려 줍니다. 일본 관광청·세관·국세청 안내 기준(2026-11-25 확인). 광고 없음."
+    desc = f"일본 면세 환급(택스리펀드): 영수증마다 되는지, 90일 마감이 언제인지, 나리타·간사이·후쿠오카 공항 단말기가 몇 층인지 바로 알려 줍니다. 일본 관광청·세관·국세청 안내 기준({CHK} 확인). 광고 없음."
     page = f"""<!doctype html>
 <html lang="ko">
 <head>
@@ -366,7 +366,7 @@ def build(B):
 <body>
 <header class="hd"><div class="w"><p class="by"><b>EasyModeKorea</b>광고·제휴 없음</p>
 <h1>일본 면세 환급, 내 영수증은 될까?</h1>
-<p class="lede">11월 1일부터는 세금을 내고 산 뒤, 출국할 때 <b>짐 부치기 전에</b> 확인받아야 돌려받습니다.</p>
+<p class="lede">11월 1일부터 일본 면세는 ‘리펀드 방식’입니다. 세금을 내고 산 뒤, 출국할 때 <b>짐 부치기 전에</b> 확인받아야 돌려받습니다.</p>
 <p class="chk">일본 관광청·세관·국세청 안내를 <time datetime="{CHK}">2026년 11월 25일</time>에 확인</p></div></header>
 <nav class="jump" aria-label="바로 가기"><div class="w"><a href="#mine">내 영수증</a><a href="#airport">공항 순서</a><a href="#say">일본어 카드</a><a href="#shop">살 때</a><a href="#faq">자주 묻는 것</a><a href="#where">공항별 위치</a></div></nav>
 <main class="w">
