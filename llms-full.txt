@@ -173,6 +173,7 @@ Key facts
 - Refunding a small balance at a store costs 500 won (checked 2026-11-20)
 
 Changed in 2026
+- 2026-10-01: Climate Card short passes now cover Seoul only. Stations in Gimpo city, Goyang, Gwacheon, Guri, Seongnam, Hanam and Namyangju were dropped.
 - 2026-09-01: The 30-day Climate Card was replaced by K-Pass. The 1 to 7-day tourist passes are still sold.
 - 2026-03: Mobile T-money on iPhone started accepting some foreign cards for top-up.
 
@@ -189,32 +190,35 @@ Sources
 
 ## Is the Seoul Climate Card tourist pass worth buying?
 URL: https://easymodekorea.com/seoul-tourist-transit-pass.html
-Last checked: 2026-11-17
+Last checked: 2026-12-01
 
 ### All visitors
-The 1, 2, 3, 5 and 7-day Climate Card tourist passes are still sold. Only the 30-day card ended, in September 2026. Check the price and where to buy before you go.
-1. Decide if you need it. Add up your planned subway and bus rides. For a short stay, a T-money card that you top up is often enough.
-2. Know the limits: reports say tourist passes work only in the Seoul area, so use T-money for taxis and trips outside Seoul.
-3. If you buy, reports name the tourist information centres, T-Money Town near Seoul Station and online vouchers as places to get it. Check the current price at purchase.
+The 1, 2, 3, 5 and 7-day Climate Card passes are still sold, from 5,000 won for 1 day to 20,000 won for 7 days, plus 3,000 won once for the card. Since 1 Oct 2026 they cover only Seoul's subways and buses.
+1. Decide if you need it. A subway ride costs 1,550 won by card, so the 1-day pass (5,000 won) beats paying per ride from about the 4th ride that day. For a few rides a day, a T-money card you top up is often enough.
+2. Know the limits: subways inside Seoul and Seoul city and village buses, plus getting off at Incheon Airport T1 or T2. Not the Shinbundang Line, GTX, express or airport buses, taxis, or subways outside Seoul.
+3. Buy the card at the new ticket machines in Line 1 to 8 stations, where foreign credit and debit cards work since 17 Mar 2026, or at convenience stores near Line 9 stations. The day you charge it is day 1, so charge it the morning you start.
 If that fails: Not sure it pays off? A T-money card works for every subway and bus ride (see our T-money guide).
 
 Key facts
-- 1, 2, 3, 5 and 7-day passes are still sold (checked 2026-11-17)
-- Prices vary by source; check Seoul's or T-money's page (checked 2026-11-17)
+- Since 1 Oct 2026: Seoul subways and buses only (checked 2026-12-01)
+- 1 day 5,000 won to 7 days 20,000 won, plus a 3,000 won card (checked 2026-12-01)
 
 Changed in 2026
+- 2026-10-01: Climate Card short passes now cover Seoul only. Stations in Gimpo city, Goyang, Gwacheon, Guri, Seongnam, Hanam and Namyangju were dropped.
 - 2026-09-01: The 30-day Climate Card was replaced by K-Pass. The 1 to 7-day tourist passes are still sold.
 
 Questions
 - Is the Climate Card still on sale for tourists? Yes. The 1 to 7-day tourist passes continue; only the 30-day card ended.
-- Is a tourist pass cheaper than T-money? Only on days with many rides. For a few rides a day, T-money is usually cheaper.
-- Does it work on the airport train? Not on the AREX Express. Check the pass terms for the all-stop train.
+- Is a tourist pass cheaper than T-money? Only on days with many rides. At 1,550 won a ride, the 1-day pass (5,000 won) pays off from about the 4th ride. For a few rides a day, T-money is usually cheaper.
+- Does it work on the airport train? Yes, to Incheon Airport: Seoul's rules cover riding from a station in Seoul and getting off at Incheon Airport T1 or T2. They list only getting off there, so carry T-money for the ride from the airport. The AREX Express needs its own ticket.
 - Can visitors use K-Pass? No. K-Pass is for residents; visitors on a tourist stay can't register.
 
 Sources
+- Seoul Metropolitan Government: Climate Card short-term pass (Korean, updated 30 Nov 2026): https://news.seoul.go.kr/traffic/archives/510651
+- Seoul Metropolitan Government: Climate Card short-term pass FAQ (Korean): https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short
+- Seoul Metropolitan Government: 30-day Climate Card end FAQ (Korean): https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop
 - Korea Times: Seoul's transit pass replaced by K-Pass from 1 Sep (Jul 2026): https://koreatimes.co.kr/southkorea/20260730/seouls-transit-pass-to-be-replaced-by-nationwide-k-pass-system-sept-1
 - JoongAng Daily: Seoul's 30-day Climate Card to end: https://www.koreajoongangdaily.com/korea/seouls-30day-climate-card-to-end-what-it-means-for-commuters-kpass-users/12758853
-- 10Mag: what K-Pass means for foreigners and tourists: https://10mag.com/what-k-pass-means-for-foreigners-and-tourists-in-korea/
 
 ## How do I book a KTX train as a foreigner?
 URL: https://easymodekorea.com/ktx-train-booking.html

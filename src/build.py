@@ -519,7 +519,7 @@ TOPIC_JS = r"""
 # First publish dates (ISO) for the Article schema; pages not listed fall back to the checked date.
 PUBLISHED = {"k-eta-entry-requirements": "2026-11-19", "atm-foreign-card-cash": "2026-11-19", "korea-power-plug-voltage": "2026-11-19",
              "seoul-to-busan-k-tour-pass": "2026-11-19", "kr-pass-korail-pass": "2026-11-19", "dmz-jsa-tour-booking": "2026-11-19",
-             "jeju-getting-around": "2026-11-19", "seoul-tourist-transit-pass": "2026-11-19",
+             "jeju-getting-around": "2026-11-19", "seoul-tourist-transit-pass": "2026-12-01",
              "gimpo-airport-to-seoul": "2026-11-20"}
 FIRST_PUBLISH = "2026-11-17"
 
@@ -701,7 +701,7 @@ def say_card(lang, ko, mean, kw=""):
 
 
 # Which guides each logged change belongs to, matched on the start of its English text in data_extra.X["en"]["changes"].
-CHANGE_TAGS = [("Chinese tour groups", ["entry"]), ("KTX tickets now open", ["ktx"]), ("SRT was folded", ["ktx", "busan", "krpass"]), ("The 30-day Climate Card", ["transitpass", "transit"]),
+CHANGE_TAGS = [("Chinese tour groups", ["entry"]), ("KTX tickets now open", ["ktx"]), ("SRT was folded", ["ktx", "busan", "krpass"]), ("The 30-day Climate Card", ["transitpass", "transit"]), ("Climate Card short passes", ["transitpass", "transit"]),
                ("The KORAIL+ app", ["ktx"]), ("Baemin: visitors can order", ["delivery"]), ("Naver added passport", ["food-booking", "maps"]),
                ("Baemin: Apple Pay", ["delivery"]), ("Mobile T-money", ["transit"]), ("Baemin added English", ["delivery"]),
                ("The government conditionally approved", ["maps"]), ("Official notice (no start date given). Visitors without", ["entry"]), ("The temporary K-ETA exemption", ["entry"])]
