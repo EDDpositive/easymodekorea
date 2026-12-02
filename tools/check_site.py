@@ -274,6 +274,22 @@ def main():
         if 'id="en-data"' not in rd(d + EN.SLUG + ".html"): probs.append(d + ": passport check has no data")
     check(not probs and EN.SLUG in rd("llms.txt") and EN.HOL_SLUG in rd("llms.txt"), f"passport check, {len(EN.TOP)} passport pages and holidays 2027: five languages, sourced and dated, linked, offline, no two titles alike", "; ".join(probs[:4]))
 
+    # Emergency alert page and the home "Right now" strip.
+    import kalert as KA
+    texts = list(KA.T.values()) + list(KA.NOW.values()) + KA.KINDS + [x for _i, _k, n, pts, _s, _c in KA.TYPES for x in [n] + pts]
+    probs = [str(t)[:30] for t in texts if set(t) != {"en", "ja", "zh-tw", "zh-cn", "vi"} or not all(t.values())]
+    probs += [f"{i}: unknown source {s}" for i, _k, _n, _p, ss, _c in KA.TYPES for s in ss if s not in KA.SRC]
+    for d in LANG_DIRS:
+        page = d + KA.SLUG + ".html"
+        if not has(page): probs.append("missing " + page); continue
+        h = rd(page)
+        if page not in files or f"easymodekorea.com/{page}</loc>" not in sm: probs.append(page + ": not in the offline list or the sitemap")
+        if '"lastReviewed"' not in h or h.count('class="fact-src"') < len(KA.TYPES) + 2 or h.count('rel="alternate"') < 5: probs.append(page + ": check date, sources or language links missing")
+        if KA.PLAY.replace("&", "&amp;") not in h or 'href="sos.html"' not in h: probs.append(page + ": no hand-off to the safety app or to SOS")
+        if f'href="{KA.SLUG}.html"' not in rd(d + "help.html"): probs.append(d + ": Help does not link the alert page")
+        if 'id="now"' not in rd(d + "index.html") or 'id="now-data"' not in rd(d + "index.html"): probs.append(d + ": home has no Right now strip")
+    check(not probs and KA.SLUG in rd("llms.txt"), "emergency alert page: five languages, every alert type sourced and dated, linked from Help, offline; home has the Right now strip", "; ".join(probs[:4]))
+
     # Web manifest.
     m = json.loads(rd("manifest.webmanifest")); probs = []
     for k in ("id", "name", "short_name", "start_url", "scope", "display", "icons", "theme_color", "background_color"):

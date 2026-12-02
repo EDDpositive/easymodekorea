@@ -984,6 +984,46 @@ Government offices close on all 24 days. A holiday that falls on a weekend usual
 Labor Day (1 May) and Constitution Day (17 July) became public holidays in April 2026, so 2027 has 2 more days off than the old rules gave.
 Only in some places, local government offices also close: 3 April in Jeju (Jeju 4.3 Memorial Day), 11 May in Jeongeup (Donghak Peasant Revolution Day) and 18 May in Gwangju (5.18 Democratic Movement Day).
 
+## My phone screamed a Korean alert
+URL: https://easymodekorea.com/korea-emergency-alert.html
+Last checked: 2026-12-02
+
+Korea has three levels. 위급재난문자, the highest, is for national emergencies such as an air raid. 긴급재난문자 is for natural and social disasters such as earthquakes and heavy rain. 안전안내문자 is a notice asking you to take care.
+The first two ring with a loud alarm by default. Since an update announced on 28 February 2024, they also show the key facts in English, such as the disaster type ('Earthquake', 'Heavy rain', 'Hazmat') and 'M' for an earthquake's magnitude. (source: https://www.korea.kr/news/policyNewsView.do?newsId=148926422)
+
+### Earthquake (지진)
+- While it shakes, get under a table and hold on to a leg.
+- When it stops, turn off the gas and power, open the door to keep a way out, and leave by the stairs, not the lift. In a lift, press every floor and get off at the first one that opens.
+- Outside, cover your head with a bag or your hands, keep away from buildings and go to an open space such as a park. On the subway, hold a handle or pole and follow the instructions when the train stops. On the coast, go to high ground if a tsunami alert comes.
+Source: https://eng.safekorea.go.kr/safekorea-eng/acts/nacts/action-guide.do?&category=earthQuake&actsHeaderTitle=%EC%A7%80%EC%A7%84&menuSn=1004
+
+### Heavy rain or typhoon (호우 · 태풍)
+- Stay off flooded roads, underpasses and bridges. Leave valleys, riversides, the coast, low ground and underground spaces.
+- In a typhoon, stop hiking, camping, swimming and fishing and move to a safe place. Keep up with the news and the Emergency Ready App.
+Source: https://eng.safekorea.go.kr/safekorea-eng/acts/nacts/action-guide.do?&category=heavyRain&actsHeaderTitle=%ED%98%B8%EC%9A%B0&menuSn=1004; https://eng.safekorea.go.kr/safekorea-eng/acts/nacts/action-guide.do?&category=typhoon&actsHeaderTitle=%ED%83%9C%ED%92%8D&menuSn=1004
+
+### Heat wave (폭염)
+- Avoid outdoor activities. If you must go out, wear a wide-brimmed hat and light clothes and carry water.
+- Drink plenty of water and avoid caffeine and alcohol. Safe Korea's heat-wave page can find a cooling centre near you (Cooling Center).
+Source: https://eng.safekorea.go.kr/safekorea-eng/acts/nacts/action-guide.do?&category=heatWave&actsHeaderTitle=%ED%8F%AD%EC%97%BC&menuSn=1004
+
+### Cold wave (한파)
+- Avoid outdoor activities. Keep warm with a scarf, hat and gloves.
+Source: https://eng.safekorea.go.kr/safekorea-eng/acts/nacts/action-guide.do?&category=coldWave&actsHeaderTitle=%ED%95%9C%ED%8C%8C&menuSn=1004
+
+### Air raid or civil defence (민방공 · 공습)
+- Go to the nearest civil defence shelter or underground space, such as a subway station, an underground shopping area or an apartment's underground car park. Korea has about 17,000 of them.
+- Naver Map, KakaoMap and the Emergency Ready App show the shelters near you.
+Source: https://www.korea.kr/news/policyNewsView.do?newsId=148970287
+
+### Missing person (실종)
+- Police send it to phones nearby to find a missing child under 18, a person with an intellectual, autistic or mental disability, or a person with dementia. It has a link with a photo.
+- If you saw the person, call 112.
+Source: https://m.korea.kr/special/policyCurationView.do?newsId=148897041
+
+The Ministry of the Interior and Safety's Emergency Ready App shows disaster alerts, what to do and embassy contacts in 22 languages. (source: https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=126836)
+Recent alerts in English (Safe Korea): https://eng.safekorea.go.kr/safekorea-eng/ctim/cmsg/calamitySms.do?smsLang=en&menuSn=1005
+
 ## Seollal (Lunar New Year) holiday: 2027-02-06 to 2027-02-09
 - Public holiday from Sat 6 to Tue 9 Feb 2027. Seollal itself is Sun 7 Feb. Government offices and banks are closed. (source: https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474)
 - Trains: holiday tickets are sold in a short advance sale and go fast. For Seollal 2026 the general sale ran 19 to 21 Jan for trains on 13 to 18 Feb. The 2027 dates were not announced at our last check. (source: https://www.hankyung.com/article/202601075989h)

@@ -335,6 +335,20 @@ def main():
         check(inside and b.js("document.getElementById('alerts-wrap').hidden"), "holiday alerts show only for holidays inside the trip dates")
         b.js("localStorage.removeItem('emk-trip')")
 
+        # "Right now" strip follows the Korean clock (UTC+9) and the saved trip: 23:00, after midnight, a public holiday, the leaving day.
+        at = "(() => { const R = Date, t = R.UTC(%s); class D extends R { constructor(...a) { a.length ? super(...a) : super(t); } static now() { return t; } } window.Date = D; })()"
+        rows = "[document.getElementById('now').hidden, ...[...document.querySelectorAll('#now [data-now]')].filter(li => !li.hidden).map(li => li.dataset.now)].join('|')"
+        got = []
+        for utc, a, z, done in (("2027, 4, 7, 14, 30", "05-04", "05-10", "[]"), ("2027, 4, 7, 17", "05-04", "05-10", "[]"), ("2027, 4, 5, 1", "05-04", "05-10", "[]"),
+                                ("2027, 4, 10, 3", "05-04", "05-10", "[]"), ("2027, 4, 10, 3", "05-04", "05-10", '["eve_tm"]'), ("2027, 4, 7, 14, 30", "06-01", "06-10", "[]")):
+            sid = b.cmd("Page.addScriptToEvaluateOnNewDocument", source=at % utc)["identifier"]
+            b.js(f"localStorage.setItem('emk-trip', JSON.stringify({{from: '2027-{a}', to: '2027-{z}'}})); localStorage.setItem('emk-days', '{done}')"); b.go(srv.url, wait=0.4)
+            got.append(b.js(rows) + ("|" + b.js("document.querySelector('#now [data-hol]').textContent") if len(got) == 2 else ""))
+            b.cmd("Page.removeScriptToEvaluateOnNewDocument", identifier=sid)
+        b.js("['emk-trip', 'emk-days'].forEach(k => localStorage.removeItem(k))")
+        check(got[:2] == ["false|night", "false|late"] and got[2].startswith("false|hol|") and "Children's Day" in got[2] and got[3:] == ["false|tm", "true", "true"],
+              "home 'Right now' strip shows last trains at night, a holiday note, the T-money refund on the leaving day, and nothing outside the trip", " / ".join(got))
+
         # Offline pack: My trip reports every file for this language as saved.
         b.go(srv.url + "saved.html", wait=0.5); state = ""
         for _ in range(30):
