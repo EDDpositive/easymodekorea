@@ -439,6 +439,10 @@ def main():
               "Korea Ready check: taps only give a dated plan for this phone setup, with the open question marked 'needs check'", json.dumps(res))
         check(str(res["setup"]).startswith("visitor|") and "2027-02-05" in str(res["trip"]) and res["busan"] and res["card"] > 5000 and not small,
               "Korea Ready check fills My trip (setup, dates, guides), draws the share card, and its buttons are thumb-sized", json.dumps(res) + " " + "; ".join(small[:4]))
+        # The typeface's stylesheet can arrive after the card is drawn: a font load must draw the card again (wiped here first).
+        redrawn = b.js("(() => { const c = document.getElementById('rd-card'); c.getContext('2d').clearRect(0, 0, c.width, c.height); const blank = c.toDataURL().length;"
+                       " document.fonts.dispatchEvent(new Event('loadingdone')); return c.toDataURL().length > blank + 5000; })()")
+        check(bool(redrawn), "Korea Ready: the share card is drawn again when a web font arrives late")
         b.js("document.querySelector('#rd-steps input:not(:checked):not(:disabled)').click()")
         b.go(srv.url, wait=0.5)
         home = b.js("(() => { const a = document.querySelector('.ready-cta.done .ready-sub'); return (a ? a.textContent : '') + '|' + !document.getElementById('alerts-wrap').hidden; })()")
