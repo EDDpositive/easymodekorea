@@ -669,9 +669,12 @@ TODAY = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).da
 def page_date(path, content):
     # A new stylesheet or script name (?v=...) or a new link-preview picture is not a change of the page: Google uses lastmod only while it is accurate.
     # Nor is the installed-app language script in the head.
-    h = hashlib.sha256(re.sub(r"easymodekorea\.com/og-[a-z-]+\.png", "easymodekorea.com/og.png", re.sub(r"\?v=[0-9a-f]+", "", content.replace(A.LAUNCH_JS, ""))).encode("utf-8")).hexdigest()[:16]
+    hx = lambda c: hashlib.sha256(re.sub(r"easymodekorea\.com/og-[a-z-]+\.png", "easymodekorea.com/og.png", re.sub(r"\?v=[0-9a-f]+", "", c)).encode("utf-8")).hexdigest()[:16]
+    h = hx(content.replace(A.LAUNCH_JS, ""))
     DATED.add(path)
     rec = DATES.get(path)
+    # shortcut: a date stored under the old rule (script hashed, before 12-05) is kept, whatever page_dates.json a merge left; drop once no old hash is left.
+    if rec and rec["h"] != h and rec["h"] == hx(content.replace(A.LAUNCH_JS, A.LAUNCH_JS.replace("location.search+", ""))): rec["h"] = h
     if not rec or rec["h"] != h:
         DATES[path] = rec = {"h": h, "d": TODAY}
     return rec["d"]
