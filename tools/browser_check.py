@@ -432,6 +432,17 @@ def main():
         soon = b.js(setv + "(new Date(Date.now() + 39 * 3600e3).toISOString().slice(0, 16))")
         check("Jan 7" in far and "12:00" in far and far.endswith("wait") and soon.endswith("open"), "arrival helper works out the 72-hour window in Korea time", far)
         b.js("localStorage.removeItem('emk-landing')")
+        # Passport picker and 2027 holidays: the reader's own pick, trip dates and calendar file count once each as help done; the stored pick shown on load does not.
+        spy = "window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; true"
+        b.go(srv.url + "korea-entry-by-passport.html", wait=0.5); b.js(spy)
+        b.js("(s => { s.value = 'US'; s.dispatchEvent(new Event('change')); document.querySelector('.en-tg .tg:not([aria-pressed=\"true\"])').click(); })(document.getElementById('en-pass'))")
+        en = b.js("(window.__ev || []).join(',')")
+        b.go(srv.url + "korea-entry-by-passport.html", wait=0.5); b.js(spy)
+        en2 = b.js("(window.__ev || []).join(',') + '|' + document.getElementById('en-pass').value")
+        b.go(srv.url + "korea-public-holidays-2027.html", wait=0.5); b.js(spy)
+        hd = b.js("(() => { const f = document.getElementById('hd-from'), t = document.getElementById('hd-to'); f.value = '2027-02-05'; f.dispatchEvent(new Event('change')); t.value = '2027-02-10'; t.dispatchEvent(new Event('change')); f.dispatchEvent(new Event('change')); const a = document.querySelector('.hd-acts a[download]'); a.addEventListener('click', e => e.preventDefault()); a.click(); return (window.__ev || []).join(','); })()")
+        check(en == "entry/answer" and en2 == "|US" and hd == "holidays/trip,holidays/ics", "passport picker and 2027 holidays: the reader's pick, trip dates and calendar file count once each as help done", f"{en} / {en2} / {hd}")
+        b.js("['emk-passport', 'emk-trip'].forEach(k => localStorage.removeItem(k))")
 
         # Korea Ready check: taps only; the plan, the score, My trip and the home screen follow the answers.
         b.js("['wik-setup', 'emk-rc', 'emk-rc-x', 'emk-rc-score', 'emk-trip', 'emk-saved'].forEach(k => localStorage.removeItem(k))")

@@ -276,8 +276,10 @@ PICK_JS = r"""
     out.append(dl);
     const pg = D.pages[c]; if (pg) out.append(el("p", {}, [el("a", { class: "btn ghost", href: pg[0], text: pg[1] })]));
   };
-  groups.forEach(g => g.addEventListener("click", ev => { const b = ev.target.closest(".tg"); if (!b) return; st[g.dataset.k] = b.dataset.v; press(); show(); }));
-  sel.addEventListener("change", show);
+  let used = false;  // the reader's own pick counts once as help done; the stored pick shown on load does not
+  const pick = () => { show(); if (sel.value && !used) { used = true; count("entry/answer", "entry rules: answer shown"); } };
+  groups.forEach(g => g.addEventListener("click", ev => { const b = ev.target.closest(".tg"); if (!b) return; st[g.dataset.k] = b.dataset.v; press(); pick(); }));
+  sel.addEventListener("change", pick);
   const last = store("emk-passport"); if (last && D.all.includes(last)) sel.value = last;
   press(); show();
 })();
@@ -506,9 +508,11 @@ HOL_JS = r"""
       if (on) n += Math.round((Math.min(b, day(r.dataset.to)) - Math.max(a, day(r.dataset.from))) / 864e5) + 1; });
     if (has) msg.textContent = n ? box.dataset.in.replace("{n}", n) : box.dataset.none;
   };
-  const save = () => { store("emk-trip", JSON.stringify({ from: f.value, to: t.value })); mark(); };
+  let used = false;
+  const save = () => { store("emk-trip", JSON.stringify({ from: f.value, to: t.value })); mark(); if (f.value && t.value && !used) { used = true; count("holidays/trip", "holidays: trip dates marked"); } };
   f.addEventListener("change", save); t.addEventListener("change", save);
   document.getElementById("hd-print").addEventListener("click", () => window.print());
+  const cal = document.querySelector(".hd-acts a[download]"); if (cal) cal.addEventListener("click", () => count("holidays/ics", "holidays: calendar file"));
   mark();
 })();
 """
