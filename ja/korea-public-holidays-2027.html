@@ -169,7 +169,7 @@ document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !documen
   const save = () => { store("emk-trip", JSON.stringify({ from: f.value, to: t.value })); mark(); if (f.value && t.value && !used) { used = true; count("holidays/trip", "holidays: trip dates marked"); } };
   f.addEventListener("change", save); t.addEventListener("change", save);
   document.getElementById("hd-print").addEventListener("click", () => window.print());
-  const cal = document.querySelector(".hd-acts a[download]"); if (cal) cal.addEventListener("click", () => count("holidays/ics", "holidays: calendar file"));
+  const cal = document.querySelector(".hd-acts a[download]"); let got = false; if (cal) cal.addEventListener("click", () => { if (!got) { got = true; count("holidays/ics", "holidays: calendar file"); } });
   mark();
 })();
 </script>
