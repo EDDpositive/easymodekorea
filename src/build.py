@@ -668,9 +668,13 @@ TODAY = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).da
 
 def page_date(path, content):
     # A new stylesheet or script name (?v=...) or a new link-preview picture is not a change of the page: Google uses lastmod only while it is accurate.
-    h = hashlib.sha256(re.sub(r"easymodekorea\.com/og-[a-z-]+\.png", "easymodekorea.com/og.png", re.sub(r"\?v=[0-9a-f]+", "", content)).encode("utf-8")).hexdigest()[:16]
+    # Nor is the installed-app language script in the head.
+    hx = lambda c: hashlib.sha256(re.sub(r"easymodekorea\.com/og-[a-z-]+\.png", "easymodekorea.com/og.png", re.sub(r"\?v=[0-9a-f]+", "", c)).encode("utf-8")).hexdigest()[:16]
+    h = hx(content.replace(A.LAUNCH_JS, ""))
     DATED.add(path)
     rec = DATES.get(path)
+    # shortcut: a date stored under the old rule (script hashed, before 12-05) is kept, whatever page_dates.json a merge left; drop once no old hash is left.
+    if rec and rec["h"] != h and rec["h"] == hx(content.replace(A.LAUNCH_JS, A.LAUNCH_JS.replace("location.search+", ""))): rec["h"] = h
     if not rec or rec["h"] != h:
         DATES[path] = rec = {"h": h, "d": TODAY}
     return rec["d"]
@@ -777,6 +781,17 @@ PLACES_JS = r"""
     if (!v) { if (inp.value.trim()) msg.textContent = c.short; inp.focus(); return; }
     const a = load().filter(s => s !== v); a.unshift(v); store("emk-places", JSON.stringify(a.slice(0, 20))); inp.value = ""; paint(); count("place-added", "place added");
   });
+  /* Shared from a map app (Android share sheet): the name is the first line that is not a link or an app tag such as [네이버 지도].
+     A full Google Maps link alone still works through fromLink. The list is the same in every language, so the reader's own one opens. */
+  const sp = new URLSearchParams(location.search);
+  if (sp.has("text") || sp.has("url") || sp.has("title")) {
+    const txt = sp.get("text") || "", link = (txt.match(/https?:\/\/\S+/) || [sp.get("url") || ""])[0];
+    const name = [sp.get("title") || "", ...txt.split("\n")].map(s => s.replace(/https?:\/\/\S+/g, "").replace(/^\s*\[[^\]]*\]\s*/, "").trim()).find(Boolean);
+    inp.value = name || link; history.replaceState(null, "", location.pathname + "#places");
+    if (inp.value) { document.getElementById("pl-form").requestSubmit(); count("place-shared", "place shared"); }
+    const l = store("emk-lang"); if (window.EMK && EMK.lang === "en" && /^(ja|zh-tw|zh-cn|vi)$/.test(l || "")) location.replace("/" + l + "/saved.html#places");
+    else box.scrollIntoView();
+  }
   paint();
 })();
 """
