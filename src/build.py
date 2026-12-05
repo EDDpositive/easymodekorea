@@ -677,8 +677,33 @@ def build_changes(lang):
 </body>
 </html>
 """
-    write(path, head(lang, f"{x['changes_title']} | {BRAND}", x["changes_lead"], path, alt) + body)
+    feed = f'<link rel="alternate" type="application/atom+xml" href="changes.xml" title="{e(x["changes_title"])}">'
+    write(path, head(lang, f"{x['changes_title']} | {BRAND}", x["changes_lead"], path, alt, feed) + body)
+    write_feed(lang)
     return path
+
+
+def write_feed(lang):
+    """changes.xml: the dated rule-change log as an Atom feed, one per language. Feed readers and search engines
+    (robots.txt lists them as sitemaps) learn of a change and the guide it touches without crawling every page.
+    Entry ids hash the English text, so they stay put when a newer change is added on top."""
+    L = LANGS[lang]; x = X[lang]; d = L["dir"]; slug = {t["id"]: t["slug"] for t in task_list(lang)}
+    q = lambda v: html.escape(v, quote=True)
+    rows = []
+    for (day, text), (_d, en) in zip(x["changes"], X["en"]["changes"]):
+        tags = next((tg for start, tg in CHANGE_TAGS if en.startswith(start)), None) or []
+        page = f"{d}{slug[tags[0]]}.html" if tags and tags[0] in slug else f"{d}changes.html"
+        rows.append(f'<entry><id>tag:easymodekorea.com,{day}:{hashlib.sha1(en.encode("utf-8")).hexdigest()[:12]}-{lang}</id><title>{q(text)}</title>'
+                    f'<updated>{day}T00:00:00+09:00</updated><link rel="alternate" href="{SITE}{page}"/><summary>{q(text)}</summary></entry>')
+    newest = max(day for day, _t in x["changes"])
+    write(f"{d}changes.xml", f'''<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{L['html_lang']}">
+<title>{q(x["changes_title"])} | {BRAND}</title><subtitle>{q(x["changes_lead"])}</subtitle>
+<id>{SITE}{d}changes.xml</id><link rel="self" href="{SITE}{d}changes.xml"/><link rel="alternate" href="{SITE}{d}changes.html"/>
+<updated>{newest}T00:00:00+09:00</updated><author><name>{BRAND}</name><uri>{SITE}{d}about.html</uri></author>
+{chr(10).join(rows)}
+</feed>
+''')
 
 
 # Per-page modified dates. src/page_dates.json stores a hash of each page's content and the

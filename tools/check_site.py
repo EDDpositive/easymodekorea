@@ -168,6 +168,18 @@ def main():
     full = rd("llms-full.txt")
     check(len(slugs) >= 21 and all(f"URL: https://easymodekorea.com/{s}.html" in full for s in slugs) and "Sources" in full and "Rule changes logged" in rd("llms.txt"),
           "llms.txt lists every guide with its answer and check date; llms-full.txt has each guide's text and sources", f"{len(slugs)} guides")
+    # The change log as a feed per language: valid Atom, one entry per logged change, each pointing at a page that exists, listed in robots.txt.
+    import xml.etree.ElementTree as ET
+    from data_extra import X as XC
+    probs = []
+    for d in ("", "ja/", "zh-tw/", "zh-cn/", "vi/"):
+        try:
+            es = ET.fromstring(rd(d + "changes.xml").encode("utf-8")).findall("{http://www.w3.org/2005/Atom}entry")
+            hrefs = [x.find("{http://www.w3.org/2005/Atom}link").get("href").replace("https://easymodekorea.com/", "") for x in es]
+            if len(es) != len(XC["en"]["changes"]) or not all(os.path.exists(os.path.join(ROOT, h)) for h in hrefs): probs.append(d or "en")
+        except Exception as ex: probs.append(f"{d or 'en'}: {ex}")
+        if f"Sitemap: https://easymodekorea.com/{d}changes.xml" not in rd("robots.txt") or 'type="application/atom+xml" href="changes.xml"' not in rd(d + "changes.html"): probs.append(f"{d or 'en'} not linked")
+    check(not probs, "change log feeds: one Atom feed per language, every change in it, each linking a real page, listed in robots.txt", ", ".join(probs))
     probs = []
     for d in LANG_DIRS:
         g = rd(d + "ktx-train-booking.html"); h = rd(d + "index.html")
