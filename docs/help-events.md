@@ -19,6 +19,7 @@ The weekly report (`tools/goatcounter_report.py`, PR #30) lists every event unde
 | `sos/text` | a text to 119 or 112 is opened | SOS |
 | `sos/call-<n>` | an SOS call button is tapped (112, 119, 1330) | SOS |
 | `call/<n>` | any other call button is tapped (after #56) | trouble screens, Help, Refused? |
+| `go/<site>` | a link to a Korean government site is tapped, such as `go/k-eta.go.kr` or `go/e-arrivalcard.go.kr` (after #58) | entry guides, passport picker, K-ETA screens |
 | `refused/<place>-<answer>` | Refused? gives its answer | Refused? |
 | `arrival-helper` | the e-Arrival Card window is worked out from the landing time | K-ETA guide |
 | `ready/done` | the Korea Ready check is finished | Korea Ready |
