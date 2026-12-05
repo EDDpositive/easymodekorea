@@ -170,6 +170,8 @@ def main():
         b.js("history.back()"); time.sleep(0.3)
         check(ask.startswith("3|true|") and "No, it doesn't" in ask and ask.endswith("|true") and plain, "an ask card shows three Korean answers; a tap shows that answer in English; plain cards show none", ask)
 
+        # A first visit: nothing shown yet, so the seven groups fit one screen.
+        b.js("localStorage.removeItem('emk-shown')"); b.go(srv.url + "phrases.html", wait=0.5)
         # Korean cards fold to one row per group with a count; one opens at a time; search opens only groups with a match (29차).
         cf = b.js("""(() => { const f = [...document.querySelectorAll('#cards > details.fold')].filter(x => !x.hidden), vh = innerHeight;
           f[0].open = true; f[1].open = true; const one = f.filter(x => x.open).length; f.forEach(x => x.open = false);
@@ -182,6 +184,14 @@ def main():
           return [f.length, one, fit, document.querySelector('#fs-pharm .sr').textContent, pa, pn, shown, back === f.length].join('|'); })()""")
         check(cf.startswith("7|1|true|18 cards|4|18|") and "f-ask" in cf and "f-food" in cf and "f-pharm" not in cf.split("|")[6] and cf.endswith("|true"),
               "Korean cards show seven group rows on one screen with counts, one open at a time; search opens only groups with a match", cf)
+        # Shown recently: cards shown on this tab come back at the top, newest first, once each; one tap shows the card again with its answers.
+        sr = b.js("""(async () => { localStorage.removeItem('emk-shown'); const w = t => new Promise(r => setTimeout(r, t)), h0 = document.getElementById('shown').hidden;
+          const ask = document.querySelector('#cards [data-ans]'), say = document.querySelector('#f-basics .sayrow-main');
+          for (const b of [ask, say, ask]) { b.click(); await w(150); hideShow(); await w(150); }
+          const l = [...document.querySelectorAll('#shown-list .sayrow-main')]; l[0].click(); await w(150);
+          const r = [h0, document.getElementById('shown').hidden, l.length, l[0].querySelector('b').textContent === ask.dataset.show, document.querySelectorAll('#ans-btns .ans').length > 0].join('|');
+          hideShow(); localStorage.removeItem('emk-shown'); return r; })()""")
+        check(sr == "true|false|2|true|true", "Shown recently brings back the last cards on the Korean cards tab, newest first, with their answers", sr)
         b.go(srv.url + "phrases.html#f-pharm", wait=0.5)
         ph = b.js("[document.getElementById('f-pharm').open, document.querySelectorAll('#cards > details.fold[open]').length].join()")
         b.go(srv.url + "help.html", wait=0.5)
