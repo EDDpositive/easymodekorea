@@ -478,6 +478,8 @@ def main():
         check(b.js("localStorage.getItem('emk-rated') === '1'") and b.js(asked), "Play app: on the third day of use, one rating ask in the reader's language")
         b.go(srv.url + "ja/help.html", wait=3.6)
         check(not b.js(asked), "Play app: the rating ask is not shown again")
+        b.go(srv.url + "ja/saved.html", wait=0.8)
+        check(b.js("(document.getElementById('app-rate') || {}).textContent || ''").endswith("評価する (Google Play)"), "Play app: My trip keeps a rating button for later")
         if len(sys.argv) > 1: b.shot(sys.argv[1])
     finally:
         b.close(); srv.stop()

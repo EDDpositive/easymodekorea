@@ -92,9 +92,14 @@
       var day = new Date().toISOString().slice(0, 10), days = list("emk-days");
       if (days.indexOf(day) < 0) { days.push(day); set("emk-days", JSON.stringify(days.slice(-3))); }
       if (days.length >= 3) setTimeout(function () { var r = RATE[E.lang] || RATE.en; set("emk-rated", "1");
-        toast(r[0], r[1], function () { count("rate", "rate on play"); location.href = "market://details?id=com.easymodekorea.app"; }, 15000); }, 3000);
+        toast(r[0], r[1], function () { rate("toast"); }, 15000); }, 3000);
     }
+    /* My trip > This app keeps a rating button for later (Play app only). */
+    var ia = d.getElementById("app-install");
+    if (get("emk-play") && ia) { var rb = mk("button", "btn ghost", "★ " + (RATE[E.lang] || RATE.en)[1] + " (Google Play)"); rb.type = "button"; rb.id = "app-rate";
+      rb.addEventListener("click", function () { set("emk-rated", "1"); rate("my trip"); }); ia.parentNode.insertBefore(rb, ia.nextSibling); }
   } catch (e) {}
+  function rate(from) { count("rate", "rate on play: " + from); location.href = "market://details?id=com.easymodekorea.app"; }
 
   /* Language: remember the choice, close the menu on an outside tap, suggest the reader's language once. */
   var menu = d.querySelector(".lang-menu");
