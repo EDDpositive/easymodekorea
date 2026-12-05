@@ -1257,9 +1257,18 @@ CARDS_JS = r"""
     folds.forEach(f => {
       const hit = !!f.querySelector(".sayrow:not([hidden]), .names li:not([hidden])");
       if (v) { f.removeAttribute("name"); f.open = hit; f.hidden = !hit; } else { f.open = false; f.hidden = false; f.setAttribute("name", "cards"); } });
-    document.getElementById("f-own").hidden = !!v;
+    document.getElementById("f-own").hidden = !!v; shown();
     nores.hidden = !v || n > 0; };
   q.addEventListener("input", run);
+  /* Shown recently: the last three cards shown on this tab (emk-shown, erased with the trip data), one tap to show again; redrawn when a card closes. */
+  const show0 = show; show = (...x) => { try { const a = [x[0], x[1], x[2] || "", x[3] || "", x[4] || null, x[5] || null], s = JSON.parse(store("emk-shown") || "[]");
+    store("emk-shown", JSON.stringify([a].concat((Array.isArray(s) ? s : []).filter(y => Array.isArray(y) && y[1] + "|" + y[2] !== a[1] + "|" + a[2])).slice(0, 3))); } catch (e) {} return show0(...x); };
+  const sh = document.getElementById("shown"), shown = () => { let a = []; try { a = JSON.parse(store("emk-shown") || "[]"); } catch (e) {}
+    a = Array.isArray(a) ? a.filter(x => Array.isArray(x) && typeof x[1] === "string" && x[1]) : [];
+    document.getElementById("shown-list").replaceChildren(...a.map(x => { const b = el("button", { type: "button", class: "sayrow-main" }, [el("b", { lang: "ko", text: x[1].split("\n")[0] + (x[2] ? " " + x[2] : "") }), el("span", { text: x[3] || x[0] || "" })]);
+      b.addEventListener("click", () => show(...x)); return el("div", { class: x[4] && x[4].length ? "sayrow askrow" : "sayrow" }, b); }));
+    sh.hidden = !a.length || !!q.value.trim(); };
+  shown(); new MutationObserver(() => { if (document.getElementById("show").hidden) shown(); }).observe(document.getElementById("show"), { attributes: true, attributeFilter: ["hidden"] });
   const cfg = document.getElementById("own").dataset, inp = document.getElementById("own-in"), box = document.getElementById("own-list");
   const load = () => { try { const a = JSON.parse(store("emk-cards") || "[]"); return Array.isArray(a) ? a.filter(s => typeof s === "string").slice(0, 30) : []; } catch (e) { return []; } };
   const paint = () => { const a = load(); let k = a.length; box.replaceChildren(); document.querySelectorAll(".mc-st").forEach(s => { if (store(s.dataset.k)) { s.textContent = "✓ " + s.dataset.on; k++; } });
@@ -1309,6 +1318,7 @@ def build_cards(lang):
     folds.append(fold("guides", "maps", t["guide_cards_h"], "".join(groups), "cards", n_of(n_g), raw=True))
     inner = f"""<label class="search"><span class="sr">{e(t['cards_filter'])}</span><input id="cq" type="search" placeholder="{e(t['cards_filter'])}" autocomplete="off"></label>
 <p class="hint" id="cnores" hidden>{e(ux['nores'])}</p>
+<section class="shown" id="shown" aria-labelledby="shown-h" hidden><h2 id="shown-h" class="mc-h">{e(t['shown_h'])}</h2><div id="shown-list"></div></section>
 <div class="folds" id="cards">{''.join(folds)}</div>"""
     return app_page(lang, "phrases", (t["cards_title"], t["cards_lede"]), t["cards_seo"], t["cards_desc"], inner, "cards", CARDS_JS)
 
