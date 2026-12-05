@@ -35,8 +35,9 @@ BEFORE YOU FLY
 • Korea Ready check: a few taps, no typing, and you get a plan for your own phone, card and trip.
 • Short answers first: the verdict, where, cost and time, then numbered steps. Every key fact shows the date it was checked and the source, and each guide lists what changed this year.
 • Answers for your phone: say once whether you have a Korean number, and the guides show what works for you.
+• Passport check: tap your passport, age and trip: K-ETA, arrival card or visa, and how long you can stay, from the official list.
 • Arrival helper: enter your landing time and see when you can submit the e-Arrival Card.
-• Holiday alerts for your dates: what Seollal and Chuseok change for a visitor.
+• Holiday alerts for your dates: what Seollal and Chuseok change for a visitor. All 24 days of 2027 go to your calendar in one tap.
 
 WHILE YOU ARE HERE
 • Korean cards: show a driver or staff a sentence in big Korean letters. Make your own card for a hotel name. Play a card aloud when your phone has a Korean voice.
@@ -83,8 +84,9 @@ Questions or corrections: edandco.biz@gmail.com
 出発前
 • Korea Readyチェック:入力なし、タップだけで、あなたのスマホ・カード・日程に合わせた準備リスト。
 • 短い答えが先:結論、場所、費用と時間、次に番号つきの手順。大事な事実には確認日と出典があります。
+• パスポートチェック:パスポート・年齢・旅の形を選ぶと、K-ETA・電子入国カード・ビザが要るか、何日いられるかが公式リストで分かります。
 • 到着時刻を入れると、電子入国カード(e-Arrival Card)をいつから出せるか分かります。
-• 旅行日に旧正月や秋夕が重なると、何が変わるかを知らせます。
+• 旅行日に旧正月や秋夕が重なると、何が変わるかを知らせます。2027年の祝日24日は一度でカレンダーに入ります。
 
 滞在中
 • 韓国語カード:運転手さんや店員さんに大きな韓国語で見せます。ホテル名のカードも作れます。スマホに韓国語の音声があれば読み上げます。
@@ -126,8 +128,9 @@ EasyModeKoreaは独立したガイドで、紹介するアプリ、会社、政�
 出發前
 • Korea Ready檢查:不用打字,點幾下就有符合你的手機、卡片和行程的準備清單。
 • 先給短答案:結論、地點、費用與時間,再來是編號步驟。重要資訊附確認日期和來源。
+• 護照檢查:選護照、年齡和行程,就知道要不要K-ETA、電子入境卡或簽證,以及能待多久,依官方名單並附確認日期。
 • 輸入抵達時間,就知道電子入境卡(e-Arrival Card)什麼時候可以填。
-• 旅程遇到春節或中秋,告訴你旅客會受什麼影響。
+• 旅程遇到春節或中秋,告訴你旅客會受什麼影響。2027年的24天假日一次加進手機行事曆。
 
 在韓國
 • 韓文卡:用大字韓文給司機或店員看,也能做飯店名稱卡。手機有韓文語音時可以播放。
@@ -169,8 +172,9 @@ EasyModeKorea是獨立指南,與介紹的App、公司、政府機關沒有合作
 出发前
 • Korea Ready检查:不用打字,点几下就有符合你的手机、卡片和行程的准备清单。
 • 先给短答案:结论、地点、费用与时间,再来是编号步骤。重要信息附确认日期和来源。
+• 护照检查:选护照、年龄和行程,就知道要不要K-ETA、电子入境卡或签证,以及能待多久,依官方名单并附确认日期。
 • 输入到达时间,就知道电子入境卡(e-Arrival Card)什么时候可以填。
-• 行程遇到春节或中秋,告诉你旅客会受什么影响。
+• 行程遇到春节或中秋,告诉你旅客会受什么影响。2027年的24天假日一次加进手机日历。
 
 在韩国
 • 韩语卡:用大字韩文给司机或店员看,也能做酒店名称卡。手机有韩语语音时可以播放。
@@ -212,8 +216,9 @@ KHI CÓ CHUYỆN
 TRƯỚC KHI BAY
 • Kiểm tra Korea Ready: không cần gõ, chỉ vài lần chạm là có danh sách chuẩn bị cho điện thoại, thẻ và lịch trình của bạn.
 • Câu trả lời ngắn trước: kết luận, ở đâu, giá và thời gian, rồi các bước. Thông tin quan trọng đều có ngày kiểm tra và nguồn.
+• Kiểm tra hộ chiếu: chọn hộ chiếu, độ tuổi và kiểu chuyến đi để biết bạn cần K-ETA, thẻ nhập cảnh điện tử hay thị thực, và được ở bao lâu, theo danh sách chính thức kèm ngày kiểm tra.
 • Nhập giờ hạ cánh để biết khi nào nộp được thẻ nhập cảnh điện tử (e-Arrival Card).
-• Nếu chuyến đi trùng Tết Hàn hoặc Chuseok, bạn được báo những gì thay đổi.
+• Nếu chuyến đi trùng Tết Hàn hoặc Chuseok, bạn được báo những gì thay đổi. Một chạm để thêm cả 24 ngày lễ năm 2027 vào lịch điện thoại.
 
 KHI Ở HÀN QUỐC
 • Thẻ tiếng Hàn: cho tài xế hoặc nhân viên xem câu chữ lớn. Tự tạo thẻ tên khách sạn. Nghe đọc nếu điện thoại có giọng tiếng Hàn.
