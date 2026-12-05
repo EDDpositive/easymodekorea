@@ -15,6 +15,7 @@ Run the *Android app bundle* workflow with version code `2` and version name `1.
 | Korean cards: the last three | #37 |
 | Search finds the right screen | #34 |
 | Offline updates | #33 |
+| Opens in the phone's language (not in English, which needs no line) | #42 |
 
 ```
 <en-US>
@@ -35,6 +36,7 @@ Something wrong? Tap 'Send feedback' on any guide.
 • 韓国語カード:最近見せた3枚を1タップでもう一度
 • ふだんの言葉で検索しても、目的の画面が見つかります
 • オフライン用の更新は、変わったファイルだけをダウンロード
+• 初めて開いたときから、スマホの言語で表示
 おかしな点は各ガイドの「ご意見を送る」から。
 </ja-JP>
 <zh-TW>
@@ -45,6 +47,7 @@ Something wrong? Tap 'Send feedback' on any guide.
 • 韓文卡:最近出示的三張,點一下再出示
 • 用日常用語搜尋,也能找到要的畫面
 • 離線更新只下載有變動的檔案
+• 第一次打開就用手機的語言顯示
 有問題請按指南下方的「提供意見」。
 </zh-TW>
 <zh-CN>
@@ -55,16 +58,18 @@ Something wrong? Tap 'Send feedback' on any guide.
 • 韩文卡:最近出示的三张,点一下再出示
 • 用日常用语搜索,也能找到要的页面
 • 离线更新只下载有变动的文件
+• 第一次打开就用手机的语言显示
 有问题请点指南下方的“提供意见”。
 </zh-CN>
 <vi>
 Có gì mới:
-• Chia sẻ địa điểm từ Google Maps, NAVER Map hoặc KakaoMap vào mục Của tôi, sẵn để cho tài xế taxi xem
-• Gửi thẻ ăn uống sang điện thoại của bạn đồng hành
+• Chia sẻ địa điểm từ Google Maps, NAVER Map, KakaoMap vào mục Của tôi để cho tài xế taxi xem
+• Gửi thẻ ăn uống sang điện thoại người đi cùng
 • Mở thẻ ăn uống bằng một lần chạm từ màn hình chính
-• Thẻ tiếng Hàn: ba thẻ vừa cho xem, chạm một lần để cho xem lại
+• Thẻ tiếng Hàn: ba thẻ vừa cho xem, chạm để cho xem lại
 • Tìm kiếm bằng từ ngữ hằng ngày vẫn ra đúng màn hình
 • Cập nhật ngoại tuyến chỉ tải các tệp đã thay đổi
+• Mở bằng ngôn ngữ của điện thoại ngay từ lần đầu
 Có gì sai? Chạm "Gửi góp ý" dưới mỗi cẩm nang.
 </vi>
 ```
