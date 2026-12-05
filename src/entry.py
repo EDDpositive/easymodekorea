@@ -180,8 +180,8 @@ T = {
     "gb_c": t5("United Kingdom (British citizen)", "イギリス(英国市民)", "英國(英國公民)", "英国(英国公民)", "Anh (công dân Anh)"),
     "gb_x": t5("United Kingdom (other British nationality: BOTC, BNO, BOC, BPP, BS)", "イギリス(その他の英国籍: BOTC・BNO・BOC・BPP・BS)", "英國(其他英國國籍:BOTC、BNO、BOC、BPP、BS)", "英国(其他英国国籍:BOTC、BNO、BOC、BPP、BS)", "Anh (quốc tịch Anh khác: BOTC, BNO, BOC, BPP, BS)"),
     "c_h1": t5("Korea entry rules for {c} passports (2027)", "{c}のパスポートで韓国へ: 入国ルール(2027年)", "{c}護照入境韓國規定(2027)", "{c}护照入境韩国规定(2027)", "Quy định nhập cảnh Hàn Quốc cho hộ chiếu {c} (2027)"),
-    "c_seo_k": t5("Do {c} passport holders need K-ETA for Korea in 2027?", "{c}のパスポートで韓国旅行、K-ETAは必要?(2027年)", "{c}護照去韓國要K-ETA嗎?(2027)", "{c}护照去韩国要K-ETA吗?(2027)", "Hộ chiếu {c} có cần K-ETA để đến Hàn Quốc năm 2027?"),
-    "c_seo_v": t5("Do {c} passport holders need a visa for Korea in 2027?", "{c}のパスポートで韓国旅行、ビザは必要?(2027年)", "{c}護照去韓國要簽證嗎?(2027)", "{c}护照去韩国要签证吗?(2027)", "Hộ chiếu {c} có cần thị thực để đến Hàn Quốc năm 2027?"),
+    "c_seo_k": t5("Do {c} passport holders need a visa or K-ETA for Korea in 2027?", "{c}のパスポートで韓国旅行、ビザ・K-ETAは必要?(2027年)", "{c}護照去韓國免簽嗎?要K-ETA嗎?(2027)", "{c}护照去韩国免签吗?要K-ETA吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc có cần visa hay K-ETA không? (2027)"),
+    "c_seo_v": t5("Do {c} passport holders need a visa for Korea in 2027?", "{c}のパスポートで韓国旅行、ビザは必要?(2027年)", "{c}護照去韓國要簽證嗎?(2027)", "{c}护照去韩国要签证吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc có cần visa không? (2027)"),
     "c_lede": t5("For a visitor aged 18 to 64. Younger, older or only changing planes? See below.", "18〜64歳の旅行者の場合です。年齢が違うときや乗り継ぎだけのときは下を見てください。", "以18到64歲的旅客為準。年齡不同或只轉機,請看下方。", "以18到64岁的旅客为准。年龄不同或只转机,请看下方。", "Áp dụng cho khách từ 18 đến 64 tuổi. Nhỏ hơn, lớn hơn hoặc chỉ đổi máy bay? Xem bên dưới."),
     "c_age_h": t5("Aged 17 or younger, or 65 or older", "17歳以下か65歳以上なら", "17歲以下或65歲以上", "17岁以下或65岁以上", "Từ 17 tuổi trở xuống hoặc từ 65 tuổi trở lên"),
     "c_air_h": t5("Only changing planes", "乗り継ぎだけなら", "只轉機", "只转机", "Chỉ đổi máy bay"),
@@ -336,9 +336,10 @@ def build_country(B, lang, iso, key):
     h1 = t["c_h1"].replace("{c}", c)
     seo = t["c_seo_v" if k in ("visa", "cn") else "c_seo_k"].replace("{c}", c)
     card_row = next(x for l, x in rows if l == "l_card"); stay_row = next(x for l, x in rows if l == "l_stay")
-    desc = f"{t[v]} {T[card_row][lang]}"[:300]
+    stay_txt = T[stay_row][lang].replace("{x}", stay) + " " if stay else ""  # the title asks about a visa too
+    desc = f"{t[v]} {stay_txt}{T[card_row][lang]}"[:300]
     path = L["dir"] + page_of(key) + ".html"
-    faq = [(seo, " ".join([t[v]] + [T[x][lang].replace("{x}", stay) for l, x in rows if l in ("l_keta", "l_visa")])),
+    faq = [(seo, " ".join([t[v]] + [T[x][lang].replace("{x}", stay) for l, x in rows if l in ("l_keta", "l_visa") or (l == "l_stay" and stay)])),
            (t["c_q_card"].replace("{c}", c), T[card_row][lang]), (t["c_q_stay"].replace("{c}", c), T[stay_row][lang].replace("{x}", stay))]
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": B.SITE + path, "url": B.SITE + path, "name": h1, "inLanguage": L["html_lang"], "lastReviewed": CHK,
           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
