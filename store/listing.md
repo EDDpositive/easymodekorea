@@ -13,6 +13,8 @@ Graphics are in this repo: icon `icon-512.png`, feature graphic `store/feature-g
 | Contact email | edandco.biz@gmail.com (already public on the site) |
 | Default language | English (United States); add Japanese, Chinese (Traditional), Chinese (Simplified) and Vietnamese. No Korean listing: the app has no Korean screens |
 
+Paste only what is live: each line describes something on easymodekorea.com, which the app opens. When you update the listing, check that the pull request behind every new line is merged to `main` (the same rule as [release-notes.md](release-notes.md)); a line that is not live yet waits.
+
 ## English (default)
 
 **App name** (30): `EasyMode Korea SOS & Food Card`
@@ -22,19 +24,18 @@ Graphics are in this repo: icon `icon-512.png`, feature graphic `store/feature-g
 **Full description**
 
 ```
-A Korea travel guide for the moment something goes wrong, and it works offline. Your card is refused. The app wants a Korean phone number. The kitchen can't read your allergy. You can't say where you are. EasyModeKorea gives you the next step in a few taps, even with no signal.
+A Korea travel guide for the moment something goes wrong, and it works offline. Your card is refused. The app wants a Korean phone number. The kitchen can't read your allergy. You can't say where you are. EasyModeKorea gives you the next step in a few taps.
 
 WHEN IT HAPPENS
 • SOS: call 119, 112 or the 1330 interpreter line. Tap "Where am I?" and your phone works out the national point number, the location code Korean rescuers use, without data. Say it, show it in Korean, or open your own messages app with the Korean text ready. Nothing is sent unless you press Send.
 • My food card: tap what you can't or don't eat, once. Staff read it in big Korean and tap an answer; you read it in your language. It also shows the Korean words to look for on packages. Send the card to a companion's phone as a link.
 • Refused? 3 taps: restaurant, taxi, subway and bus, KTX, shop, ATM, app sign-up, online payment. One thing to do now, the Korean to show, and what works with your phone and card, with the date we checked it.
-• Your trip days: enter your dates and Home shows only today's steps, from arrival to leaving day in order (tax refund before the bag goes). Add a step to your calendar and it rings even when the app is closed.
-• Long-press the app icon for SOS, Refused?, Food card and My trip.
+• Your trip days: enter your dates and Home shows only today's steps, from arrival to leaving day in order. Add a step to your calendar and it rings even when the app is closed.
 
 BEFORE YOU FLY
-• Korea Ready check: a few taps, no typing, and you get a plan for your own phone, card and trip.
-• Short answers first: the verdict, where, cost and time, then numbered steps. Every key fact shows the date it was checked and the source, and each guide lists what changed this year.
-• Answers for your phone: say once whether you have a Korean number, and the guides show what works for you.
+• Korea Ready check: a few taps, no typing, a plan for your own phone, card and trip.
+• Short answers first: the verdict, where, cost and time, then numbered steps. Every key fact shows the date it was checked and the source.
+• Answers for your phone: say once if you have a Korean number, and guides show what works for you.
 • Passport check: tap your passport, age and trip: K-ETA, arrival card or visa, and how long you can stay, from the official list.
 • Arrival helper: enter your landing time and see when you can submit the e-Arrival Card.
 • Holiday alerts for your dates: what Seollal and Chuseok change for a visitor. All 24 days of 2027 go to your calendar in one tap.
