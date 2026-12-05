@@ -1517,7 +1517,8 @@ def search_index(lang):
             if ko not in seen: seen.add(ko); cards.append([ko, tx(m, lang)])
     cards += [[ko, m[lang]] for f in TR.FLOWS if f["cards"] != "PAY" for ko, m in f["cards"] if ko not in seen and not seen.add(ko)]
     flows = [[f["slug"], f["title"][lang], f["lede"][lang]] for f in TR.FLOWS]
-    flows += [["sos", M.SOS["row"][lang], M.SOS["desc"][lang] + " " + M.SOS["kw"][lang]],["refused", M.RF["row"][lang], M.RF["desc"][lang]], ["my-card", M.CARD["row"][lang], M.CARD["desc"][lang]]]
+    flows += [["help.html#nr-h", f'{A.T[lang]["near_h"]}: {A.T[lang]["near"][k]}', f"{ko} {A.NEAR_KW[k]}"] for k, ko in A.NEAR]
+    flows += [["sos", M.SOS["row"][lang], M.SOS["desc"][lang] + " " + M.SOS["kw"][lang]], ["refused", M.RF["row"][lang], M.RF["desc"][lang]], ["my-card", M.CARD["row"][lang], M.CARD["desc"][lang]]]
     flows += [[p["slug"], p["h1"][lang], p["desc"][lang]] for p in LD.FOOD + [LD.NONUM]]
     flows += [[f"refused.html#{p[0]}/{a[0]}", f"{p[2][lang]}: {a[1][lang]}", a[2][lang]] for p in M.REFUSED for a in p[3]]
     return json.dumps({"faq": faq, "cards": cards, "flows": flows}, ensure_ascii=False, separators=(",", ":"))
