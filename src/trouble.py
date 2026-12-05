@@ -56,6 +56,7 @@ C = lambda ko, *m: [ko, t5(*m)]
 FLOWS = [
     {"id": "lost", "slug": "lost-phone-wallet-passport", "icon": "luggage",
      "title": t5("Lost your phone, wallet or passport", "スマホ・財布・パスポートをなくしたら", "手機、錢包或護照不見了", "手机、钱包或护照丢了", "Mất điện thoại, ví hoặc hộ chiếu"),
+     "seo": t5("Lost passport, phone or wallet in Korea: what to do first", "韓国でパスポート・スマホ・財布をなくしたら: 最初にすること", "在韓國遺失護照、手機或錢包:第一步該做什麼", "在韩国丢了护照、手机或钱包:第一步该做什么", "Mất hộ chiếu, điện thoại hoặc ví ở Hàn Quốc: việc cần làm trước"),  # the browser tab and search result; the page heading keeps "title"
      "lede": t5("Where to ask first, who to report to, and the Korean to show.", "まず聞く場所、届け出先、見せる韓国語。", "先去哪裡問、向誰報案,以及給人看的韓文。", "先去哪里问、向谁报案,以及给人看的韩文。", "Hỏi ở đâu trước, báo cho ai và câu tiếng Hàn để đưa xem."),
      "steps": [
          S(t5("Left it on the subway? Ask at any station office first. Seoul Metro's lost-and-found centers are at City Hall (Lines 1, 2), Chungmuro (3, 4), Wangsimni (5, 8) and Taereung-ipgu (6, 7), open weekdays 9:00 to 18:00. Bring ID.",
@@ -164,6 +165,7 @@ FLOWS = [
      ]},
     {"id": "train", "slug": "missed-last-train-seoul", "icon": "transit",
      "title": t5("Missed the last train", "終電を逃したら", "錯過末班車", "错过末班车", "Lỡ chuyến tàu cuối"),
+     "seo": t5("Missed the last train in Seoul: night bus, taxi or first train", "ソウルで終電を逃したら: 深夜バス、タクシー、始発", "在首爾錯過末班車:深夜公車、計程車或首班車", "在首尔错过末班车:夜间公交、出租车或首班车", "Lỡ chuyến tàu cuối ở Seoul: xe buýt đêm, taxi hay chuyến đầu"),  # the browser tab and search result; the page heading keeps "title"
      "lede": t5("Three ways home in Seoul after the subway stops, cheapest first.", "ソウルで地下鉄が終わった後の帰り方3つ。安い順です。", "首爾地鐵收班後回去的三個方法,從便宜的開始。", "首尔地铁收班后回去的三个方法,从便宜的开始。", "Ba cách về sau khi tàu điện ngầm Seoul ngừng chạy, rẻ nhất trước."),
      "steps": [
          S(t5("Check there really is no train. On weekdays Seoul subway trains run until about 1 a.m. at their final stop; on weekends and public holidays they finish earlier. Your station's last train is on the platform timetable and in Naver Map.",
@@ -203,6 +205,7 @@ FLOWS = [
      ]},
     {"id": "card", "slug": "foreign-card-declined-korea", "icon": "cash",
      "title": t5("Card refused", "カードが使えないとき", "刷卡被拒", "刷卡被拒", "Thẻ bị từ chối"),
+     "seo": t5("Foreign card declined in Korea? What to try, in order", "韓国で海外カードが使えないとき: 順番に試すこと", "外國卡在韓國刷不過?依序可以試的方法", "外国卡在韩国刷不了?依次可以试的方法", "Thẻ nước ngoài bị từ chối ở Hàn Quốc? Thử lần lượt các cách này"),  # the browser tab and search result; the page heading keeps "title"
      "lede": t5("What to try at the till, in order, and how to keep paying if the card stays blocked.", "レジで試すことを順番に。カードが使えないままのときの支払い方も。", "在櫃台依序可以試的方法,以及卡一直不能用時怎麼付款。", "在收银台依次可以试的方法,以及卡一直不能用时怎么付款。", "Những gì nên thử tại quầy theo thứ tự, và cách trả tiền nếu thẻ vẫn bị chặn."),
      "steps": [
          S(t5("At the till: ask staff to insert the card instead of tapping, and to charge in Korean won. Both cards are below.",
@@ -247,6 +250,7 @@ FLOWS = [
      "cards": "PAY"},
     {"id": "taxi", "slug": "taxi-problem-overcharge-korea", "icon": "taxi",
      "title": t5("Taxi problem", "タクシーのトラブル", "搭計程車遇到問題", "打车遇到问题", "Gặp sự cố với taxi"),
+     "seo": t5("Taxi overcharge or scam in Korea: check the fare and report it", "韓国のタクシーで料金トラブル: 料金の確かめ方と通報先", "在韓國搭計程車被多收錢:怎麼確認車資、去哪裡檢舉", "在韩国打车被多收钱:怎么确认车费、去哪里举报", "Taxi tính quá giá ở Hàn Quốc: kiểm tra giá cước và báo ở đâu"),  # the browser tab and search result; the page heading keeps "title"
      "lede": t5("What to keep, what the fare should look like, and where to report.", "残しておくもの、料金の目安、届け出先。", "要留下什麼、車資大概多少、去哪裡申訴。", "要留下什么、车费大概多少、去哪里投诉。", "Cần giữ gì, giá cước thế nào là đúng và báo ở đâu."),
      "steps": [
          S(t5("Before you get out: ask for the receipt and note the plate number. A photo of both is enough.",
@@ -312,6 +316,7 @@ PICKER = ("korea-entry-by-passport", t5("Check your passport", "パスポート�
 FLOWS += [
     {"id": "keta", "slug": "k-eta-e-arrival-card-not-working", "icon": "entry",
      "title": t5("K-ETA or e-Arrival Card not working", "K-ETA・電子到着カードがうまくいかない", "K-ETA或電子入境卡填不了", "K-ETA或电子入境卡填不了", "K-ETA hoặc e-Arrival Card bị lỗi"),
+     "seo": t5("K-ETA or e-Arrival Card not working? Fixes from the official sites", "K-ETA・電子到着カードがうまくいかない: 公式サイトの対処法", "K-ETA或電子入境卡填不了?官方網站說的解決方法", "K-ETA或电子入境卡填不了?官方网站说的解决方法", "K-ETA hoặc e-Arrival Card bị lỗi? Cách xử lý theo trang chính thức"),  # the browser tab and search result; the page heading keeps "title"
      "lede": t5("Photo won't upload, no email, a button does nothing: what the official sites say to do.", "写真が上がらない、メールが来ない、ボタンが反応しない。公式サイトの案内どおりの対処。", "照片傳不上去、收不到信、按鈕沒反應:照官方網站說的做。", "照片传不上去、收不到邮件、按钮没反应:照官方网站说的做。", "Ảnh không tải lên được, không nhận được email, nút không bấm được: làm theo hướng dẫn của trang chính thức."),
      "go": [PICKER],
      "steps": [
