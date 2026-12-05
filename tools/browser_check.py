@@ -468,6 +468,14 @@ def main():
         b.cmd("Network.clearBrowserCache")
         ok = b.go(srv.url + "zh-tw/taxi.html", wait=0.8) and b.js("location.pathname.endsWith('/') && !!document.querySelector('.app-toast') && document.querySelector('.app-toast').textContent.length > 10")
         check(bool(ok), "offline: a page that was never saved leads to the home page with an explanation")
+        # Still offline, an update re-packs: a file whose bytes match the worker's hash comes from the old copy with no download; a changed one is not kept.
+        up = b.js("""(async () => { const c = await caches.open((await caches.keys()).find(k => k.startsWith('emk-'))), o = await caches.open('emk-old');
+          const ic = location.origin + '/icon-192.png', q = location.origin + '/qr.js';
+          await o.put(ic, await c.match(ic)); await o.put(q, new Response('changed')); await c.delete(ic); await c.delete(q);
+          const sw = (await navigator.serviceWorker.ready).active;
+          await new Promise(r => { const f = e => { if (e.data && e.data.t === 'pack') { navigator.serviceWorker.removeEventListener('message', f); r(); } }; navigator.serviceWorker.addEventListener('message', f); sw.postMessage({ t: 'pack' }); });
+          const got = [!!(await c.match(ic)), !!(await c.match(q))].join('|'); await caches.delete('emk-old'); return got; })()""")
+        check(up == "true|false", "an update keeps unchanged files from the old offline copy without downloading; a changed file is not kept", up)
 
         # The browser cannot pretend to be an installed app, so the page is told it is one (the iOS flag app.js also reads).
         b.cmd("Page.addScriptToEvaluateOnNewDocument", source="Object.defineProperty(navigator, 'standalone', {value: true})")
