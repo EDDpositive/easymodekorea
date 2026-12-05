@@ -48,6 +48,15 @@
       "chosenIconUrl": "https://easymodekorea.com/shortcut-trip.png"
     }
   ],
+  "shareTarget": {
+    "action": "/saved.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://easymodekorea.com/manifest.webmanifest",
   "fallbackType": "customtabs",

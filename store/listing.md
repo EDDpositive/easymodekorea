@@ -42,7 +42,7 @@ WHILE YOU ARE HERE
 • Korean cards: show a driver or staff a sentence in big Korean letters. Make your own card for a hotel name. Play a card aloud when your phone has a Korean voice.
 • Ask cards: show a question ("Can I pay by card?"), staff tap one of the Korean answers, and you read it in your language.
 • Find nearby: one tap opens Naver Map on the right Korean word for a convenience store, restroom, subway station, police box or pharmacy.
-• Places to go: save your stay and other places once, show them to a driver full screen, or open them in Naver Map or KakaoMap.
+• Places to go: save your stay and other places once, show them to a driver full screen, or open them in Naver Map or KakaoMap. On Android, share a place from Google Maps, Naver Map or KakaoMap straight into the list.
 • When something goes wrong: lost phone or passport, missed the last train, card refused, taxi trouble. One screen each, step by step, with call buttons and dated sources.
 • A real offline pack: guides, cards, SOS and your trip list open with no signal, and the app tells you when everything is saved.
 • Share your stay address and place list with a companion by link or QR code.
@@ -90,7 +90,7 @@ Questions or corrections: edandco.biz@gmail.com
 • 韓国語カード:運転手さんや店員さんに大きな韓国語で見せます。ホテル名のカードも作れます。スマホに韓国語の音声があれば読み上げます。
 • 質問カード:「カードで払えますか?」などを見せると、相手が韓国語の答えを押し、日本語で読めます。
 • コンビニ、トイレ、地下鉄駅、交番、薬局を、正しい韓国語でNaver Mapに開きます。
-• 宿と行きたい場所を保存して運転手さんに見せる、Naver MapやKakaoMapで開く。
+• 宿と行きたい場所を保存して運転手さんに見せる、Naver MapやKakaoMapで開く。AndroidではGoogleマップやNaver Mapから共有するだけで追加できます。
 • スマホやパスポートの紛失、終電を逃した、カードが使えない、タクシーのトラブル。1画面に手順と電話ボタン、日付つきの出典。
 
 テーマ
@@ -133,7 +133,7 @@ EasyModeKoreaは独立したガイドで、紹介するアプリ、会社、政�
 • 韓文卡:用大字韓文給司機或店員看,也能做飯店名稱卡。手機有韓文語音時可以播放。
 • 問答卡:出示「可以刷卡嗎?」等問題,對方點韓文回答,你用中文看。
 • 一鍵用正確的韓文在Naver Map找便利商店、洗手間、地鐵站、派出所、藥局。
-• 儲存住宿和想去的地方,全螢幕給司機看,或用Naver Map、KakaoMap開啟。
+• 儲存住宿和想去的地方,全螢幕給司機看,或用Naver Map、KakaoMap開啟。Android可從Google地圖或Naver Map直接分享加入。
 • 遺失手機或護照、錯過末班車、刷卡被拒、計程車糾紛。一個畫面,依序做,附電話按鈕和有日期的來源。
 
 主題
@@ -176,7 +176,7 @@ EasyModeKorea是獨立指南,與介紹的App、公司、政府機關沒有合作
 • 韩语卡:用大字韩文给司机或店员看,也能做酒店名称卡。手机有韩语语音时可以播放。
 • 问答卡:出示“可以刷卡吗?”等问题,对方点韩文回答,你用中文看。
 • 一键用正确的韩文在Naver Map找便利店、洗手间、地铁站、派出所、药店。
-• 保存住宿和想去的地方,全屏给司机看,或用Naver Map、KakaoMap打开。
+• 保存住宿和想去的地方,全屏给司机看,或用Naver Map、KakaoMap打开。Android可从Google地图或Naver Map直接分享加入。
 • 丢手机或护照、错过末班车、刷卡被拒、出租车纠纷。一个画面,按顺序做,附电话按钮和有日期的来源。
 
 主题
@@ -219,7 +219,7 @@ KHI Ở HÀN QUỐC
 • Thẻ tiếng Hàn: cho tài xế hoặc nhân viên xem câu chữ lớn. Tự tạo thẻ tên khách sạn. Nghe đọc nếu điện thoại có giọng tiếng Hàn.
 • Thẻ hỏi: cho xem "Trả bằng thẻ được không?", nhân viên chạm câu trả lời tiếng Hàn, bạn đọc bằng tiếng Việt.
 • Một chạm để mở Naver Map với đúng từ tiếng Hàn: cửa hàng tiện lợi, nhà vệ sinh, ga tàu điện, đồn cảnh sát, nhà thuốc.
-• Lưu chỗ ở và nơi muốn đến, cho tài xế xem hoặc mở bằng Naver Map, KakaoMap.
+• Lưu chỗ ở và nơi muốn đến, cho tài xế xem hoặc mở bằng Naver Map, KakaoMap. Trên Android, chia sẻ địa điểm từ Google Maps hoặc Naver Map là thêm ngay.
 • Mất điện thoại hoặc hộ chiếu, lỡ chuyến tàu cuối, thẻ bị từ chối, rắc rối taxi. Mỗi việc một màn hình, từng bước, có nút gọi và nguồn kèm ngày.
 
 CHỦ ĐỀ

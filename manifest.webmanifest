@@ -84,6 +84,16 @@
    ]
   }
  ],
+ "share_target": {
+  "action": "/saved.html",
+  "method": "GET",
+  "enctype": "application/x-www-form-urlencoded",
+  "params": {
+   "title": "title",
+   "text": "text",
+   "url": "url"
+  }
+ },
  "screenshots": [
   {
    "src": "/shots/home.png",
