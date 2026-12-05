@@ -200,7 +200,7 @@ LANGS["en"] = {
             "intro": "A camera translation app covers menus, signs and receipts. Set it up before you fly so it works offline.",
             "all": {"s": "ok", "verdict": "Papago works for everyone. Point the camera at a menu or sign.", "route": ["Install Papago and download the Korean offline pack."], "fallback": "Naver Map also translates place names and reviews."}},
         "shopping": {"title": "Shopping and tax refunds", "more": True,
-            "seo": "Tax-free shopping in Korea: instant refunds (2026)",
+            "seo": "Korea tax refund for tourists: instant at the till or at the airport (2026)",
             "intro": "Visitors get most of the 10% tax back on shopping. At many stores it comes off at the till when you show your passport.",
             "v": {"visitor": {"s": "ok", "verdict": "Tax refunds work for visitors. Show your passport at the till and the tax comes off right away at many stores.", "route": ["Look for the Tax Free or Tax Refund sign, and bring your actual passport.", "Spend at least 15,000 won in one payment. Receipts can't be added together, so pay for everything at once.", "Instant refund at the till works for payments under 1 million won, up to 5 million won in total per trip.", "No instant refund? Keep the refund receipt and claim it at a city refund booth or the airport kiosk before you check in your bags."], "fallback": "Refund receipts expire 3 months after purchase. Cosmetic and skin clinic treatments no longer qualify from 2026."},
                   "krsim": "visitor",
