@@ -79,6 +79,28 @@
   addEventListener("appinstalled", function () { deferred = null; hideBar(); count("installed", "installed"); });
   window.emkInstall = { ready: function () { return !!deferred; }, ask: askInstall, standalone: standalone };
 
+  /* Play app only (it opens with an android-app:// referrer): after use on three different days, ask once for a rating, then never again.
+     The text lives here, not in each page, so adding it does not change any page. */
+  var RATE = { en: ["Is EasyMode helping your trip? A rating on Google Play helps other travellers find it.", "Rate"],
+    ja: ["EasyModeは旅に役立っていますか?Google Playの評価が、ほかの旅行者の助けになります。", "評価する"],
+    "zh-tw": ["EasyMode對你的旅行有幫助嗎?在Google Play評分,能幫其他旅客找到它。", "評分"],
+    "zh-cn": ["EasyMode对你的旅行有帮助吗?在Google Play评分,能帮其他旅客找到它。", "评分"],
+    vi: ["EasyMode có giúp ích cho chuyến đi của bạn? Đánh giá trên Google Play giúp người khác tìm thấy ứng dụng.", "Đánh giá"] };
+  try {
+    if (/^android-app:\/\/com\.easymodekorea\.app/.test(d.referrer)) set("emk-play", "1");
+    if (get("emk-play") && !get("emk-rated")) {
+      var now = new Date(), day = now.getFullYear() + "-" + (now.getMonth() + 1) + "-" + now.getDate(), days = list("emk-days");  /* the phone's own date, not UTC */
+      if (days.indexOf(day) < 0) { days.push(day); set("emk-days", JSON.stringify(days.slice(-3))); }
+      if (days.length >= 3) setTimeout(function () { var r = RATE[E.lang] || RATE.en; set("emk-rated", "1");
+        toast(r[0], r[1], function () { rate("toast"); }, 15000); }, 3000);
+    }
+    /* My trip > This app keeps a rating button for later (Play app only). */
+    var ia = d.getElementById("app-install");
+    if (get("emk-play") && ia) { var rb = mk("button", "btn ghost", "★ " + (RATE[E.lang] || RATE.en)[1] + " (Google Play)"); rb.type = "button"; rb.id = "app-rate";
+      rb.addEventListener("click", function () { set("emk-rated", "1"); rate("my trip"); }); ia.parentNode.insertBefore(rb, ia.nextSibling); }
+  } catch (e) {}
+  function rate(from) { count("rate", "rate on play: " + from); location.href = "market://details?id=com.easymodekorea.app"; }
+
   /* Language: remember the choice, close the menu on an outside tap, suggest the reader's language once. */
   var menu = d.querySelector(".lang-menu");
   d.querySelectorAll(".langs a[data-l]").forEach(function (a) { a.addEventListener("click", function () { set("emk-lang", a.getAttribute("data-l")); }); });
