@@ -569,6 +569,14 @@ def fmt_date(iso, lang):
     return f"{y}年{int(m)}月{int(d)}日"
 
 
+def title_year(seo, checked):
+    """A "(2026)" in a page title follows the year the page was last checked: a guide rechecked in 2027 says 2027, and one not rechecked keeps its year."""
+    return re.sub(r"\((20\d\d)\)", lambda m: f"({max(m.group(1), checked[:4])})", seo)
+
+
+assert title_year("Taxi (2026)", "2027-01-05") == "Taxi (2027)" and title_year("Taxi (2026)", "2026-12-01") == title_year("Taxi (2026)", "2025-01-01") == "Taxi (2026)"
+
+
 def build_topic(lang, t):
     """Guide page, short first: answer box (verdict, key facts with check dates, source stamp),
     numbered steps, phrase and copy cards, then the long-form detail folded in <details>."""
@@ -639,14 +647,15 @@ def build_topic(lang, t):
 """
     first = resolve(t, "visitor", "ios")
     answer = first["verdict"] + " " + " ".join(first["route"])
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t["seo"], "description": t["intro"], "datePublished": PUBLISHED.get(t["slug"], FIRST_PUBLISH), "dateModified": page_date(path, body), "inLanguage": L["html_lang"], "url": SITE + path, "mainEntityOfPage": SITE + path, "image": SITE + og_image(lang), "author": {"@type": "Organization", "name": BRAND, "url": SITE + L["dir"] + "about.html"}, "publisher": {"@type": "Organization", "name": BRAND, "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "icon-512.png"}},
+    seo = title_year(t["seo"], stamp_date)
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": seo, "description": t["intro"], "datePublished": PUBLISHED.get(t["slug"], FIRST_PUBLISH), "dateModified": page_date(path, body), "inLanguage": L["html_lang"], "url": SITE + path, "mainEntityOfPage": SITE + path, "image": SITE + og_image(lang), "author": {"@type": "Organization", "name": BRAND, "url": SITE + L["dir"] + "about.html"}, "publisher": {"@type": "Organization", "name": BRAND, "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "icon-512.png"}},
            "citation": [{"@type": "WebPage", "name": n, "url": u} for n, u in (g["cites"] if g else t["sources"])]},
           {"@context": "https://schema.org", "@type": "WebPage", "@id": SITE + path, "url": SITE + path, "name": QUESTION[lang][t["id"]], "inLanguage": L["html_lang"], "lastReviewed": stamp_date,
            "reviewedBy": {"@type": "Organization", "name": BRAND, "url": SITE + L["dir"] + "about.html"}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": BRAND, "item": SITE + L["dir"]}, {"@type": "ListItem", "position": 2, "name": t["short"], "item": SITE + path}]},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": QUESTION[lang][t["id"]], "acceptedAnswer": {"@type": "Answer", "text": answer}}] + [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_extra]}]
     ldtag = f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
-    write(path, head(lang, f"{t['seo']} | {BRAND}", t["intro"], path, alt, ldtag, guide=t["slug"]) + body)
+    write(path, head(lang, f"{seo} | {BRAND}", t["intro"], path, alt, ldtag, guide=t["slug"]) + body)
     return path
 
 
@@ -1272,7 +1281,7 @@ def app_page(lang, name, title, seo, desc, inner, tab, script="", index=True, ld
 """
     ldtag = f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
     if lang == "en" and tab: ldtag = "\n" + A.LAUNCH_JS + ldtag  # the app's shortcuts start on these pages
-    write(path, head(lang, f"{seo} | {BRAND}", desc, path, alt, ldtag, index=index) + body)
+    write(path, head(lang, f"{title_year(seo, CHECKED_ISO)} | {BRAND}", desc, path, alt, ldtag, index=index) + body)
     return path
 
 
