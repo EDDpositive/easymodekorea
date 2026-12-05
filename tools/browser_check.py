@@ -211,6 +211,14 @@ def main():
         check(grid == "다사 5381 5252|라마 2094 0462|마라 4046 8109|사사 8768 2454|-|-|-|-" and idle == "0|true", "SOS works out the rescue grid code for known points, none outside Korea, and reads no location before a tap", grid + " " + idle)
         check(sos == "1|라마 2094 0462|true|true|true|true|true" and police and rough and out, "SOS puts the code, the situation and the language into the Korean text, the full-screen card and the reading; a wide fix says so; outside Korea it says so", f"{sos} {police} {rough} {out}")
         b.cmd("Browser.resetPermissions")
+        # Call buttons outside SOS (trouble steps, help) count as help done; SOS call buttons count once, under their own name.
+        tap = "window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; document.querySelectorAll('a[href^=\"tel:\"]').forEach(a => a.addEventListener('click', e => e.preventDefault()));"
+        b.go(srv.url + "lost-phone-wallet-passport.html", wait=0.5)
+        lost = b.js(tap + "const a = document.querySelector('.call-btn'); a.click(); a.getAttribute('href') + '|' + window.__ev.join(',')")
+        b.go(srv.url + "sos.html", wait=0.5)
+        sosc = b.js(tap + "document.querySelector('.sos-call[data-n=\"112\"]').click(); document.querySelector('.sos-1330').click(); window.__ev.join(',')")
+        n = lost.split("|")[0][4:].replace("+82-2-", "")
+        check(lost.endswith("|call/" + n) and sosc == "sos/call-112,call/1330", "a tap on a call button counts once as help done (SOS buttons under their own name)", f"{lost} / {sosc}")
 
         # Food card: taps make one Korean card; staff answers come back in the reader's language; nothing leaves the phone.
         b.js("localStorage.removeItem('emk-food')")
