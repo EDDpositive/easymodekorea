@@ -465,8 +465,9 @@ def main():
         # First run of the installed app on a Japanese phone (nothing remembered yet): straight to Japanese, no English home to get past.
         b.cmd("Page.addScriptToEvaluateOnNewDocument", source="Object.defineProperty(navigator, 'language', {get: () => 'ja-JP'})")
         b.js("['emk-lang', 'wik-lang-dismiss'].forEach(k => localStorage.removeItem(k)); sessionStorage.removeItem('emk-go')")
-        b.go(srv.url, wait=1.2)
-        check(b.js("location.pathname + '|' + localStorage.getItem('emk-lang')") == "/ja/|ja", "installed app, first run on a Japanese phone: opens in Japanese and remembers it")
+        b.go(srv.url + "help.html?x=1#nr-h", wait=1.2)
+        check(b.js("location.pathname + location.search + location.hash + '|' + localStorage.getItem('emk-lang')") == "/ja/help.html?x=1#nr-h|ja",
+              "installed app, first run on a Japanese phone: opens in Japanese (same page, query and #part kept) and remembers it")
         b.js("localStorage.setItem('emk-lang', 'ja'); sessionStorage.removeItem('emk-go')")
         b.go(srv.url, wait=1.0)
         check(b.js("location.pathname") == "/ja/", "installed app opens in the language chosen last time")

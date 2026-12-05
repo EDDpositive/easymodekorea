@@ -527,7 +527,7 @@ APP_JS = r"""/* EasyModeKorea app shell: offline, install, save, share, notices.
     var a = d.querySelector('.langs a[data-l="' + want + '"]'), hero = d.querySelector(".hero");
     /* The installed app always starts on the English home, so its first run goes straight to the phone's language
        (remembered, so later launches open there at once; the language menu still switches back). */
-    if (a && standalone && want !== "en") { set("emk-lang", want); location.replace(a.getAttribute("href")); return; }
+    if (a && standalone && want !== "en") { set("emk-lang", want); location.replace(a.getAttribute("href") + location.search + location.hash); return; }  /* keeps a shared place (?text=) and a shortcut's #part */
     if (d.getElementById("lang-suggest") || !a || !hero) return;
     var wrap = mk("div", "wrap pre"), b = mk("div", "banner");
     var go = mk("a", "btn alt", T["switch"]); go.href = a.getAttribute("href");
