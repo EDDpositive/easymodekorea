@@ -307,6 +307,11 @@ def main():
         opened = b.js("!document.getElementById('show').hidden")
         b.js("history.back()"); time.sleep(0.5)
         check(opened and b.js("document.getElementById('show').hidden && location.pathname === '/taxi.html'"), "the Back button closes a full-screen card and stays on the guide")
+        # Make your own card: a tap in the box is for typing. No wrapper may carry data-show or data-copy, or the site-wide handlers treat it as one big button.
+        b.go(srv.url + "phrases.html", wait=0.5)
+        own = b.js("(() => { document.getElementById('own-in').click(); const s = document.getElementById('show').hidden; document.getElementById('own-in').value = '테스트'; document.getElementById('own-show').click(); return [s, document.getElementById('show-ko').textContent, document.querySelectorAll(':not(button)[data-show], :not(button)[data-copy]').length].join('|'); })()")
+        b.js("history.back()"); time.sleep(0.3)
+        check(own == "true|테스트|0", "a tap in the own-card box lets the reader type (no full-screen card), and Show opens their own Korean", own)
 
         # Setup choice on a guide: one tap switches the answer and is remembered.
         b.js("localStorage.removeItem('wik-setup')"); b.go(srv.url + "taxi.html", wait=0.5)
