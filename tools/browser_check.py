@@ -330,6 +330,10 @@ def main():
         b.go(srv.url + "help.html", wait=0.5)
         near = b.js("[...document.querySelectorAll('.near-a')].map(a => decodeURIComponent(a.href)).join(' ')")
         check(near.count("map.naver.com/p/search/") == 6 and "약국" in near and "응급실" in near, "Help finds a pharmacy, ER and four more nearby in Naver Map with the Korean word", near[:120])
+        # A tap through to an official Korean site counts once as go/<site>; other outside links do not.
+        b.go(srv.url + "k-eta-entry-requirements.html", wait=0.5)
+        go = b.js("window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; document.querySelectorAll('a[href^=\"http\"]').forEach(a => a.addEventListener('click', e => e.preventDefault())); [...document.querySelectorAll('a[href*=\"k-eta.go.kr\"]')][0].click(); [...document.querySelectorAll('a[href*=\"e-arrivalcard.go.kr\"]')][0].click(); ([...document.querySelectorAll('a[href^=\"http\"]')].find(a => !a.href.includes('.go.kr') && !a.href.startsWith(location.origin)) || {click() {}}).click(); window.__ev.join(',')")
+        check(go == "go/k-eta.go.kr,go/e-arrivalcard.go.kr", "a tap through to an official Korean site counts as help done; other outside links do not", go)
 
         # My trip: tools fold to rows that show their state; one opens at a time.
         b.js("localStorage.setItem('emk-addr', 'FOLD TEST 1'); localStorage.setItem('emk-places', JSON.stringify(['A', 'B']))")
