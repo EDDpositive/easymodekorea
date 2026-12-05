@@ -101,6 +101,13 @@ FRAMES_I18N = {
            ("Cho tài xế xem *chữ Hàn cỡ lớn*", "Toàn màn hình, cả khi không có mạng")]}
 assert all(len(v) == len(FRAMES) for v in FRAMES_I18N.values())
 
+# Feature graphic words per listing: heading (| = line break), line under it, card label, "staff tap, you read", the staff answer as the app shows it.
+FEATURE_I18N = {
+    "ja": ("韓国旅行を、|イージーモードで。", "断られた、迷った、おなかが空いた?SOS、食事カード、次の一手。オフラインで使えます。", "スタッフに見せる", "スタッフが押した答え:", "抜くことができます"),
+    "zh-tw": ("韓國旅行,|切換簡單模式。", "被拒絕、迷路、肚子餓?SOS、飲食卡和下一步。離線也能用。", "給店員看", "店員點選,你看懂:", "可以不放"),
+    "zh-cn": ("韩国旅行,|切换简单模式。", "被拒绝、迷路、肚子饿?SOS、饮食卡和下一步。离线也能用。", "给店员看", "店员点选,你看懂:", "可以不放"),
+    "vi": ("Du lịch Hàn Quốc|ở chế độ Easy Mode.", "Bị từ chối, lạc đường hay đói bụng? SOS, thẻ ăn uống và bước tiếp theo. Dùng không cần mạng.", "Cho nhân viên xem", "Nhân viên chạm. Bạn đọc:", "Có thể bỏ ra")}
+
 
 def screenshots(langs):
     """Phone screenshots at 360x640 drawn at 3x (1080x1920, the 9:16 size Play recommends), light theme.
@@ -110,9 +117,10 @@ def screenshots(langs):
         b.cmd("Browser.grantPermissions", origin=srv.url.rstrip("/"), permissions=["geolocation"])
         b.cmd("Emulation.setGeolocationOverride", latitude=35.33697, longitude=127.73053, accuracy=8)
         for lang in langs: shoot(b, srv, lang)
-        if "en" in langs:
-            b.cmd("Emulation.setDeviceMetricsOverride", width=1024, height=500, deviceScaleFactor=1, mobile=False)
-            b.go(srv.url + "store/feature.html", wait=2.5); b.shot(out("store/feature-graphic.png")); flatten("store/feature-graphic.png")
+        b.cmd("Emulation.setDeviceMetricsOverride", width=1024, height=500, deviceScaleFactor=1, mobile=False)
+        for lang in langs:  # store/feature-graphic.png for English, store/feature-graphic-<lang>.png for the other listings
+            q, rel = ("", "store/feature-graphic.png") if lang == "en" else ("?" + urllib.parse.urlencode({**dict(zip("hpsrb", FEATURE_I18N[lang])), "lang": lang}), f"store/feature-graphic-{lang}.png")
+            b.go(srv.url + "store/feature.html" + q, wait=2.5); b.shot(out(rel)); flatten(rel)
         # Play listing screenshots: the same screens in a phone frame under a one-line benefit, as top travel apps do.
         b.cmd("Emulation.setDeviceMetricsOverride", width=1080, height=1920, deviceScaleFactor=1, mobile=False)
         for lang in langs:
