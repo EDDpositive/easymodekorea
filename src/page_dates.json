@@ -128,56 +128,76 @@
 "d": "2026-12-05"
 },
 "ja/korea-entry-australia-passport.html": {
-"h": "5ae53cfc8c800230",
+"h": "ec5e1c001c6b92eb",
 "d": "2026-12-05"
 },
 "ja/korea-entry-by-passport.html": {
-"h": "9648ef4cac072c31",
+"h": "319bd626ecb1b5ea",
 "d": "2026-12-05"
 },
 "ja/korea-entry-canada-passport.html": {
-"h": "79d47bca2b03ed28",
+"h": "5fa7c9c083f02093",
 "d": "2026-12-05"
 },
 "ja/korea-entry-china-passport.html": {
-"h": "cff427aed382ea30",
-"d": "2026-12-01"
+"h": "45a9b2aa4db42422",
+"d": "2026-12-05"
+},
+"ja/korea-entry-france-passport.html": {
+"h": "246a398a21760d07",
+"d": "2026-12-05"
+},
+"ja/korea-entry-germany-passport.html": {
+"h": "91ac9fbf17a0a225",
+"d": "2026-12-05"
+},
+"ja/korea-entry-hong-kong-passport.html": {
+"h": "0b97d66c67c6da6f",
+"d": "2026-12-05"
 },
 "ja/korea-entry-india-passport.html": {
-"h": "f6f3b94218890c4a",
-"d": "2026-12-01"
+"h": "a611de5faf8d7d77",
+"d": "2026-12-05"
+},
+"ja/korea-entry-indonesia-passport.html": {
+"h": "f017fbf93661fc53",
+"d": "2026-12-05"
 },
 "ja/korea-entry-japan-passport.html": {
-"h": "8b327b99b3368e3e",
+"h": "8d3e3094b011c393",
 "d": "2026-12-05"
 },
 "ja/korea-entry-malaysia-passport.html": {
-"h": "bedccbca15e22b05",
+"h": "e34fa8ff88075c08",
 "d": "2026-12-05"
 },
 "ja/korea-entry-philippines-passport.html": {
-"h": "6b27f0ad78b5f65e",
-"d": "2026-12-01"
+"h": "672393410297de41",
+"d": "2026-12-05"
 },
 "ja/korea-entry-singapore-passport.html": {
-"h": "a2734e7b56c6b9b2",
+"h": "139d7e26b39aafa5",
 "d": "2026-12-05"
 },
 "ja/korea-entry-taiwan-passport.html": {
-"h": "69cf053da7ba423d",
+"h": "3d8f6fc841f4e6f8",
+"d": "2026-12-05"
+},
+"ja/korea-entry-thailand-passport.html": {
+"h": "1b9daac86956e2b7",
 "d": "2026-12-05"
 },
 "ja/korea-entry-uk-passport.html": {
-"h": "b944f9e177f50183",
+"h": "08d7570476f79663",
 "d": "2026-12-05"
 },
 "ja/korea-entry-us-passport.html": {
-"h": "c226c2a99c76d3b4",
+"h": "05bac0196cf1a4ca",
 "d": "2026-12-05"
 },
 "ja/korea-entry-vietnam-passport.html": {
-"h": "50306b793d8de033",
-"d": "2026-12-01"
+"h": "1085a6b864560c56",
+"d": "2026-12-05"
 },
 "ja/korea-power-plug-voltage.html": {
 "h": "bf41df13854ee67d",
@@ -328,56 +348,76 @@
 "d": "2026-12-05"
 },
 "korea-entry-australia-passport.html": {
-"h": "aa3741d302f8aa39",
+"h": "041d45383a7a944a",
 "d": "2026-12-05"
 },
 "korea-entry-by-passport.html": {
-"h": "857ce81053981f2c",
+"h": "08711d4f967af02c",
 "d": "2026-12-05"
 },
 "korea-entry-canada-passport.html": {
-"h": "2084a18b68d29a14",
+"h": "28b1aa4ed54ab01e",
 "d": "2026-12-05"
 },
 "korea-entry-china-passport.html": {
-"h": "10fe3fb8b1104993",
-"d": "2026-12-01"
+"h": "694b898ed0d3a5fb",
+"d": "2026-12-05"
+},
+"korea-entry-france-passport.html": {
+"h": "7ce593bef9325d90",
+"d": "2026-12-05"
+},
+"korea-entry-germany-passport.html": {
+"h": "1e8a40312711b747",
+"d": "2026-12-05"
+},
+"korea-entry-hong-kong-passport.html": {
+"h": "d3fa1a084d6ab857",
+"d": "2026-12-05"
 },
 "korea-entry-india-passport.html": {
-"h": "6e8bc7cbb08ee5d5",
-"d": "2026-12-01"
+"h": "8361dfeca59b8104",
+"d": "2026-12-05"
+},
+"korea-entry-indonesia-passport.html": {
+"h": "61558fc60d0c74f2",
+"d": "2026-12-05"
 },
 "korea-entry-japan-passport.html": {
-"h": "e3dca3e72395688d",
+"h": "b7d0cb51e5a49693",
 "d": "2026-12-05"
 },
 "korea-entry-malaysia-passport.html": {
-"h": "b382ba6a616e0446",
+"h": "9dcf9c92e7fc41c6",
 "d": "2026-12-05"
 },
 "korea-entry-philippines-passport.html": {
-"h": "3cbf8a4befefe25e",
-"d": "2026-12-01"
+"h": "55fc11508ad0654d",
+"d": "2026-12-05"
 },
 "korea-entry-singapore-passport.html": {
-"h": "25aa5930601fe723",
+"h": "d2c5055d96affa48",
 "d": "2026-12-05"
 },
 "korea-entry-taiwan-passport.html": {
-"h": "109832dd9a4e5b26",
+"h": "c454c7c0cff81804",
+"d": "2026-12-05"
+},
+"korea-entry-thailand-passport.html": {
+"h": "897c916abd6cbba0",
 "d": "2026-12-05"
 },
 "korea-entry-uk-passport.html": {
-"h": "dc470a586de71b8a",
+"h": "7080e830eaaf61aa",
 "d": "2026-12-05"
 },
 "korea-entry-us-passport.html": {
-"h": "e14f7a2edae24c83",
+"h": "bb566e775cdc13d1",
 "d": "2026-12-05"
 },
 "korea-entry-vietnam-passport.html": {
-"h": "ccb0002a4f1a82ef",
-"d": "2026-12-01"
+"h": "62f588e9d0a6488e",
+"d": "2026-12-05"
 },
 "korea-power-plug-voltage.html": {
 "h": "11f9ecc994a82f23",
@@ -576,55 +616,75 @@
 "d": "2026-12-05"
 },
 "vi/korea-entry-australia-passport.html": {
-"h": "435862a800bb9215",
+"h": "7619133b6dfc65de",
 "d": "2026-12-05"
 },
 "vi/korea-entry-by-passport.html": {
-"h": "4b6f796a13ce31c5",
+"h": "630b75d3e861769b",
 "d": "2026-12-05"
 },
 "vi/korea-entry-canada-passport.html": {
-"h": "1a25a1b2085d1498",
+"h": "2fd875dff8d66341",
 "d": "2026-12-05"
 },
 "vi/korea-entry-china-passport.html": {
-"h": "c07fd56343811e35",
+"h": "40eee707b2eadc2f",
+"d": "2026-12-05"
+},
+"vi/korea-entry-france-passport.html": {
+"h": "0e0f358f2ffd2363",
+"d": "2026-12-05"
+},
+"vi/korea-entry-germany-passport.html": {
+"h": "af667cdeb6afd323",
+"d": "2026-12-05"
+},
+"vi/korea-entry-hong-kong-passport.html": {
+"h": "6ae8265a53a16a63",
 "d": "2026-12-05"
 },
 "vi/korea-entry-india-passport.html": {
-"h": "fb70ad90fac7eff5",
+"h": "1025d17ed73fbd93",
+"d": "2026-12-05"
+},
+"vi/korea-entry-indonesia-passport.html": {
+"h": "88faed9bb60a9117",
 "d": "2026-12-05"
 },
 "vi/korea-entry-japan-passport.html": {
-"h": "37163a91657b2a8a",
+"h": "87e3c2128ff8db6f",
 "d": "2026-12-05"
 },
 "vi/korea-entry-malaysia-passport.html": {
-"h": "8f291407d7272938",
+"h": "726331c4fb545ed2",
 "d": "2026-12-05"
 },
 "vi/korea-entry-philippines-passport.html": {
-"h": "771102f21e118429",
+"h": "909191801a50eb1b",
 "d": "2026-12-05"
 },
 "vi/korea-entry-singapore-passport.html": {
-"h": "9b257299802a14da",
+"h": "84cb7559270bec57",
 "d": "2026-12-05"
 },
 "vi/korea-entry-taiwan-passport.html": {
-"h": "6d5d142ad07c1fc1",
+"h": "52e0053f10b3ba69",
+"d": "2026-12-05"
+},
+"vi/korea-entry-thailand-passport.html": {
+"h": "dc0e05304a03e4b8",
 "d": "2026-12-05"
 },
 "vi/korea-entry-uk-passport.html": {
-"h": "b64c524d209c4553",
+"h": "e4223d01c9e5e60b",
 "d": "2026-12-05"
 },
 "vi/korea-entry-us-passport.html": {
-"h": "08cda65b68b0af02",
+"h": "3e31ca1d7a728ba5",
 "d": "2026-12-05"
 },
 "vi/korea-entry-vietnam-passport.html": {
-"h": "69e2a326c2aeb2d3",
+"h": "8dafdff15ce833e9",
 "d": "2026-12-05"
 },
 "vi/korea-power-plug-voltage.html": {
@@ -844,56 +904,76 @@
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-australia-passport.html": {
-"h": "5c69aa5086c160b8",
+"h": "81a895fa1ddfacfc",
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-by-passport.html": {
-"h": "183c22ba31aa9ad1",
+"h": "17745e9a01a93206",
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-canada-passport.html": {
-"h": "40dd92cecda8ab69",
+"h": "398afc2314811d8a",
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-china-passport.html": {
-"h": "33ff5a6a536e4bca",
-"d": "2026-12-01"
+"h": "16214caa9544c723",
+"d": "2026-12-05"
+},
+"zh-cn/korea-entry-france-passport.html": {
+"h": "38f4a1609c4e8b62",
+"d": "2026-12-05"
+},
+"zh-cn/korea-entry-germany-passport.html": {
+"h": "704869cf8f8f4bbf",
+"d": "2026-12-05"
+},
+"zh-cn/korea-entry-hong-kong-passport.html": {
+"h": "0813ff3f5047cfeb",
+"d": "2026-12-05"
 },
 "zh-cn/korea-entry-india-passport.html": {
-"h": "744b118f005f1cc2",
-"d": "2026-12-01"
+"h": "2a27fea097378981",
+"d": "2026-12-05"
+},
+"zh-cn/korea-entry-indonesia-passport.html": {
+"h": "27721ec0d542c386",
+"d": "2026-12-05"
 },
 "zh-cn/korea-entry-japan-passport.html": {
-"h": "95420ecca764a60b",
+"h": "52e47aedc67360b1",
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-malaysia-passport.html": {
-"h": "4ec5018721b05de9",
+"h": "e09ea6cac2c85a18",
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-philippines-passport.html": {
-"h": "439415f7cf3f26bd",
-"d": "2026-12-01"
+"h": "838818f5ca3de41f",
+"d": "2026-12-05"
 },
 "zh-cn/korea-entry-singapore-passport.html": {
-"h": "54e3bf76269066e6",
+"h": "1bc9a72e6f9ad212",
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-taiwan-passport.html": {
-"h": "948ea017ca95c144",
+"h": "14577df47178a8b4",
+"d": "2026-12-05"
+},
+"zh-cn/korea-entry-thailand-passport.html": {
+"h": "bb72a54b7cb343f1",
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-uk-passport.html": {
-"h": "5a886294ddfb7864",
+"h": "0f730439738cdf37",
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-us-passport.html": {
-"h": "5235b0d8aa85d4c9",
+"h": "4203535149d78381",
 "d": "2026-12-05"
 },
 "zh-cn/korea-entry-vietnam-passport.html": {
-"h": "dc8a9749caea967b",
-"d": "2026-12-01"
+"h": "fc415cffda0dd829",
+"d": "2026-12-05"
 },
 "zh-cn/korea-power-plug-voltage.html": {
 "h": "7158456f5211ea70",
@@ -1092,56 +1172,76 @@
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-australia-passport.html": {
-"h": "d4046b8f7239dee7",
+"h": "e0815a440b2f18c1",
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-by-passport.html": {
-"h": "b4a56d47184b4203",
+"h": "7d5804fd28a96e65",
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-canada-passport.html": {
-"h": "9ddd00344edaf538",
+"h": "9aac686de82e6874",
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-china-passport.html": {
-"h": "d93b901ceb86cc28",
-"d": "2026-12-01"
+"h": "64d8eee32ea7b31e",
+"d": "2026-12-05"
+},
+"zh-tw/korea-entry-france-passport.html": {
+"h": "f05821aa2dc7ba85",
+"d": "2026-12-05"
+},
+"zh-tw/korea-entry-germany-passport.html": {
+"h": "16cbca0f54cb51f6",
+"d": "2026-12-05"
+},
+"zh-tw/korea-entry-hong-kong-passport.html": {
+"h": "15070447214c4980",
+"d": "2026-12-05"
 },
 "zh-tw/korea-entry-india-passport.html": {
-"h": "f14a6e090ca699fa",
-"d": "2026-12-01"
+"h": "46cca172829abb4f",
+"d": "2026-12-05"
+},
+"zh-tw/korea-entry-indonesia-passport.html": {
+"h": "56e755712c3ab0e9",
+"d": "2026-12-05"
 },
 "zh-tw/korea-entry-japan-passport.html": {
-"h": "51319575fd5a33c9",
+"h": "663982e8f4f33941",
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-malaysia-passport.html": {
-"h": "62ffd6b9b3211adf",
+"h": "a4ab9c50a895d51e",
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-philippines-passport.html": {
-"h": "4169ac4993132eda",
-"d": "2026-12-01"
+"h": "b7e7d93fee576ccb",
+"d": "2026-12-05"
 },
 "zh-tw/korea-entry-singapore-passport.html": {
-"h": "f9f529b41df695fc",
+"h": "5348737a7a9a1251",
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-taiwan-passport.html": {
-"h": "8d97479d9c74a261",
+"h": "8cc3f0ce6b7148d6",
+"d": "2026-12-05"
+},
+"zh-tw/korea-entry-thailand-passport.html": {
+"h": "d6fb8a0cf4fc7c9b",
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-uk-passport.html": {
-"h": "cb42cd81d6bebdf6",
+"h": "f3895bd0c9fc3c87",
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-us-passport.html": {
-"h": "b4db062ba1b2f0a7",
+"h": "9afb14c9939e5544",
 "d": "2026-12-05"
 },
 "zh-tw/korea-entry-vietnam-passport.html": {
-"h": "476c699134bddda2",
-"d": "2026-12-01"
+"h": "f51e6e1ec1b3caf3",
+"d": "2026-12-05"
 },
 "zh-tw/korea-power-plug-voltage.html": {
 "h": "29b1ff54ba611fdb",
