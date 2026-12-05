@@ -1614,6 +1614,13 @@ def build_404():
 """)
 
 
+def served_hash(p):
+    """8 hex of the SHA-256 of an offline-list file as the site serves it: git stores text with LF line ends."""
+    f = os.path.join(ROOT, (p + "index.html") if p.endswith("/") else p.split("?")[0])
+    b = open(f, "rb").read()
+    return hashlib.sha256(b if f.endswith((".png", ".ics")) else b.replace(b"\r\n", b"\n")).hexdigest()[:8]
+
+
 def write(rel, text):
     full = os.path.join(ROOT, rel)
     os.makedirs(os.path.dirname(full) or ".", exist_ok=True)
@@ -1734,7 +1741,8 @@ def main():
     pre = ["./", "ja/", "zh-tw/", "zh-cn/", "vi/", "icon-192.png", "manifest.webmanifest", f"style.css?v={CSS_V}", f"app.js?v={APP_V}", "qr.js"] + [p for p in paths + local if p and not p.endswith("/")]
     # The cache name changes whenever any page, the stylesheet, the script or the worker itself changes.
     ver = hashlib.sha256(("".join(DATES[p]["h"] for p in sorted(DATES) if p not in apart) + CSS_V + APP_V + A.SW_JS + "".join(sorted(pre))).encode()).hexdigest()[:8]
-    sw = re.sub(r"const C='[^']*';const PRE=\[[^\]]*\];", lambda m: f"const C='emk-{ver}';const PRE={json.dumps(pre)};", A.SW_JS, count=1)
+    hashes = "".join(served_hash(p) for p in pre)
+    sw = re.sub(r"const C='[^']*';const PRE=\[[^\]]*\];const H='[^']*';", lambda m: f"const C='emk-{ver}';const PRE={json.dumps(pre)};const H='{hashes}';", A.SW_JS, count=1)
     write("sw.js", sw)
     open(DATES_FILE, "w", encoding="utf-8").write(json.dumps(dict(sorted(DATES.items())), indent=0, ensure_ascii=False) + "\n")
     if layout.MISSING: print("warning: layout.py text falls back to English for: " + ", ".join(sorted(layout.MISSING)))
