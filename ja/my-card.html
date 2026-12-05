@@ -190,6 +190,8 @@ document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !documen
   $("mc-food").addEventListener("click", () => { const x = food(); if (x) show(D.lbl, x[0], "", x[1], D.fans, { list: true, hot: D.fko.sev }); });
   document.querySelector("[data-clear]").addEventListener("click", () => { F = { a: [], n: [], s: 0 }; save(); paint(); });
   paint();
+  /* From the home button or the app shortcut: open the Korean card at once. */
+  if (location.hash === "#show") { history.replaceState(null, "", location.pathname); if (!$("mc-food").disabled) $("mc-food").click(); }
 })();
 </script>
 <footer class="foot"><div class="wrap"><nav aria-label="EasyModeKorea"><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a><a href="changes.html">変更点</a><a href="privacy.html">プライバシー</a><a href="../hosts.html">宿の方へ(韓国語)</a></nav></div></footer>

@@ -62,7 +62,7 @@
   {
    "name": "My food card",
    "short_name": "Food card",
-   "url": "/my-card.html",
+   "url": "/my-card.html#show",
    "icons": [
     {
      "src": "/shortcut-card.png",

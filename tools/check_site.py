@@ -290,7 +290,7 @@ def main():
         elif png_size(rel) != ic["sizes"]: probs.append(f"{rel} is {png_size(rel)}, manifest says {ic['sizes']}")
     purposes = {i.get("purpose") for i in m["icons"]}
     if not {"any", "maskable"} <= purposes or not any(i["sizes"] == "192x192" for i in m["icons"]) or not any(i["sizes"] == "512x512" for i in m["icons"]): probs.append("icon set incomplete")
-    if any(not has(s["url"].lstrip("/")) for s in m.get("shortcuts", [])): probs.append("shortcut target missing")
+    if any(not has(s["url"].lstrip("/").split("#")[0]) for s in m.get("shortcuts", [])): probs.append("shortcut target missing")
     if len(m.get("screenshots", [])) < 2 or len({s["sizes"] for s in m["screenshots"]}) != 1: probs.append("screenshots")
     check(not probs, "web manifest is complete (icons, shortcuts, screenshots)", "; ".join(probs[:4]))
 

@@ -641,7 +641,7 @@ def manifest(desc, shots):
         "shortcuts": [
             {"name": "Emergency: SOS", "short_name": "SOS", "url": "/sos.html", "icons": [{"src": "/shortcut-sos.png", "sizes": "96x96", "type": "image/png"}]},
             {"name": "Refused? 3 taps", "short_name": "Refused?", "url": "/refused.html", "icons": [{"src": "/shortcut-refused.png", "sizes": "96x96", "type": "image/png"}]},
-            {"name": "My food card", "short_name": "Food card", "url": "/my-card.html", "icons": [{"src": "/shortcut-card.png", "sizes": "96x96", "type": "image/png"}]},
+            {"name": "My food card", "short_name": "Food card", "url": "/my-card.html#show", "icons": [{"src": "/shortcut-card.png", "sizes": "96x96", "type": "image/png"}]},
             {"name": T["en"]["trip_title"], "short_name": "My trip", "url": "/saved.html", "icons": [{"src": "/shortcut-trip.png", "sizes": "96x96", "type": "image/png"}]},
         ],
         # Android share sheet: a place shared from Google Maps, Naver Map or KakaoMap lands in My trip > Places to go.
