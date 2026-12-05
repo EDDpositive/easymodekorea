@@ -327,6 +327,12 @@ def main():
         b.go(srv.url, wait=0.5)
         check(b.js("!!document.querySelector('.quick-driver') && document.querySelector('.quick-driver b').textContent === 'TEST ADDRESS 110'"), "with a stay address saved, the home screen offers the driver card in one tap")
         b.js("localStorage.removeItem('emk-addr')")
+        # With a food card made, home opens the Korean card for staff in one tap.
+        b.js("localStorage.setItem('emk-food', '{\"a\":[\"peanut\"],\"n\":[],\"s\":1}')"); b.go(srv.url, wait=0.5)
+        b.js("[...document.querySelectorAll('.quick-driver')].find(x => x.textContent.includes('🍽')).click()"); time.sleep(0.8)
+        qf = b.js("location.pathname + '|' + !document.getElementById('show').hidden + '|' + document.getElementById('show-ko').innerText.includes('땅콩')")
+        b.js("localStorage.removeItem('emk-food')")
+        check(qf == "/my-card.html|true|true", "with a food card made, the home screen opens the Korean card for staff in one tap", qf)
 
         # Holiday alerts follow the trip dates: Seollal 2027 shows for a trip over 6 to 9 Feb, and nothing shows for a June trip.
         b.js("localStorage.setItem('emk-trip', JSON.stringify({from: '2027-02-04', to: '2027-02-10'}))"); b.go(srv.url, wait=0.5)

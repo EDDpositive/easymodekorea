@@ -38,7 +38,7 @@
     {
       "name": "My food card",
       "shortName": "Food card",
-      "url": "/my-card.html",
+      "url": "/my-card.html#show",
       "chosenIconUrl": "https://easymodekorea.com/shortcut-card.png"
     },
     {
