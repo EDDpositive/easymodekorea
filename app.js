@@ -153,6 +153,7 @@
   if (sh) sh.addEventListener("click", function () {
     var c = d.querySelector('link[rel="canonical"]'), url = c ? c.href : location.href, title = d.title;
     if (location.hostname !== "easymodekorea.com") url = location.href.split("#")[0];
+    else url += "?ref=share";  /* GoatCounter reads ?ref= as where the visit came from: shared links count apart from search */
     var copied = function () { toast(T.link_copied); };
     if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); }
     else if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(copied, function () {}); }
