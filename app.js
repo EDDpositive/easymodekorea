@@ -9,10 +9,13 @@
   function mk(tag, cls, text) { var n = d.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
   var standalone = !!((window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true);
   /* Saved trip data (food card, stay address, places, saved guides, dates) has to last until the trip. Once some exists, ask the
-     browser to keep this site's storage instead of clearing it when space runs low. No prompt in Chrome or Safari; Firefox may ask once. */
+     browser once, whatever it answers, to keep this site's storage instead of clearing it when space runs low. No prompt in Chrome or Safari; Firefox may ask.
+     shortcut: never asked again, even in the installed app later; ask again there if the persist count stays near zero. */
   try {
-    if (navigator.storage && navigator.storage.persist && get("emk-persist") !== "1" && ["emk-food", "emk-addr", "emk-places", "emk-saved", "emk-trip"].some(function (k) { return get(k); }))
-      navigator.storage.persist().then(function (ok) { if (ok) { set("emk-persist", "1"); count("persist", "storage kept"); } }, function () {});
+    if (navigator.storage && navigator.storage.persist && !get("emk-persist") && ["emk-food", "emk-addr", "emk-places", "emk-saved", "emk-trip"].some(function (k) { return get(k); })) {
+      set("emk-persist", "1");
+      navigator.storage.persist().then(function (ok) { if (ok) count("persist", "storage kept"); }, function () {});
+    }
   } catch (e) {}
   if (standalone) d.documentElement.classList.add("app");
   try { sessionStorage.setItem("emk-go", "1"); } catch (e) {}
