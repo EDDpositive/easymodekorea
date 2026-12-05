@@ -242,11 +242,11 @@ def main():
         # Call buttons outside SOS (trouble steps, help) count as help done; SOS call buttons count once, under their own name.
         tap = "window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; document.querySelectorAll('a[href^=\"tel:\"]').forEach(a => a.addEventListener('click', e => e.preventDefault()));"
         b.go(srv.url + "lost-phone-wallet-passport.html", wait=0.5)
-        lost = b.js(tap + "const a = document.querySelector('.call-btn'); a.click(); a.getAttribute('href') + '|' + window.__ev.join(',')")
+        lost = b.js(tap + "const a = document.querySelector('.call-btn'); a.click(); const o = document.createElement('a'); o.href = 'tel:010-1234-5678'; o.addEventListener('click', e => e.preventDefault()); document.body.append(o); o.click(); a.getAttribute('href') + '|' + window.__ev.join(',')")
         b.go(srv.url + "sos.html", wait=0.5)
         sosc = b.js(tap + "document.querySelector('.sos-call[data-n=\"112\"]').click(); document.querySelector('.sos-1330').click(); window.__ev.join(',')")
         n = lost.split("|")[0][4:].replace("+82-2-", "")
-        check(lost.endswith("|call/" + n) and sosc == "sos/call-112,call/1330", "a tap on a call button counts once as help done (SOS buttons under their own name)", f"{lost} / {sosc}")
+        check(lost.endswith("|call/" + n) and sosc == "sos/call-112,call/1330", "a tap on a call button the site built counts once as help done (SOS under its own name; any other number is not counted)", f"{lost} / {sosc}")
 
         # Food card: taps make one Korean card; staff answers come back in the reader's language; nothing leaves the phone.
         b.js("localStorage.removeItem('emk-food')")
