@@ -274,7 +274,7 @@ KEYWORDS = {
     "luggage": "luggage bag suitcase locker storage delivery t-locker t-luggage 荷物 ロッカー コインロッカー 行李 寄放 置物櫃",
     "health": "sick hospital pharmacy doctor medicine er emergency ambulance 119 1339 fever 病院 薬局 薬 救急 醫院 藥局 藥 急診 發燒",
     "entry": "k-eta keta visa entry arrival card e-arrival immigration passport customs 入国 ビザ 到着カード 入境 簽證 入境卡",
-    "cash": "cash atm withdraw foreign card debit credit exchange won currency global atm 現金 ATM 両替 提款 換錢",
+    "cash": "cash money atm withdraw foreign card debit credit exchange won currency global atm 現金 ATM 両替 提款 換錢",
     "power": "power plug adapter voltage 220v outlet charger socket converter type c type f",
     "gimpo": "gimpo gmp airport seoul arex line 9 express line 5 domestic jeju haneda songshan 金浦 空港 9号線 機場 金浦機場",
     "busan": "busan seoul to busan ktx k-tour pass tourist pass haeundae gamcheon attractions discount 釜山 ソウルから釜山 K-Tour Pass 觀光 釜山 首爾到釜山",

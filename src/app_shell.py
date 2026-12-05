@@ -365,6 +365,9 @@ PHARM_ASK = [
 
 # Find nearby (28차): one tap opens Naver Map on a Korean search word, so the reader never types Korean.
 NEAR = [("pharmacy", "약국"), ("er", "응급실"), ("police", "파출소"), ("store", "편의점"), ("wc", "공중화장실"), ("subway", "지하철역")]
+# Search words only (never shown), so "toilet" or "7-eleven" finds Find nearby.
+NEAR_KW = {"pharmacy": "pharmacy drugstore chemist medicine", "er": "er emergency room hospital", "police": "police box station",
+           "store": "convenience store 7-eleven cu gs25 emart24", "wc": "toilet restroom bathroom washroom wc", "subway": "subway metro station"}
 
 JUMP = {
     "landed": {"en": "Arrival", "ja": "到着", "zh-tw": "抵達", "zh-cn": "抵达", "vi": "Đến nơi"},
