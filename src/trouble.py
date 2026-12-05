@@ -46,6 +46,8 @@ SRC = {
     "eac_help": ("e-Arrival Card official notice: where to ask (8 Jan 2025)", "https://www.e-arrivalcard.go.kr/portal/board/viewBoardDetail.do?bbsId=0000000007&eacBbsKndCd=1&pageIndex=1&flId="),
     "cngroup": ("Consulate General of Korea in Qingdao: visa-free entry for Chinese tour groups extended to 31 Dec 2027 (24 Nov 2026)", "https://www.mofa.go.kr/cn-qingdao-ko/brd/m_24477/view.do?seq=1357062"),
     "cnplan": ("Ministry of Foreign Affairs: visa-free plan for Chinese tour groups of 3 or more, up to 15 days (7 Sep 2025)", "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376381"),
+    "jeju_my": ("Embassy of Korea in Malaysia: visa-free entry to Jeju Island, direct flights only, 23 countries left out (23 Apr 2026)", "https://overseas.mofa.go.kr/my-en/brd/m_1914/view.do?seq=761555"),
+    "jeju_in": ("Consulate General of Korea in Mumbai: Jeju visa-free entry, up to 30 days, stay on Jeju (7 Jun 2024)", "https://overseas.mofa.go.kr/in-mumbai-en/brd/m_1978/view.do?seq=759205"),
 }
 C12 = "2026-12-01"   # day the K-ETA and e-Arrival Card facts above were read
 
