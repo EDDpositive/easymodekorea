@@ -89,7 +89,7 @@
   try {
     if (/^android-app:\/\/com\.easymodekorea\.app/.test(d.referrer)) set("emk-play", "1");
     if (get("emk-play") && !get("emk-rated")) {
-      var day = new Date().toISOString().slice(0, 10), days = list("emk-days");
+      var now = new Date(), day = now.getFullYear() + "-" + (now.getMonth() + 1) + "-" + now.getDate(), days = list("emk-days");  /* the phone's own date, not UTC */
       if (days.indexOf(day) < 0) { days.push(day); set("emk-days", JSON.stringify(days.slice(-3))); }
       if (days.length >= 3) setTimeout(function () { var r = RATE[E.lang] || RATE.en; set("emk-rated", "1");
         toast(r[0], r[1], function () { rate("toast"); }, 15000); }, 3000);
