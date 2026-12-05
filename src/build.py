@@ -1444,7 +1444,7 @@ SHARE_JS = r"""
   document.getElementById("share-make").addEventListener("click", () => {
     const o = { v: 1, a: (store("emk-addr") || "").slice(0, 160), p: places() };
     if (!o.a && !o.p.length) { msg.textContent = c.empty; out.hidden = true; return; }
-    msg.textContent = ""; link = location.origin + location.pathname + "#t=" + enc(o);
+    msg.textContent = ""; link = location.origin + location.pathname + "?ref=trip-share#t=" + enc(o);
     drawQR(link); out.hidden = false; out.dataset.link = link; document.getElementById("share-send").hidden = !navigator.share; count("share-trip", "share trip");
   });
   document.getElementById("share-send").addEventListener("click", () => { navigator.share({ title: document.title, url: link }).catch(() => {}); });

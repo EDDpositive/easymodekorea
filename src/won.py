@@ -211,7 +211,7 @@ JS = r"""
   function name(q) { return q.c === 'bill' ? T.c_bill + ': ' + q.n : D.i[q.l[0][1]][0]; }
   function svg(id) { var x = D.i[id]; return '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" fill="none" stroke="#1b1c1e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">' + D.a[x[4]].split('"C"').join('"' + x[5] + '"') + '</svg>'; }
   function image(id) { return new Promise(function (ok) { var im = new Image(); im.onload = function () { ok(im); }; im.onerror = function () { ok(null); }; im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg(id)); }); }
-  function link() { return D.url + '#' + day + '-' + score(day, rec().g); }
+  function link() { return D.url + '?ref=won-share#' + day + '-' + score(day, rec().g); }
   function shareText() { var s = sums(); return D.brand + ' #' + day + ' · ' + score(day, rec().g) + '/100\n' + f(T.mine, { a: won(s.a), b: won(s.b) }) + '\n' + Q.map(function (q, i) { return ['🚌', '🍜', '🎫', '🥬', '💵'][i] + pts(rec().g[i], q.p) + mark(rec().g[i], q.p)[1]; }).join(' ') + '\n' + T.beat; }
   function finish() {
     var g = rec().g, sc = score(day, g), s = sums(), t = today(), all = Object.keys(st.d).filter(function (k) { return st.d[k].g && st.d[k].g.length === 5; });
