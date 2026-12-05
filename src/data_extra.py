@@ -300,7 +300,7 @@ PLAN = {
         "title": "Your trip plan", "title_arc": "Your setup list",
         "stages": {"before": "Before you fly", "land": "When you land", "city": "Into the city", "eve": "First evening", "setup": "Set up once"},
         "items": [
-            {"st": "before", "p": [V, K], "t": "Submit the e-Arrival Card (from 3 days before landing), check K-ETA"},
+            {"st": "before", "p": [V, K], "t": "Submit the e-Arrival Card (from 3 days before landing), check K-ETA", "href": "korea-entry-by-passport.html"},
             {"st": "before", "p": [V], "t": "Buy a Korea eSIM (with a 010 number for SMS codes)"},
             {"st": "before", "p": [K], "t": "Korean SIM active, 010 number noted"},
             {"st": "before", "p": [V, K], "t": "Install Naver Map and Papago (Korean offline pack)"},
@@ -326,7 +326,7 @@ PLAN = {
         "title": "あなたの旅の準備", "title_arc": "最初にやる設定",
         "stages": {"before": "出発前", "land": "到着したら", "city": "市内へ", "eve": "最初の夜", "setup": "最初に一度"},
         "items": [
-            {"st": "before", "p": [V, K], "t": "e-Arrival Cardを提出(到着3日前から)・K-ETAを確認"},
+            {"st": "before", "p": [V, K], "t": "e-Arrival Cardを提出(到着3日前から)・K-ETAを確認", "href": "korea-entry-by-passport.html"},
             {"st": "before", "p": [V], "t": "韓国eSIMを買う(SMS認証なら010番号付き)"},
             {"st": "before", "p": [K], "t": "韓国SIMの開通と010番号を確認"},
             {"st": "before", "p": [V, K], "t": "Naver MapとPapagoを入れる(韓国語オフラインパック)"},
@@ -352,7 +352,7 @@ PLAN = {
         "title": "你的旅程準備", "title_arc": "第一次要做的設定",
         "stages": {"before": "出發前", "land": "落地時", "city": "進市區", "eve": "第一個晚上", "setup": "一次設定好"},
         "items": [
-            {"st": "before", "p": [V, K], "t": "填e-Arrival Card(入境前3天起)·確認K-ETA"},
+            {"st": "before", "p": [V, K], "t": "填e-Arrival Card(入境前3天起)·確認K-ETA", "href": "korea-entry-by-passport.html"},
             {"st": "before", "p": [V], "t": "買韓國eSIM(要收簡訊選010號碼)"},
             {"st": "before", "p": [K], "t": "韓國SIM已開通,記下010號碼"},
             {"st": "before", "p": [V, K], "t": "安裝Naver Map和Papago(下載韓語離線包)"},
