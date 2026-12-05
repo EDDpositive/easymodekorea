@@ -490,6 +490,11 @@ APP_JS = r"""/* EasyModeKorea app shell: offline, install, save, share, notices.
     }).catch(function () {});
   }
   markOffline();
+  /* A tap on any call button (help, trouble steps, Refused?) counts as help done; the SOS buttons count their own. */
+  d.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href^="tel:"]'); if (!a || a.classList.contains("sos-call")) return;
+    var n = a.getAttribute("href").slice(4).replace("+82-2-", ""); count("call/" + n, "call " + n);
+  });
   /* Offline copy of the site, and a notice when the page on screen has a newer version. */
   if ("serviceWorker" in navigator) {
     var reg = function () { navigator.serviceWorker.register(E.up + "sw.js?l=" + E.lang).catch(function () {}); };
