@@ -15,6 +15,7 @@ The weekly report (`tools/goatcounter_report.py`, PR #30) lists every event unde
 | `copy-address` | the stay address is copied in Korean | the stay address box |
 | `copy/<page>` | a Korean sentence is copied | guides, cards |
 | `near/<word>` | Naver Map opens with a Korean search word (pharmacy, police box…) | Help |
+| `map/naver`, `map/kakao` | the stay address or a saved place opens in Naver Map or KakaoMap. Only the map's name is sent, never the place | My trip, a shared trip |
 | `sos/find` | the SOS screen works out where the reader is | SOS |
 | `sos/text` | a text to 119 or 112 is opened | SOS |
 | `sos/call-<n>` | an SOS call button is tapped (112, 119, 1330) | SOS |
