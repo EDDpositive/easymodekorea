@@ -161,6 +161,11 @@ T = {
              "例外有兩個:指定旅行社招募的3人以上團體,到2027年12月31日可免簽入境最長15天;濟州島則讓中國公民免簽停留最長30天。",
              "例外有两个:指定旅行社招募的3人以上团体,到2027年12月31日可免签入境最长15天;济州岛则让中国公民免签停留最长30天。",
              "Có hai ngoại lệ: đoàn du lịch từ 3 người trở lên đặt qua công ty lữ hành được chỉ định có thể nhập cảnh miễn thị thực tối đa 15 ngày đến 31/12/2027, và đảo Jeju cho công dân Trung Quốc ở miễn thị thực tối đa 30 ngày."),
+    "jeju": t5("Jeju exception: fly straight to Jeju from abroad, with no stop elsewhere in Korea, and you can visit Jeju for tourism for up to 30 days without a visa. You stay on Jeju; the rest of Korea still needs a visa.",
+               "済州島の例外: 海外から済州へ直行し(韓国のほかの場所を経由しない)、観光なら最長30日ビザなしで済州島に滞在できます。済州島から出られず、韓国のほかの地域にはビザが必要です。",
+               "濟州島例外:從海外直飛濟州(不經韓國其他地方),觀光可免簽在濟州島停留最長30天。只能待在濟州島,去韓國其他地方仍要簽證。",
+               "济州岛例外:从海外直飞济州(不经韩国其他地方),观光可免签在济州岛停留最长30天。只能待在济州岛,去韩国其他地方仍要签证。",
+               "Ngoại lệ Jeju: bay thẳng từ nước ngoài đến Jeju, không dừng ở nơi khác của Hàn Quốc, bạn được du lịch Jeju tối đa 30 ngày không cần thị thực. Bạn chỉ ở trên đảo Jeju; đi nơi khác ở Hàn Quốc vẫn cần thị thực."),
     "others": t5("Also exempt from applying for K-ETA: holders of a valid Korean visa or residence card, diplomatic, official and UN passports, US forces under SOFA, airline crew and seafarers, APEC card holders with Korea on the card, cruise passengers, and transit passengers who stay inside the airport.",
                  "ほかにK-ETAを申請しない人: 有効な韓国ビザや外国人登録証を持つ人、外交・公用・国連のパスポート、SOFAによる在韓米軍、航空機の乗員と船員、韓国が記載されたAPECカードを持つ人、クルーズ旅行者、空港の外に出ない乗り継ぎ客。",
                  "其他不用申請K-ETA的人:持有效韓國簽證或居留證者、外交、公務和聯合國護照、依SOFA的駐韓美軍、機組員和船員、卡上有韓國的APEC卡持有人、郵輪旅客,以及不出機場的轉機旅客。",
@@ -196,8 +201,15 @@ T = {
 SRCS = {"keta_exempt": ["keta_ext", "keta_vk"], "keta_end": ["keta_ext"], "keta_need": ["keta_list", "keta_home", "keta_faq"], "keta_age": ["keta_faq"],
         "keta_air": ["keta_faq"], "keta_out": ["keta_faq"], "keta_visa": ["keta_list", "keta_faq"], "gbx": ["keta_list", "keta_vk"],
         "visa_how": ["keta_faq", "eac_faq"], "visa_air": [], "card_need": ["eac_who", "eac_faq"], "card_keta": ["eac_who", "eac_faq"],
-        "card_air": ["eac_faq"], "card_visa": ["eac_who", "eac_faq"], "stay": ["keta_list"], "stay_visa": [], "cn": ["cngroup", "cnplan"],
+        "card_air": ["eac_faq"], "card_visa": ["eac_who", "eac_faq"], "stay": ["keta_list"], "stay_visa": [], "cn": ["cngroup", "cnplan"], "jeju": ["jeju_my", "jeju_in"],
         "others": ["keta_faq"]}
+
+
+# Jeju: visa-required passports may fly straight to Jeju without a visa, except these 23 (Ministry of Justice list in the notices above).
+JEJU_NO = set("AF BD CM CU EG GM GH IR IQ XK KG MM NG NP PK PS SN SO LK SD SY UZ YE".split())
+JEJU_CHK = "2026-12-05"  # day the Jeju notices were read
+CHK_OF = {"jeju": JEJU_CHK}
+assert len(JEJU_NO) == 23 and JEJU_NO <= set(ALL)
 
 
 def kind(iso):
@@ -224,17 +236,17 @@ def answer(k, age, trip):
     return "v_keta", "warn", [("l_keta", "keta_need"), ("l_card", "card_keta"), ("l_stay", "stay")] + rows
 
 
-def src_html(B, lang, keys):
+def src_html(B, lang, keys, chk=CHK):
     if not keys: return ""
     links = ", ".join(f'<a href="{B.e(TR.SRC[k][1])}" rel="noopener" target="_blank">{B.e(TR.SRC[k][0])}</a>' for k in keys)
-    return f'<p class="fact-src"><time class="ck" datetime="{CHK}">✓ {B.e(B.fmt_date(CHK, lang))}</time> {links}</p>'
+    return f'<p class="fact-src"><time class="ck" datetime="{chk}">✓ {B.e(B.fmt_date(chk, lang))}</time> {links}</p>'
 
 
 def rows_html(B, lang, rows, stay=""):
     out = []
     for lbl, key in rows:
         text = T[key][lang].replace("{x}", stay)
-        out.append(f'<div class="en-row"><dt>{B.e(T[lbl][lang])}</dt><dd><p>{B.e(text)}</p>{src_html(B, lang, SRCS[key])}</dd></div>')
+        out.append(f'<div class="en-row"><dt>{B.e(T[lbl][lang])}</dt><dd><p>{B.e(text)}</p>{src_html(B, lang, SRCS[key], CHK_OF.get(key, CHK))}</dd></div>')
     return f'<dl class="en-rows">{"".join(out)}</dl>'
 
 
@@ -270,9 +282,9 @@ PICK_JS = r"""
     const k = D.kind[c] || (c === "CN" ? "cn" : "visa"), a = D.ans[k][st.age][st.trip], stay = D.stay[D.keta[c]] || "";
     out.append(el("div", { class: "rf-now en-now " + a.s }, [el("p", { class: "rf-lbl", text: name(c) }), el("p", { text: a.v })]));
     const dl = el("dl", { class: "en-rows" });
-    for (const r of a.r) {
+    for (const r of a.r.concat(k === "visa" && st.trip !== "air" && !D.jno.includes(c) ? [D.jeju] : [])) {
       const dd = el("dd", {}, [el("p", { text: r.t.replace("{x}", stay) })]);
-      if (r.s.length) { const p = el("p", { class: "fact-src" }, [el("time", { class: "ck", datetime: D.chk, text: "✓ " + D.chkt + " " })]); r.s.forEach(([n, u], i) => { if (i) p.append(", "); p.append(el("a", { href: u, rel: "noopener", target: "_blank", text: n })); }); dd.append(p); }
+      if (r.s.length) { const p = el("p", { class: "fact-src" }, [el("time", { class: "ck", datetime: r.d || D.chk, text: "✓ " + (r.dt || D.chkt) + " " })]); r.s.forEach(([n, u], i) => { if (i) p.append(", "); p.append(el("a", { href: u, rel: "noopener", target: "_blank", text: n })); }); dd.append(p); }
       dl.append(el("div", { class: "en-row" }, [el("dt", { text: r.l }), dd]));
     }
     out.append(dl);
@@ -300,6 +312,7 @@ def build_picker(B, lang):
     data = {"all": codes, "names": {"GB": t["gb_c"], "GBX": t["gb_x"]}, "kind": {c: kind(c) for c in codes if kind(c) != "visa"}, "keta": KETA,
             "stay": {k: v[lang] for k, v in STAY.items()}, "ans": ans, "chk": CHK, "chkt": B.fmt_date(CHK, lang),
             "pages": {iso: [page_of(k) + ".html", T["c_h1"][lang].replace("{c}", NAME[iso][lang])] for iso, k in TOP}}
+    data.update(jno=sorted(JEJU_NO), jeju={"l": t["l_more"], "t": t["jeju"], "s": [list(TR.SRC[x]) for x in SRCS["jeju"]], "d": JEJU_CHK, "dt": B.fmt_date(JEJU_CHK, lang)})
     tg = lambda key, vals: f'<div class="tgs en-tg" data-k="{key}" role="group" aria-label="{e(t["q_" + key])}">' + "".join(f'<button class="tg" type="button" data-v="{v}" aria-pressed="false">{e(t[v])}</button>' for v in vals) + "</div>"
     exempt = ", ".join(NAME[c][lang] for c in sorted(EXEMPT, key=lambda c: NAME[c]["en"]))
     inner = f"""<div class="lp en">
@@ -324,6 +337,7 @@ def build_country(B, lang, iso, key):
     e = B.e; L = B.LANGS[lang]; t = {k: v[lang] for k, v in T.items()}; c = NAME[iso][lang]; k = kind(iso)
     stay = STAY[KETA[iso]][lang] if iso in KETA else ""
     v, s, rows = answer(k, "mid", "visit")
+    if k == "visa" and iso not in JEJU_NO: rows = rows + [("l_more", "jeju")]
     blocks = [f'<div class="rf-now en-now {s}"><p class="rf-lbl">{e(c)}</p><p>{e(t[v])}</p></div>{rows_html(B, lang, rows, stay)}']
     if k == "keta":
         va, sa, ra = answer(k, "u18", "visit")
@@ -543,6 +557,7 @@ def llms_full(B):
     for iso, k in TOP:
         v, _s, rows = answer(kind(iso), "mid", "visit"); stay = STAY[KETA[iso]]["en"] if iso in KETA else ""
         out.append(f"- [{T['c_h1']['en'].replace('{c}', NAME[iso]['en'])}]({B.SITE}{page_of(k)}.html): {T[v]['en']} " + " ".join(T[x]["en"].replace("{x}", stay) for _l, x in rows if x != "keta_end"))
+    out.append(f"{T['jeju']['en']} Not for passports of: Afghanistan, Bangladesh, Cameroon, Cuba, Egypt, Gambia, Ghana, Iran, Iraq, Kosovo, Kyrgyzstan, Myanmar, Nepal, Nigeria, Pakistan, Palestine, Senegal, Somalia, Sri Lanka, Sudan, Syria, Uzbekistan, Yemen (checked {JEJU_CHK}; sources: {TR.SRC['jeju_my'][1]}, {TR.SRC['jeju_in'][1]})")
     out += ["", f"## {HT['title']['en']}", f"URL: {B.SITE}{HOL_SLUG}.html", f"Last checked: {CHK} (source: {TR.SRC['kasa27'][1]})"]
     out += [f"- {a}{'' if a == b else ' to ' + b}: " + (SUB['en'].replace('{x}', HN[k]['en']) if sub else HN[k]["en"]) for a, b, k, sub in HOL]
     out += [HT["gov"]["en"], HT["new_h"]["en"], HT["local"]["en"]]
