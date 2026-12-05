@@ -447,6 +447,12 @@ APP_JS = r"""/* EasyModeKorea app shell: offline, install, save, share, notices.
   function count(path, title) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: path, title: title, event: true }); } catch (e) {} }
   function mk(tag, cls, text) { var n = d.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
   var standalone = !!((window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true);
+  /* Saved trip data (food card, stay address, places, saved guides, dates) has to last until the trip. Once some exists, ask the
+     browser to keep this site's storage instead of clearing it when space runs low. No prompt in Chrome or Safari; Firefox may ask once. */
+  try {
+    if (navigator.storage && navigator.storage.persist && get("emk-persist") !== "1" && ["emk-food", "emk-addr", "emk-places", "emk-saved", "emk-trip"].some(function (k) { return get(k); }))
+      navigator.storage.persist().then(function (ok) { if (ok) { set("emk-persist", "1"); count("persist", "storage kept"); } }, function () {});
+  } catch (e) {}
   if (standalone) d.documentElement.classList.add("app");
   try { sessionStorage.setItem("emk-go", "1"); } catch (e) {}
 
