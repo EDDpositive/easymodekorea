@@ -462,6 +462,11 @@ def main():
         b.cmd("Page.addScriptToEvaluateOnNewDocument", source="Object.defineProperty(navigator, 'standalone', {value: true})")
         ok = b.go(srv.url + "taxi.html", wait=0.6) and b.js("document.documentElement.classList.contains('app')")
         check(bool(ok), "opened as an installed app: page runs in app mode")
+        # First run of the installed app on a Japanese phone (nothing remembered yet): straight to Japanese, no English home to get past.
+        b.cmd("Page.addScriptToEvaluateOnNewDocument", source="Object.defineProperty(navigator, 'language', {get: () => 'ja-JP'})")
+        b.js("['emk-lang', 'wik-lang-dismiss'].forEach(k => localStorage.removeItem(k)); sessionStorage.removeItem('emk-go')")
+        b.go(srv.url, wait=1.2)
+        check(b.js("location.pathname + '|' + localStorage.getItem('emk-lang')") == "/ja/|ja", "installed app, first run on a Japanese phone: opens in Japanese and remembers it")
         b.js("localStorage.setItem('emk-lang', 'ja'); sessionStorage.removeItem('emk-go')")
         b.go(srv.url, wait=1.0)
         check(b.js("location.pathname") == "/ja/", "installed app opens in the language chosen last time")

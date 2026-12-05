@@ -84,11 +84,15 @@
   d.querySelectorAll(".langs a[data-l]").forEach(function (a) { a.addEventListener("click", function () { set("emk-lang", a.getAttribute("data-l")); }); });
   if (menu) d.addEventListener("click", function (ev) { if (menu.open && !menu.contains(ev.target)) menu.open = false; });
   (function () {
-    if (d.getElementById("lang-suggest") || get("wik-lang-dismiss") || get("emk-lang")) return;
+    if (get("wik-lang-dismiss") || get("emk-lang")) return;
     var w = (navigator.language || "").toLowerCase();
     var want = w.indexOf("ja") === 0 ? "ja" : /^zh-(tw|hk|mo|hant)/.test(w) ? "zh-tw" : w.indexOf("zh") === 0 ? "zh-cn" : w.indexOf("vi") === 0 ? "vi" : w.indexOf("en") === 0 ? "en" : "";
     if (!want || want === E.lang) return;
-    var a = d.querySelector('.langs a[data-l="' + want + '"]'), hero = d.querySelector(".hero"); if (!a || !hero) return;
+    var a = d.querySelector('.langs a[data-l="' + want + '"]'), hero = d.querySelector(".hero");
+    /* The installed app always starts on the English home, so its first run goes straight to the phone's language
+       (remembered, so later launches open there at once; the language menu still switches back). */
+    if (a && standalone && want !== "en") { set("emk-lang", want); location.replace(a.getAttribute("href")); return; }
+    if (d.getElementById("lang-suggest") || !a || !hero) return;
     var wrap = mk("div", "wrap pre"), b = mk("div", "banner");
     var go = mk("a", "btn alt", T["switch"]); go.href = a.getAttribute("href");
     go.addEventListener("click", function () { set("emk-lang", want); });
