@@ -65,10 +65,12 @@ NAME = {  # only where a page prints a country's name without the browser's help
     "MY": t5("Malaysia", "マレーシア", "馬來西亞", "马来西亚", "Malaysia"), "PH": t5("Philippines", "フィリピン", "菲律賓", "菲律宾", "Philippines"),
     "IN": t5("India", "インド", "印度", "印度", "Ấn Độ"), "VN": t5("Vietnam", "ベトナム", "越南", "越南", "Việt Nam"),
     "CN": t5("China", "中国", "中國大陸", "中国", "Trung Quốc"),
+    "TH": t5("Thailand", "タイ", "泰國", "泰国", "Thái Lan"), "ID": t5("Indonesia", "インドネシア", "印尼", "印度尼西亚", "Indonesia"),
 }
-# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01).
+# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01; the last five 2026-12-05).
 TOP = [("US", "us"), ("GB", "uk"), ("CA", "canada"), ("AU", "australia"), ("SG", "singapore"), ("MY", "malaysia"),
-       ("PH", "philippines"), ("IN", "india"), ("VN", "vietnam"), ("CN", "china"), ("JP", "japan"), ("TW", "taiwan")]
+       ("PH", "philippines"), ("IN", "india"), ("VN", "vietnam"), ("CN", "china"), ("JP", "japan"), ("TW", "taiwan"),
+       ("HK", "hong-kong"), ("TH", "thailand"), ("ID", "indonesia"), ("DE", "germany"), ("FR", "france")]
 page_of = lambda key: f"korea-entry-{key}-passport"
 
 T = {
