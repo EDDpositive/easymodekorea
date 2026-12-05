@@ -45,9 +45,10 @@
     }).catch(function () {});
   }
   markOffline();
-  /* A tap on any call button (help, trouble steps, Refused?) counts as help done; the SOS buttons count their own. */
+  /* A tap on a call button the site builds (public numbers on Help, trouble steps, Refused?) counts as help done. Only these classes,
+     so a number the reader saved never reaches the counter. The SOS buttons (.sos-call) count their own. */
   d.addEventListener("click", function (ev) {
-    var a = ev.target.closest && ev.target.closest('a[href^="tel:"]'); if (!a || a.classList.contains("sos-call")) return;
+    var a = ev.target.closest && ev.target.closest('a.call[href^="tel:"], a.call-btn[href^="tel:"]'); if (!a) return;
     var n = a.getAttribute("href").slice(4).replace("+82-2-", ""); count("call/" + n, "call " + n);
   });
   /* Offline copy of the site, and a notice when the page on screen has a newer version. */
