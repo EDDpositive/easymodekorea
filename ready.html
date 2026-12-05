@@ -264,8 +264,6 @@ document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !documen
     extra.slice(1).forEach(x => ul.append(xrow(x)));
     $("rd-later-sec").hidden = !later.children.length;
     score();
-    /* The card is drawn again once the site's own typeface has arrived. */
-    try { document.fonts.load("800 64px 'Bricolage Grotesque'").then(score).catch(() => {}); } catch (e) {}
     $("rd-flows").replaceChildren(...D.flows.map(([slug, title]) => el("li", {}, el("a", { href: slug + ".html", text: title }))));
     $("rd-note").textContent = fresh ? T.saved : "";
     window.scrollTo(0, 0);
@@ -280,9 +278,13 @@ document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !documen
     x.fillStyle = "#ffd23f"; x.font = "800 360px " + F; x.fillText(d + "/" + n, 72, 830);
     x.fillStyle = "#ffffff"; x.font = "600 46px Arial, sans-serif"; x.fillText("easymodekorea.com/ready.html", 84, 970);
   }
+  /* The typeface's stylesheet arrives after the page, so a card drawn at first may use a stand-in font:
+     draw it again whenever a web font has loaded, and once more just before sharing. */
+  const redraw = () => { const sc = load("emk-rc-score"); if (sc && sc.n) card(sc.d, sc.n); };
+  try { document.fonts.addEventListener("loadingdone", redraw); } catch (e) {}
   $("rd-share").addEventListener("click", () => {
     const sc = load("emk-rc-score") || { d: 0, n: 0 }, url = location.origin + location.pathname, text = T.share_text.replace("{d}", sc.d).replace("{n}", sc.n);
-    count("ready/share", "ready share");
+    count("ready/share", "ready share"); redraw();
     $("rd-card").toBlob(async blob => {
       const data = { text: text + " " + url };
       try { const f = new File([blob], "korea-ready.png", { type: "image/png" }); if (navigator.canShare && navigator.canShare({ files: [f] })) data.files = [f]; } catch (e) {}
