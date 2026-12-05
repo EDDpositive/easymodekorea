@@ -8,7 +8,7 @@ Graphics are in this repo: icon `icon-512.png`, feature graphic `store/feature-g
 | Package name | `com.easymodekorea.app` (cannot change after the first upload) |
 | Category | Travel & Local |
 | Price | Free, no ads, no in-app purchases |
-| Website | https://easymodekorea.com |
+| Website | https://easymodekorea.com/?ref=play (the tag counts visits from the Play page apart, see [docs/ref-tags.md](../docs/ref-tags.md)) |
 | Privacy policy | https://easymodekorea.com/privacy.html |
 | Contact email | edandco.biz@gmail.com (already public on the site) |
 | Default language | English (United States); add Japanese, Chinese (Traditional), Chinese (Simplified) and Vietnamese. No Korean listing: the app has no Korean screens |
