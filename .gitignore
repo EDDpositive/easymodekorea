@@ -9,3 +9,4 @@ android/build/
 # Local leftovers
 __pycache__/
 _shot.html
+_raw/
