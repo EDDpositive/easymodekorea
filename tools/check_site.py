@@ -39,6 +39,11 @@ def main():
     files = [p.split("?")[0] if not p.endswith("/") else (p if p != "./" else "") + "index.html" for p in pre]
     missing = [f for f in files if not has(f)]
     check(not missing, f"all {len(pre)} files in the offline list exist", ", ".join(missing[:6]))
+    # Updates keep unchanged files from the phone's old pack only if each file's hash in the worker is current (a page edited after the build would stay old).
+    import build as B  # noqa: E402
+    h = re.search(r"const H='([0-9a-f]*)';", sw)
+    stale = [p for i, p in enumerate(pre) if not missing and (not h or h.group(1)[i * 8:i * 8 + 8] != B.served_hash(p))]
+    check(h and len(h.group(1)) == 8 * len(pre) and not stale, "the worker's file hashes match the files (rebuild after editing a page)", ", ".join(stale[:6]))
     pages = [f for f in files if f.endswith(".html")]
     need = [d + n for d in LANG_DIRS for n in ("index.html", "phrases.html", "saved.html", "help.html", "privacy.html", "search.json")]
     check(not [n for n in need if n not in files], "app pages and search index are in the offline list for every language")

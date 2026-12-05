@@ -572,7 +572,7 @@ APP_JS = r"""/* EasyModeKorea app shell: offline, install, save, share, notices.
 """
 
 
-SW_JS = r"""const C='emk-0';const PRE=[];
+SW_JS = r"""const C='emk-0';const PRE=[];const H='';
 /* EasyModeKorea offline worker. The line above is rewritten by src/build.py on every build.
    Pages: answer from the copy on the phone at once, fetch a fresh copy in the background, and tell
    the page when the fresh copy differs. Versioned files (?v=) never change, so the copy is final. */
@@ -584,9 +584,14 @@ const MINE=PRE.filter(p=>p.endsWith('/')||!/\.(html|json)$/.test(p)||own(p));
 const isPage=u=>u.pathname.endsWith('/')||u.pathname.endsWith('.html');
 const keyOf=u=>isPage(u)?u.origin+u.pathname:u.href;
 const clean=r=>r.redirected?new Response(r.body,{status:r.status,statusText:r.statusText,headers:r.headers}):r;
+/* H holds 8 hex of each PRE file's SHA-256 as served, in PRE order. After an update, a file whose bytes did not change
+   is copied from the old pack instead of downloaded again, so an update costs only the pages that changed. */
+const hx=async r=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',await r.clone().arrayBuffer()))].slice(0,4).map(b=>b.toString(16).padStart(2,'0')).join('');
+const same=async(p,k)=>{try{const i=PRE.indexOf(p),was=await caches.match(k);return was&&i>=0&&await hx(was)===H.substr(i*8,8)?was:null}catch(e){return null}};
 /* Save every file of the pack that is not on the phone yet; returns how many are there afterwards. */
 const pack=async()=>{const c=await caches.open(C);let n=0;
   await Promise.all(MINE.map(async p=>{const u=new URL(p,ROOT),k=keyOf(u);if(await c.match(k)){n++;return}
+    const was=await same(p,k);if(was){await c.put(k,was);n++;return}
     try{const r=await fetch(new Request(u.href,{cache:'reload'}));if(r.ok){await c.put(k,clean(r));n++}}catch(e){}}));return n};
 const count=async()=>{const c=await caches.open(C);let n=0;for(const p of MINE)if(await c.match(keyOf(new URL(p,ROOT))))n++;return n};
 self.addEventListener('install',e=>{e.waitUntil(pack()
