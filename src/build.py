@@ -1075,7 +1075,7 @@ READY_JS = r"""
     items.forEach((it, i) => {
       const to = early(it) ? ul : later;
       if (it.st !== last) { to.append(el("li", { class: "stage", text: pl.stages[it.st] })); last = it.st; if (to === ul && !ul.querySelector("input")) ul.append(xrow(extra[0])); }
-      to.append(row("rd-ck-" + i, done.includes(i), it.t, null, v => { done = v ? [...new Set([...done, i])] : done.filter(j => j !== i); store(key, JSON.stringify(done)); }));
+      to.append(row("rd-ck-" + i, done.includes(i), it.t, it.href ? [" ", el("a", { class: "go", href: it.href, "aria-label": it.t, text: "→" })] : null, v => { done = v ? [...new Set([...done, i])] : done.filter(j => j !== i); store(key, JSON.stringify(done)); }));
     });
     extra.slice(1).forEach(x => ul.append(xrow(x)));
     $("rd-later-sec").hidden = !later.children.length;
