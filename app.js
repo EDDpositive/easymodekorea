@@ -56,6 +56,12 @@
       if (ev.data.t === "ready") { markOffline(); if (!get("emk-ready")) { set("emk-ready", "1"); toast(T.ready, null, null, 6000); } }
     });
   }
+  /* Opening the stay address or a saved place in Naver Map or KakaoMap counts as help done. Only the map's name is sent, never the place.
+     Find nearby (.near-a) counts its own near/<word>. */
+  d.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href^="https://map.naver.com/p/search/"], a[href^="https://map.kakao.com/link/search/"]'); if (!a || a.classList.contains("near-a")) return;
+    count(a.href.indexOf("map.kakao.com") > 0 ? "map/kakao" : "map/naver", "open in map");
+  });
 
   /* Install prompt: shown after the visitor has looked around, never inside the installed app. */
   var deferred = null, bar = null;

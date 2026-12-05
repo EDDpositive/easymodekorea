@@ -321,6 +321,8 @@ def main():
         name = b.js(add + "('https://www.google.com/maps/place/Gyeongbokgung+Palace/@37.57,126.97,17z')")
         links = b.js("[...document.querySelectorAll('#pl-list li:first-child a')].map(a => a.href).join(' ')")
         check(name == "Gyeongbokgung Palace" and "map.naver.com/p/search/Gyeongbokgung" in links and "map.kakao.com/link/search/Gyeongbokgung" in links, "places list reads a Google Maps link and opens the place in Naver Map and KakaoMap", name)
+        mp = b.js("window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; document.querySelectorAll('a[href^=\"http\"]').forEach(a => a.addEventListener('click', e => e.preventDefault())); document.querySelectorAll('#pl-list li:first-child a').forEach(a => a.click()); window.__ev.join(',')")
+        check(mp == "map/naver,map/kakao", "opening a saved place in Naver Map or KakaoMap counts as help done, without the place name", mp)
         b.js("document.querySelector('#pl-list .pl-name').click()")
         check(b.js("!document.getElementById('show').hidden && document.getElementById('show-ko').textContent.includes('Gyeongbokgung')"), "a saved place shows full screen for a driver in one tap")
         b.js("history.back(); localStorage.removeItem('emk-places'); localStorage.setItem('emk-addr', 'TEST ADDRESS 110')"); time.sleep(0.3)
