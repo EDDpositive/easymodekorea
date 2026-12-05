@@ -472,6 +472,11 @@ APP_JS = r"""/* EasyModeKorea app shell: offline, install, save, share, notices.
     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
   }
 
+  /* A tap through to a Korean government site (K-ETA, e-Arrival Card, embassies, tourism) counts as go/<site>: the reader acts on the official source. */
+  d.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href*=".go.kr"]'); if (!a) return;
+    try { var h = new URL(a.href).hostname.replace(/^www\./, ""); if (/(^|\.)go\.kr$/.test(h)) count("go/" + h, "official site"); } catch (e) {}
+  });
   /* A clear mark on any page that is saved on this phone (not on the home screen, which says so in its own words). */
   function markOffline() {
     if (!window.caches || d.querySelector(".off-ok") || d.getElementById("jump")) return;
