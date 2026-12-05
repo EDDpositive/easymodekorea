@@ -1,6 +1,7 @@
 # Google Play listing kit
 
 Everything to paste into Play Console. Text limits: name 30, short description 80, full description 4,000 characters.
+Paste only what is live: each line describes something on easymodekorea.com, which the app opens. When you update the listing, check that the pull request behind every new line is merged to `main` (the same rule as [release-notes.md](release-notes.md)); a line that is not live yet waits.
 Graphics are in this repo: icon `icon-512.png`, feature graphic `store/feature-graphic.png` (1024x500), phone screenshots `store/screenshots/1-sos.png` to `8-show.png` (8 images, the most Play allows) (1080x1920, a one-line caption above each screen in a phone frame; upload in that order, SOS first). The plain screens in `shots/` are for the web install prompt. Rebuild them with `python tools/make_store_assets.py`.
 
 | Field | Value |
