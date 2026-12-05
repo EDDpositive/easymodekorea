@@ -308,13 +308,15 @@ def main():
         fulls = re.findall(r"\*\*Full description\*\*\n\n```\n(.*?)\n```", ls, re.S)
         bad = [t for k, n, t in rows if int(n) != len(t) or len(t) > (30 if k == "App name" else 80)] + [t[:30] for t in fulls if len(t) > 4000]
         check(len(rows) == 10 and len(fulls) == 5 and not bad, "Play listing: five languages, every text within Play's limits", "; ".join(bad[:3]))
-    # Release notes: one block per listing language (a tag with no listing may be refused when pasting), each under 480 so it fits Play's 500 even if line breaks count twice.
+    # Release notes: each "## " version has one block per listing language (a tag with no listing may be refused when pasting), each under 480 so it fits Play's 500 even if line breaks count twice.
     if has("store/release-notes.md"):
-        notes = re.findall(r"<([a-zA-Z-]+)>\n(.*?)\n</\1>", rd("store/release-notes.md").replace("\r\n", "\n"), re.S)
-        langs = [k for k, _ in notes]
-        long_ = [k for k, t in notes if len(t) + t.count("\n") > 480]
-        check(sorted(langs) == sorted(["en-US", "ja-JP", "zh-TW", "zh-CN", "vi"]) and not long_,
-              "Play release notes: the five listing languages, each under 480 characters", f"{langs} too long: {long_}")
+        secs = [s for s in re.split(r"\n(?=## )", rd("store/release-notes.md").replace("\r\n", "\n")) if s.startswith("## ")]
+        rn = []
+        for s in secs:
+            notes = re.findall(r"<([a-zA-Z-]+)>\n(.*?)\n</\1>", s, re.S); head = s.split("\n")[0]
+            if sorted(k for k, _ in notes) != sorted(["en-US", "ja-JP", "zh-TW", "zh-CN", "vi"]): rn.append(f"{head}: {[k for k, _ in notes]}")
+            rn += [f"{head}: {k} too long" for k, t in notes if len(t) + t.count("\n") > 480]
+        check(secs and not rn, "Play release notes: every version has the five listing languages, each under 480 characters", "; ".join(rn))
 
     # The signing script shows Korean text; Windows PowerShell only reads that right from UTF-8 with a BOM.
     check(open(os.path.join(ROOT, "android", "sign-aab.ps1"), "rb").read(3) == bytes([0xEF, 0xBB, 0xBF]), "signing script is saved as UTF-8 with BOM")
