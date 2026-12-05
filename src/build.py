@@ -263,7 +263,7 @@ def build_tool(lang):
     st = {t["id"]: {f"{p}|{dv}": resolve(t, p, dv)["s"] for p in ("visitor", "krsim", "arc") for dv in ("ios", "android")} for t in tasks}
     data = {"ui": {"ios": U["ios"], "android": U["android"]}, "x": {k: x[k] for k in keys}, "s": S, "ux": {k: ux[k] for k in ("tone", "copy_addr", "copied", "switch", "dismiss", "suggest")},
             "st": st, "slug": {t["id"]: t["slug"] for t in tasks}, "lang": lang, "found": [A.T[lang]["deep_faq"], A.T[lang]["deep_cards"]],
-            "langs": {k: {"name": LANGS[k]["name"], "dir": LANGS[k]["dir"]} for k in LANGS}, "up": up}
+            "langs": {k: {"name": LANGS[k]["name"], "dir": LANGS[k]["dir"]} for k in LANGS}, "up": up, "fc": M.CARD["row"][lang]}
     q1 = "".join(f'<button type="button" class="opt-big" data-p="{p}"><b>{e(ux["q1_opts"][p][0])}</b><span>{e(ux["q1_opts"][p][1])}</span></button>' for p in ("visitor", "krsim", "arc"))
     q2 = "".join(f'<button type="button" class="opt-big" data-d="{v}"><b>{e(U[v])}</b></button>' for v in ("ios", "android"))
     seen, secs = set(), []
@@ -442,6 +442,14 @@ function stay() {
   const a = (store("emk-addr") || "").slice(0, 160); if (!a) return;
   const b = el("button", { type: "button", class: "quick-driver" }, [el("span", { text: "🚕 " + S.show_driver }), el("b", { lang: "ko", text: a })]);
   b.addEventListener("click", () => show(XS.taxi_card, XS.taxi_ko, a, XS.means + ": " + XS.taxi_means));
+  const q = $("quick"); q.append(b); q.hidden = false;
+})();
+/* With a food card made, the Korean card for staff is one tap from opening the app (my-card.html#show opens it full screen). */
+(function () {
+  let f = {}; try { f = JSON.parse(store("emk-food") || "{}"); } catch (e) {}
+  if (!((f.a || []).length || (f.n || []).length)) return;
+  const b = el("button", { type: "button", class: "quick-driver" }, [el("span", { text: "🍽 " + S.show }), el("b", { text: D.fc })]);
+  b.addEventListener("click", () => { location.href = "my-card.html#show"; });
   const q = $("quick"); q.append(b); q.hidden = false;
 })();
 /* Install prompt, offline copy and notices live in app.js, shared by every page. */
