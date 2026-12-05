@@ -1,7 +1,7 @@
 # Google Play listing kit
 
 Everything to paste into Play Console. Text limits: name 30, short description 80, full description 4,000 characters.
-Graphics are in this repo: icon `icon-512.png`, feature graphic `store/feature-graphic.png` (1024x500), phone screenshots `store/screenshots/1-sos.png` to `8-show.png` (8 images, the most Play allows) (1080x1920, a one-line caption above each screen in a phone frame; upload in that order, SOS first). The plain screens in `shots/` are for the web install prompt. Rebuild them with `python tools/make_store_assets.py`.
+Graphics are in this repo: icon `icon-512.png`, feature graphic `store/feature-graphic.png` (1024x500), phone screenshots `store/screenshots/1-sos.png` to `8-show.png` (8 images, the most Play allows) (1080x1920, a one-line caption above each screen in a phone frame; upload in that order, SOS first). The plain screens in `shots/` are for the web install prompt. Each other listing has its own eight in its language, same order and captions translated: `store/screenshots/ja/` (ja-JP), `zh-tw/` (zh-TW), `zh-cn/` (zh-CN), `vi/` (vi). In Play Console, open that language's listing and replace the English screenshots with these. Rebuild them with `python tools/make_store_assets.py` (all five) or name languages, for example `python tools/make_store_assets.py ja vi`.
 
 | Field | Value |
 |---|---|
@@ -306,4 +306,4 @@ Not collected: name, phone number, precise location, health info, contacts, phot
 ## Notes for later
 
 - The home-screen name is `EasyMode` (the short name in the web manifest). To change it, edit `launcherName` in `android/twa-manifest.json` and `short_name` in `src/app_shell.py`.
-- Screenshots show the English app in the light theme. Japanese or Chinese sets can be added to those listings later.
+- Screenshots show the app in the light theme, in the listing's own language (English set in `store/screenshots/`, the others in a folder per language).
