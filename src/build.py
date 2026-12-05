@@ -1338,7 +1338,7 @@ CARDS_JS = r"""
   const load = () => { try { const a = JSON.parse(store("emk-cards") || "[]"); return Array.isArray(a) ? a.filter(s => typeof s === "string").slice(0, 30) : []; } catch (e) { return []; } };
   const paint = () => { const a = load(); let k = a.length; box.replaceChildren(); document.querySelectorAll(".mc-st").forEach(s => { if (store(s.dataset.k)) { s.textContent = "✓ " + s.dataset.on; k++; } });
     document.getElementById("fs-own").replaceChildren(...(k ? [el("span", { "aria-hidden": "true", text: String(k) }), el("span", { class: "sr", text: cfg.count.replace("{n}", k) })] : []));
-    a.forEach((txt, i) => { const b = el("button", { type: "button", class: "chip", "aria-label": cfg.show + ": " + txt }, [el("span", { lang: "ko", text: txt }), el("small", { text: cfg.show }), el("i", { "aria-hidden": "true", text: "🗣" })]);
+    a.forEach((txt, i) => { const b = el("button", { type: "button", class: "chip", "aria-label": cfg.showLabel + ": " + txt }, [el("span", { lang: "ko", text: txt }), el("small", { text: cfg.showLabel }), el("i", { "aria-hidden": "true", text: "🗣" })]);
       b.addEventListener("click", () => show(cfg.lbl, txt, "", ""));
       const x = el("button", { type: "button", class: "linkbtn rm", text: cfg.remove }); x.addEventListener("click", () => { const n = load(); n.splice(i, 1); store("emk-cards", JSON.stringify(n)); paint(); });
       box.append(el("li", {}, [b, x])); }); };
@@ -1357,7 +1357,7 @@ CARDS_JS = r"""
 def build_cards(lang):
     """Every Korean card on one page, grouped by guide, plus cards the visitor makes."""
     t = A.T[lang]; S = SHORT[lang]; LU = layout.UI.get(lang, layout.UI["en"]); ux = UX[lang]
-    own = f"""<form class="own" id="own" data-lbl="{e(S['show'])}" data-show="{e(t['own_show'])}" data-remove="{e(t['remove'])}" data-count="{e(t['f_cards'])}"><h2>{e(t['own_h'])}</h2>
+    own = f"""<form class="own" id="own" data-lbl="{e(S['show'])}" data-show-label="{e(t['own_show'])}" data-remove="{e(t['remove'])}" data-count="{e(t['f_cards'])}"><h2>{e(t['own_h'])}</h2>
 <textarea id="own-in" lang="ko" maxlength="200" rows="1" aria-label="{e(t['own_h'])}" placeholder="{e(t['own_ph'])}"></textarea>
 <div class="actions"><button class="btn alt" type="button" id="own-show">🗣 {e(t['own_show'])}</button><button class="btn ghost" type="submit">{e(t['own_save'])}</button></div><p class="hint">{e(t['own_note'])}</p></form>"""
     n_of = lambda n: f'<span aria-hidden="true">{n}</span><span class="sr">{e(t["f_cards"].replace("{n}", str(n)))}</span>'
