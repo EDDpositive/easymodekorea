@@ -371,7 +371,7 @@ def main():
         b.go(srv.url + "korea-entry-by-passport.html", wait=0.5); b.js(spy)
         en2 = b.js("(window.__ev || []).join(',') + '|' + document.getElementById('en-pass').value")
         b.go(srv.url + "korea-public-holidays-2027.html", wait=0.5); b.js(spy)
-        hd = b.js("(() => { const f = document.getElementById('hd-from'), t = document.getElementById('hd-to'); f.value = '2027-02-05'; f.dispatchEvent(new Event('change')); t.value = '2027-02-10'; t.dispatchEvent(new Event('change')); f.dispatchEvent(new Event('change')); const a = document.querySelector('.hd-acts a[download]'); a.addEventListener('click', e => e.preventDefault()); a.click(); return (window.__ev || []).join(','); })()")
+        hd = b.js("(() => { const f = document.getElementById('hd-from'), t = document.getElementById('hd-to'); f.value = '2027-02-05'; f.dispatchEvent(new Event('change')); t.value = '2027-02-10'; t.dispatchEvent(new Event('change')); f.dispatchEvent(new Event('change')); const a = document.querySelector('.hd-acts a[download]'); a.addEventListener('click', e => e.preventDefault()); a.click(); a.click(); return (window.__ev || []).join(','); })()")
         check(en == "entry/answer" and en2 == "|US" and hd == "holidays/trip,holidays/ics", "passport picker and 2027 holidays: the reader's pick, trip dates and calendar file count once each as help done", f"{en} / {en2} / {hd}")
         b.js("['emk-passport', 'emk-trip'].forEach(k => localStorage.removeItem(k))")
 
