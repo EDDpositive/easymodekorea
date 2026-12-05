@@ -801,6 +801,11 @@ html.offline .install-bar { display: none; }
 .trip-now:not([hidden]) + .ready-cta .ready-next { display: none; }
 .trip-now { padding: 12px 14px; border-radius: 18px; background: var(--surface); border: 2px solid var(--brand); }
 .trip-now[hidden] { display: none; }
+/* Home "Right now" strip: only the rows that apply at this hour show. */
+.now[hidden], .now li[hidden] { display: none; }
+.now-h { margin: 0 0 6px; font: 800 14px/1.25 var(--display); color: var(--muted); }
+.now .glist li { border: 2px solid var(--brand); }
+.ka-box { padding: 12px 14px; }
 .tn-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0; }
 .tn-h b { font: 800 18px/1.2 var(--display); color: var(--link); }
 .tn-h a { display: inline-flex; align-items: center; min-height: 44px; margin: -10px 0; font-size: 14px; font-weight: 600; text-decoration: none; }

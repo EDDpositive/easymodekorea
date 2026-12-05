@@ -23,6 +23,7 @@ import landing_ui as LU  # noqa: E402
 import jp_refund as JP  # noqa: E402
 import won as WON  # noqa: E402
 import entry as EN  # noqa: E402
+import kalert as KA  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 B = sys.modules[__name__]  # handed to moments_ui.py, which reuses this module's helpers
@@ -290,6 +291,7 @@ def build_tool(lang):
   <p class="hint" id="nores" hidden>{e(ux['nores'])} <button type="button" class="linkbtn" id="clear">{e(ux['clear'])}</button></p>
   <div class="found" id="found" aria-live="polite"></div>
   <div class="today" id="today">
+    {KA.now_strip(B, lang)}
     <section class="trip-now" id="trip-now" aria-label="{e(M.TM['h'][lang])}" hidden></section>
     {ready_cta(lang)}
     {MU.home_row(B, lang)}
@@ -316,6 +318,7 @@ const D = {json.dumps(data, ensure_ascii=False)};
 {TOOL_JS}
 {ALERTS_JS}
 {MU.DAYS_JS}
+{KA.NOW_JS}
 </script>
 {footer(lang)}
 </body>
@@ -885,7 +888,7 @@ def build_flow(lang, flow):
 
 def flow_tiles(lang):
     """The five situations as large rows, used at the top of the help tab."""
-    rows = "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS)
+    rows = "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS) + KA.help_row(B, lang)
     return f'<section class="sec" aria-labelledby="hub-h"><h2 id="hub-h">{e(TR.TX["hub_h"][lang])}</h2><ul class="glist flows">{rows}</ul></section>'
 
 
@@ -1541,6 +1544,7 @@ def search_index(lang):
     cards += [[ko, m[lang]] for f in TR.FLOWS if f["cards"] != "PAY" for ko, m in f["cards"] if ko not in seen and not seen.add(ko)]
     flows = [[f["slug"], f["title"][lang], f["lede"][lang]] for f in TR.FLOWS]
     flows += [["help.html#nr-h", f'{A.T[lang]["near_h"]}: {A.T[lang]["near"][k]}', f"{ko} {A.NEAR_KW[k]}"] for k, ko in A.NEAR]
+    flows += [[KA.SLUG, KA.T["title"][lang], KA.T["desc"][lang]]]
     flows += [["sos", M.SOS["row"][lang], M.SOS["desc"][lang] + " " + M.SOS["kw"][lang]], ["refused", M.RF["row"][lang], M.RF["desc"][lang]], ["my-card", M.CARD["row"][lang], M.CARD["desc"][lang]]]
     flows += [[p["slug"], p["h1"][lang], p["desc"][lang]] for p in LD.FOOD + [LD.NONUM]]
     flows += [[f"refused.html#{p[0]}/{a[0]}", f"{p[2][lang]}: {a[1][lang]}", a[2][lang]] for p in M.REFUSED for a in p[3]]
@@ -1684,6 +1688,7 @@ def llms_files():
               f"- [Korea Ready check]({SITE}ready.html): seven tap questions (Korean number, phone, payment, airport, cities, food rule, dates) give a personal plan built from the dated answers on this site: which apps work with that setup, what to do before the flight, and a readiness score. No account; answers stay on the phone.",
               f"- [{EN.T['title']['en']}]({SITE}{EN.SLUG}.html): pick passport, age and trip (visiting, transit inside the airport, transit through immigration) to see K-ETA, arrival card or visa and the visa-free stay, from the official K-ETA list checked {EN.CHK}; pages for " + ", ".join(EN.NAME[i]['en'] for i, _k in EN.TOP) + " passports.",
               f"- [{EN.HT['title']['en']}]({SITE}{EN.HOL_SLUG}.html): the 24 public holidays and 10 long weekends of 2027 from the official calendar, marked against the visitor's trip dates, with a phone calendar file.",
+              f"- [{KA.T['title']['en']}]({SITE}{KA.SLUG}.html): what each Korean phone alert (earthquake, heavy rain or typhoon, heat wave, cold wave, air raid, missing person) means and what to do, from the official Safe Korea guides, and the government Emergency Ready App for alerts in 22 languages; checked {KA.CHK}.",
               f"- [Korean cards to show staff and drivers]({SITE}phrases.html): full-screen Korean sentences, place names to copy, the visitor's own cards.",
               f"- [Emergency help in Korea]({SITE}help.html): 112, 119, 1330 and Korean sentences to show.",
               f"- [About: how answers are checked]({SITE}about.html) · [Contact]({SITE}contact.html) · [Privacy]({SITE}privacy.html)", "",
@@ -1711,6 +1716,7 @@ def llms_files():
         full += ["", "Korean to show"] + [f"- {ko} = {m['en']}" for ko, m in flow_cards(f)]
     full += LU.llms_full(B)
     full += EN.llms_full(B)
+    full += KA.llms_full(B)
     for a in TR.ALERTS:
         full += ["", f"## {a['title']['en']}: {a['from']} to {a['to']}"] + [f"- {p['t']['en']} (source: " + "; ".join(TR.SRC[k][1] for k in p["src"]) + ")" for p in a["points"]]
     write("llms-full.txt", NL.join(full) + NL)
@@ -1738,7 +1744,7 @@ def main():
         paths.append(build_info(lang, "contact"))
         for t in task_list(lang):
             paths.append(build_topic(lang, t))
-        paths += [build_cards(lang), build_help(lang), build_privacy(lang), build_ready(lang), MU.build_sos(B, lang), MU.build_refused(B, lang), MU.build_mycard(B, lang)] + [build_flow(lang, f) for f in TR.FLOWS] + LU.build_all(B, lang) + EN.build_all(B, lang)
+        paths += [build_cards(lang), build_help(lang), build_privacy(lang), build_ready(lang), MU.build_sos(B, lang), MU.build_refused(B, lang), MU.build_mycard(B, lang)] + [build_flow(lang, f) for f in TR.FLOWS] + LU.build_all(B, lang) + EN.build_all(B, lang) + [KA.build_page(B, lang)]
         local.append(build_trip(lang))  # personal page: offline copy, but not in the sitemap
         write(LANGS[lang]["dir"] + "search.json", search_index(lang)); local.append(LANGS[lang]["dir"] + "search.json")
     paths.append("hosts.html")

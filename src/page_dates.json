@@ -1,6 +1,6 @@
 {
 "": {
-"h": "f518bb01284ddfcc",
+"h": "a79e299d17f5a5ee",
 "d": "2026-12-05"
 },
 "about.html": {
@@ -44,8 +44,8 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "9ea18d4fc1489ed9",
-"d": "2026-12-01"
+"h": "b93425bff5ffeb42",
+"d": "2026-12-05"
 },
 "hosts.html": {
 "h": "6930a7151d11e9b0",
@@ -56,7 +56,7 @@
 "d": "2026-12-01"
 },
 "ja/": {
-"h": "15734bb139a47ef8",
+"h": "6eea527d3b44fe72",
 "d": "2026-12-05"
 },
 "ja/about.html": {
@@ -100,8 +100,8 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "0c9184ff38522612",
-"d": "2026-12-01"
+"h": "6aead063af86e3ad",
+"d": "2026-12-05"
 },
 "ja/incheon-airport-to-seoul.html": {
 "h": "e8dbe43265861785",
@@ -122,6 +122,10 @@
 "ja/k-eta-entry-requirements.html": {
 "h": "ec2efc6515cc27e0",
 "d": "2026-12-01"
+},
+"ja/korea-emergency-alert.html": {
+"h": "3c82859214a03476",
+"d": "2026-12-05"
 },
 "ja/korea-entry-australia-passport.html": {
 "h": "15e02f2166542676",
@@ -319,6 +323,10 @@
 "h": "da1879db673c2843",
 "d": "2026-12-01"
 },
+"korea-emergency-alert.html": {
+"h": "98454eaedc88fb90",
+"d": "2026-12-05"
+},
 "korea-entry-australia-passport.html": {
 "h": "3c5a527ba99b4ee5",
 "d": "2026-12-01"
@@ -496,7 +504,7 @@
 "d": "2026-11-25"
 },
 "vi/": {
-"h": "0b3dd0241cf7e968",
+"h": "1f0a200c9a8a2b43",
 "d": "2026-12-05"
 },
 "vi/about.html": {
@@ -540,8 +548,8 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "24c32a5f12496794",
-"d": "2026-12-01"
+"h": "baff14fd0cd69470",
+"d": "2026-12-05"
 },
 "vi/incheon-airport-to-seoul.html": {
 "h": "c60a6bc196043f87",
@@ -562,6 +570,10 @@
 "vi/k-eta-entry-requirements.html": {
 "h": "1e6b157e91fcaee3",
 "d": "2026-12-01"
+},
+"vi/korea-emergency-alert.html": {
+"h": "b38581534154be7c",
+"d": "2026-12-05"
 },
 "vi/korea-entry-australia-passport.html": {
 "h": "61c5d015d0907cbb",
@@ -760,7 +772,7 @@
 "d": "2026-11-26"
 },
 "zh-cn/": {
-"h": "2ff24087cefedf58",
+"h": "0020d486d646fccf",
 "d": "2026-12-05"
 },
 "zh-cn/about.html": {
@@ -804,8 +816,8 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "7baf700ffe604699",
-"d": "2026-12-01"
+"h": "cfa8a890fcb13ee4",
+"d": "2026-12-05"
 },
 "zh-cn/incheon-airport-to-seoul.html": {
 "h": "5e1573b318a0837a",
@@ -826,6 +838,10 @@
 "zh-cn/k-eta-entry-requirements.html": {
 "h": "3c87c025b56f1674",
 "d": "2026-12-01"
+},
+"zh-cn/korea-emergency-alert.html": {
+"h": "d1ccd41fc56d6bd4",
+"d": "2026-12-05"
 },
 "zh-cn/korea-entry-australia-passport.html": {
 "h": "7aa9019389d2112b",
@@ -1004,7 +1020,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/": {
-"h": "49ca7a39ecd3f4bd",
+"h": "a2f04dcfc382ab8c",
 "d": "2026-12-05"
 },
 "zh-tw/about.html": {
@@ -1048,8 +1064,8 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "fdd0349075fa9a73",
-"d": "2026-12-01"
+"h": "128e7cc0cdcadf88",
+"d": "2026-12-05"
 },
 "zh-tw/incheon-airport-to-seoul.html": {
 "h": "e60a0c156dfcc06f",
@@ -1070,6 +1086,10 @@
 "zh-tw/k-eta-entry-requirements.html": {
 "h": "5544c25fdc39a442",
 "d": "2026-12-01"
+},
+"zh-tw/korea-emergency-alert.html": {
+"h": "18065965e47dd942",
+"d": "2026-12-05"
 },
 "zh-tw/korea-entry-australia-passport.html": {
 "h": "1cece78a347ea710",
