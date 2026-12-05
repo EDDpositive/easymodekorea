@@ -401,6 +401,12 @@ def main():
         check(not r["overflow"], f"{len(pages)} pages fit a 375px screen", ", ".join(r["overflow"][:5]))
         check(not r["noTabs"], "every page has the four bottom tabs", ", ".join(r["noTabs"][:5]))
         check(not r["noApp"], "every page loads the shared app script", ", ".join(r["noApp"][:5]))
+        # Passport check: a visa-needing passport sees the Jeju exception (dated by its own notices) unless it is one of the 23 left out, or only changes planes.
+        b.go(srv.url + "korea-entry-by-passport.html", wait=0.5)
+        pick = "(c => { const s = document.getElementById('en-pass'); s.value = c; s.dispatchEvent(new Event('change')); const r = [...document.querySelectorAll('#en-out .en-row')].find(x => x.textContent.includes('Jeju exception')); return r ? r.querySelector('time').getAttribute('datetime') : '-'; })"
+        jj = [b.js(pick + "('VN')"), b.js(pick + "('PK')")]
+        b.js("document.querySelector('.en-tg[data-k=trip] .tg[data-v=air]').click()"); jj.append(b.js(pick + "('VN')")); b.js("document.querySelector('.en-tg[data-k=trip] .tg[data-v=visit]').click(); localStorage.removeItem('emk-passport')")
+        check(jj == ["2026-12-05", "-", "-"], "passport check: Vietnam sees the dated Jeju exception; Pakistan (one of the 23 left out) and a plane change inside the airport do not", str(jj))
 
         # The sweep opened pages in five languages, so the worker may still be switching language packs: let it finish first.
         # A reader uses one language at a time: open the English home and wait until its worker is the active one and nothing is queued.
