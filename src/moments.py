@@ -41,6 +41,9 @@ SOS = {
                "韩国紧急时用的一个画面:拨打119、112或1330,不用网络就把位置换成救援用的地点编号,用韩文给人看、念出来或发短信。我们不会收到任何数据。",
                "Một màn hình cho lúc khẩn cấp ở Hàn Quốc: gọi 119, 112 hoặc 1330, đổi vị trí thành mã cứu hộ ngay trên điện thoại không cần mạng, cho xem, đọc hoặc nhắn tin bằng tiếng Hàn. Chúng tôi không nhận gì."),
     "row": t5("SOS: call, and say where you are", "SOS:電話と現在地", "SOS:打電話、說出位置", "SOS:打电话、说出位置", "SOS: gọi và nói vị trí"),
+    # Search words only (never shown): what people type when they need this screen.
+    "kw": t5("emergency police fire ambulance accident help where am i location", "緊急 警察 消防 救急車 事故 助けて 現在地 位置", "緊急 警察 消防 救護車 事故 救命 我在哪 位置",
+             "紧急 警察 消防 救护车 事故 救命 我在哪 位置", "khẩn cấp cảnh sát cứu hỏa cấp cứu tai nạn giúp tôi ở đâu vị trí"),
     "short": t5("SOS", "SOS", "SOS", "SOS", "SOS"),
     "n119": t5("Fire, ambulance", "火事・救急", "火災、救護車", "火灾、急救", "Cứu hỏa, cấp cứu"),
     "n112": t5("Police", "警察", "警察", "警察", "Cảnh sát"),

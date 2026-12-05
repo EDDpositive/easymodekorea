@@ -370,11 +370,14 @@ document.querySelectorAll("#jump [data-go], #all-row").forEach(a => a.addEventLi
 $("cat-back").addEventListener("click", () => { if (fromHome) history.back(); else { try { history.replaceState(null, "", location.pathname); } catch (e) {} route(); } });
 addEventListener("hashchange", route);
 function filter() {
-  const q = $("q").value.trim().toLowerCase(); let shown = 0;
+  /* Every word must appear somewhere, in any order: "lost passport" finds "Lost your phone, wallet or passport". */
+  /* Filler words ("hospital near me", "taxi in korea") are skipped unless they are all there is. */
+  const q = $("q").value.trim().toLowerCase(), all = q.split(/\s+/), key = all.filter(w => !["korea", "in", "near", "nearby", "me", "the", "a", "my"].includes(w));
+  const ws = key.length ? key : all, has = s => ws.every(w => s.includes(w)); let shown = 0;
   document.querySelectorAll(".gcat").forEach(sec => {
     const inCat = !CAT || sec.dataset.cat === CAT; let any = 0;
     sec.querySelectorAll("li[data-t]").forEach(li => {
-      const dup = li.classList.contains("dup") && !CAT, ok = inCat && !dup && (!q || li.dataset.kw.includes(q));
+      const dup = li.classList.contains("dup") && !CAT, ok = inCat && !dup && (!q || has(li.dataset.kw));
       li.hidden = !ok; if (ok) any++;
     });
     sec.hidden = !any; shown += any;
@@ -386,8 +389,8 @@ function filter() {
   /* Deeper matches from the search index: questions answered inside guides, Korean cards, trouble screens. */
   const found = $("found"); found.replaceChildren(); let deep = 0;
   if (q.length >= 2 && IDX) {
-    const fq = IDX.faq.filter(x => x[2].toLowerCase().includes(q)).slice(0, 6), cd = IDX.cards.filter(x => (x[0] + " " + x[1]).toLowerCase().includes(q)).slice(0, 6);
-    const fl = (IDX.flows || []).filter(x => (x[1] + " " + x[2]).toLowerCase().includes(q));
+    const fq = IDX.faq.filter(x => has(x[2].toLowerCase())).slice(0, 6), cd = IDX.cards.filter(x => has((x[0] + " " + x[1]).toLowerCase())).slice(0, 6);
+    const fl = (IDX.flows || []).filter(x => has((x[0].replace(/[-#/.]/g, " ") + " " + x[1] + " " + x[2]).toLowerCase()));
     if (fl.length) { found.append(el("ul", { class: "glist" }, fl.map(x => el("li", {}, el("a", { href: x[0].includes(".html") ? x[0] : x[0] + ".html", text: x[1] }))))); }
     if (fq.length) { found.append(el("h2", { text: D.found[0] }), el("ul", { class: "glist" }, fq.map(x => el("li", {}, el("a", { href: x[0] + ".html#fq-" + x[1], text: x[2] }))))); }
     if (cd.length) { found.append(el("h2", { text: D.found[1] }), el("ul", { class: "glist" }, cd.map(x => { const b = el("button", { type: "button", class: "card-hit" }, [el("b", { lang: "ko", text: x[0] }), el("span", { text: x[1] })]); b.addEventListener("click", () => show(S.show, x[0], "", XS.means + ": " + x[1], x[2])); return el("li", {}, b); }))); }
@@ -1514,7 +1517,8 @@ def search_index(lang):
             if ko not in seen: seen.add(ko); cards.append([ko, tx(m, lang)])
     cards += [[ko, m[lang]] for f in TR.FLOWS if f["cards"] != "PAY" for ko, m in f["cards"] if ko not in seen and not seen.add(ko)]
     flows = [[f["slug"], f["title"][lang], f["lede"][lang]] for f in TR.FLOWS]
-    flows += [["sos", M.SOS["row"][lang], M.SOS["desc"][lang]], ["refused", M.RF["row"][lang], M.RF["desc"][lang]], ["my-card", M.CARD["row"][lang], M.CARD["desc"][lang]]]
+    flows += [["help.html#nr-h", f'{A.T[lang]["near_h"]}: {A.T[lang]["near"][k]}', f"{ko} {A.NEAR_KW[k]}"] for k, ko in A.NEAR]
+    flows += [["sos", M.SOS["row"][lang], M.SOS["desc"][lang] + " " + M.SOS["kw"][lang]], ["refused", M.RF["row"][lang], M.RF["desc"][lang]], ["my-card", M.CARD["row"][lang], M.CARD["desc"][lang]]]
     flows += [[p["slug"], p["h1"][lang], p["desc"][lang]] for p in LD.FOOD + [LD.NONUM]]
     flows += [[f"refused.html#{p[0]}/{a[0]}", f"{p[2][lang]}: {a[1][lang]}", a[2][lang]] for p in M.REFUSED for a in p[3]]
     return json.dumps({"faq": faq, "cards": cards, "flows": flows}, ensure_ascii=False, separators=(",", ":"))
