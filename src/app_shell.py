@@ -431,7 +431,7 @@ def page_config(lang, up, ux, guide=None):
 # Opens the installed app in the language the visitor picked last time. Goes on the English pages the
 # app can start from (home and the shortcuts); the site is served from the domain root.
 LAUNCH_JS = ('<script>try{var l=localStorage.getItem("emk-lang");if(l&&/^(ja|zh-tw|zh-cn|vi)$/.test(l)&&!sessionStorage.getItem("emk-go")&&'
-             '(matchMedia("(display-mode: standalone)").matches||navigator.standalone)){sessionStorage.setItem("emk-go","1");location.replace("/"+l+location.pathname+location.hash)}}catch(e){}</script>')
+             '(matchMedia("(display-mode: standalone)").matches||navigator.standalone)){sessionStorage.setItem("emk-go","1");location.replace("/"+l+location.pathname+location.search+location.hash)}}catch(e){}</script>')
 
 
 APP_JS = r"""/* EasyModeKorea app shell: offline, install, save, share, notices. Shared by every page. */
@@ -606,7 +606,8 @@ self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;
     const c=await caches.open(C),hit=await c.match(k);
     if(hit&&u.search.startsWith('?v='))return hit;
     const old=hit&&nav?hit.clone():null;
-    const net=fetch(r).then(async res=>{
+    /* A page's address query (a place shared into My trip) stays on the phone: the network only sees the page itself. */
+    const net=fetch(nav&&u.search?new Request(u.origin+u.pathname):r).then(async res=>{
       if(res.ok&&res.type==='basic'){const fresh=clean(res.clone());
         if(old){const a=await old.text(),b=await fresh.clone().text();await c.put(k,fresh);if(body(a)!==body(b))await tell(u.pathname)}
         else await c.put(k,fresh)}
@@ -635,6 +636,8 @@ def manifest(desc, shots):
             {"name": "My food card", "short_name": "Food card", "url": "/my-card.html", "icons": [{"src": "/shortcut-card.png", "sizes": "96x96", "type": "image/png"}]},
             {"name": T["en"]["trip_title"], "short_name": "My trip", "url": "/saved.html", "icons": [{"src": "/shortcut-trip.png", "sizes": "96x96", "type": "image/png"}]},
         ],
+        # Android share sheet: a place shared from Google Maps, Naver Map or KakaoMap lands in My trip > Places to go.
+        "share_target": {"action": "/saved.html", "method": "GET", "enctype": "application/x-www-form-urlencoded", "params": {"title": "title", "text": "text", "url": "url"}},
         "screenshots": [{"src": f"/{name}", "sizes": f"{w}x{h}", "type": "image/png", "form_factor": "narrow", "label": label} for name, w, h, label in shots],
     }
     return json.dumps(m, ensure_ascii=False, indent=1) + "\n"

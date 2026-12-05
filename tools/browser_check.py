@@ -9,7 +9,7 @@ It starts its own local server, then checks:
   5. tap sizes, the Back button on a full-screen card, and the offline notices.
 Exit code 0 means every check passed.
 """
-import json, os, re, sys, time
+import json, os, re, sys, time, urllib.parse
 
 sys.path.insert(0, os.path.dirname(__file__))
 import cdp  # noqa: E402
@@ -323,6 +323,16 @@ def main():
         check(name == "Gyeongbokgung Palace" and "map.naver.com/p/search/Gyeongbokgung" in links and "map.kakao.com/link/search/Gyeongbokgung" in links, "places list reads a Google Maps link and opens the place in Naver Map and KakaoMap", name)
         b.js("document.querySelector('#pl-list .pl-name').click()")
         check(b.js("!document.getElementById('show').hidden && document.getElementById('show-ko').textContent.includes('Gyeongbokgung')"), "a saved place shows full screen for a driver in one tap")
+        b.js("history.back()"); time.sleep(0.3)
+        # Share sheet: Naver Map and Google Maps shares add the place by name, and the address bar keeps no trace of it.
+        q = urllib.parse.urlencode({"text": "[네이버 지도]\n남산서울타워\n서울 용산구 남산공원길 105\nhttps://naver.me/abc"})
+        b.go(srv.url + "saved.html?" + q, wait=0.6)
+        sh1 = b.js("JSON.parse(localStorage.getItem('emk-places'))[0] + '|' + location.search")
+        b.go(srv.url + "saved.html?" + urllib.parse.urlencode({"title": "", "text": "Lotte World Tower\nhttps://maps.app.goo.gl/xyz"}), wait=0.6)
+        sh2 = b.js("JSON.parse(localStorage.getItem('emk-places'))[0] + '|' + location.search")
+        mf = json.load(open(os.path.join(ROOT, "manifest.webmanifest"), encoding="utf-8")).get("share_target", {})
+        check(sh1 == "남산서울타워|" and sh2 == "Lotte World Tower|" and mf.get("action") == "/saved.html" and mf.get("params", {}).get("text") == "text",
+              "a place shared from Naver Map or Google Maps lands in Places to go by name, and the address bar keeps no trace of it", f"{sh1} / {sh2} / {mf}")
         b.js("history.back(); localStorage.removeItem('emk-places'); localStorage.setItem('emk-addr', 'TEST ADDRESS 110')"); time.sleep(0.3)
         b.go(srv.url, wait=0.5)
         check(b.js("!!document.querySelector('.quick-driver') && document.querySelector('.quick-driver b').textContent === 'TEST ADDRESS 110'"), "with a stay address saved, the home screen offers the driver card in one tap")
