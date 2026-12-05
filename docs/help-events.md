@@ -18,7 +18,7 @@ The weekly report (`tools/goatcounter_report.py`, PR #30) lists every event unde
 | `sos/find` | the SOS screen works out where the reader is | SOS |
 | `sos/text` | a text to 119 or 112 is opened | SOS |
 | `sos/call-<n>` | an SOS call button is tapped (112, 119, 1330) | SOS |
-| `call/<n>` | any other call button is tapped (after #56) | trouble screens, Help, Refused? |
+| `call/<n>` | a call button the site builds is tapped: public numbers only (1330, 112, 119, embassies), never a number the reader saved (after #56) | trouble screens, Help, Refused? |
 | `go/<site>` | a link to a Korean government site is tapped, such as `go/k-eta.go.kr` or `go/e-arrivalcard.go.kr` (after #58) | entry guides, passport picker, K-ETA screens |
 | `refused/<place>-<answer>` | Refused? gives its answer | Refused? |
 | `arrival-helper` | the e-Arrival Card window is worked out from the landing time | K-ETA guide |
@@ -26,7 +26,7 @@ The weekly report (`tools/goatcounter_report.py`, PR #30) lists every event unde
 | `days/remind` | a calendar reminder is saved for a trip-day item | trip mode (home, My trip) |
 | `entry/answer` | the reader picks a passport and gets the entry answer (after #55) | passport picker |
 | `holidays/trip` | trip dates are set and the holidays inside are marked (after #55) | 2027 holidays |
-| `holidays/ics` | the holiday calendar file is saved (after #55) | 2027 holidays |
+| `holidays/ics` | the holiday calendar file is saved, once per visit (after #55) | 2027 holidays |
 
 ## Getting ready (saved for later)
 
