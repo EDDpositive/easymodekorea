@@ -85,11 +85,18 @@ MYCARD_JS = r"""
   let F = get("emk-food", { a: [], n: [], s: 0 });
   const by = rows => Object.fromEntries(rows.map(x => [x[0], x])), A = by(D.al), N = by(D.no);
   /* Coming from a ready-made card: its foods are added to what is already chosen. */
-  const pick = /^#pick=([a-z_,]{1,120})$/.exec(location.hash);
+  const pick = /^#pick=([a-z_,]{1,260})$/.exec(location.hash);
   const some = o => Object.values(o).some(v => Array.isArray(v) ? v.length : v);
   const put = (k, o) => { if (some(o)) store(k, JSON.stringify(o)); else try { localStorage.removeItem(k); } catch (e) {} };
   const save = () => put("emk-food", F);
-  if (pick) { pick[1].split(",").forEach(i => { const arr = A[i] ? F.a : N[i] ? F.n : null; if (arr && !arr.includes(i)) arr.push(i); }); save(); history.replaceState(null, "", location.pathname); }
+  if (pick) { pick[1].split(",").forEach(i => { if (i === "sev") F.s = 1; const arr = A[i] ? F.a : N[i] ? F.n : null; if (arr && !arr.includes(i)) arr.push(i); }); if (!F.a.length) F.s = 0; save(); history.replaceState(null, "", location.pathname); }
+  /* A card sent from another phone arrives as #pick=...; nothing is uploaded, the choice is in the link. Also when this page is already open. */
+  addEventListener("hashchange", () => { if (/^#pick=/.test(location.hash)) location.reload(); });
+  const link = () => { const c = document.querySelector('link[rel="canonical"]'), u = c && location.hostname === "easymodekorea.com" ? c.href : location.href.split("#")[0];
+    return u + "#pick=" + F.a.concat(F.n, F.s ? ["sev"] : []).join(","); };
+  $("mc-send").addEventListener("click", () => { const u = link(); count("share/my-card", "share card");
+    if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {});
+    else if (navigator.clipboard) navigator.clipboard.writeText(u).then(() => window.emkToast && emkToast(EMK.t.link_copied), () => {}); });
   /* The Korean card text, one fact per line, so no grammar has to change with the choice. */
   function food() {
     const al = F.a.filter(i => A[i]), diet = F.n.filter(i => N[i] && N[i][3] === "diet"), no = F.n.filter(i => N[i] && N[i][3] !== "diet"), ko = [], me = [];
@@ -105,7 +112,7 @@ MYCARD_JS = r"""
     document.querySelectorAll("[data-set]").forEach(b => b.setAttribute("aria-pressed", String(of(b).includes(b.dataset.id))));
     if (!F.a.length) F.s = 0;
     $("mc-sev").setAttribute("aria-pressed", String(!!F.s)); $("mc-sev").hidden = !F.a.length;
-    const x = food(); $("mc-food").disabled = !x; $("mc-food-p").textContent = x ? x[0].split("\n").filter(l => l !== D.fko.ask).join("\n") : ""; $("mc-food-p").hidden = !x; $("mc-food-e").hidden = !!x;
+    const x = food(); $("mc-food").disabled = !x; $("mc-send").hidden = !x; $("mc-food-p").textContent = x ? x[0].split("\n").filter(l => l !== D.fko.ask).join("\n") : ""; $("mc-food-p").hidden = !x; $("mc-food-e").hidden = !!x;
     /* Words to look for on packages, and an honest note where the Korean label rule does not cover the allergy. */
     const al = F.a.filter(i => A[i]), words = al.filter(i => A[i][2]), off = al.filter(i => !A[i][2] && i !== "nuts");
     $("mc-label").hidden = !al.length; $("mc-words").replaceChildren(...words.map(i => el("li", {}, [el("b", { lang: "ko", text: A[i][2] }), el("span", { text: A[i][3] })])));

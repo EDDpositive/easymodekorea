@@ -26,7 +26,7 @@ A Korea travel guide for the moment something goes wrong, and it works offline. 
 
 WHEN IT HAPPENS
 • SOS: call 119, 112 or the 1330 interpreter line. Tap "Where am I?" and your phone works out the national point number, the location code Korean rescuers use, without data. Say it, show it in Korean, or open your own messages app with the Korean text ready. Nothing is sent unless you press Send.
-• My food card: tap what you can't or don't eat, once. Staff read it in big Korean and tap an answer; you read it in your language. It also shows the Korean words to look for on packages.
+• My food card: tap what you can't or don't eat, once. Staff read it in big Korean and tap an answer; you read it in your language. It also shows the Korean words to look for on packages. Send the card to a companion's phone as a link.
 • Refused? 3 taps: restaurant, taxi, subway and bus, KTX, shop, ATM, app sign-up, online payment. One thing to do now, the Korean to show, and what works with your phone and card, with the date we checked it.
 • Your trip days: enter your dates and Home shows only today's steps, from arrival to leaving day in order (tax refund before the bag goes). Add a step to your calendar and it rings even when the app is closed.
 • Long-press the app icon for SOS, Refused?, Food card and My trip.
@@ -75,7 +75,7 @@ Questions or corrections: edandco.biz@gmail.com
 
 困ったとき
 • SOS:119(救急・消防)、112(警察)、1330(通訳・24時間)に電話。「ここはどこ?」を押すと、韓国の救助隊が使う国家地点番号をスマホの中だけで計算します。読み上げる、韓国語で見せる、自分のメッセージアプリに韓国語の文を入れて開く、のどれでも。送信を押さない限り、何も送られません。
-• 食事カード:食べられないもの、食べないものを一度だけ選びます。スタッフは大きな韓国語を読んで答えを押し、あなたは日本語で読みます。包装で探す韓国語の文字も分かります。
+• 食事カード:食べられないもの、食べないものを一度だけ選びます。スタッフは大きな韓国語を読んで答えを押し、あなたは日本語で読みます。包装で探す韓国語の文字も分かります。同行者のスマホにリンクで送れます。
 • 断られたら3タップ:飲食店、タクシー、地下鉄・バス、KTX、店、ATM、アプリ登録、オンライン決済。今やること1つ、見せる韓国語、あなたのスマホとカードでの状況と確認日。
 • 旅行日程:日付を入れると、その日にやることだけがホームに出ます。出国日は順番どおり(荷物を預ける前に免税手続き)。カレンダーに入れれば、アプリを閉じていても知らせます。
 • アイコンの長押しで、SOS、断られたとき、食事カード、マイページへ。
@@ -118,7 +118,7 @@ EasyModeKoreaは独立したガイドで、紹介するアプリ、会社、政�
 
 發生狀況時
 • SOS:撥打119(救護、消防)、112(警察)、1330(24小時口譯)。點「我在哪裡?」,手機不用網路就算出韓國救援人員使用的國家地點編號。可以唸出來、用韓文給人看,或開啟你自己的簡訊App並填好韓文。不按傳送就不會傳送任何內容。
-• 我的飲食卡:把不能吃或不吃的東西選一次。店員看大字韓文並點回答,你用中文看。也列出包裝上要找的韓文字。
+• 我的飲食卡:把不能吃或不吃的東西選一次。店員看大字韓文並點回答,你用中文看。也列出包裝上要找的韓文字。可用連結傳到同行者的手機。
 • 被拒絕?點三下:餐廳、計程車、地鐵與公車、KTX、商店、ATM、App註冊、線上付款。現在做的一件事、給對方看的韓文,以及以你的手機和卡來說能不能用,附確認日期。
 • 旅程日期:輸入日期,首頁只顯示當天要做的事,從抵達到離境依順序(行李託運前先辦退稅)。加進行事曆,App關著也會提醒。
 • 長按App圖示:SOS、被拒絕?、飲食卡、我的旅程。
@@ -161,7 +161,7 @@ EasyModeKorea是獨立指南,與介紹的App、公司、政府機關沒有合作
 
 发生状况时
 • SOS:拨打119(急救、消防)、112(警察)、1330(24小时口译)。点“我在哪里?”,手机不用网络就算出韩国救援人员使用的国家地点编号。可以念出来、用韩文给人看,或打开你自己的短信App并填好韩文。不按发送就不会发送任何内容。
-• 我的饮食卡:把不能吃或不吃的东西选一次。店员看大字韩文并点回答,你用中文看。也列出包装上要找的韩文字。
+• 我的饮食卡:把不能吃或不吃的东西选一次。店员看大字韩文并点回答,你用中文看。也列出包装上要找的韩文字。可用链接发到同行者的手机。
 • 被拒绝?点三下:餐厅、出租车、地铁和公交、KTX、商店、ATM、App注册、在线付款。现在做的一件事、给对方看的韩文,以及以你的手机和卡来说能不能用,附确认日期。
 • 行程日期:输入日期,首页只显示当天要做的事,从到达到离境按顺序(行李托运前先办退税)。加进日历,App关着也会提醒。
 • 长按App图标:SOS、被拒绝?、饮食卡、我的行程。
@@ -204,7 +204,7 @@ Cẩm nang du lịch Hàn Quốc cho đúng lúc bạn bị kẹt, mở được
 
 KHI CÓ CHUYỆN
 • SOS: gọi 119 (cấp cứu, cứu hỏa), 112 (cảnh sát) hoặc 1330 (phiên dịch 24 giờ). Chạm "Tôi đang ở đâu?" và điện thoại tự tính mã vị trí quốc gia mà đội cứu hộ Hàn Quốc dùng, không cần mạng. Đọc mã, cho xem bằng tiếng Hàn, hoặc mở ứng dụng tin nhắn của bạn với sẵn câu tiếng Hàn. Không bấm Gửi thì không có gì được gửi đi.
-• Thẻ ăn uống của tôi: chọn một lần những món bạn không ăn được hoặc không ăn. Nhân viên đọc chữ Hàn lớn và chạm câu trả lời, bạn đọc bằng tiếng Việt. Có cả các từ tiếng Hàn cần tìm trên bao bì.
+• Thẻ ăn uống của tôi: chọn một lần những món bạn không ăn được hoặc không ăn. Nhân viên đọc chữ Hàn lớn và chạm câu trả lời, bạn đọc bằng tiếng Việt. Có cả các từ tiếng Hàn cần tìm trên bao bì. Gửi thẻ sang điện thoại người đi cùng bằng một đường link.
 • Bị từ chối? 3 lần chạm: nhà hàng, taxi, tàu điện và xe buýt, KTX, cửa hàng, ATM, đăng ký ứng dụng, thanh toán online. Một việc cần làm ngay, câu tiếng Hàn để cho xem, và tình trạng với điện thoại và thẻ của bạn kèm ngày kiểm tra.
 • Ngày đi của bạn: nhập ngày, trang chủ chỉ hiện việc của hôm nay, theo đúng thứ tự từ lúc đến tới lúc về (hoàn thuế trước khi ký gửi hành lý). Thêm vào lịch để được nhắc cả khi ứng dụng đã đóng.
 • Nhấn giữ biểu tượng để mở SOS, Bị từ chối?, Thẻ ăn uống và Chuyến đi của tôi.

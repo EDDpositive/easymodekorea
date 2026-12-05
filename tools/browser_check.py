@@ -246,6 +246,17 @@ def main():
         check(lp == "true|5|true" and pr == "mc-top" and pk == '{"a":["egg","peanut","nuts"],"n":["glu"],"s":0}||7',
               "a search page shows its Korean card with staff answers, prints the card alone, and adds its foods to the food card", f"{lp} / {pr} / {pk}")
 
+        # Send the card: the link carries the choice (nothing uploaded) and an empty phone opens the same card, warning included.
+        b.go(srv.url + "my-card.html", wait=0.5)
+        sd = b.js("""(() => { const s = document.getElementById('mc-send'), h = s.hidden; ['shrimp', 'halal'].forEach(i => document.querySelector('[data-id=' + i + ']').click()); document.getElementById('mc-sev').click();
+          let u = ''; navigator.share = o => { u = o.url; return Promise.resolve(); }; s.click(); return h + '|' + u.split('#')[1]; })()""")
+        b.js("localStorage.removeItem('emk-food')")
+        b.go(srv.url + "my-card.html#pick=shrimp,halal,sev", wait=0.6)
+        rc = b.js("localStorage.getItem('emk-food') + '|' + !document.getElementById('mc-send').hidden")
+        b.js("localStorage.removeItem('emk-food')")
+        check(sd == "true|pick=shrimp,halal,sev" and rc == '{"a":["shrimp"],"n":["halal"],"s":1}|true',
+              "the food card is sent as a link and opens the same card on an empty phone", f"{sd} / {rc}")
+
         # Refused? place, problem, one answer with Korean cards, the reader's own status and a date; Back walks the steps.
         b.js("localStorage.setItem('wik-setup', 'arc|android')")
         b.go(srv.url + "refused.html", wait=0.5)
