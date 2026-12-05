@@ -1,3 +1,8 @@
 User-agent: *
 Allow: /
 Sitemap: https://easymodekorea.com/sitemap.xml
+Sitemap: https://easymodekorea.com/changes.xml
+Sitemap: https://easymodekorea.com/ja/changes.xml
+Sitemap: https://easymodekorea.com/zh-tw/changes.xml
+Sitemap: https://easymodekorea.com/zh-cn/changes.xml
+Sitemap: https://easymodekorea.com/vi/changes.xml
