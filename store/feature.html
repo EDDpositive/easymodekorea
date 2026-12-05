@@ -19,6 +19,7 @@
   .card .ko i { display: block; font: 700 18px/1.3 "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; color: #444f6b; }
   .card .a { background: #ffd23f; border: 2px solid #0e1430; border-radius: 16px; padding: 12px 14px; font: 800 21px "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; margin: 0 0 12px; }
   .card .en { font-size: 16px; line-height: 1.35; color: #444f6b; }
+  :lang(ja) p { word-break: auto-phrase; }
   .card .en b { display: block; color: #0e1430; font-size: 19px; }
 </style>
 </head>
@@ -29,5 +30,13 @@
     <p>Refused, lost or hungry? SOS, food card and next steps. Works offline.</p>
   </div>
   <div class="card"><small>Show staff</small><div class="ko" lang="ko"><i>알레르기가 있어요</i>땅콩, 새우</div><div class="a" lang="ko">빼 드릴 수 있어요</div><div class="en">Staff tap. You read: <b>We can leave it out</b></div></div>
+<script>
+  // tools/make_store_assets.py passes the other listings' words (h: heading, lines split by |); with none, the English above stays.
+  const q = new URLSearchParams(location.search), put = (sel, v) => { if (v) document.querySelector(sel).textContent = v; };
+  if (q.get("lang")) document.documentElement.lang = q.get("lang");
+  if (q.get("h")) { const h = document.querySelector("h1"); h.textContent = ""; q.get("h").split("|").forEach((x, i) => { if (i) h.append(document.createElement("br")); h.append(x); }); }
+  put(".txt p", q.get("p")); put(".card small", q.get("s"));
+  if (q.get("r")) { const e = document.querySelector(".card .en"), b = document.createElement("b"); e.textContent = q.get("r"); b.textContent = q.get("b"); e.append(b); }
+</script>
 </body>
 </html>
