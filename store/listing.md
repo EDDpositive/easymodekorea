@@ -15,7 +15,7 @@ Graphics are in this repo: icon `icon-512.png`, feature graphic `store/feature-g
 
 ## English (default)
 
-**App name** (27): `EasyMode Korea Travel Guide`
+**App name** (30): `EasyMode Korea SOS & Food Card`
 
 **Short description** (74): `Offline Korea guide: SOS, Korean food card, refused card or app, next step`
 

@@ -1,0 +1,26 @@
+name: Weekly visits report
+
+# Mondays, plus manual runs. Pages and referrers with the secret GOATCOUNTER_TOKEN, pages only without it.
+# The report is in this run's summary and log; the repository is public, so it holds counts and referrer sites only.
+on:
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/goatcounter_report.py --selftest
+      - name: Count last 7 days
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+        run: python tools/goatcounter_report.py --days 7 --out "$GITHUB_STEP_SUMMARY"
