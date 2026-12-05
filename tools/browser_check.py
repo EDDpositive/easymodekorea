@@ -138,8 +138,8 @@ def main():
             if told: break
             time.sleep(0.3)
         check(bool(told), "first visit: the reader is told the guides are now on the phone")
-        # Saved data asks the browser to keep the site's storage. The stub stands in for the browser's answer (headless Chrome says no) and stays harmless for later pages.
-        b.cmd("Page.addScriptToEvaluateOnNewDocument", source="if (navigator.storage) navigator.storage.persist = () => { window.__persist = (window.__persist || 0) + 1; return Promise.resolve(true); }")
+        # Saved data asks the browser once to keep the site's storage, whatever it answers. The stub stands in for the browser's answer (here no) and stays harmless for later pages.
+        b.cmd("Page.addScriptToEvaluateOnNewDocument", source="if (navigator.storage) navigator.storage.persist = () => { window.__persist = (window.__persist || 0) + 1; return Promise.resolve(false); }")
         b.js("['emk-persist', 'emk-food', 'emk-addr', 'emk-places', 'emk-saved', 'emk-trip'].forEach(k => localStorage.removeItem(k))")
         b.go(srv.url + "taxi.html", wait=0.6)
         none = b.js("!window.__persist && !localStorage.getItem('emk-persist')")
@@ -147,7 +147,7 @@ def main():
         b.go(srv.url + "taxi.html", wait=0.6)
         kept = b.js("window.__persist === 1 && localStorage.getItem('emk-persist') === '1'")
         b.go(srv.url + "taxi.html", wait=0.6)
-        check(bool(none) and bool(kept) and b.js("!window.__persist"), "saved trip data: the browser is asked once to keep the site's storage (not before anything is saved)")
+        check(bool(none) and bool(kept) and b.js("!window.__persist"), "saved trip data: the browser is asked once to keep the site's storage, even when it says no (not before anything is saved)")
         b.js("localStorage.removeItem('emk-food')")
         b.js("localStorage.setItem('emk-install-no', String(Date.now()))")
 
