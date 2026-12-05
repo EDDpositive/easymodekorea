@@ -182,6 +182,7 @@ CARD = {
                     "Dự thảo tháng 8/2026, chưa có hiệu lực: thêm vừng, tía tô, hạnh nhân và hạt điều."),
     "note": t5("🔒 Kept only on this phone.", "🔒 このスマホの中だけに保存。", "🔒 只存在這支手機裡。", "🔒 只存在这部手机里。", "🔒 Chỉ lưu trên điện thoại này."),
     "clear": t5("Clear", "消す", "清除", "清除", "Xóa"),
+    "send": t5("Send this card to another phone", "このカードを別のスマホに送る", "把這張卡傳到另一支手機", "把这张卡发到另一部手机", "Gửi thẻ này sang điện thoại khác"),
     "row": t5("My food card", "食事カード", "我的飲食卡", "我的饮食卡", "Thẻ ăn uống của tôi"),
     "link_food": t5("My food card", "食事カード", "我的飲食卡", "我的饮食卡", "Thẻ ăn uống của tôi"),
     "set": t5("Saved", "保存済み", "已儲存", "已保存", "Đã lưu"),

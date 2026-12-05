@@ -80,6 +80,7 @@ def build_mycard(B, lang):
 <section class="mc-sec" aria-labelledby="ma1"><h2 id="ma1" class="mc-h">{e(t['al_h'])}</h2><div class="tgs">{first}</div><button type="button" class="tg sev" id="mc-sev" aria-pressed="false" hidden>⚠ {e(t['sev'])}</button><details class="mc-more"><summary>{e(t['more'])}</summary><div class="tgs">{more}</div></details></section>
 <section class="mc-label" id="mc-label" aria-labelledby="ml-h" hidden><h2 id="ml-h" class="mc-h">{e(t['label_h'])}</h2><ul class="mc-words" id="mc-words"></ul><div class="mc-off" id="mc-off"></div><p class="mc-off" id="mc-nuts" hidden>{e(t['label_nuts'])}</p><p class="mc-off" id="mc-new" hidden>{e(t['label_new'])}</p><p class="fact-src">{checked(B, lang, M.CHK)} {source_links(B, lang, ['label', 'label28'])}</p></section>
 <section class="mc-sec" aria-labelledby="ma2"><h2 id="ma2" class="mc-h">{e(t['no_h'])}</h2><div class="tgs">{tg("n", [(a[0], a[2][lang]) for a in M.AVOID])}</div></section>
+<div class="actions"><button class="btn ghost" type="button" id="mc-send" hidden>{e(t['send'])}</button></div>
 <p class="mc-foot"><span>{e(t['note'])}</span><button type="button" class="linkbtn" data-clear>{e(t['clear'])}</button></p>
 {B.LU.ready_links(B, lang)}
 <script type="application/json" id="mc-data">{js_json(data)}</script>"""
