@@ -13,6 +13,7 @@ The weekly report (`tools/goatcounter_report.py`, PR #30) lists every event unde
 | `speak` | "Play aloud" reads a Korean card | full-screen card |
 | `own-card-show` | the reader's own food card is shown | My card |
 | `copy-address` | the stay address is copied in Korean | the stay address box |
+| `copy-place` | a saved place is copied. Only the event name is sent, never the place | My trip, places list |
 | `copy/<page>` | a Korean sentence is copied | guides, cards |
 | `near/<word>` | Naver Map opens with a Korean search word (pharmacy, police box…) | Help |
 | `map/naver`, `map/kakao` | the stay address or a saved place opens in Naver Map or KakaoMap. Only the map's name is sent, never the place | My trip, a shared trip |

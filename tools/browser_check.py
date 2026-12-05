@@ -437,6 +437,8 @@ def main():
         b.js("document.getElementById('import-yes').click()"); time.sleep(1.0)
         got = b.js("[localStorage.getItem('emk-addr'), localStorage.getItem('emk-places'), location.hash].join('|')")
         check("#t=" in link and qr and asked and got == 'STAY 110|["PLACE A","PLACE B"]|', "a shared link or QR copies the stay address and places to another phone after asking", got)
+        cpl = b.js("Object.defineProperty(navigator, 'clipboard', {value: {writeText: () => Promise.resolve()}, configurable: true}); window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; document.querySelector('#pl-list li:first-child .pl-acts button.btn').click(); new Promise(r => setTimeout(() => r((window.__ev || []).join(',')), 200))")
+        check(cpl == "copy-place", "copying a saved place counts once as help done, without the place name; a tap in the places list never copies its 'Copy' label", cpl)
         b.js("localStorage.removeItem('emk-addr'); localStorage.removeItem('emk-places')")
 
         # e-Arrival Card helper: landing 10 Jan 2030 12:00 Korea time means the window opens 7 Jan 12:00; landing in 30 hours means it is open now.

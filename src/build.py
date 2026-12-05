@@ -814,8 +814,8 @@ PLACES_JS = r"""
       const q = encodeURIComponent(p);
       const big = el("button", { type: "button", class: "pl-name" }, [el("b", { lang: "ko", text: p }), el("span", { text: "🚕 " + c.driver })]);
       big.addEventListener("click", () => show(c.card, c.ko, p, c.mean));
-      const cp = el("button", { type: "button", class: "btn ghost", text: c.copy });
-      cp.addEventListener("click", async () => { try { await navigator.clipboard.writeText(p); cp.textContent = "✓ " + c.copied; setTimeout(() => { cp.textContent = c.copy; }, 1500); } catch (e) {} });
+      const cp = el("button", { type: "button", class: "btn ghost", text: c.copyLabel });   // not data-copy: the site-wide copy handler would take the whole section for a copy button
+      cp.addEventListener("click", async () => { try { await navigator.clipboard.writeText(p); cp.textContent = "✓ " + c.copied; setTimeout(() => { cp.textContent = c.copyLabel; }, 1500); count("copy-place", "copy place"); } catch (e) {} });
       const rm = el("button", { type: "button", class: "linkbtn", text: c.remove, "aria-label": c.remove + ": " + p });
       rm.addEventListener("click", () => { const n = load(); n.splice(i, 1); store("emk-places", JSON.stringify(n)); paint(); });
       list.append(el("li", {}, [big, el("div", { class: "pl-acts" }, [
@@ -847,7 +847,7 @@ PLACES_JS = r"""
 
 def places_card(lang):
     t = A.T[lang]; x = X[lang]; S = SHORT[lang]; LU = layout.UI.get(lang, layout.UI["en"])
-    return f"""<section class="sec places" id="places" aria-labelledby="pl-h" data-card="{e(x['taxi_card'])}" data-ko="{e(x['taxi_ko'])}" data-mean="{e(x['means'])}: {e(x['taxi_means'])}" data-driver="{e(S['show_driver'])}" data-copy="{e(LU['copy'])}" data-copied="{e(LU['copied'])}" data-remove="{e(t['remove'])}" data-short="{e(t['places_short'])}">
+    return f"""<section class="sec places" id="places" aria-labelledby="pl-h" data-card="{e(x['taxi_card'])}" data-ko="{e(x['taxi_ko'])}" data-mean="{e(x['means'])}: {e(x['taxi_means'])}" data-driver="{e(S['show_driver'])}" data-copy-label="{e(LU['copy'])}" data-copied="{e(LU['copied'])}" data-remove="{e(t['remove'])}" data-short="{e(t['places_short'])}">
 <h2 id="pl-h">{e(t['places_h'])}</h2>
 <form id="pl-form"><input id="pl-in" type="text" maxlength="400" autocomplete="off" aria-label="{e(t['places_h'])}" placeholder="{e(t['places_ph'])}"><button class="btn" type="submit">{e(t['places_add'])}</button></form>
 <p class="hint" id="pl-msg" role="status"></p><ul id="pl-list" class="pl-list"></ul><p class="hint">{e(LU['addr_note'])}</p></section>"""
