@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="../style.css?v=865cc2fa">
+<link rel="stylesheet" href="../style.css?v=8a3e8c4a">
 <script>window.EMK={"lang": "ja", "up": "../", "t": {"save": "保存", "saved": "保存済み", "share": "共有", "link_copied": "リンクをコピーしました", "saved_toast": "マイページに保存しました", "unsaved_toast": "マイページから削除しました", "install": "アプリを追加。通信なしでもガイドが開けます。", "install_btn": "インストール", "later": "今はしない", "update": "このページに新しい情報があります。", "refresh": "更新", "ready": "このスマホに保存しました。通信なしでもガイドが開けます。", "miss": "そのページはまだこのスマホに保存されていません。通信できるときに一度開いてください。", "off_ok": "オフラインで使えます", "offline": "オフラインです。このページの内容はそのまま使えます。", "suggest": "このページは{l}でも読めます。", "switch": "切り替える", "dismiss": "このままでいい"}}</script><script defer src="../app.js?v=f550a1d3"></script>
 <script data-goatcounter="https://eddpositive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "EasyModeKorea", "alternateName": ["Easy Mode Korea", "이지모드코리아", "이지모드 코리아", "easymodekorea.com"], "url": "https://easymodekorea.com/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "Organization", "name": "EasyModeKorea", "url": "https://easymodekorea.com/", "logo": "https://easymodekorea.com/icon-512.png", "email": "edandco.biz@gmail.com"}]</script>
@@ -30,6 +30,7 @@
   <p class="hint" id="nores" hidden>見つかりませんでした。別の言葉で試してください。 <button type="button" class="linkbtn" id="clear">クリア</button></p>
   <div class="found" id="found" aria-live="polite"></div>
   <div class="today" id="today">
+    <section class="now" id="now" aria-labelledby="now-h" hidden><h2 id="now-h" class="now-h">いま</h2><ul class="glist"><li data-now="night" hidden><a href="missed-last-train-seoul.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="8.5" cy="14" r="1"/><circle cx="15.5" cy="14" r="1"/><path d="M8 20l2-3M16 20l-2-3"/></svg></span><span>まもなく終電:逃したときは</span></a></li><li data-now="late" hidden><a href="missed-last-train-seoul.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="8.5" cy="14" r="1"/><circle cx="15.5" cy="14" r="1"/><path d="M8 20l2-3M16 20l-2-3"/></svg></span><span>終電を逃したら</span></a></li><li data-now="hol" hidden><a href="korea-public-holidays-2027.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span data-hol="今日は祝日:{x}。官公庁は休みで、休業する店や施設もあります。"></span></a></li><li data-now="tm" hidden><a href="tmoney-subway-bus.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="8.5" cy="14" r="1"/><circle cx="15.5" cy="14" r="1"/><path d="M8 20l2-3M16 20l-2-3"/></svg></span><span>今日出国:T-moneyの残高を払い戻す</span></a></li></ul><script type="application/json" id="now-data">{"2027-01-01":"元日","2027-03-01":"三・一節(独立運動記念日)","2027-05-01":"労働節(メーデー)","2027-05-03":"振替休日(労働節(メーデー))","2027-05-05":"こどもの日","2027-05-13":"釈迦誕生日","2027-06-06":"顕忠日","2027-07-17":"制憲節","2027-07-19":"振替休日(制憲節)","2027-08-15":"光復節","2027-08-16":"振替休日(光復節)","2027-10-03":"開天節","2027-10-04":"振替休日(開天節)","2027-10-09":"ハングルの日","2027-10-11":"振替休日(ハングルの日)","2027-12-25":"クリスマス","2027-12-27":"振替休日(クリスマス)"}</script></section>
     <section class="trip-now" id="trip-now" aria-label="旅のしおり" hidden></section>
     <a class="ready-cta" href="ready.html" data-continue="準備 {d}/{n} 完了" data-next="次: {t}" data-lang="ja"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M7.5 12.5l3 3 6-6.5"/></svg></span><span><b>Korea Readyチェック</b><span class="ready-sub">1分、タップだけ</span><span class="ready-next" hidden></span></span></a>
     <nav class="mos" aria-label="すぐ使う"><a class="mo mo-sos" href="sos.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v2M4.8 5.6l1.5 1.5M19.2 5.6l-1.5 1.5"/><path d="M7 17v-3.5a5 5 0 0 1 10 0V17"/><path d="M4.5 17h15v3.5h-15z"/></svg></span><b>SOS</b></a><a class="mo mo-rf" href="refused.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12.5" rx="2.5"/><path d="M3 10h18M9 12.8l6 4M15 12.8l-6 4"/></svg></span><b>断られた</b></a><a class="mo mo-card" href="my-card.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v6M7 3v6"/><path d="M17 21V3c-2 1.5-3 4-3 7v3h3"/></svg></span><b>食事カード</b></a></nav>
@@ -337,6 +338,24 @@ paint(); route(); stay();
     inp.value = store("emk-moved") || ""; inp.addEventListener("change", calc); calc();
     return el("div", { class: "dy-mv" }, [el("label", {}, [el("span", { text: c.moved }), inp]), out]); }
   if (location.hash === "#days") box.scrollIntoView();
+})();
+
+
+(function () {
+  /* "Right now": what matters at this hour in Korea, from data on the page, so it works offline.
+     With trip dates on this phone it shows only during the trip; without them, only on a phone set to Korean time. */
+  const box = document.getElementById("now"), J = document.getElementById("now-data"); if (!box || !J) return;
+  const hol = JSON.parse(J.textContent), k = new Date(Date.now() + 9 * 3600e3), iso = k.toISOString().slice(0, 10), h = k.getUTCHours();
+  let tr = {}, done = []; try { tr = JSON.parse(store("emk-trip") || "{}") || {}; done = JSON.parse(store("emk-days") || "[]"); } catch (e) {}
+  if (!Array.isArray(done)) done = [];
+  const ok = s => /^\d{4}-\d\d-\d\d$/.test(s || ""), has = ok(tr.from) && ok(tr.to) && tr.to >= tr.from;
+  let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) {}
+  const here = has ? iso >= tr.from && iso <= tr.to : tz === "Asia/Seoul";
+  const on = { night: here && h === 23, late: here && h < 5, hol: here && !!hol[iso], tm: has && iso === tr.to && !done.includes("eve_tm") };
+  let n = 0;
+  box.querySelectorAll("[data-now]").forEach(li => { const v = on[li.dataset.now]; li.hidden = !v; if (v) n++; });
+  if (on.hol) { const s = box.querySelector("[data-hol]"); s.textContent = s.dataset.hol.replace("{x}", hol[iso]); }
+  box.hidden = !n;
 })();
 
 </script>
