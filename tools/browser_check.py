@@ -467,6 +467,19 @@ def main():
         check(b.js("location.pathname") == "/ja/", "installed app opens in the language chosen last time")
         b.js("sessionStorage.removeItem('emk-go')"); b.go(srv.url + "help.html", wait=1.0)
         check(b.js("location.pathname") == "/ja/help.html", "an app shortcut opens in that language too")
+
+        # Play app (marked here by hand; the real app is known by its android-app:// referrer): one rating ask on the third day of use.
+        asked = "[...document.querySelectorAll('.app-toast')].some(t => t.textContent.includes('Google Play'))"
+        b.js("localStorage.setItem('emk-play', '1'); localStorage.removeItem('emk-rated'); localStorage.setItem('emk-days', '[\"2026-01-01\"]')")
+        b.go(srv.url + "ja/help.html", wait=3.6)
+        check(not b.js("localStorage.getItem('emk-rated')") and not b.js(asked), "Play app: no rating ask before the third day of use")
+        b.js("localStorage.setItem('emk-days', '[\"2026-01-01\", \"2026-01-02\"]')")
+        b.go(srv.url + "ja/help.html", wait=3.6)
+        check(b.js("localStorage.getItem('emk-rated') === '1'") and b.js(asked), "Play app: on the third day of use, one rating ask in the reader's language")
+        b.go(srv.url + "ja/help.html", wait=3.6)
+        check(not b.js(asked), "Play app: the rating ask is not shown again")
+        b.go(srv.url + "ja/saved.html", wait=0.8)
+        check(b.js("(document.getElementById('app-rate') || {}).textContent || ''").endswith("評価する (Google Play)"), "Play app: My trip keeps a rating button for later")
         if len(sys.argv) > 1: b.shot(sys.argv[1])
     finally:
         b.close(); srv.stop()
