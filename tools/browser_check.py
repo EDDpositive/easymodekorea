@@ -467,12 +467,12 @@ def main():
         res = b.js("""(() => { const D = JSON.parse(document.getElementById('ready-data').textContent), m = /(\\d+)\\/(\\d+)/.exec(document.getElementById('rd-score').textContent) || [0, -1, -1];
           return { shown: !document.getElementById('rd-result').hidden, d: +m[1], n: +m[2], apps: document.querySelectorAll('#rd-apps details').length,
             dated: [...document.querySelectorAll('#rd-apps details')].every(x => x.querySelector('time.ck[datetime]')), nc: document.querySelectorAll('#rd-apps .rd-nc').length,
-            wallet: !!document.querySelector('#rd-steps label[for="rd-x-pay-wallet"] a[href*="koreajoongangdaily"]'), later: document.querySelectorAll('#rd-later input').length,
+            wallet: !!document.querySelector('#rd-steps label[for="rd-x-pay-wallet"] a[href*="koreajoongangdaily"]'), entry: !!document.querySelector('#rd-steps a.go[href="korea-entry-by-passport.html"]'), later: document.querySelectorAll('#rd-later input').length,
             setup: localStorage.getItem('wik-setup'), trip: localStorage.getItem('emk-trip'), busan: (localStorage.getItem('emk-saved') || '').includes(D.guides.busan[0]),
             card: document.getElementById('rd-card').toDataURL().length }; })()""")
         small += [f"result {x['t']} {x['h']}px" for x in b.js(TAPS)]
-        check(first and taps <= 9 and res["shown"] and res["d"] == 1 and res["n"] >= 9 and res["apps"] >= 5 and res["dated"] and res["nc"] >= 1 and res["wallet"] and res["later"] >= 3,
-              "Korea Ready check: taps only give a dated plan for this phone setup, with the open question marked 'needs check'", json.dumps(res))
+        check(first and taps <= 9 and res["shown"] and res["d"] == 1 and res["n"] >= 9 and res["apps"] >= 5 and res["dated"] and res["nc"] >= 1 and res["wallet"] and res["entry"] and res["later"] >= 3,
+              "Korea Ready check: taps only give a dated plan for this phone setup, with the open question marked 'needs check' and the K-ETA step one tap from the passport check", json.dumps(res))
         check(str(res["setup"]).startswith("visitor|") and "2027-02-05" in str(res["trip"]) and res["busan"] and res["card"] > 5000 and not small,
               "Korea Ready check fills My trip (setup, dates, guides), draws the share card, and its buttons are thumb-sized", json.dumps(res) + " " + "; ".join(small[:4]))
         # The typeface's stylesheet can arrive after the card is drawn: a font load must draw the card again (wiped here first).
