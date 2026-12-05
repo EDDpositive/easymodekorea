@@ -148,6 +148,13 @@ def main():
             small += [f"/{page} {x['t']} {x['h']}px" for x in b.js(TAPS)]
         check(not small, "buttons and links are at least 44px tall on the main screens", "; ".join(small[:5]))
         check(b.js("document.querySelectorAll('#jump a').length") == 8 if b.go(srv.url, wait=0.5) else False, "home shows all eight situations as a jump grid")
+        # Search matches each word on its own and skips filler words, so the words people type find the trouble screens.
+        sr = b.js("""(async () => { loadIdx(); for (let i = 0; i < 30 && !IDX; i++) await new Promise(r => setTimeout(r, 100)); const q = document.getElementById('q'), out = [];
+          for (const s of ['lost passport', 'police', 'declined', 'hospital near me', 'money exchange']) { q.value = s; q.dispatchEvent(new Event('input', { bubbles: true }));
+            out.push([...document.querySelectorAll('#found a, .gcat li[data-t]:not([hidden]) a')].filter(a => !a.closest('[hidden]')).map(a => a.getAttribute('href').split('#')[0]).join(',')); }
+          q.value = ''; q.dispatchEvent(new Event('input', { bubbles: true })); return out; })()""")
+        want = ["lost-phone-wallet-passport.html", "sos.html", "foreign-card-declined-korea.html", "pharmacy-hospital.html", "atm-foreign-card-cash.html"]
+        check(all(w in h for w, h in zip(want, sr or [])), "search finds the right screen for 'lost passport', 'police', 'declined', 'hospital near me' and 'money exchange'", str(sr)[:300])
 
         # 28차: home is one screen (your trip, tiles, All guides); a tile opens that situation's list; Back returns home.
         home0 = b.js("[document.getElementById('tool').hidden, !document.getElementById('jump').hidden, !document.getElementById('all-row').hidden].join()")
