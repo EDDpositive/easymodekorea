@@ -30,7 +30,7 @@ SRC = {
 SOS = {
     "title": t5("Emergency", "緊急のとき", "緊急求助", "紧急求助", "Khẩn cấp"),
     "lede": t5("Call first. Then say where you are.", "まず電話。次に現在地を伝えます。", "先打電話,再說你在哪裡。", "先打电话,再说你在哪里。", "Gọi trước. Rồi nói bạn đang ở đâu."),
-    "seo": t5("Emergency in Korea: call 119 or 112 and say exactly where you are, offline",
+    "seo": t5("Korea emergency number for foreigners: call 119 or 112 and say where you are, offline",
               "韓国での緊急時:119・112に電話し、現在地を正確に伝える(オフライン対応)",
               "在韓國遇到緊急狀況:打119或112,離線說出你的確切位置",
               "在韩国遇到紧急情况:拨打119或112,离线说出你的确切位置",

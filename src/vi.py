@@ -441,7 +441,7 @@ VI = {
 "Shopping & tax refund": "Mua sắm và hoàn thuế",
 "Shopping and tax refunds": "Mua sắm và hoàn thuế",
 "How do I get a tax refund when shopping in Korea?": "Mua sắm ở Hàn Quốc được hoàn thuế thế nào?",
-"Tax-free shopping in Korea: instant refunds (2026)": "Mua sắm miễn thuế ở Hàn Quốc: hoàn thuế ngay tại Olive Young, Daiso và nhiều nơi khác (2026)",
+"Korea tax refund for tourists: instant at the till or at the airport (2026)": "Mua sắm miễn thuế ở Hàn Quốc: hoàn thuế ngay tại Olive Young, Daiso và nhiều nơi khác (2026)",
 "Visitors get most of the 10% tax back on shopping. At many stores it comes off at the till when you show your passport.": "Du khách được hoàn phần lớn 10% thuế khi mua sắm. Ở nhiều cửa hàng, thuế được trừ ngay tại quầy khi bạn xuất trình hộ chiếu.",
 "Tax refunds work for visitors. Show your passport at the till and the tax comes off right away at many stores.": "Du khách được hoàn thuế. Ở nhiều cửa hàng, xuất trình hộ chiếu khi thanh toán là được trừ thuế ngay.",
 "Look for the Tax Free or Tax Refund sign, and bring your actual passport.": "Tìm biển Tax Free hoặc Tax Refund và mang theo hộ chiếu thật.",
