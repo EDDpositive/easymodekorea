@@ -854,7 +854,7 @@ def build_flow(lang, flow):
            "step": [{"@type": "HowToStep", "position": i, "text": s["t"][lang]} for i, s in enumerate(flow["steps"], 1)], "citation": cites},
           {"@context": "https://schema.org", "@type": "WebPage", "@id": SITE + path, "url": SITE + path, "name": flow["title"][lang], "inLanguage": L["html_lang"], "lastReviewed": max(dates),
            "reviewedBy": {"@type": "Organization", "name": BRAND, "url": SITE + L["dir"] + "about.html"}}]
-    return app_page(lang, flow["slug"], (flow["title"][lang], flow["lede"][lang]), flow["title"][lang], flow["lede"][lang], inner, "help", ld=ld, back_to="help.html")
+    return app_page(lang, flow["slug"], (flow["title"][lang], flow["lede"][lang]), flow.get("seo", flow["title"])[lang], flow["lede"][lang], inner, "help", ld=ld, back_to="help.html")
 
 
 def flow_tiles(lang):
