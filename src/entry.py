@@ -60,7 +60,7 @@ NAME = {  # only where a page prints a country's name without the browser's help
     "NL": t5("Netherlands", "オランダ", "荷蘭", "荷兰", "Hà Lan"), "NZ": t5("New Zealand", "ニュージーランド", "紐西蘭", "新西兰", "New Zealand"),
     "NO": t5("Norway", "ノルウェー", "挪威", "挪威", "Na Uy"), "PL": t5("Poland", "ポーランド", "波蘭", "波兰", "Ba Lan"),
     "SG": t5("Singapore", "シンガポール", "新加坡", "新加坡", "Singapore"), "ES": t5("Spain", "スペイン", "西班牙", "西班牙", "Tây Ban Nha"),
-    "SE": t5("Sweden", "スウェーデン", "瑞典", "瑞典", "Thụy Điển"), "TW": t5("Taiwan", "台湾", "臺灣", "台湾", "Đài Loan"),
+    "SE": t5("Sweden", "スウェーデン", "瑞典", "瑞典", "Thụy Điển"), "TW": t5("Taiwan", "台湾", "台灣", "台湾", "Đài Loan"),
     "GB": t5("United Kingdom", "イギリス", "英國", "英国", "Anh"), "US": t5("United States", "アメリカ", "美國", "美国", "Hoa Kỳ"),
     "MY": t5("Malaysia", "マレーシア", "馬來西亞", "马来西亚", "Malaysia"), "PH": t5("Philippines", "フィリピン", "菲律賓", "菲律宾", "Philippines"),
     "IN": t5("India", "インド", "印度", "印度", "Ấn Độ"), "VN": t5("Vietnam", "ベトナム", "越南", "越南", "Việt Nam"),
