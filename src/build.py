@@ -1219,7 +1219,7 @@ def arrival_card(lang, with_guide=False):
 <div id="ar-out" hidden aria-live="polite"><p class="ar-main"></p><p class="hint ar-local"></p><p class="ar-state"></p><button class="btn ghost ar-bell" type="button" hidden>{A.IC['bell']}{e(t['arr_remind'])}</button></div>
 <div class="actions"><a class="btn ghost" href="{ARRIVAL_SITE}" rel="noopener" target="_blank">{e(t['arr_site'])}</a>{guide}</div>
 <h3 class="ar-need-h">{e(t['arr_need_h'])}</h3><ul class="ar-need">{"".join(f"<li>{e(x)}</li>" for x in t['arr_need'].split("|"))}</ul>
-<p class="hint">{e(t['arr_72'])} <time class="ck" datetime="{ARRIVAL_GUIDE[1]}">✓ {e(fmt_date(ARRIVAL_GUIDE[1], lang))}</time> <a href="{ARRIVAL_GUIDE[0]}" rel="noopener" target="_blank">{e(LU['src_short'])}</a></p>
+<p class="hint">{e(t['arr_72'])} {e(t['arr_group'])} <time class="ck" datetime="{ARRIVAL_GUIDE[1]}">✓ {e(fmt_date(ARRIVAL_GUIDE[1], lang))}</time> <a href="{ARRIVAL_GUIDE[0]}" rel="noopener" target="_blank">{e(LU['src_short'])}</a></p>
 <p class="hint">{e(LU['addr_note'])}</p></section>"""
 
 
