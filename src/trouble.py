@@ -116,6 +116,7 @@ FLOWS = [
      "title": t5("Customs: what you can bring into Korea duty-free", "税関: 韓国に免税で持ち込めるもの", "海關:入境韓國可以免稅帶什麼", "海关:入境韩国可以免税带什么", "Hải quan: mang gì vào Hàn Quốc được miễn thuế"),
      "seo": t5("Korea duty-free allowance 2026: US$800, alcohol 2 L, 200 cigarettes, 100 ml perfume", "韓国入国の免税範囲(2026年): 800ドル、お酒2L、タバコ200本、香水100ml", "韓國入境免稅額(2026):800美元、酒2公升、香菸200支、香水100ml", "韩国入境免税额度(2026):800美元、酒2升、香烟200支、香水100ml", "Hàn Quốc miễn thuế nhập cảnh 2026: 800 USD, rượu 2 lít, 200 điếu thuốc, nước hoa 100 ml"),
      "lede": t5("The limits, what happens above them, and what you must always declare.", "免税の上限、超えたとき、必ず申告するもの。", "免稅上限、超過時怎麼辦、一定要申報的東西。", "免税上限、超过时怎么办、一定要申报的东西。", "Mức miễn thuế, khi vượt thì sao, và những thứ luôn phải khai báo."),
+     "go": [("tax-free-shopping", t5("Tax refund for tourists", "外国人旅行者の税金還付", "外國遊客退稅", "外国游客退税", "Hoàn thuế cho du khách"))],
      "steps": [
          S(t5("Duty-free when you enter Korea: goods you bring for yourself worth up to US$800 in total.",
               "韓国入国時の免税範囲: 自分で持ち込む品物の合計がUS$800まで。",
