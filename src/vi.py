@@ -78,7 +78,7 @@ VI = {
 "Kakao Map is a good second map. Google Maps shows places, but its walking and driving directions are limited in Korea.": "Kakao Map là lựa chọn thứ hai tốt. Google Maps hiện địa điểm nhưng chỉ đường đi bộ và lái xe ở Hàn Quốc bị hạn chế.",
 "The government conditionally approved Google's map-data export request in February 2026. Better Google routing has not been confirmed yet.": "Tháng 2/2026, chính phủ đã phê duyệt có điều kiện yêu cầu xuất dữ liệu bản đồ của Google. Việc Google chỉ đường tốt hơn vẫn chưa được xác nhận.",
 "Calling a taxi": "Gọi taxi",
-"Korea taxi app for foreigners: call one without a Korean number (2026)": "App gọi taxi ở Hàn Quốc: cách gọi khi không có số Hàn Quốc (2026)",
+"Korea taxi for foreigners: Seoul fares from 4,800 won, apps without a Korean number (2026)": "Taxi Hàn Quốc: giá mở cửa ở Seoul 4.800 won, cách gọi khi không có số Hàn Quốc (2026)",
 "Kakao T is the app most Koreans use, but visitors often get stuck on card setup. Apps built for visitors take a foreign number and card.": "Người Hàn chủ yếu dùng Kakao T, nhưng du khách thường bị kẹt ở bước thêm thẻ. Các ứng dụng dành cho du khách nhận số và thẻ nước ngoài.",
 "Use the taxi apps built for visitors. They take a foreign number and card.": "Dùng ứng dụng taxi dành cho du khách. Chúng nhận số và thẻ nước ngoài.",
 "k.ride (by Kakao Mobility): sign up with Google, Apple or email.": "k.ride (của Kakao Mobility): đăng ký bằng Google, Apple hoặc email.",
