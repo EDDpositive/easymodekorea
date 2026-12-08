@@ -292,8 +292,8 @@ PICK_JS = r"""
     const k = D.kind[c] || (c === "CN" ? "cn" : "visa"), a = D.ans[k][st.age][st.trip], stay = D.stay[D.keta[c]] || "";
     out.append(el("div", { class: "rf-now en-now " + a.s }, [el("p", { class: "rf-lbl", text: name(c) }), el("p", { text: a.v })]));
     const dl = el("dl", { class: "en-rows" });
-    for (const r of a.r.concat(k === "visa" && st.trip !== "air" && !D.jno.includes(c) ? [D.jeju] : [])) {
-      const dd = el("dd", {}, [el("p", { text: r.t.replace("{x}", stay) })]);
+    for (const r of a.r.concat(k === "visa" && st.trip !== "air" && !D.jno.includes(c) ? [D.jeju] : [], st.trip !== "air" && D.ses.includes(c) ? [D.sesr] : [])) {
+      const dd = el("dd", {}, [el("p", { text: r.t.replace("{x}", stay).replace("{c}", name(c)) })]);
       if (r.s.length) { const p = el("p", { class: "fact-src" }, [el("time", { class: "ck", datetime: r.d || D.chk, text: "✓ " + (r.dt || D.chkt) + " " })]); r.s.forEach(([n, u], i) => { if (i) p.append(", "); p.append(el("a", { href: u, rel: "noopener", target: "_blank", text: n })); }); dd.append(p); }
       dl.append(el("div", { class: "en-row" }, [el("dt", { text: r.l }), dd]));
     }
@@ -323,6 +323,7 @@ def build_picker(B, lang):
             "stay": {k: v[lang] for k, v in STAY.items()}, "ans": ans, "chk": CHK, "chkt": B.fmt_date(CHK, lang),
             "pages": {iso: [page_of(k) + ".html", T["c_h1"][lang].replace("{c}", NAME[iso][lang])] for iso, k in TOP}}
     data.update(jno=sorted(JEJU_NO), jeju={"l": t["l_more"], "t": t["jeju"], "s": [list(TR.SRC[x]) for x in SRCS["jeju"]], "d": JEJU_CHK, "dt": B.fmt_date(JEJU_CHK, lang)})
+    data.update(ses=sorted(SES), sesr={"l": t["ses_h"], "t": t["ses"], "s": [list(TR.SRC[x]) for x in ("ses42", "ses_air")], "d": SES_CHK, "dt": B.fmt_date(SES_CHK, lang)})
     tg = lambda key, vals: f'<div class="tgs en-tg" data-k="{key}" role="group" aria-label="{e(t["q_" + key])}">' + "".join(f'<button class="tg" type="button" data-v="{v}" aria-pressed="false">{e(t[v])}</button>' for v in vals) + "</div>"
     exempt = ", ".join(NAME[c][lang] for c in sorted(EXEMPT, key=lambda c: NAME[c]["en"]))
     inner = f"""<div class="lp en">
