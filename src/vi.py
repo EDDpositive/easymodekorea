@@ -94,7 +94,7 @@ VI = {
 "k.ride or Uber as backups.": "k.ride hoặc Uber để dự phòng.",
 "Street hailing works everywhere in big cities.": "Ở thành phố lớn, vẫy taxi ngoài đường đều được.",
 "Subway and bus fares (T-money)": "Vé tàu điện ngầm và xe buýt (T-money)",
-"T-money with a foreign card: subway and bus in Korea (2026)": "Thẻ giao thông Hàn Quốc T-money: trả tiền tàu điện ngầm và xe buýt bằng thẻ nước ngoài (2026)",
+"Seoul subway fare 1,550 won: T-money with a foreign card for subway and bus (2026)": "Giá tàu điện ngầm Seoul 1.550 won: thẻ T-money và thẻ nước ngoài cho tàu điện ngầm, xe buýt (2026)",
 "Korean subways and buses run on transit cards. Topping one up with a foreign card is now partly possible on iPhone. Cash always works.": "Tàu điện ngầm và xe buýt Hàn Quốc dùng thẻ giao thông. Trên iPhone giờ đã nạp được một phần bằng thẻ nước ngoài. Tiền mặt thì luôn dùng được.",
 "On iPhone, Mobile T-money can now top up with some foreign cards. Not every card brand is supported.": "Trên iPhone, Mobile T-money giờ nạp được bằng một số thẻ nước ngoài. Không phải loại thẻ nào cũng được hỗ trợ.",
 "Install Mobile T-money and add a transit card.": "Cài Mobile T-money và thêm thẻ giao thông.",
