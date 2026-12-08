@@ -1771,6 +1771,8 @@ def llms_files():
             src = "; ".join((TR.SRC[k][0] + " " + TR.SRC[k][1]) if not k.startswith("guide:") else f"{SITE}{next(sl for tid, sl, _ in TASK_META if tid == k[6:])}.html" for k in s["src"])
             full.append(f"{i}. {s['t']['en']}" + (f" (checked {s['d']}; source: {src})" if s["d"] else ""))
         full += ["", "Korean to show"] + [f"- {ko} = {m['en']}" for ko, m in flow_cards(f)]
+    at = A.T["en"]  # the e-Arrival Card helper's dated facts (on the K-ETA guide and in My trip)
+    full += ["", f"## {at['arr_h']}", f"URL: {SITE}{next(sl for tid, sl, _ in TASK_META if tid == 'entry')}.html#arrive", f"{at['arr_need_h']}: " + "; ".join(at["arr_need"].split("|")) + ".", f"{at['arr_72']} {at['arr_group']} (checked {ARRIVAL_GUIDE[1]}; source: {ARRIVAL_GUIDE[0]})"]
     full += LU.llms_full(B)
     full += EN.llms_full(B)
     full += KA.llms_full(B)
