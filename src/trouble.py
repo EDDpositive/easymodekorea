@@ -384,6 +384,7 @@ FLOWS += [
      "title": t5("Seoul Station check-in: drop your bags before the airport", "ソウル駅で搭乗手続き: 空港の前に荷物を預ける", "首爾站預辦登機:到機場前先托運行李", "首尔站预办登机:到机场前先托运行李", "Làm thủ tục ở ga Seoul: gửi hành lý trước khi ra sân bay"),
      "seo": t5("Seoul Station City Airport check-in (2026): airlines, hours and the 3-hour cutoff", "ソウル駅都心空港ターミナル(2026年): 使える航空会社・時間・締め切り", "首爾站城市機場航站樓(2026):可用航空公司、時間、截止時間", "首尔站城市机场航站楼(2026):可用航空公司、时间、截止时间", "Làm thủ tục ở ga Seoul (2026): hãng bay, giờ mở cửa và hạn chót 3 tiếng"),
      "lede": t5("Who can use it, which airlines, and the time it closes for your flight.", "使える人、航空会社、自分の便の締め切り時刻。", "誰能用、哪些航空公司、你的航班幾點截止。", "谁能用、哪些航空公司、你的航班几点截止。", "Ai được dùng, hãng nào, và giờ đóng cho chuyến bay của bạn."),
+     "go": [("incheon-airport-to-seoul", t5("Incheon Airport to Seoul", "仁川空港からソウルへ", "從仁川機場到首爾", "从仁川机场到首尔", "Từ sân bay Incheon vào Seoul"))],
      "steps": [
          S(t5("You need an AREX Express train ticket: scan its QR code at the gate on B2 of the AREX Seoul Station. It works for international flights leaving Incheon the same day.",
               "AREX直通列車のきっぷが必要です。空港鉄道ソウル駅の地下2階のゲートでQRコードをかざします。当日に仁川空港を出る国際線が対象です。",
