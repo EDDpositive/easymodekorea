@@ -1213,10 +1213,10 @@ def arrival_card(lang, with_guide=False):
     rule, date = next((tx(m, lang), d) for k, m, d in AT["entry"] if k == "time")
     slug = next(sl for tid, sl, _ in TASK_META if tid == "entry")
     guide = f'<a class="btn ghost" href="{slug}.html">{e(QUESTION[lang]["entry"])}</a>' if with_guide else ""
-    return f"""<section class="arrive" id="arrive" aria-labelledby="ar-h" data-from="{e(t['arr_from'])}" data-local="{e(t['arr_local'])}" data-open="{e(t['arr_open'])}" data-wait="{e(t['arr_wait'])}" data-past="{e(t['arr_past'])}">
+    return f"""<section class="arrive" id="arrive" aria-labelledby="ar-h" data-from="{e(t['arr_from'])}" data-local="{e(t['arr_local'])}" data-open="{e(t['arr_open'])}" data-wait="{e(t['arr_wait'])}" data-past="{e(t['arr_past'])}" data-rt="{e(t['arr_rt'])}">
 <h2 id="ar-h">{e(t['arr_h'])}</h2><p class="hint">{e(rule)} <time class="ck" datetime="{date}">✓ {e(fmt_date(date, lang))}</time></p>
 <label class="fl" for="ar-in">{e(t['arr_label'])}</label><input id="ar-in" type="datetime-local">
-<div id="ar-out" hidden aria-live="polite"><p class="ar-main"></p><p class="hint ar-local"></p><p class="ar-state"></p></div>
+<div id="ar-out" hidden aria-live="polite"><p class="ar-main"></p><p class="hint ar-local"></p><p class="ar-state"></p><button class="btn ghost ar-bell" type="button" hidden>{A.IC['bell']}{e(t['arr_remind'])}</button></div>
 <div class="actions"><a class="btn ghost" href="{ARRIVAL_SITE}" rel="noopener" target="_blank">{e(t['arr_site'])}</a>{guide}</div>
 <h3 class="ar-need-h">{e(t['arr_need_h'])}</h3><ul class="ar-need">{"".join(f"<li>{e(x)}</li>" for x in t['arr_need'].split("|"))}</ul>
 <p class="hint">{e(t['arr_72'])} <time class="ck" datetime="{ARRIVAL_GUIDE[1]}">✓ {e(fmt_date(ARRIVAL_GUIDE[1], lang))}</time> <a href="{ARRIVAL_GUIDE[0]}" rel="noopener" target="_blank">{e(LU['src_short'])}</a></p>
@@ -1242,7 +1242,15 @@ ARRIVAL_JS = r"""
       try { rel = new Intl.RelativeTimeFormat(loc, { numeric: "always" }).format(days ? Math.round(h / 24) : h, days ? "day" : "hour"); } catch (e) {}
       text = c.wait.replace("{r}", rel); }
     st.textContent = text; st.className = "ar-state " + state;
+    const bell = out.querySelector(".ar-bell"); bell.hidden = state !== "wait"; bell.dataset.at = open;
   }
+  /* A calendar file whose alarm rings when the window opens (an exact UTC time, so the phone's own time zone shows it right). Nothing leaves the phone. */
+  const z = ms => new Date(ms).toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  out.querySelector(".ar-bell").addEventListener("click", e => { const at = +e.currentTarget.dataset.at, rt = c.rt.replace(/[\\;,]/g, m => "\\" + m);
+    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//EasyModeKorea//Arrival//EN", "BEGIN:VEVENT", "UID:arrival-" + at + "@easymodekorea.com", "DTSTAMP:" + z(Date.now()), "DTSTART:" + z(at), "DTEND:" + z(at + 9e5),
+      "SUMMARY:" + rt, "URL:https://www.e-arrivalcard.go.kr", "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + rt, "TRIGGER:PT0S", "END:VALARM", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" })); a.download = "e-arrival-card.ics";
+    document.body.append(a); a.click(); a.remove(); count("arrival-remind", "arrival reminder"); });
   inp.value = store("emk-landing") || "";
   inp.addEventListener("input", () => { store("emk-landing", inp.value); paint(); if (inp.value && !counted) { counted = true; count("arrival-helper", "arrival helper"); } });
   paint();
