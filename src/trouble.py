@@ -212,6 +212,7 @@ FLOWS = [
      "title": t5("Incheon Airport: Terminal 1 or Terminal 2?", "仁川空港: 第1ターミナル? 第2ターミナル?", "仁川機場:第一航廈還是第二航廈?", "仁川机场:第一航站楼还是第二航站楼?", "Sân bay Incheon: nhà ga 1 hay nhà ga 2?"),
      "seo": t5("Incheon Airport Terminal 1 or 2? Which airlines use which terminal (2026)", "仁川空港の第1・第2ターミナル: 航空会社別の案内(2026年)", "仁川機場第一、第二航廈:各航空公司在哪個航廈(2026)", "仁川机场第一、第二航站楼:各航空公司在哪个航站楼(2026)", "Sân bay Incheon nhà ga 1 hay 2? Hãng nào ở nhà ga nào (2026)"),
      "lede": t5("Which airline is where, and how to get across if you went to the wrong one.", "どの航空会社がどちらか、間違えたときの移動方法。", "哪家航空在哪裡,跑錯航廈怎麼過去。", "哪家航空在哪里,走错航站楼怎么过去。", "Hãng nào ở đâu, và đi sang thế nào nếu bạn đến nhầm nhà ga."),
+     "go": [("incheon-airport-to-seoul", t5("Incheon Airport to Seoul", "仁川空港からソウルへ", "從仁川機場到首爾", "从仁川机场到首尔", "Từ sân bay Incheon vào Seoul"))],
      "steps": [
          S(t5("Terminal 2: Korean Air, Asiana Airlines, Jin Air, Air Seoul, Air Busan, Delta and some other airlines. Asiana moved here from Terminal 1, so older guides are out of date.",
               "第2ターミナル: 大韓航空、アシアナ航空、ジンエアー、エアソウル、エアプサン、デルタ航空と一部のほかの航空会社。アシアナは第1から移ったので、古いガイドは情報が古いままです。",
