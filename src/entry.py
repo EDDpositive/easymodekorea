@@ -217,6 +217,7 @@ JEJU_CHK = "2026-12-05"  # day the Jeju notices were read
 # Smart Entry gates (automated immigration): 4 passports from 3 Nov 2025, 14 more from 1 Dec 2025, 24 more from 16 Mar 2026 (Ministry of Justice release of 16 Mar 2026). The US is not on it.
 SES = set("DE TW HK MO JP SG AE MX CZ GB FI FR HU IT NL PT AU NZ GR DK LV RO LU LT MT BE BG SE ES SK SI IE EE AT HR CY PL NO LI CH IS CA".split())
 SES_CHK = "2026-12-08"  # day the releases were read
+SES_EN = dict(x.split(":") for x in "AE:United Arab Emirates,BG:Bulgaria,CH:Switzerland,CY:Cyprus,CZ:Czechia,EE:Estonia,GR:Greece,HR:Croatia,HU:Hungary,IE:Ireland,IS:Iceland,LI:Liechtenstein,LT:Lithuania,LU:Luxembourg,LV:Latvia,MT:Malta,MX:Mexico,PT:Portugal,RO:Romania,SI:Slovenia,SK:Slovakia".split(","))  # llms-full only; pages use the browser's names
 assert len(SES) == 42 and SES <= set(ALL)
 CHK_OF = {"jeju": JEJU_CHK}
 assert len(JEJU_NO) == 23 and JEJU_NO <= set(ALL)
@@ -571,6 +572,7 @@ def llms_full(B):
         v, _s, rows = answer(kind(iso), "mid", "visit"); stay = STAY[KETA[iso]]["en"] if iso in KETA else ""
         out.append(f"- [{T['c_h1']['en'].replace('{c}', NAME[iso]['en'])}]({B.SITE}{page_of(k)}.html): {T[v]['en']} " + " ".join(T[x]["en"].replace("{x}", stay) for _l, x in rows if x != "keta_end"))
     out.append(f"{T['jeju']['en']} Not for passports of: Afghanistan, Bangladesh, Cameroon, Cuba, Egypt, Gambia, Ghana, Iran, Iraq, Kosovo, Kyrgyzstan, Myanmar, Nepal, Nigeria, Pakistan, Palestine, Senegal, Somalia, Sri Lanka, Sudan, Syria, Uzbekistan, Yemen (checked {JEJU_CHK}; sources: {TR.SRC['jeju_my'][1]}, {TR.SRC['jeju_in'][1]})")
+    out.append(f"Smart Entry gates (automated immigration at Incheon T1 and T2 arrivals and Jeju Airport; register once at the desk in the arrival hall) are open to passports of: " + ", ".join(sorted(NAME[c]["en"] if c in NAME else SES_EN[c] for c in SES)) + f" (checked {SES_CHK}; sources: {TR.SRC['ses42'][1]}, {TR.SRC['ses_air'][1]})")
     out += ["", f"## {HT['title']['en']}", f"URL: {B.SITE}{HOL_SLUG}.html", f"Last checked: {CHK} (source: {TR.SRC['kasa27'][1]})"]
     out += [f"- {a}{'' if a == b else ' to ' + b}: " + (SUB['en'].replace('{x}', HN[k]['en']) if sub else HN[k]["en"]) for a, b, k, sub in HOL]
     out += [HT["gov"]["en"], HT["new_h"]["en"], HT["local"]["en"]]
