@@ -819,6 +819,20 @@ Korean to show
 - 입국신고서 쓰는 것을 도와주시겠어요? = Could you help me fill in the arrival card?
 - 환승객이에요. 짐을 찾아야 해요. = I'm in transit. I need to collect my bags.
 
+## Smart Entry gates: skip the immigration queue
+URL: https://easymodekorea.com/korea-smart-entry-service.html
+Last checked: 2026-12-08
+
+1. Passports of 42 countries and regions: all 27 EU countries, Norway, Switzerland, Iceland, Liechtenstein, the UK, Canada, Mexico, Japan, Taiwan, Hong Kong, Macao, Singapore, the UAE, Australia and New Zealand. (checked 2026-12-08; source: Ministry of Justice: Smart Entry gates open to 42 countries and regions (16 Mar 2026) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156749220)
+2. Not on the list, including the US and China: use the staffed immigration lines as usual. (checked 2026-12-08; source: Ministry of Justice: Smart Entry gates open to 42 countries and regions (16 Mar 2026) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156749220)
+3. Where: Incheon Airport, in the arrival halls of Terminal 1 (east and west) and Terminal 2 (east and west), and Jeju Airport's arrival hall (since 9 Mar 2026). Other airports are not in the official notice. (checked 2026-12-08; source: Korea.kr: Smart Entry gates at Incheon Terminal 1 and 2 arrivals and Jeju Airport (2 Jun 2026) https://www.korea.kr/multi/visualNewsView.do?newsId=148965637)
+4. How: register once at the registration desk in the arrival hall, then go straight to a gate instead of the queue. (checked 2026-12-08; source: Ministry of Justice: register in the Incheon arrival hall, then use the gates (3 Nov 2025) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156724734; Korea.kr: Smart Entry gates at Incheon Terminal 1 and 2 arrivals and Jeju Airport (2 Jun 2026) https://www.korea.kr/multi/visualNewsView.do?newsId=148965637)
+
+Korean to show
+- 자동출입국심사 등록은 어디에서 하나요? = Where do I register for the Smart Entry gates?
+- 제 여권으로 자동출입국심사대를 이용할 수 있나요? = Can I use the Smart Entry gates with my passport?
+- 일반 심사대는 어디예요? = Where is the regular immigration line?
+
 ## Nut allergy card in Korean
 URL: https://easymodekorea.com/nut-allergy-card-korean.html
 Last checked: 2026-11-25

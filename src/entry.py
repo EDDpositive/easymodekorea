@@ -218,7 +218,7 @@ JEJU_CHK = "2026-12-05"  # day the Jeju notices were read
 SES = set("DE TW HK MO JP SG AE MX CZ GB FI FR HU IT NL PT AU NZ GR DK LV RO LU LT MT BE BG SE ES SK SI IE EE AT HR CY PL NO LI CH IS CA".split())
 SES_CHK = "2026-12-08"  # day the releases were read
 SES_EN = dict(x.split(":") for x in "AE:United Arab Emirates,BG:Bulgaria,CH:Switzerland,CY:Cyprus,CZ:Czechia,EE:Estonia,GR:Greece,HR:Croatia,HU:Hungary,IE:Ireland,IS:Iceland,LI:Liechtenstein,LT:Lithuania,LU:Luxembourg,LV:Latvia,MT:Malta,MX:Mexico,PT:Portugal,RO:Romania,SI:Slovenia,SK:Slovakia".split(","))  # llms-full only; pages use the browser's names
-assert len(SES) == 42 and SES <= set(ALL)
+assert len(SES) == 42 and SES <= set(ALL) and set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split()) <= SES  # the SES screen says "all 27 EU countries"
 CHK_OF = {"jeju": JEJU_CHK}
 assert len(JEJU_NO) == 23 and JEJU_NO <= set(ALL)
 
@@ -264,7 +264,7 @@ def rows_html(B, lang, rows, stay=""):
 def links_html(B, lang):
     """Trouble screens and the K-ETA guide, as rows."""
     slug = next(sl for tid, sl, _ in B.TASK_META if tid == "entry")
-    rows = [(f["slug"], f["title"][lang]) for f in TR.FLOWS if f["id"] in ("keta", "ketaweb")] + [(slug, B.SHORT[lang]["tasks"]["entry"])]
+    rows = [(f["slug"], f["title"][lang]) for f in TR.FLOWS if f["id"] in ("keta", "ketaweb", "ses")] + [(slug, B.SHORT[lang]["tasks"]["entry"])]
     li = "".join(f'<li><a href="{s}.html"><span class="ic">{B.icon("entry")}</span><span>{B.e(t)}</span></a></li>' for s, t in rows)
     return f'<section class="sec"><h2 class="mc-h">{B.e(T["trouble_h"][lang])}</h2><ul class="glist">{li}</ul></section>'
 
@@ -357,7 +357,7 @@ def build_country(B, lang, iso, key):
     va, sa, ra = answer(k, "mid", "air")
     blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["c_air_h"])}</h2><p class="en-v">{e(t[va])}</p>{rows_html(B, lang, ra, stay)}<p class="hint">{e(t["keta_out"])}</p></section>')
     if iso in SES:
-        blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["ses_h"])}</h2><p class="en-v">{e(t["ses"].replace("{c}", c))}</p>{src_html(B, lang, ["ses42", "ses_air"], SES_CHK)}</section>')
+        blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["ses_h"])}</h2><p class="en-v">{e(t["ses"].replace("{c}", c))}</p>{src_html(B, lang, ["ses42", "ses_air"], SES_CHK)}<ul class="glist"><li><a href="korea-smart-entry-service.html"><span class="ic">{B.icon("entry")}</span><span>{e(next(f["title"][lang] for f in TR.FLOWS if f["id"] == "ses"))}</span></a></li></ul></section>')
     if iso == "GB":
         blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["gb_x"])}</h2>{rows_html(B, lang, [("l_keta", "gbx")], stay)}</section>')
     inner = f"""<div class="lp en">{''.join(blocks)}
