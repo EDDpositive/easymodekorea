@@ -779,6 +779,21 @@ Korean to show
 - 여기서 내려 주세요. = Please let me out here.
 - 기사님, 이 주소로 가 주세요. = Please take me to this address.
 
+## Power banks on flights: the 2026 rules
+URL: https://easymodekorea.com/korea-flight-power-bank-rules.html
+Last checked: 2026-12-08
+
+1. Since 20 Apr 2026: at most 2 power banks per passenger, each 160 Wh or less. Bigger ones are not allowed at all. (checked 2026-12-08; source: Korea.net: from 20 Apr 2026, two power banks of 160 Wh or less per passenger, no charging in flight (8 Apr 2026) https://www.korea.net/NewsFocus/policies/view?articleId=290372; Incheon Airport notice: power bank rules from 20 Apr 2026 (18 May 2026) https://airport.kr/ap_ko/1011/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXBfa28lMkYxNzUlMkYxMzkzNzYlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNmZpbmRUeXBlJTNEJTI2ZmluZFdvcmQlM0QlMjZmaW5kQ2xTZXElM0QlMjZmaW5kT3Bud3JkJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNnBhc3N3b3JkJTNEJTI2dGVtcFJvdyUzRCUyNg%3D%3D)
+2. Never in checked bags, whatever the size: carry power banks with you. Over 100 Wh (about 27,000 mAh), ask your airline first. (checked 2026-12-08; source: Korea.net: from 20 Apr 2026, two power banks of 160 Wh or less per passenger, no charging in flight (8 Apr 2026) https://www.korea.net/NewsFocus/policies/view?articleId=290372; Incheon Airport notice: power bank rules from 20 Apr 2026 (18 May 2026) https://airport.kr/ap_ko/1011/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXBfa28lMkYxNzUlMkYxMzkzNzYlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNmZpbmRUeXBlJTNEJTI2ZmluZFdvcmQlM0QlMjZmaW5kQ2xTZXElM0QlMjZmaW5kT3Bud3JkJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNnBhc3N3b3JkJTNEJTI2dGVtcFJvdyUzRCUyNg%3D%3D)
+3. On board: do not charge the power bank, do not use it to charge your phone, and do not put it in the overhead bin. (checked 2026-12-08; source: Korea.net: from 20 Apr 2026, two power banks of 160 Wh or less per passenger, no charging in flight (8 Apr 2026) https://www.korea.net/NewsFocus/policies/view?articleId=290372; Incheon Airport notice: power bank rules from 20 Apr 2026 (18 May 2026) https://airport.kr/ap_ko/1011/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXBfa28lMkYxNzUlMkYxMzkzNzYlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNmZpbmRUeXBlJTNEJTI2ZmluZFdvcmQlM0QlMjZmaW5kQ2xTZXElM0QlMjZmaW5kT3Bud3JkJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNnBhc3N3b3JkJTNEJTI2dGVtcFJvdyUzRCUyNg%3D%3D)
+4. Cover the metal contacts with insulating tape or keep each power bank in its own plastic bag. (checked 2026-12-08; source: Incheon Airport notice: power bank rules from 20 Apr 2026 (18 May 2026) https://airport.kr/ap_ko/1011/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXBfa28lMkYxNzUlMkYxMzkzNzYlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNmZpbmRUeXBlJTNEJTI2ZmluZFdvcmQlM0QlMjZmaW5kQ2xTZXElM0QlMjZmaW5kT3Bud3JkJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNnBhc3N3b3JkJTNEJTI2dGVtcFJvdyUzRCUyNg%3D%3D)
+5. Not sure of the size? The Wh number is on the label. If it only shows mAh: mAh x 3.7 / 1,000 = Wh, so 20,000 mAh is about 74 Wh.
+
+Korean to show
+- 이 보조배터리는 기내에 가지고 탈 수 있나요? = Can I take this power bank on the plane?
+- 부친 짐에 보조배터리가 있어요. 꺼내도 될까요? = There is a power bank in my checked bag. Can I take it out?
+- 절연 테이프나 비닐봉투가 있을까요? = Do you have insulating tape or a plastic bag?
+
 ## K-ETA or e-Arrival Card not working
 URL: https://easymodekorea.com/k-eta-e-arrival-card-not-working.html
 Last checked: 2026-12-01
