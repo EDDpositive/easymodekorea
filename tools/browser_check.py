@@ -518,6 +518,10 @@ def main():
         jj = [b.js(pick + "('VN')"), b.js(pick + "('PK')")]
         b.js("document.querySelector('.en-tg[data-k=trip] .tg[data-v=air]').click()"); jj.append(b.js(pick + "('VN')")); b.js("document.querySelector('.en-tg[data-k=trip] .tg[data-v=visit]').click(); localStorage.removeItem('emk-passport')")
         check(jj == ["2026-12-05", "-", "-"], "passport check: Vietnam sees the dated Jeju exception; Pakistan (one of the 23 left out) and a plane change inside the airport do not", str(jj))
+        # Smart Entry gates: Japan and Canada (on the official 42) see the dated row with their own name; the US (not on it) does not.
+        ses = "(c => { const s = document.getElementById('en-pass'); s.value = c; s.dispatchEvent(new Event('change')); const r = [...document.querySelectorAll('#en-out .en-row')].find(x => x.textContent.includes('Smart Entry')); return r ? r.querySelector('time').getAttribute('datetime') + (r.textContent.includes('{c}') ? '{c}' : '') : '-'; })"
+        sg = [b.js(ses + "('JP')"), b.js(ses + "('CA')"), b.js(ses + "('US')")]; b.js("localStorage.removeItem('emk-passport')")
+        check(sg == ["2026-12-08", "2026-12-08", "-"], "passport check: Japan and Canada see the dated Smart Entry gate row, the US does not", str(sg))
 
         # The sweep opened pages in five languages, so the worker may still be switching language packs: let it finish first.
         # A reader uses one language at a time: open the English home and wait until its worker is the active one and nothing is queued.

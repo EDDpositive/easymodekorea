@@ -166,6 +166,12 @@ T = {
              "例外有兩個:指定旅行社招募的3人以上團體,到2027年12月31日可免簽入境最長15天;濟州島則讓中國公民免簽停留最長30天。",
              "例外有两个:指定旅行社招募的3人以上团体,到2027年12月31日可免签入境最长15天;济州岛则让中国公民免签停留最长30天。",
              "Có hai ngoại lệ: đoàn du lịch từ 3 người trở lên đặt qua công ty lữ hành được chỉ định có thể nhập cảnh miễn thị thực tối đa 15 ngày đến 31/12/2027, và đảo Jeju cho công dân Trung Quốc ở miễn thị thực tối đa 30 ngày."),
+    "ses_h": t5("Faster immigration: Smart Entry gates", "入国審査を早く: 自動化ゲート(SES)", "更快入境:自動通關閘門(SES)", "更快入境:自动通关闸机(SES)", "Nhập cảnh nhanh hơn: cổng tự động (SES)"),
+    "ses": t5("{c} passports can use Korea's automated immigration gates (Smart Entry Service) at Incheon Airport, in the Terminal 1 and 2 arrival halls, and at Jeju Airport. Register once at the registration desk in the arrival hall, then go through a gate instead of the queue.",
+              "{c}のパスポートは、仁川空港(第1・第2ターミナルの入国審査場)と済州空港で、韓国の自動入国審査ゲート(SES)を使えます。入国審査場の登録カウンターで一度登録すれば、列に並ばずにゲートを通れます。",
+              "持{c}護照可在仁川機場(第一、第二航廈入境審查區)和濟州機場使用韓國自動通關閘門(SES)。在入境審查區的登記櫃台登記一次,就能不排隊直接走閘門。",
+              "持{c}护照可在仁川机场(第一、第二航站楼入境审查区)和济州机场使用韩国自动通关闸机(SES)。在入境审查区的登记柜台登记一次,就能不排队直接走闸机。",
+              "Hộ chiếu {c} được dùng cổng nhập cảnh tự động của Hàn Quốc (SES) tại sân bay Incheon, khu nhập cảnh nhà ga 1 và 2, và sân bay Jeju. Đăng ký một lần tại quầy đăng ký trong khu nhập cảnh, rồi đi qua cổng thay vì xếp hàng."),
     "jeju": t5("Jeju exception: fly straight to Jeju from abroad, with no stop elsewhere in Korea, and you can visit Jeju for tourism for up to 30 days without a visa. You stay on Jeju; the rest of Korea still needs a visa.",
                "済州島の例外: 海外から済州へ直行し(韓国のほかの場所を経由しない)、観光なら最長30日ビザなしで済州島に滞在できます。済州島から出られず、韓国のほかの地域にはビザが必要です。",
                "濟州島例外:從海外直飛濟州(不經韓國其他地方),觀光可免簽在濟州島停留最長30天。只能待在濟州島,去韓國其他地方仍要簽證。",
@@ -215,6 +221,11 @@ SRCS = {"keta_exempt": ["keta_ext", "keta_vk"], "keta_end": ["keta_ext"], "keta_
 # Jeju: visa-required passports may fly straight to Jeju without a visa, except these 23 (Ministry of Justice list in the notices above).
 JEJU_NO = set("AF BD CM CU EG GM GH IR IQ XK KG MM NG NP PK PS SN SO LK SD SY UZ YE".split())
 JEJU_CHK = "2026-12-05"  # day the Jeju notices were read
+# Smart Entry gates (automated immigration): 4 passports from 3 Nov 2025, 14 more from 1 Dec 2025, 24 more from 16 Mar 2026 (Ministry of Justice release of 16 Mar 2026). The US is not on it.
+SES = set("DE TW HK MO JP SG AE MX CZ GB FI FR HU IT NL PT AU NZ GR DK LV RO LU LT MT BE BG SE ES SK SI IE EE AT HR CY PL NO LI CH IS CA".split())
+SES_CHK = "2026-12-08"  # day the releases were read
+SES_EN = dict(x.split(":") for x in "AE:United Arab Emirates,BG:Bulgaria,CH:Switzerland,CY:Cyprus,CZ:Czechia,EE:Estonia,GR:Greece,HR:Croatia,HU:Hungary,IE:Ireland,IS:Iceland,LI:Liechtenstein,LT:Lithuania,LU:Luxembourg,LV:Latvia,MT:Malta,MX:Mexico,PT:Portugal,RO:Romania,SI:Slovenia,SK:Slovakia".split(","))  # llms-full only; pages use the browser's names
+assert len(SES) == 42 and SES <= set(ALL)
 CHK_OF = {"jeju": JEJU_CHK}
 assert len(JEJU_NO) == 23 and JEJU_NO <= set(ALL)
 
@@ -289,8 +300,8 @@ PICK_JS = r"""
     const k = D.kind[c] || (c === "CN" ? "cn" : "visa"), a = D.ans[k][st.age][st.trip], stay = D.stay[D.keta[c]] || "";
     out.append(el("div", { class: "rf-now en-now " + a.s }, [el("p", { class: "rf-lbl", text: name(c) }), el("p", { text: a.v })]));
     const dl = el("dl", { class: "en-rows" });
-    for (const r of a.r.concat(k === "visa" && st.trip !== "air" && !D.jno.includes(c) ? [D.jeju] : [])) {
-      const dd = el("dd", {}, [el("p", { text: r.t.replace("{x}", stay) })]);
+    for (const r of a.r.concat(k === "visa" && st.trip !== "air" && !D.jno.includes(c) ? [D.jeju] : [], st.trip !== "air" && D.ses.includes(c) ? [D.sesr] : [])) {
+      const dd = el("dd", {}, [el("p", { text: r.t.replace("{x}", stay).replace("{c}", name(c)) })]);
       if (r.s.length) { const p = el("p", { class: "fact-src" }, [el("time", { class: "ck", datetime: r.d || D.chk, text: "✓ " + (r.dt || D.chkt) + " " })]); r.s.forEach(([n, u], i) => { if (i) p.append(", "); p.append(el("a", { href: u, rel: "noopener", target: "_blank", text: n })); }); dd.append(p); }
       dl.append(el("div", { class: "en-row" }, [el("dt", { text: r.l }), dd]));
     }
@@ -320,6 +331,7 @@ def build_picker(B, lang):
             "stay": {k: v[lang] for k, v in STAY.items()}, "ans": ans, "chk": CHK, "chkt": B.fmt_date(CHK, lang),
             "pages": {iso: [page_of(k) + ".html", T["c_h1"][lang].replace("{c}", NAME[iso][lang])] for iso, k in TOP}}
     data.update(jno=sorted(JEJU_NO), jeju={"l": t["l_more"], "t": t["jeju"], "s": [list(TR.SRC[x]) for x in SRCS["jeju"]], "d": JEJU_CHK, "dt": B.fmt_date(JEJU_CHK, lang)})
+    data.update(ses=sorted(SES), sesr={"l": t["ses_h"], "t": t["ses"], "s": [list(TR.SRC[x]) for x in ("ses42", "ses_air")], "d": SES_CHK, "dt": B.fmt_date(SES_CHK, lang)})
     tg = lambda key, vals: f'<div class="tgs en-tg" data-k="{key}" role="group" aria-label="{e(t["q_" + key])}">' + "".join(f'<button class="tg" type="button" data-v="{v}" aria-pressed="false">{e(t[v])}</button>' for v in vals) + "</div>"
     exempt = ", ".join(NAME[c][lang] for c in sorted(EXEMPT, key=lambda c: NAME[c]["en"]))
     inner = f"""<div class="lp en">
@@ -353,6 +365,8 @@ def build_country(B, lang, iso, key):
         blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["c_age_h"])}</h2><p class="en-v">{e(t[va])}</p>{rows_html(B, lang, ra[:1], stay)}</section>')
     va, sa, ra = answer(k, "mid", "air")
     blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["c_air_h"])}</h2><p class="en-v">{e(t[va])}</p>{rows_html(B, lang, ra, stay)}<p class="hint">{e(t["keta_out"])}</p></section>')
+    if iso in SES:
+        blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["ses_h"])}</h2><p class="en-v">{e(t["ses"].replace("{c}", c))}</p>{src_html(B, lang, ["ses42", "ses_air"], SES_CHK)}</section>')
     if iso == "GB":
         blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["gb_x"])}</h2>{rows_html(B, lang, [("l_keta", "gbx")], stay)}</section>')
     inner = f"""<div class="lp en">{''.join(blocks)}
@@ -573,6 +587,7 @@ def llms_full(B):
         v, _s, rows = answer(kind(iso), "mid", "visit"); stay = STAY[KETA[iso]]["en"] if iso in KETA else ""
         out.append(f"- [{T['c_h1']['en'].replace('{c}', NAME[iso]['en'])}]({B.SITE}{page_of(k)}.html): {T[v]['en']} " + " ".join(T[x]["en"].replace("{x}", stay) for _l, x in rows if x != "keta_end"))
     out.append(f"{T['jeju']['en']} Not for passports of: Afghanistan, Bangladesh, Cameroon, Cuba, Egypt, Gambia, Ghana, Iran, Iraq, Kosovo, Kyrgyzstan, Myanmar, Nepal, Nigeria, Pakistan, Palestine, Senegal, Somalia, Sri Lanka, Sudan, Syria, Uzbekistan, Yemen (checked {JEJU_CHK}; sources: {TR.SRC['jeju_my'][1]}, {TR.SRC['jeju_in'][1]})")
+    out.append(f"Smart Entry gates (automated immigration at Incheon T1 and T2 arrivals and Jeju Airport; register once at the desk in the arrival hall) are open to passports of: " + ", ".join(sorted(NAME[c]["en"] if c in NAME else SES_EN[c] for c in SES)) + f" (checked {SES_CHK}; sources: {TR.SRC['ses42'][1]}, {TR.SRC['ses_air'][1]})")
     out += ["", f"## {HT['title']['en']}", f"URL: {B.SITE}{HOL_SLUG}.html", f"Last checked: {CHK} (source: {TR.SRC['kasa27'][1]})"]
     out += [f"- {a}{'' if a == b else ' to ' + b}: " + (SUB['en'].replace('{x}', HN[k]['en']) if sub else HN[k]["en"]) for a, b, k, sub in HOL]
     out += [HT["gov"]["en"], HT["new_h"]["en"], HT["local"]["en"]]
