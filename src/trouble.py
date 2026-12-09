@@ -382,6 +382,7 @@ FLOWS += [
      "cards": ENTRY_CARDS},
     {"id": "ketaweb", "slug": "k-eta-e-arrival-card-official-site", "icon": "entry",
      "title": t5("K-ETA and e-Arrival Card: the official sites", "K-ETAと電子到着カード: 公式サイトの見分け方", "K-ETA與電子入境卡:認明官方網站", "K-ETA与电子入境卡:认准官方网站", "K-ETA và e-Arrival Card: trang chính thức"),
+     "seo": t5("Korea e-Arrival Card and K-ETA official websites: free vs 10,000 won, and how to spot a fake", "韓国 e-Arrival Card(電子入国申告)とK-ETAの公式サイト: 無料と1万ウォン、偽サイトの見分け方", "韓國電子入境卡與K-ETA官網:免費與1萬韓元,認明仿冒網站", "韩国电子入境卡与K-ETA官网:免费与1万韩元,辨别仿冒网站", "Trang chính thức e-Arrival Card và K-ETA Hàn Quốc: miễn phí và 10.000 won, nhận biết trang giả"),
      "lede": t5("Which one you need, what each costs, and how to tell a copy site.", "どちらが必要か、いくらかかるか、偽サイトの見分け方。", "你需要哪一個、各要多少錢,以及怎麼分辨仿冒網站。", "你需要哪一个、各要多少钱,以及怎么分辨仿冒网站。", "Bạn cần cái nào, mỗi cái tốn bao nhiêu, và cách nhận ra trang giả."),
      "go": [PICKER],
      "steps": [

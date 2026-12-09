@@ -452,6 +452,12 @@ def main():
         far = b.js(setv + "('2030-01-10T12:00')")
         soon = b.js(setv + "(new Date(Date.now() + 39 * 3600e3).toISOString().slice(0, 16))")
         check("Jan 7" in far and "12:00" in far and far.endswith("wait") and soon.endswith("open"), "arrival helper works out the 72-hour window in Korea time", far)
+        # Its reminder: a calendar file that rings when the window opens (7 Jan 2030 12:00 Korea time = 03:00 UTC), shown only while the window is still ahead.
+        bell = b.js(setv + "(new Date(Date.now() + 39 * 3600e3).toISOString().slice(0, 16))") and b.js("document.querySelector('.ar-bell').hidden")
+        b.js(setv + "('2030-01-10T12:00')")
+        ics = b.js("""(() => { let blob; URL.createObjectURL = x => { blob = x; return 'blob:x'; }; window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; window.__ev = [];
+          const btn = document.querySelector('.ar-bell'), shown = !btn.hidden; btn.click(); return blob.text().then(t => shown + '|' + /DTSTART:20300107T030000Z/.test(t) + '|' + /TRIGGER:PT0S/.test(t) + '|' + window.__ev.join(',')); })()""")
+        check(bell and ics == "true|true|true|arrival-remind", "the arrival helper's reminder rings when the window opens, in UTC, and counts once", f"{bell} / {ics}")
         b.js("localStorage.removeItem('emk-landing')")
         # Passport picker and 2027 holidays: the reader's own pick, trip dates and calendar file count once each as help done; the stored pick shown on load does not.
         spy = "window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; true"
