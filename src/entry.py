@@ -60,17 +60,22 @@ NAME = {  # only where a page prints a country's name without the browser's help
     "NL": t5("Netherlands", "オランダ", "荷蘭", "荷兰", "Hà Lan"), "NZ": t5("New Zealand", "ニュージーランド", "紐西蘭", "新西兰", "New Zealand"),
     "NO": t5("Norway", "ノルウェー", "挪威", "挪威", "Na Uy"), "PL": t5("Poland", "ポーランド", "波蘭", "波兰", "Ba Lan"),
     "SG": t5("Singapore", "シンガポール", "新加坡", "新加坡", "Singapore"), "ES": t5("Spain", "スペイン", "西班牙", "西班牙", "Tây Ban Nha"),
-    "SE": t5("Sweden", "スウェーデン", "瑞典", "瑞典", "Thụy Điển"), "TW": t5("Taiwan", "台湾", "臺灣", "台湾", "Đài Loan"),
+    "SE": t5("Sweden", "スウェーデン", "瑞典", "瑞典", "Thụy Điển"), "TW": t5("Taiwan", "台湾", "台灣", "台湾", "Đài Loan"),
     "GB": t5("United Kingdom", "イギリス", "英國", "英国", "Anh"), "US": t5("United States", "アメリカ", "美國", "美国", "Hoa Kỳ"),
     "MY": t5("Malaysia", "マレーシア", "馬來西亞", "马来西亚", "Malaysia"), "PH": t5("Philippines", "フィリピン", "菲律賓", "菲律宾", "Philippines"),
     "IN": t5("India", "インド", "印度", "印度", "Ấn Độ"), "VN": t5("Vietnam", "ベトナム", "越南", "越南", "Việt Nam"),
     "CN": t5("China", "中国", "中國大陸", "中国", "Trung Quốc"),
     "TH": t5("Thailand", "タイ", "泰國", "泰国", "Thái Lan"), "ID": t5("Indonesia", "インドネシア", "印尼", "印度尼西亚", "Indonesia"),
+    "RU": t5("Russia", "ロシア", "俄羅斯", "俄罗斯", "Nga"), "KZ": t5("Kazakhstan", "カザフスタン", "哈薩克", "哈萨克斯坦", "Kazakhstan"),
+    "MX": t5("Mexico", "メキシコ", "墨西哥", "墨西哥", "Mexico"), "BR": t5("Brazil", "ブラジル", "巴西", "巴西", "Brazil"),
+    "TR": t5("Turkey", "トルコ", "土耳其", "土耳其", "Thổ Nhĩ Kỳ"), "ZA": t5("South Africa", "南アフリカ", "南非", "南非", "Nam Phi"),
 }
-# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01; the last five 2026-12-05).
+# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01; HK-FR 2026-12-05; RU-ZA 2026-12-08, "korea visa for <people>" 8-10 suggestions each).
 TOP = [("US", "us"), ("GB", "uk"), ("CA", "canada"), ("AU", "australia"), ("SG", "singapore"), ("MY", "malaysia"),
        ("PH", "philippines"), ("IN", "india"), ("VN", "vietnam"), ("CN", "china"), ("JP", "japan"), ("TW", "taiwan"),
-       ("HK", "hong-kong"), ("TH", "thailand"), ("ID", "indonesia"), ("DE", "germany"), ("FR", "france")]
+       ("HK", "hong-kong"), ("TH", "thailand"), ("ID", "indonesia"), ("DE", "germany"), ("FR", "france"),
+       ("RU", "russia"), ("KZ", "kazakhstan"), ("NZ", "new-zealand"), ("IT", "italy"), ("ES", "spain"), ("MX", "mexico"), ("BR", "brazil"),
+       ("TR", "turkey"), ("ZA", "south-africa")]
 page_of = lambda key: f"korea-entry-{key}-passport"
 
 T = {
@@ -80,7 +85,7 @@ T = {
                "選護照、年齡和行程,就知道要不要K-ETA、入境卡或簽證,以及能待多久。",
                "选护照、年龄和行程,就知道要不要K-ETA、入境卡或签证,以及能待多久。",
                "Chọn hộ chiếu, độ tuổi và kiểu chuyến đi để biết bạn có cần K-ETA, tờ khai nhập cảnh hay thị thực, và được ở bao lâu."),
-    "seo": t5("Do I need K-ETA? Korea entry rules by passport for 2027", "韓国にK-ETAは必要?パスポート別の入国ルール2027", "去韓國要K-ETA嗎?依護照查2027入境規定", "去韩国要K-ETA吗?按护照查2027入境规定", "Có cần K-ETA không? Quy định nhập cảnh Hàn Quốc 2027 theo hộ chiếu"),
+    "seo": t5("K-ETA exempt countries 2027: the 22 passports, and entry rules for yours", "K-ETA免除国2027年一覧(22か国)とパスポート別の入国ルール", "K-ETA免除國家2027(22國)與依護照查入境規定", "K-ETA豁免国家2027(22国)与按护照查入境规定", "Có cần K-ETA không? Quy định nhập cảnh Hàn Quốc 2027 theo hộ chiếu"),
     "desc": t5("Tap your passport: K-ETA, arrival card or visa, and how long you can stay, from the official K-ETA list read on 1 Dec 2026.",
                "パスポートを選ぶだけ。K-ETA・到着カード・ビザの要否と滞在できる期間を、2026年12月1日に読んだ公式K-ETAリストから。",
                "點選護照:要不要K-ETA、入境卡或簽證,能待多久,依2026年12月1日查閱的K-ETA官方名單。",
@@ -161,6 +166,12 @@ T = {
              "例外有兩個:指定旅行社招募的3人以上團體,到2027年12月31日可免簽入境最長15天;濟州島則讓中國公民免簽停留最長30天。",
              "例外有两个:指定旅行社招募的3人以上团体,到2027年12月31日可免签入境最长15天;济州岛则让中国公民免签停留最长30天。",
              "Có hai ngoại lệ: đoàn du lịch từ 3 người trở lên đặt qua công ty lữ hành được chỉ định có thể nhập cảnh miễn thị thực tối đa 15 ngày đến 31/12/2027, và đảo Jeju cho công dân Trung Quốc ở miễn thị thực tối đa 30 ngày."),
+    "ses_h": t5("Faster immigration: Smart Entry gates", "入国審査を早く: 自動化ゲート(SES)", "更快入境:自動通關閘門(SES)", "更快入境:自动通关闸机(SES)", "Nhập cảnh nhanh hơn: cổng tự động (SES)"),
+    "ses": t5("{c} passports can use Korea's automated immigration gates (Smart Entry Service) at Incheon Airport, in the Terminal 1 and 2 arrival halls, and at Jeju Airport. Register once at the registration desk in the arrival hall, then go through a gate instead of the queue.",
+              "{c}のパスポートは、仁川空港(第1・第2ターミナルの入国審査場)と済州空港で、韓国の自動入国審査ゲート(SES)を使えます。入国審査場の登録カウンターで一度登録すれば、列に並ばずにゲートを通れます。",
+              "持{c}護照可在仁川機場(第一、第二航廈入境審查區)和濟州機場使用韓國自動通關閘門(SES)。在入境審查區的登記櫃台登記一次,就能不排隊直接走閘門。",
+              "持{c}护照可在仁川机场(第一、第二航站楼入境审查区)和济州机场使用韩国自动通关闸机(SES)。在入境审查区的登记柜台登记一次,就能不排队直接走闸机。",
+              "Hộ chiếu {c} được dùng cổng nhập cảnh tự động của Hàn Quốc (SES) tại sân bay Incheon, khu nhập cảnh nhà ga 1 và 2, và sân bay Jeju. Đăng ký một lần tại quầy đăng ký trong khu nhập cảnh, rồi đi qua cổng thay vì xếp hàng."),
     "jeju": t5("Jeju exception: fly straight to Jeju from abroad, with no stop elsewhere in Korea, and you can visit Jeju for tourism for up to 30 days without a visa. You stay on Jeju; the rest of Korea still needs a visa.",
                "済州島の例外: 海外から済州へ直行し(韓国のほかの場所を経由しない)、観光なら最長30日ビザなしで済州島に滞在できます。済州島から出られず、韓国のほかの地域にはビザが必要です。",
                "濟州島例外:從海外直飛濟州(不經韓國其他地方),觀光可免簽在濟州島停留最長30天。只能待在濟州島,去韓國其他地方仍要簽證。",
@@ -189,6 +200,9 @@ T = {
     "c_h1": t5("Korea entry rules for {c} passports (2027)", "{c}のパスポートで韓国へ: 入国ルール(2027年)", "{c}護照入境韓國規定(2027)", "{c}护照入境韩国规定(2027)", "Quy định nhập cảnh Hàn Quốc cho hộ chiếu {c} (2027)"),
     "c_seo_k": t5("Do {c} passport holders need a visa or K-ETA for Korea in 2027?", "{c}のパスポートで韓国旅行、ビザ・K-ETAは必要?(2027年)", "{c}護照去韓國免簽嗎?要K-ETA嗎?(2027)", "{c}护照去韩国免签吗?要K-ETA吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc có cần visa hay K-ETA không? (2027)"),
     "c_seo_v": t5("Do {c} passport holders need a visa for Korea in 2027?", "{c}のパスポートで韓国旅行、ビザは必要?(2027年)", "{c}護照去韓國要簽證嗎?(2027)", "{c}护照去韩国要签证吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc có cần visa không? (2027)"),
+    "c_seo_j": t5("Do {c} passport holders need a visa for Korea and Jeju in 2027?", "{c}のパスポートで韓国・済州島、ビザは必要?(2027年)", "{c}護照去韓國、濟州島要簽證嗎?(2027)", "{c}护照去韩国、济州岛要签证吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc, đảo Jeju có cần visa không? (2027)"),
+    "c_seo_x": t5("Do {c} passport holders need K-ETA or the e-Arrival Card for Korea in 2027?", "{c}のパスポートで韓国旅行、K-ETA・入国カードは必要?(2027年)", "{c}護照去韓國要K-ETA或電子入境卡嗎?(2027)", "{c}护照去韩国要K-ETA或电子入境卡吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc có cần K-ETA hay e-Arrival Card không? (2027)"),
+    "c_seo_cn": t5("Korea visa-free for Chinese citizens? Group tours 15 days and Jeju 30 days (2027)", "中国のパスポートで韓国旅行、ビザは必要?団体15日・済州島30日の免除(2027年)", "中國大陸護照去韓國免簽嗎?團體15天、濟州島30天(2027)", "韩国免签吗?中国护照:团体免签15天、济州岛免签30天(2027)", "Hộ chiếu Trung Quốc đi Hàn Quốc có cần visa không? Đoàn 15 ngày, Jeju 30 ngày (2027)"),
     "c_lede": t5("For a visitor aged 18 to 64. Younger, older or only changing planes? See below.", "18〜64歳の旅行者の場合です。年齢が違うときや乗り継ぎだけのときは下を見てください。", "以18到64歲的旅客為準。年齡不同或只轉機,請看下方。", "以18到64岁的旅客为准。年龄不同或只转机,请看下方。", "Áp dụng cho khách từ 18 đến 64 tuổi. Nhỏ hơn, lớn hơn hoặc chỉ đổi máy bay? Xem bên dưới."),
     "c_age_h": t5("Aged 17 or younger, or 65 or older", "17歳以下か65歳以上なら", "17歲以下或65歲以上", "17岁以下或65岁以上", "Từ 17 tuổi trở xuống hoặc từ 65 tuổi trở lên"),
     "c_air_h": t5("Only changing planes", "乗り継ぎだけなら", "只轉機", "只转机", "Chỉ đổi máy bay"),
@@ -208,6 +222,11 @@ SRCS = {"keta_exempt": ["keta_ext", "keta_vk"], "keta_end": ["keta_ext"], "keta_
 # Jeju: visa-required passports may fly straight to Jeju without a visa, except these 23 (Ministry of Justice list in the notices above).
 JEJU_NO = set("AF BD CM CU EG GM GH IR IQ XK KG MM NG NP PK PS SN SO LK SD SY UZ YE".split())
 JEJU_CHK = "2026-12-05"  # day the Jeju notices were read
+# Smart Entry gates (automated immigration): 4 passports from 3 Nov 2025, 14 more from 1 Dec 2025, 24 more from 16 Mar 2026 (Ministry of Justice release of 16 Mar 2026). The US is not on it.
+SES = set("DE TW HK MO JP SG AE MX CZ GB FI FR HU IT NL PT AU NZ GR DK LV RO LU LT MT BE BG SE ES SK SI IE EE AT HR CY PL NO LI CH IS CA".split())
+SES_CHK = "2026-12-08"  # day the releases were read
+SES_EN = dict(x.split(":") for x in "AE:United Arab Emirates,BG:Bulgaria,CH:Switzerland,CY:Cyprus,CZ:Czechia,EE:Estonia,GR:Greece,HR:Croatia,HU:Hungary,IE:Ireland,IS:Iceland,LI:Liechtenstein,LT:Lithuania,LU:Luxembourg,LV:Latvia,MT:Malta,MX:Mexico,PT:Portugal,RO:Romania,SI:Slovenia,SK:Slovakia".split(","))  # llms-full only; pages use the browser's names
+assert len(SES) == 42 and SES <= set(ALL) and set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split()) <= SES  # the SES screen says "all 27 EU countries"
 CHK_OF = {"jeju": JEJU_CHK}
 assert len(JEJU_NO) == 23 and JEJU_NO <= set(ALL)
 
@@ -253,7 +272,7 @@ def rows_html(B, lang, rows, stay=""):
 def links_html(B, lang):
     """Trouble screens and the K-ETA guide, as rows."""
     slug = next(sl for tid, sl, _ in B.TASK_META if tid == "entry")
-    rows = [(f["slug"], f["title"][lang]) for f in TR.FLOWS if f["id"] in ("keta", "ketaweb")] + [(slug, B.SHORT[lang]["tasks"]["entry"])]
+    rows = [(f["slug"], f["title"][lang]) for f in TR.FLOWS if f["id"] in ("keta", "ketaweb", "ses")] + [(slug, B.SHORT[lang]["tasks"]["entry"])]
     li = "".join(f'<li><a href="{s}.html"><span class="ic">{B.icon("entry")}</span><span>{B.e(t)}</span></a></li>' for s, t in rows)
     return f'<section class="sec"><h2 class="mc-h">{B.e(T["trouble_h"][lang])}</h2><ul class="glist">{li}</ul></section>'
 
@@ -282,8 +301,8 @@ PICK_JS = r"""
     const k = D.kind[c] || (c === "CN" ? "cn" : "visa"), a = D.ans[k][st.age][st.trip], stay = D.stay[D.keta[c]] || "";
     out.append(el("div", { class: "rf-now en-now " + a.s }, [el("p", { class: "rf-lbl", text: name(c) }), el("p", { text: a.v })]));
     const dl = el("dl", { class: "en-rows" });
-    for (const r of a.r.concat(k === "visa" && st.trip !== "air" && !D.jno.includes(c) ? [D.jeju] : [])) {
-      const dd = el("dd", {}, [el("p", { text: r.t.replace("{x}", stay) })]);
+    for (const r of a.r.concat(k === "visa" && st.trip !== "air" && !D.jno.includes(c) ? [D.jeju] : [], st.trip !== "air" && D.ses.includes(c) ? [D.sesr] : [])) {
+      const dd = el("dd", {}, [el("p", { text: r.t.replace("{x}", stay).replace("{c}", name(c)) })]);
       if (r.s.length) { const p = el("p", { class: "fact-src" }, [el("time", { class: "ck", datetime: r.d || D.chk, text: "✓ " + (r.dt || D.chkt) + " " })]); r.s.forEach(([n, u], i) => { if (i) p.append(", "); p.append(el("a", { href: u, rel: "noopener", target: "_blank", text: n })); }); dd.append(p); }
       dl.append(el("div", { class: "en-row" }, [el("dt", { text: r.l }), dd]));
     }
@@ -313,6 +332,7 @@ def build_picker(B, lang):
             "stay": {k: v[lang] for k, v in STAY.items()}, "ans": ans, "chk": CHK, "chkt": B.fmt_date(CHK, lang),
             "pages": {iso: [page_of(k) + ".html", T["c_h1"][lang].replace("{c}", NAME[iso][lang])] for iso, k in TOP}}
     data.update(jno=sorted(JEJU_NO), jeju={"l": t["l_more"], "t": t["jeju"], "s": [list(TR.SRC[x]) for x in SRCS["jeju"]], "d": JEJU_CHK, "dt": B.fmt_date(JEJU_CHK, lang)})
+    data.update(ses=sorted(SES), sesr={"l": t["ses_h"], "t": t["ses"], "s": [list(TR.SRC[x]) for x in ("ses42", "ses_air")], "d": SES_CHK, "dt": B.fmt_date(SES_CHK, lang)})
     tg = lambda key, vals: f'<div class="tgs en-tg" data-k="{key}" role="group" aria-label="{e(t["q_" + key])}">' + "".join(f'<button class="tg" type="button" data-v="{v}" aria-pressed="false">{e(t[v])}</button>' for v in vals) + "</div>"
     exempt = ", ".join(NAME[c][lang] for c in sorted(EXEMPT, key=lambda c: NAME[c]["en"]))
     inner = f"""<div class="lp en">
@@ -324,6 +344,7 @@ def build_picker(B, lang):
 <section class="sec"><h2 class="mc-h">{e(t['exempt_h'])}</h2><p>{e(exempt)}</p>{src_html(B, lang, ['keta_ext', 'keta_vk'])}</section>
 <section class="sec"><h2 class="mc-h">{e(t['l_more'])}</h2><p>{e(t['others'])}</p>{src_html(B, lang, SRCS['others'])}<p class="hint">{e(t['note'])}</p>{src_html(B, lang, ['keta_list'])}</section>
 {top_list(B, lang)}
+{holiday_row(B, lang)}
 {links_html(B, lang)}
 </div>
 <script type="application/json" id="en-data">{js_json(data)}</script>"""
@@ -337,27 +358,31 @@ def build_country(B, lang, iso, key):
     e = B.e; L = B.LANGS[lang]; t = {k: v[lang] for k, v in T.items()}; c = NAME[iso][lang]; k = kind(iso)
     stay = STAY[KETA[iso]][lang] if iso in KETA else ""
     v, s, rows = answer(k, "mid", "visit")
-    if k == "visa" and iso not in JEJU_NO: rows = rows + [("l_more", "jeju")]
+    jj = k == "visa" and iso not in JEJU_NO  # searchers ask "jeju visa free for <country>", so these pages name Jeju in the title
+    if jj: rows = rows + [("l_more", "jeju")]
     blocks = [f'<div class="rf-now en-now {s}"><p class="rf-lbl">{e(c)}</p><p>{e(t[v])}</p></div>{rows_html(B, lang, rows, stay)}']
     if k == "keta":
         va, sa, ra = answer(k, "u18", "visit")
         blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["c_age_h"])}</h2><p class="en-v">{e(t[va])}</p>{rows_html(B, lang, ra[:1], stay)}</section>')
     va, sa, ra = answer(k, "mid", "air")
     blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["c_air_h"])}</h2><p class="en-v">{e(t[va])}</p>{rows_html(B, lang, ra, stay)}<p class="hint">{e(t["keta_out"])}</p></section>')
+    if iso in SES:
+        blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["ses_h"])}</h2><p class="en-v">{e(t["ses"].replace("{c}", c))}</p>{src_html(B, lang, ["ses42", "ses_air"], SES_CHK)}<ul class="glist"><li><a href="korea-smart-entry-service.html"><span class="ic">{B.icon("entry")}</span><span>{e(next(f["title"][lang] for f in TR.FLOWS if f["id"] == "ses"))}</span></a></li></ul></section>')
     if iso == "GB":
         blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["gb_x"])}</h2>{rows_html(B, lang, [("l_keta", "gbx")], stay)}</section>')
     inner = f"""<div class="lp en">{''.join(blocks)}
 <p><a class="btn" href="{SLUG}.html">{e(t['c_pick'])}</a></p>
+{holiday_row(B, lang)}
 {links_html(B, lang)}
 {top_list(B, lang, skip=iso)}
 <p class="hint">{e(t['note'])}</p></div>"""
     h1 = t["c_h1"].replace("{c}", c)
-    seo = t["c_seo_v" if k in ("visa", "cn") else "c_seo_k"].replace("{c}", c)
+    seo = t["c_seo_j" if jj else "c_seo_cn" if k == "cn" else "c_seo_v" if k == "visa" else "c_seo_x" if k == "exempt" else "c_seo_k"].replace("{c}", c)
     card_row = next(x for l, x in rows if l == "l_card"); stay_row = next(x for l, x in rows if l == "l_stay")
     stay_txt = T[stay_row][lang].replace("{x}", stay) + " " if stay else ""  # the title asks about a visa too
-    desc = f"{t[v]} {stay_txt}{T[card_row][lang]}"[:300]
+    desc = f"{t[v]} {stay_txt}{t['jeju'] + ' ' if jj else t['cn'] + ' ' if k == 'cn' else ''}{T[card_row][lang]}"[:300]
     path = L["dir"] + page_of(key) + ".html"
-    faq = [(seo, " ".join([t[v]] + [T[x][lang].replace("{x}", stay) for l, x in rows if l in ("l_keta", "l_visa") or (l == "l_stay" and stay)])),
+    faq = [(seo, " ".join([t[v]] + [T[x][lang].replace("{x}", stay) for l, x in rows if l in ("l_keta", "l_visa") or (l == "l_stay" and stay) or x in ("jeju", "cn")])),
            (t["c_q_card"].replace("{c}", c), T[card_row][lang]), (t["c_q_stay"].replace("{c}", c), T[stay_row][lang].replace("{x}", stay))]
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": B.SITE + path, "url": B.SITE + path, "name": h1, "inLanguage": L["html_lang"], "lastReviewed": CHK,
           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
@@ -545,6 +570,11 @@ def entry_links(B, lang):
     return f'<section class="sec"><ul class="glist">{li}</ul></section>'
 
 
+def holiday_row(B, lang):
+    """Passport pages: trip dates next, so the 2027 holidays page is one tap away."""
+    return f'<section class="sec"><ul class="glist"><li><a href="{HOL_SLUG}.html"><span class="ic">{B.icon("cal")}</span><span>{B.e(HT["title"][lang])}</span></a></li></ul></section>'
+
+
 def holiday_link(B, lang):
     return f'<p class="hd-link"><a href="{HOL_SLUG}.html">{B.e(HT["title"][lang])}</a></p>'
 
@@ -558,6 +588,7 @@ def llms_full(B):
         v, _s, rows = answer(kind(iso), "mid", "visit"); stay = STAY[KETA[iso]]["en"] if iso in KETA else ""
         out.append(f"- [{T['c_h1']['en'].replace('{c}', NAME[iso]['en'])}]({B.SITE}{page_of(k)}.html): {T[v]['en']} " + " ".join(T[x]["en"].replace("{x}", stay) for _l, x in rows if x != "keta_end"))
     out.append(f"{T['jeju']['en']} Not for passports of: Afghanistan, Bangladesh, Cameroon, Cuba, Egypt, Gambia, Ghana, Iran, Iraq, Kosovo, Kyrgyzstan, Myanmar, Nepal, Nigeria, Pakistan, Palestine, Senegal, Somalia, Sri Lanka, Sudan, Syria, Uzbekistan, Yemen (checked {JEJU_CHK}; sources: {TR.SRC['jeju_my'][1]}, {TR.SRC['jeju_in'][1]})")
+    out.append(f"Smart Entry gates (automated immigration at Incheon T1 and T2 arrivals and Jeju Airport; register once at the desk in the arrival hall) are open to passports of: " + ", ".join(sorted(NAME[c]["en"] if c in NAME else SES_EN[c] for c in SES)) + f" (checked {SES_CHK}; sources: {TR.SRC['ses42'][1]}, {TR.SRC['ses_air'][1]})")
     out += ["", f"## {HT['title']['en']}", f"URL: {B.SITE}{HOL_SLUG}.html", f"Last checked: {CHK} (source: {TR.SRC['kasa27'][1]})"]
     out += [f"- {a}{'' if a == b else ' to ' + b}: " + (SUB['en'].replace('{x}', HN[k]['en']) if sub else HN[k]["en"]) for a, b, k, sub in HOL]
     out += [HT["gov"]["en"], HT["new_h"]["en"], HT["local"]["en"]]

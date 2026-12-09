@@ -48,10 +48,14 @@ SRC = {
     "eac_help": ("e-Arrival Card official notice: where to ask (8 Jan 2025)", "https://www.e-arrivalcard.go.kr/portal/board/viewBoardDetail.do?bbsId=0000000007&eacBbsKndCd=1&pageIndex=1&flId="),
     "cngroup": ("Consulate General of Korea in Qingdao: visa-free entry for Chinese tour groups extended to 31 Dec 2027 (24 Nov 2026)", "https://www.mofa.go.kr/cn-qingdao-ko/brd/m_24477/view.do?seq=1357062"),
     "cnplan": ("Ministry of Foreign Affairs: visa-free plan for Chinese tour groups of 3 or more, up to 15 days (7 Sep 2025)", "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376381"),
+    "ses42": ("Ministry of Justice: Smart Entry gates open to 42 countries and regions (16 Mar 2026)", "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156749220"),
+    "ses_pilot": ("Ministry of Justice: register in the Incheon arrival hall, then use the gates (3 Nov 2025)", "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156724734"),
+    "ses_air": ("Korea.kr: Smart Entry gates at Incheon Terminal 1 and 2 arrivals and Jeju Airport (2 Jun 2026)", "https://www.korea.kr/multi/visualNewsView.do?newsId=148965637"),
     "jeju_my": ("Embassy of Korea in Malaysia: visa-free entry to Jeju Island, direct flights only, 23 countries left out (23 Apr 2026)", "https://overseas.mofa.go.kr/my-en/brd/m_1914/view.do?seq=761555"),
     "jeju_in": ("Consulate General of Korea in Mumbai: Jeju visa-free entry, up to 30 days, stay on Jeju (7 Jun 2024)", "https://overseas.mofa.go.kr/in-mumbai-en/brd/m_1978/view.do?seq=759205"),
 }
 C12 = "2026-12-01"   # day the K-ETA and e-Arrival Card facts above were read
+C_SES = "2026-12-08"  # day the Smart Entry releases were read (entry.SES has the 42 codes)
 
 # A step: {"t": text, "src": [SRC keys or "guide:<task id>"], "d": check date (omit for plain advice), "call": number, "guide": task id}
 S = lambda text, src=None, d=None, call=None, guide=None: {"t": text, "src": src or [], "d": d, "call": call, "guide": guide}
@@ -424,6 +428,7 @@ FLOWS += [
      "cards": ENTRY_CARDS},
     {"id": "ketaweb", "slug": "k-eta-e-arrival-card-official-site", "icon": "entry",
      "title": t5("K-ETA and e-Arrival Card: the official sites", "K-ETAと電子到着カード: 公式サイトの見分け方", "K-ETA與電子入境卡:認明官方網站", "K-ETA与电子入境卡:认准官方网站", "K-ETA và e-Arrival Card: trang chính thức"),
+     "seo": t5("Korea e-Arrival Card and K-ETA official websites: free vs 10,000 won, and how to spot a fake", "韓国 e-Arrival Card(電子入国申告)とK-ETAの公式サイト: 無料と1万ウォン、偽サイトの見分け方", "韓國電子入境卡與K-ETA官網:免費與1萬韓元,認明仿冒網站", "韩国电子入境卡与K-ETA官网:免费与1万韩元,辨别仿冒网站", "Trang chính thức e-Arrival Card và K-ETA Hàn Quốc: miễn phí và 10.000 won, nhận biết trang giả"),
      "lede": t5("Which one you need, what each costs, and how to tell a copy site.", "どちらが必要か、いくらかかるか、偽サイトの見分け方。", "你需要哪一個、各要多少錢,以及怎麼分辨仿冒網站。", "你需要哪一个、各要多少钱,以及怎么分辨仿冒网站。", "Bạn cần cái nào, mỗi cái tốn bao nhiêu, và cách nhận ra trang giả."),
      "go": [PICKER],
      "steps": [
@@ -459,7 +464,7 @@ FLOWS += [
            ["eac_who", "eac_faq"], C12),
          S(t5("Until 31 Dec 2027, 22 countries and regions (the US, the UK, Japan, Taiwan and others) can skip K-ETA. They hand in the arrival card instead, or get a K-ETA, which replaces it.",
               "2027年12月31日までは、22の国・地域(アメリカ、イギリス、日本、台湾など)はK-ETAが不要です。代わりに到着カードを出すか、K-ETAを取れば到着カードは不要になります。",
-              "到2027年12月31日,22個國家和地區(美國、英國、日本、臺灣等)可免K-ETA。改填入境卡,或申請K-ETA就不必填入境卡。",
+              "到2027年12月31日,22個國家和地區(美國、英國、日本、台灣等)可免K-ETA。改填入境卡,或申請K-ETA就不必填入境卡。",
               "到2027年12月31日,22个国家和地区(美国、英国、日本、台湾等)可免K-ETA。改填入境卡,或申请K-ETA就不必填入境卡。",
               "Đến 31/12/2027, 22 quốc gia và vùng lãnh thổ (Mỹ, Anh, Nhật Bản, Đài Loan và các nơi khác) được miễn K-ETA. Họ nộp tờ khai nhập cảnh thay vào đó, hoặc xin K-ETA để khỏi nộp tờ khai."),
            ["keta_ext", "keta_vk"], C12, guide="entry"),
@@ -471,6 +476,42 @@ FLOWS += [
            ["eac_faq", "keta_faq"], C12),
      ],
      "cards": ENTRY_CARDS},
+    {"id": "ses", "slug": "korea-smart-entry-service", "icon": "entry",
+     "title": t5("Smart Entry gates: skip the immigration queue", "自動化ゲート(SES): 入国審査の列を避ける", "自動通關閘門(SES):不用排入境審查", "自动通关闸机(SES):不用排入境审查", "Cổng tự động (SES): khỏi xếp hàng nhập cảnh"),
+     "seo": t5("Korea Smart Entry Service (SES): the 42 eligible countries and how to register (2026)", "韓国の自動化ゲート(SES): 対象42か国・地域と登録方法(2026年)", "韓國自動通關(SES):42個適用國家地區與登記方式(2026)", "韩国自动通关(SES):42个适用国家地区与登记方式(2026)", "Cổng tự động SES Hàn Quốc: 42 nước được dùng và cách đăng ký (2026)"),
+     "lede": t5("Who can use them, where they are, and the one-time registration.", "使える人、場所、1回だけの登録。", "誰能用、在哪裡、只要登記一次。", "谁能用、在哪里、只要登记一次。", "Ai được dùng, ở đâu, và đăng ký một lần."),
+     "go": [PICKER],
+     "steps": [
+         S(t5("Passports of 42 countries and regions: all 27 EU countries, Norway, Switzerland, Iceland, Liechtenstein, the UK, Canada, Mexico, Japan, Taiwan, Hong Kong, Macao, Singapore, the UAE, Australia and New Zealand.",
+              "対象は42の国・地域のパスポートです: EU全27か国、ノルウェー、スイス、アイスランド、リヒテンシュタイン、イギリス、カナダ、メキシコ、日本、台湾、香港、マカオ、シンガポール、アラブ首長国連邦、オーストラリア、ニュージーランド。",
+              "適用42個國家和地區的護照:歐盟全部27國、挪威、瑞士、冰島、列支敦斯登、英國、加拿大、墨西哥、日本、台灣、香港、澳門、新加坡、阿聯、澳洲、紐西蘭。",
+              "适用42个国家和地区的护照:欧盟全部27国、挪威、瑞士、冰岛、列支敦士登、英国、加拿大、墨西哥、日本、台湾、香港、澳门、新加坡、阿联酋、澳大利亚、新西兰。",
+              "Hộ chiếu của 42 quốc gia và vùng lãnh thổ: cả 27 nước EU, Na Uy, Thụy Sĩ, Iceland, Liechtenstein, Anh, Canada, Mexico, Nhật Bản, Đài Loan, Hồng Kông, Ma Cao, Singapore, UAE, Úc và New Zealand."),
+           ["ses42"], C_SES),
+         S(t5("Not on the list, including the US and China: use the staffed immigration lines as usual.",
+              "アメリカや中国など、リストにない国のパスポートは、いつもどおり有人の審査ブースへ。",
+              "不在名單上的護照(包括美國和中國大陸):照常走人工審查櫃台。",
+              "不在名单上的护照(包括美国和中国):照常走人工审查柜台。",
+              "Hộ chiếu không có trong danh sách, kể cả Mỹ và Trung Quốc: đi quầy nhập cảnh có nhân viên như bình thường."),
+           ["ses42"], C_SES),
+         S(t5("Where: Incheon Airport, in the arrival halls of Terminal 1 (east and west) and Terminal 2 (east and west), and Jeju Airport's arrival hall (since 9 Mar 2026). Other airports are not in the official notice.",
+              "場所: 仁川空港の第1ターミナル(東・西)と第2ターミナル(東・西)の入国審査場、済州空港の入国審査場(2026年3月9日から)。ほかの空港は公式の案内にありません。",
+              "地點:仁川機場第一航廈(東、西)和第二航廈(東、西)入境審查區,以及濟州機場入境審查區(2026年3月9日起)。其他機場不在官方說明中。",
+              "地点:仁川机场第一航站楼(东、西)和第二航站楼(东、西)入境审查区,以及济州机场入境审查区(2026年3月9日起)。其他机场不在官方说明中。",
+              "Ở đâu: sân bay Incheon, khu nhập cảnh nhà ga 1 (phía đông và tây) và nhà ga 2 (phía đông và tây), và khu nhập cảnh sân bay Jeju (từ 9/3/2026). Các sân bay khác không có trong thông báo chính thức."),
+           ["ses_air"], C_SES),
+         S(t5("How: register once at the registration desk in the arrival hall, then go straight to a gate instead of the queue.",
+              "方法: 入国審査場の登録カウンターで一度登録し、そのまま列に並ばずゲートへ。",
+              "方法:在入境審查區的登記櫃台登記一次,然後直接走閘門,不用排隊。",
+              "方法:在入境审查区的登记柜台登记一次,然后直接走闸机,不用排队。",
+              "Cách làm: đăng ký một lần tại quầy đăng ký trong khu nhập cảnh, rồi đi thẳng tới cổng thay vì xếp hàng."),
+           ["ses_pilot", "ses_air"], C_SES),
+     ],
+     "cards": [
+         C("자동출입국심사 등록은 어디에서 하나요?", "Where do I register for the Smart Entry gates?", "自動化ゲートの登録はどこでできますか?", "自動通關要在哪裡登記?", "自动通关要在哪里登记?", "Đăng ký cổng tự động ở đâu?"),
+         C("제 여권으로 자동출입국심사대를 이용할 수 있나요?", "Can I use the Smart Entry gates with my passport?", "私のパスポートで自動化ゲートを使えますか?", "我的護照可以走自動通關嗎?", "我的护照可以走自动通关吗?", "Hộ chiếu của tôi có dùng được cổng tự động không?"),
+         C("일반 심사대는 어디예요?", "Where is the regular immigration line?", "通常の審査ブースはどこですか?", "一般審查櫃台在哪裡?", "一般审查柜台在哪里?", "Quầy nhập cảnh thông thường ở đâu?"),
+     ]},
 ]
 TX = {
     "hub_h": t5("What went wrong?", "何がありましたか?", "發生什麼事?", "发生什么事?", "Chuyện gì đã xảy ra?"),
