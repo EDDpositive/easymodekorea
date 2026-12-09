@@ -418,7 +418,7 @@ FLOWS += [
            ["eac_who", "eac_faq"], C12),
          S(t5("Until 31 Dec 2027, 22 countries and regions (the US, the UK, Japan, Taiwan and others) can skip K-ETA. They hand in the arrival card instead, or get a K-ETA, which replaces it.",
               "2027年12月31日までは、22の国・地域(アメリカ、イギリス、日本、台湾など)はK-ETAが不要です。代わりに到着カードを出すか、K-ETAを取れば到着カードは不要になります。",
-              "到2027年12月31日,22個國家和地區(美國、英國、日本、臺灣等)可免K-ETA。改填入境卡,或申請K-ETA就不必填入境卡。",
+              "到2027年12月31日,22個國家和地區(美國、英國、日本、台灣等)可免K-ETA。改填入境卡,或申請K-ETA就不必填入境卡。",
               "到2027年12月31日,22个国家和地区(美国、英国、日本、台湾等)可免K-ETA。改填入境卡,或申请K-ETA就不必填入境卡。",
               "Đến 31/12/2027, 22 quốc gia và vùng lãnh thổ (Mỹ, Anh, Nhật Bản, Đài Loan và các nơi khác) được miễn K-ETA. Họ nộp tờ khai nhập cảnh thay vào đó, hoặc xin K-ETA để khỏi nộp tờ khai."),
            ["keta_ext", "keta_vk"], C12, guide="entry"),
