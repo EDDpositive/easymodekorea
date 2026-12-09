@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="../style.css?v=8a3e8c4a">
+<link rel="stylesheet" href="../style.css?v=a300e0ef">
 <script>window.EMK={"lang": "zh-tw", "up": "../", "t": {"save": "收藏", "saved": "已收藏", "share": "分享", "link_copied": "已複製連結", "saved_toast": "已存到「我的旅程」", "unsaved_toast": "已從「我的旅程」移除", "install": "安裝App,沒有網路也能看指南。", "install_btn": "安裝", "later": "先不要", "update": "這一頁有更新的內容。", "refresh": "重新整理", "ready": "已存到這支手機,沒有網路也能看指南。", "miss": "那一頁還沒存到這支手機。有網路時先開一次。", "off_ok": "離線可用", "offline": "目前離線。這頁的內容照樣能用。", "suggest": "這個頁面也有{l}版。", "switch": "切換", "dismiss": "不用了"}}</script><script defer src="../app.js?v=22f7540e"></script>
 <script data-goatcounter="https://eddpositive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -157,11 +157,11 @@ document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !documen
   const some = o => Object.values(o).some(v => Array.isArray(v) ? v.length : v);
   const put = (k, o) => { if (some(o)) store(k, JSON.stringify(o)); else try { localStorage.removeItem(k); } catch (e) {} };
   const save = () => put("emk-food", F);
-  if (pick) { pick[1].split(",").forEach(i => { if (i === "sev") F.s = 1; const arr = A[i] ? F.a : N[i] ? F.n : null; if (arr && !arr.includes(i)) arr.push(i); }); if (!F.a.length) F.s = 0; save(); history.replaceState(null, "", location.pathname); }
+  if (pick) { pick[1].split(",").forEach(i => { if (i === "sev") F.s = 1; const arr = A[i] ? F.a : N[i] ? F.n : null; if (arr && !arr.includes(i)) arr.push(i); }); if (!F.a.length) F.s = 0; save(); history.replaceState(null, "", location.pathname + location.search); }  /* keep ?ref= for the visit count */
   /* A card sent from another phone arrives as #pick=...; nothing is uploaded, the choice is in the link. Also when this page is already open. */
   addEventListener("hashchange", () => { if (/^#pick=/.test(location.hash)) location.reload(); });
   const link = () => { const c = document.querySelector('link[rel="canonical"]'), u = c && location.hostname === "easymodekorea.com" ? c.href : location.href.split("#")[0];
-    return u + "#pick=" + F.a.concat(F.n, F.s ? ["sev"] : []).join(","); };
+    return u + (c && location.hostname === "easymodekorea.com" ? "?ref=card-share" : "") + "#pick=" + F.a.concat(F.n, F.s ? ["sev"] : []).join(","); };
   $("mc-send").addEventListener("click", () => { const u = link(); count("share/my-card", "share card");
     if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {});
     else if (navigator.clipboard) navigator.clipboard.writeText(u).then(() => window.emkToast && emkToast(EMK.t.link_copied), () => {}); });
