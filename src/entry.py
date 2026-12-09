@@ -85,7 +85,7 @@ T = {
                "選護照、年齡和行程,就知道要不要K-ETA、入境卡或簽證,以及能待多久。",
                "选护照、年龄和行程,就知道要不要K-ETA、入境卡或签证,以及能待多久。",
                "Chọn hộ chiếu, độ tuổi và kiểu chuyến đi để biết bạn có cần K-ETA, tờ khai nhập cảnh hay thị thực, và được ở bao lâu."),
-    "seo": t5("Do I need K-ETA? Korea entry rules by passport for 2027", "韓国にK-ETAは必要?パスポート別の入国ルール2027", "去韓國要K-ETA嗎?依護照查2027入境規定", "去韩国要K-ETA吗?按护照查2027入境规定", "Có cần K-ETA không? Quy định nhập cảnh Hàn Quốc 2027 theo hộ chiếu"),
+    "seo": t5("K-ETA exempt countries 2027: the 22 passports, and entry rules for yours", "K-ETA免除国2027年一覧(22か国)とパスポート別の入国ルール", "K-ETA免除國家2027(22國)與依護照查入境規定", "K-ETA豁免国家2027(22国)与按护照查入境规定", "Có cần K-ETA không? Quy định nhập cảnh Hàn Quốc 2027 theo hộ chiếu"),
     "desc": t5("Tap your passport: K-ETA, arrival card or visa, and how long you can stay, from the official K-ETA list read on 1 Dec 2026.",
                "パスポートを選ぶだけ。K-ETA・到着カード・ビザの要否と滞在できる期間を、2026年12月1日に読んだ公式K-ETAリストから。",
                "點選護照:要不要K-ETA、入境卡或簽證,能待多久,依2026年12月1日查閱的K-ETA官方名單。",
