@@ -819,6 +819,11 @@ Korean to show
 - 입국신고서 쓰는 것을 도와주시겠어요? = Could you help me fill in the arrival card?
 - 환승객이에요. 짐을 찾아야 해요. = I'm in transit. I need to collect my bags.
 
+## When can I submit the e-Arrival Card?
+URL: https://easymodekorea.com/k-eta-entry-requirements.html#arrive
+Have these ready: A valid passport; An email address: your card number is sent there; Your arrival date and flight number; Where you stay in Korea (address); Your departure date and flight number (optional).
+A card stops counting 72 hours after you submit it. Before immigration you can still change your stay and departure date on the same site. Travelling as a family? One phone can fill in cards for up to 9 people at once; a computer, up to 1,000. (checked 2026-12-08; source: https://www.e-arrivalcard.go.kr/portal/guide/eacGuide.do)
+
 ## Nut allergy card in Korean
 URL: https://easymodekorea.com/nut-allergy-card-korean.html
 Last checked: 2026-11-25
