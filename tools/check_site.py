@@ -60,6 +60,9 @@ def main():
         if "window.EMK=" not in h: probs.append(f + ": no app settings")
         if not tabs or tabs.group(0).count("<a ") != 4 or tabs.group(0).count('aria-current="page"') > 1: probs.append(f + ": bottom tabs wrong")
     check(not probs, f"{len(pages) - 1} pages have the manifest, shared script and bottom tabs", "; ".join(probs[:4]))
+    # The site-wide [data-show] and [data-copy] handlers bind every element that carries them, so on a section or form every tap inside became a show or copy (#66, #67).
+    wrap = [f"{f}: <{t}>" for f in pages for t in re.findall(r'<(\w+)\b[^>]*?\sdata-(?:show|copy)="', rd(f)) if t != "button"]
+    check(not wrap, "only buttons carry data-show or data-copy", "; ".join(wrap[:4]))
 
     # Links inside the site resolve.
     broken = []
