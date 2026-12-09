@@ -66,11 +66,16 @@ NAME = {  # only where a page prints a country's name without the browser's help
     "IN": t5("India", "インド", "印度", "印度", "Ấn Độ"), "VN": t5("Vietnam", "ベトナム", "越南", "越南", "Việt Nam"),
     "CN": t5("China", "中国", "中國大陸", "中国", "Trung Quốc"),
     "TH": t5("Thailand", "タイ", "泰國", "泰国", "Thái Lan"), "ID": t5("Indonesia", "インドネシア", "印尼", "印度尼西亚", "Indonesia"),
+    "RU": t5("Russia", "ロシア", "俄羅斯", "俄罗斯", "Nga"), "KZ": t5("Kazakhstan", "カザフスタン", "哈薩克", "哈萨克斯坦", "Kazakhstan"),
+    "MX": t5("Mexico", "メキシコ", "墨西哥", "墨西哥", "Mexico"), "BR": t5("Brazil", "ブラジル", "巴西", "巴西", "Brazil"),
+    "TR": t5("Turkey", "トルコ", "土耳其", "土耳其", "Thổ Nhĩ Kỳ"), "ZA": t5("South Africa", "南アフリカ", "南非", "南非", "Nam Phi"),
 }
-# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01; the last five 2026-12-05).
+# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01; HK-FR 2026-12-05; RU-ZA 2026-12-08, "korea visa for <people>" 8-10 suggestions each).
 TOP = [("US", "us"), ("GB", "uk"), ("CA", "canada"), ("AU", "australia"), ("SG", "singapore"), ("MY", "malaysia"),
        ("PH", "philippines"), ("IN", "india"), ("VN", "vietnam"), ("CN", "china"), ("JP", "japan"), ("TW", "taiwan"),
-       ("HK", "hong-kong"), ("TH", "thailand"), ("ID", "indonesia"), ("DE", "germany"), ("FR", "france")]
+       ("HK", "hong-kong"), ("TH", "thailand"), ("ID", "indonesia"), ("DE", "germany"), ("FR", "france"),
+       ("RU", "russia"), ("KZ", "kazakhstan"), ("NZ", "new-zealand"), ("IT", "italy"), ("ES", "spain"), ("MX", "mexico"), ("BR", "brazil"),
+       ("TR", "turkey"), ("ZA", "south-africa")]
 page_of = lambda key: f"korea-entry-{key}-passport"
 
 T = {
@@ -80,7 +85,7 @@ T = {
                "選護照、年齡和行程,就知道要不要K-ETA、入境卡或簽證,以及能待多久。",
                "选护照、年龄和行程,就知道要不要K-ETA、入境卡或签证,以及能待多久。",
                "Chọn hộ chiếu, độ tuổi và kiểu chuyến đi để biết bạn có cần K-ETA, tờ khai nhập cảnh hay thị thực, và được ở bao lâu."),
-    "seo": t5("Do I need K-ETA? Korea entry rules by passport for 2027", "韓国にK-ETAは必要?パスポート別の入国ルール2027", "去韓國要K-ETA嗎?依護照查2027入境規定", "去韩国要K-ETA吗?按护照查2027入境规定", "Có cần K-ETA không? Quy định nhập cảnh Hàn Quốc 2027 theo hộ chiếu"),
+    "seo": t5("K-ETA exempt countries 2027: the 22 passports, and entry rules for yours", "K-ETA免除国2027年一覧(22か国)とパスポート別の入国ルール", "K-ETA免除國家2027(22國)與依護照查入境規定", "K-ETA豁免国家2027(22国)与按护照查入境规定", "Có cần K-ETA không? Quy định nhập cảnh Hàn Quốc 2027 theo hộ chiếu"),
     "desc": t5("Tap your passport: K-ETA, arrival card or visa, and how long you can stay, from the official K-ETA list read on 1 Dec 2026.",
                "パスポートを選ぶだけ。K-ETA・到着カード・ビザの要否と滞在できる期間を、2026年12月1日に読んだ公式K-ETAリストから。",
                "點選護照:要不要K-ETA、入境卡或簽證,能待多久,依2026年12月1日查閱的K-ETA官方名單。",
@@ -326,6 +331,7 @@ def build_picker(B, lang):
 <section class="sec"><h2 class="mc-h">{e(t['exempt_h'])}</h2><p>{e(exempt)}</p>{src_html(B, lang, ['keta_ext', 'keta_vk'])}</section>
 <section class="sec"><h2 class="mc-h">{e(t['l_more'])}</h2><p>{e(t['others'])}</p>{src_html(B, lang, SRCS['others'])}<p class="hint">{e(t['note'])}</p>{src_html(B, lang, ['keta_list'])}</section>
 {top_list(B, lang)}
+{holiday_row(B, lang)}
 {links_html(B, lang)}
 </div>
 <script type="application/json" id="en-data">{js_json(data)}</script>"""
@@ -351,6 +357,7 @@ def build_country(B, lang, iso, key):
         blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["gb_x"])}</h2>{rows_html(B, lang, [("l_keta", "gbx")], stay)}</section>')
     inner = f"""<div class="lp en">{''.join(blocks)}
 <p><a class="btn" href="{SLUG}.html">{e(t['c_pick'])}</a></p>
+{holiday_row(B, lang)}
 {links_html(B, lang)}
 {top_list(B, lang, skip=iso)}
 <p class="hint">{e(t['note'])}</p></div>"""
@@ -546,6 +553,11 @@ def entry_links(B, lang):
     li = f'<li><a href="{SLUG}.html"><span class="ic">{B.icon("entry")}</span><span>{B.e(T["title"][lang])}</span></a></li>'
     li += "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{B.icon("entry")}</span><span>{B.e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if f["id"] in ("keta", "ketaweb"))
     return f'<section class="sec"><ul class="glist">{li}</ul></section>'
+
+
+def holiday_row(B, lang):
+    """Passport pages: trip dates next, so the 2027 holidays page is one tap away."""
+    return f'<section class="sec"><ul class="glist"><li><a href="{HOL_SLUG}.html"><span class="ic">{B.icon("cal")}</span><span>{B.e(HT["title"][lang])}</span></a></li></ul></section>'
 
 
 def holiday_link(B, lang):
