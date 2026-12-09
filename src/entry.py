@@ -66,11 +66,16 @@ NAME = {  # only where a page prints a country's name without the browser's help
     "IN": t5("India", "インド", "印度", "印度", "Ấn Độ"), "VN": t5("Vietnam", "ベトナム", "越南", "越南", "Việt Nam"),
     "CN": t5("China", "中国", "中國大陸", "中国", "Trung Quốc"),
     "TH": t5("Thailand", "タイ", "泰國", "泰国", "Thái Lan"), "ID": t5("Indonesia", "インドネシア", "印尼", "印度尼西亚", "Indonesia"),
+    "RU": t5("Russia", "ロシア", "俄羅斯", "俄罗斯", "Nga"), "KZ": t5("Kazakhstan", "カザフスタン", "哈薩克", "哈萨克斯坦", "Kazakhstan"),
+    "MX": t5("Mexico", "メキシコ", "墨西哥", "墨西哥", "Mexico"), "BR": t5("Brazil", "ブラジル", "巴西", "巴西", "Brazil"),
+    "TR": t5("Turkey", "トルコ", "土耳其", "土耳其", "Thổ Nhĩ Kỳ"), "ZA": t5("South Africa", "南アフリカ", "南非", "南非", "Nam Phi"),
 }
-# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01; the last five 2026-12-05).
+# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01; HK-FR 2026-12-05; RU-ZA 2026-12-08, "korea visa for <people>" 8-10 suggestions each).
 TOP = [("US", "us"), ("GB", "uk"), ("CA", "canada"), ("AU", "australia"), ("SG", "singapore"), ("MY", "malaysia"),
        ("PH", "philippines"), ("IN", "india"), ("VN", "vietnam"), ("CN", "china"), ("JP", "japan"), ("TW", "taiwan"),
-       ("HK", "hong-kong"), ("TH", "thailand"), ("ID", "indonesia"), ("DE", "germany"), ("FR", "france")]
+       ("HK", "hong-kong"), ("TH", "thailand"), ("ID", "indonesia"), ("DE", "germany"), ("FR", "france"),
+       ("RU", "russia"), ("KZ", "kazakhstan"), ("NZ", "new-zealand"), ("IT", "italy"), ("ES", "spain"), ("MX", "mexico"), ("BR", "brazil"),
+       ("TR", "turkey"), ("ZA", "south-africa")]
 page_of = lambda key: f"korea-entry-{key}-passport"
 
 T = {
@@ -80,7 +85,7 @@ T = {
                "選護照、年齡和行程,就知道要不要K-ETA、入境卡或簽證,以及能待多久。",
                "选护照、年龄和行程,就知道要不要K-ETA、入境卡或签证,以及能待多久。",
                "Chọn hộ chiếu, độ tuổi và kiểu chuyến đi để biết bạn có cần K-ETA, tờ khai nhập cảnh hay thị thực, và được ở bao lâu."),
-    "seo": t5("Do I need K-ETA? Korea entry rules by passport for 2027", "韓国にK-ETAは必要?パスポート別の入国ルール2027", "去韓國要K-ETA嗎?依護照查2027入境規定", "去韩国要K-ETA吗?按护照查2027入境规定", "Có cần K-ETA không? Quy định nhập cảnh Hàn Quốc 2027 theo hộ chiếu"),
+    "seo": t5("K-ETA exempt countries 2027: the 22 passports, and entry rules for yours", "K-ETA免除国2027年一覧(22か国)とパスポート別の入国ルール", "K-ETA免除國家2027(22國)與依護照查入境規定", "K-ETA豁免国家2027(22国)与按护照查入境规定", "Có cần K-ETA không? Quy định nhập cảnh Hàn Quốc 2027 theo hộ chiếu"),
     "desc": t5("Tap your passport: K-ETA, arrival card or visa, and how long you can stay, from the official K-ETA list read on 1 Dec 2026.",
                "パスポートを選ぶだけ。K-ETA・到着カード・ビザの要否と滞在できる期間を、2026年12月1日に読んだ公式K-ETAリストから。",
                "點選護照:要不要K-ETA、入境卡或簽證,能待多久,依2026年12月1日查閱的K-ETA官方名單。",
@@ -189,6 +194,7 @@ T = {
     "c_h1": t5("Korea entry rules for {c} passports (2027)", "{c}のパスポートで韓国へ: 入国ルール(2027年)", "{c}護照入境韓國規定(2027)", "{c}护照入境韩国规定(2027)", "Quy định nhập cảnh Hàn Quốc cho hộ chiếu {c} (2027)"),
     "c_seo_k": t5("Do {c} passport holders need a visa or K-ETA for Korea in 2027?", "{c}のパスポートで韓国旅行、ビザ・K-ETAは必要?(2027年)", "{c}護照去韓國免簽嗎?要K-ETA嗎?(2027)", "{c}护照去韩国免签吗?要K-ETA吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc có cần visa hay K-ETA không? (2027)"),
     "c_seo_v": t5("Do {c} passport holders need a visa for Korea in 2027?", "{c}のパスポートで韓国旅行、ビザは必要?(2027年)", "{c}護照去韓國要簽證嗎?(2027)", "{c}护照去韩国要签证吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc có cần visa không? (2027)"),
+    "c_seo_j": t5("Do {c} passport holders need a visa for Korea and Jeju in 2027?", "{c}のパスポートで韓国・済州島、ビザは必要?(2027年)", "{c}護照去韓國、濟州島要簽證嗎?(2027)", "{c}护照去韩国、济州岛要签证吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc, đảo Jeju có cần visa không? (2027)"),
     "c_lede": t5("For a visitor aged 18 to 64. Younger, older or only changing planes? See below.", "18〜64歳の旅行者の場合です。年齢が違うときや乗り継ぎだけのときは下を見てください。", "以18到64歲的旅客為準。年齡不同或只轉機,請看下方。", "以18到64岁的旅客为准。年龄不同或只转机,请看下方。", "Áp dụng cho khách từ 18 đến 64 tuổi. Nhỏ hơn, lớn hơn hoặc chỉ đổi máy bay? Xem bên dưới."),
     "c_age_h": t5("Aged 17 or younger, or 65 or older", "17歳以下か65歳以上なら", "17歲以下或65歲以上", "17岁以下或65岁以上", "Từ 17 tuổi trở xuống hoặc từ 65 tuổi trở lên"),
     "c_air_h": t5("Only changing planes", "乗り継ぎだけなら", "只轉機", "只转机", "Chỉ đổi máy bay"),
@@ -324,6 +330,7 @@ def build_picker(B, lang):
 <section class="sec"><h2 class="mc-h">{e(t['exempt_h'])}</h2><p>{e(exempt)}</p>{src_html(B, lang, ['keta_ext', 'keta_vk'])}</section>
 <section class="sec"><h2 class="mc-h">{e(t['l_more'])}</h2><p>{e(t['others'])}</p>{src_html(B, lang, SRCS['others'])}<p class="hint">{e(t['note'])}</p>{src_html(B, lang, ['keta_list'])}</section>
 {top_list(B, lang)}
+{holiday_row(B, lang)}
 {links_html(B, lang)}
 </div>
 <script type="application/json" id="en-data">{js_json(data)}</script>"""
@@ -337,7 +344,8 @@ def build_country(B, lang, iso, key):
     e = B.e; L = B.LANGS[lang]; t = {k: v[lang] for k, v in T.items()}; c = NAME[iso][lang]; k = kind(iso)
     stay = STAY[KETA[iso]][lang] if iso in KETA else ""
     v, s, rows = answer(k, "mid", "visit")
-    if k == "visa" and iso not in JEJU_NO: rows = rows + [("l_more", "jeju")]
+    jj = k == "visa" and iso not in JEJU_NO  # searchers ask "jeju visa free for <country>", so these pages name Jeju in the title
+    if jj: rows = rows + [("l_more", "jeju")]
     blocks = [f'<div class="rf-now en-now {s}"><p class="rf-lbl">{e(c)}</p><p>{e(t[v])}</p></div>{rows_html(B, lang, rows, stay)}']
     if k == "keta":
         va, sa, ra = answer(k, "u18", "visit")
@@ -348,16 +356,17 @@ def build_country(B, lang, iso, key):
         blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["gb_x"])}</h2>{rows_html(B, lang, [("l_keta", "gbx")], stay)}</section>')
     inner = f"""<div class="lp en">{''.join(blocks)}
 <p><a class="btn" href="{SLUG}.html">{e(t['c_pick'])}</a></p>
+{holiday_row(B, lang)}
 {links_html(B, lang)}
 {top_list(B, lang, skip=iso)}
 <p class="hint">{e(t['note'])}</p></div>"""
     h1 = t["c_h1"].replace("{c}", c)
-    seo = t["c_seo_v" if k in ("visa", "cn") else "c_seo_k"].replace("{c}", c)
+    seo = t["c_seo_j" if jj else "c_seo_v" if k in ("visa", "cn") else "c_seo_k"].replace("{c}", c)
     card_row = next(x for l, x in rows if l == "l_card"); stay_row = next(x for l, x in rows if l == "l_stay")
     stay_txt = T[stay_row][lang].replace("{x}", stay) + " " if stay else ""  # the title asks about a visa too
-    desc = f"{t[v]} {stay_txt}{T[card_row][lang]}"[:300]
+    desc = f"{t[v]} {stay_txt}{t['jeju'] + ' ' if jj else ''}{T[card_row][lang]}"[:300]
     path = L["dir"] + page_of(key) + ".html"
-    faq = [(seo, " ".join([t[v]] + [T[x][lang].replace("{x}", stay) for l, x in rows if l in ("l_keta", "l_visa") or (l == "l_stay" and stay)])),
+    faq = [(seo, " ".join([t[v]] + [T[x][lang].replace("{x}", stay) for l, x in rows if l in ("l_keta", "l_visa") or (l == "l_stay" and stay) or x == "jeju"])),
            (t["c_q_card"].replace("{c}", c), T[card_row][lang]), (t["c_q_stay"].replace("{c}", c), T[stay_row][lang].replace("{x}", stay))]
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": B.SITE + path, "url": B.SITE + path, "name": h1, "inLanguage": L["html_lang"], "lastReviewed": CHK,
           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
@@ -543,6 +552,11 @@ def entry_links(B, lang):
     li = f'<li><a href="{SLUG}.html"><span class="ic">{B.icon("entry")}</span><span>{B.e(T["title"][lang])}</span></a></li>'
     li += "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{B.icon("entry")}</span><span>{B.e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if f["id"] in ("keta", "ketaweb"))
     return f'<section class="sec"><ul class="glist">{li}</ul></section>'
+
+
+def holiday_row(B, lang):
+    """Passport pages: trip dates next, so the 2027 holidays page is one tap away."""
+    return f'<section class="sec"><ul class="glist"><li><a href="{HOL_SLUG}.html"><span class="ic">{B.icon("cal")}</span><span>{B.e(HT["title"][lang])}</span></a></li></ul></section>'
 
 
 def holiday_link(B, lang):
