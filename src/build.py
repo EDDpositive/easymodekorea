@@ -1162,7 +1162,7 @@ READY_JS = r"""
   const redraw = () => { const sc = load("emk-rc-score"); if (sc && sc.n) card(sc.d, sc.n); };
   try { document.fonts.addEventListener("loadingdone", redraw); } catch (e) {}
   $("rd-share").addEventListener("click", () => {
-    const sc = load("emk-rc-score") || { d: 0, n: 0 }, url = location.origin + location.pathname, text = T.share_text.replace("{d}", sc.d).replace("{n}", sc.n);
+    const sc = load("emk-rc-score") || { d: 0, n: 0 }, url = location.origin + location.pathname + (location.hostname === "easymodekorea.com" ? "?ref=ready-share" : ""), text = T.share_text.replace("{d}", sc.d).replace("{n}", sc.n);
     count("ready/share", "ready share"); redraw();
     $("rd-card").toBlob(async blob => {
       const data = { text: text + " " + url };
@@ -1203,6 +1203,7 @@ def build_ready(lang):
 
 
 ARRIVAL_SITE = "https://www.e-arrivalcard.go.kr"  # same official address as the entry guide's sources
+ARRIVAL_GUIDE = ("https://www.e-arrivalcard.go.kr/portal/guide/eacGuide.do", "2026-12-08")  # official "what to prepare" list and the 72-hour rule, read on that day
 
 
 def arrival_card(lang, with_guide=False):
@@ -1217,6 +1218,8 @@ def arrival_card(lang, with_guide=False):
 <label class="fl" for="ar-in">{e(t['arr_label'])}</label><input id="ar-in" type="datetime-local">
 <div id="ar-out" hidden aria-live="polite"><p class="ar-main"></p><p class="hint ar-local"></p><p class="ar-state"></p></div>
 <div class="actions"><a class="btn ghost" href="{ARRIVAL_SITE}" rel="noopener" target="_blank">{e(t['arr_site'])}</a>{guide}</div>
+<h3 class="ar-need-h">{e(t['arr_need_h'])}</h3><ul class="ar-need">{"".join(f"<li>{e(x)}</li>" for x in t['arr_need'].split("|"))}</ul>
+<p class="hint">{e(t['arr_72'])} <time class="ck" datetime="{ARRIVAL_GUIDE[1]}">✓ {e(fmt_date(ARRIVAL_GUIDE[1], lang))}</time> <a href="{ARRIVAL_GUIDE[0]}" rel="noopener" target="_blank">{e(LU['src_short'])}</a></p>
 <p class="hint">{e(LU['addr_note'])}</p></section>"""
 
 

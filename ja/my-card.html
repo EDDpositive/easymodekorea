@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="../style.css?v=8a3e8c4a">
+<link rel="stylesheet" href="../style.css?v=637ed569">
 <script>window.EMK={"lang": "ja", "up": "../", "t": {"save": "保存", "saved": "保存済み", "share": "共有", "link_copied": "リンクをコピーしました", "saved_toast": "マイページに保存しました", "unsaved_toast": "マイページから削除しました", "install": "アプリを追加。通信なしでもガイドが開けます。", "install_btn": "インストール", "later": "今はしない", "update": "このページに新しい情報があります。", "refresh": "更新", "ready": "このスマホに保存しました。通信なしでもガイドが開けます。", "miss": "そのページはまだこのスマホに保存されていません。通信できるときに一度開いてください。", "off_ok": "オフラインで使えます", "offline": "オフラインです。このページの内容はそのまま使えます。", "suggest": "このページは{l}でも読めます。", "switch": "切り替える", "dismiss": "このままでいい"}}</script><script defer src="../app.js?v=22f7540e"></script>
 <script data-goatcounter="https://eddpositive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -157,11 +157,11 @@ document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !documen
   const some = o => Object.values(o).some(v => Array.isArray(v) ? v.length : v);
   const put = (k, o) => { if (some(o)) store(k, JSON.stringify(o)); else try { localStorage.removeItem(k); } catch (e) {} };
   const save = () => put("emk-food", F);
-  if (pick) { pick[1].split(",").forEach(i => { if (i === "sev") F.s = 1; const arr = A[i] ? F.a : N[i] ? F.n : null; if (arr && !arr.includes(i)) arr.push(i); }); if (!F.a.length) F.s = 0; save(); history.replaceState(null, "", location.pathname); }
+  if (pick) { pick[1].split(",").forEach(i => { if (i === "sev") F.s = 1; const arr = A[i] ? F.a : N[i] ? F.n : null; if (arr && !arr.includes(i)) arr.push(i); }); if (!F.a.length) F.s = 0; save(); history.replaceState(null, "", location.pathname + location.search); }  /* keep ?ref= for the visit count */
   /* A card sent from another phone arrives as #pick=...; nothing is uploaded, the choice is in the link. Also when this page is already open. */
   addEventListener("hashchange", () => { if (/^#pick=/.test(location.hash)) location.reload(); });
   const link = () => { const c = document.querySelector('link[rel="canonical"]'), u = c && location.hostname === "easymodekorea.com" ? c.href : location.href.split("#")[0];
-    return u + "#pick=" + F.a.concat(F.n, F.s ? ["sev"] : []).join(","); };
+    return u + (c && location.hostname === "easymodekorea.com" ? "?ref=card-share" : "") + "#pick=" + F.a.concat(F.n, F.s ? ["sev"] : []).join(","); };
   $("mc-send").addEventListener("click", () => { const u = link(); count("share/my-card", "share card");
     if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {});
     else if (navigator.clipboard) navigator.clipboard.writeText(u).then(() => window.emkToast && emkToast(EMK.t.link_copied), () => {}); });

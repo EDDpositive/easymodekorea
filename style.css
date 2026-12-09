@@ -555,6 +555,8 @@ html.offline .install-bar { display: none; }
 .app-main .arrive, #trip .arrive { margin: 0; }
 .arrive h2 { font: 700 18px var(--display); margin: 0; }
 .arrive .hint, .arrive p { margin: 0; }
+.arrive .ar-need-h { font: 700 15px var(--body); margin: 4px 0 0; }
+.arrive .ar-need { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
 .arrive .fl { font-weight: 700; font-size: 15px; }
 .arrive input { width: 100%; box-sizing: border-box; min-height: 48px; font: 16px var(--body); padding: 10px 14px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); color: var(--ink); }
 .arrive input:focus { border-color: var(--link); outline: none; }
