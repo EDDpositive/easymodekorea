@@ -46,6 +46,8 @@ SRC = {
     "eac_help": ("e-Arrival Card official notice: where to ask (8 Jan 2025)", "https://www.e-arrivalcard.go.kr/portal/board/viewBoardDetail.do?bbsId=0000000007&eacBbsKndCd=1&pageIndex=1&flId="),
     "cngroup": ("Consulate General of Korea in Qingdao: visa-free entry for Chinese tour groups extended to 31 Dec 2027 (24 Nov 2026)", "https://www.mofa.go.kr/cn-qingdao-ko/brd/m_24477/view.do?seq=1357062"),
     "cnplan": ("Ministry of Foreign Affairs: visa-free plan for Chinese tour groups of 3 or more, up to 15 days (7 Sep 2025)", "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376381"),
+    "ses42": ("Ministry of Justice: Smart Entry gates open to 42 countries and regions (16 Mar 2026)", "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156749220"),
+    "ses_air": ("Korea.kr: Smart Entry gates at Incheon Terminal 1 and 2 arrivals and Jeju Airport (2 Jun 2026)", "https://www.korea.kr/multi/visualNewsView.do?newsId=148965637"),
     "jeju_my": ("Embassy of Korea in Malaysia: visa-free entry to Jeju Island, direct flights only, 23 countries left out (23 Apr 2026)", "https://overseas.mofa.go.kr/my-en/brd/m_1914/view.do?seq=761555"),
     "jeju_in": ("Consulate General of Korea in Mumbai: Jeju visa-free entry, up to 30 days, stay on Jeju (7 Jun 2024)", "https://overseas.mofa.go.kr/in-mumbai-en/brd/m_1978/view.do?seq=759205"),
 }
@@ -380,6 +382,7 @@ FLOWS += [
      "cards": ENTRY_CARDS},
     {"id": "ketaweb", "slug": "k-eta-e-arrival-card-official-site", "icon": "entry",
      "title": t5("K-ETA and e-Arrival Card: the official sites", "K-ETAと電子到着カード: 公式サイトの見分け方", "K-ETA與電子入境卡:認明官方網站", "K-ETA与电子入境卡:认准官方网站", "K-ETA và e-Arrival Card: trang chính thức"),
+     "seo": t5("Korea e-Arrival Card and K-ETA official websites: free vs 10,000 won, and how to spot a fake", "韓国 e-Arrival Card(電子入国申告)とK-ETAの公式サイト: 無料と1万ウォン、偽サイトの見分け方", "韓國電子入境卡與K-ETA官網:免費與1萬韓元,認明仿冒網站", "韩国电子入境卡与K-ETA官网:免费与1万韩元,辨别仿冒网站", "Trang chính thức e-Arrival Card và K-ETA Hàn Quốc: miễn phí và 10.000 won, nhận biết trang giả"),
      "lede": t5("Which one you need, what each costs, and how to tell a copy site.", "どちらが必要か、いくらかかるか、偽サイトの見分け方。", "你需要哪一個、各要多少錢,以及怎麼分辨仿冒網站。", "你需要哪一个、各要多少钱,以及怎么分辨仿冒网站。", "Bạn cần cái nào, mỗi cái tốn bao nhiêu, và cách nhận ra trang giả."),
      "go": [PICKER],
      "steps": [
