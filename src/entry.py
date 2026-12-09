@@ -66,11 +66,16 @@ NAME = {  # only where a page prints a country's name without the browser's help
     "IN": t5("India", "インド", "印度", "印度", "Ấn Độ"), "VN": t5("Vietnam", "ベトナム", "越南", "越南", "Việt Nam"),
     "CN": t5("China", "中国", "中國大陸", "中国", "Trung Quốc"),
     "TH": t5("Thailand", "タイ", "泰國", "泰国", "Thái Lan"), "ID": t5("Indonesia", "インドネシア", "印尼", "印度尼西亚", "Indonesia"),
+    "RU": t5("Russia", "ロシア", "俄羅斯", "俄罗斯", "Nga"), "KZ": t5("Kazakhstan", "カザフスタン", "哈薩克", "哈萨克斯坦", "Kazakhstan"),
+    "MX": t5("Mexico", "メキシコ", "墨西哥", "墨西哥", "Mexico"), "BR": t5("Brazil", "ブラジル", "巴西", "巴西", "Brazil"),
+    "TR": t5("Turkey", "トルコ", "土耳其", "土耳其", "Thổ Nhĩ Kỳ"), "ZA": t5("South Africa", "南アフリカ", "南非", "南非", "Nam Phi"),
 }
-# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01; the last five 2026-12-05).
+# Search pages: the passports people type into a search box (Google autocomplete, read 2026-12-01; HK-FR 2026-12-05; RU-ZA 2026-12-08, "korea visa for <people>" 8-10 suggestions each).
 TOP = [("US", "us"), ("GB", "uk"), ("CA", "canada"), ("AU", "australia"), ("SG", "singapore"), ("MY", "malaysia"),
        ("PH", "philippines"), ("IN", "india"), ("VN", "vietnam"), ("CN", "china"), ("JP", "japan"), ("TW", "taiwan"),
-       ("HK", "hong-kong"), ("TH", "thailand"), ("ID", "indonesia"), ("DE", "germany"), ("FR", "france")]
+       ("HK", "hong-kong"), ("TH", "thailand"), ("ID", "indonesia"), ("DE", "germany"), ("FR", "france"),
+       ("RU", "russia"), ("KZ", "kazakhstan"), ("NZ", "new-zealand"), ("IT", "italy"), ("ES", "spain"), ("MX", "mexico"), ("BR", "brazil"),
+       ("TR", "turkey"), ("ZA", "south-africa")]
 page_of = lambda key: f"korea-entry-{key}-passport"
 
 T = {
