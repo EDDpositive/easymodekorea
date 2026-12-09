@@ -638,6 +638,10 @@ FLOWS += [
          C("일반 심사대는 어디예요?", "Where is the regular immigration line?", "通常の審査ブースはどこですか?", "一般審查櫃台在哪裡?", "一般审查柜台在哪里?", "Quầy nhập cảnh thông thường ở đâu?"),
      ]},
 ]
+# The short "Other problems" lists (flow pages, Korea Ready result). Every flow stays on the help hub and in search.
+OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
+assert set(OTHER) <= {f["id"] for f in FLOWS}
+
 TX = {
     "hub_h": t5("What went wrong?", "何がありましたか?", "發生什麼事?", "发生什么事?", "Chuyện gì đã xảy ra?"),
     "steps_h": t5("What to do, in order", "すること(順番に)", "依序這樣做", "按顺序这样做", "Làm theo thứ tự"),
