@@ -753,6 +753,20 @@ Korean to show
 - 택시를 불러 주실 수 있나요? = Could you call a taxi for me?
 - 첫차는 몇 시예요? = What time is the first train?
 
+## Incheon Airport: Terminal 1 or Terminal 2?
+URL: https://easymodekorea.com/incheon-airport-terminal-1-or-2.html
+Last checked: 2026-12-08
+
+1. Terminal 2: Korean Air, Asiana Airlines, Jin Air, Air Seoul, Air Busan, Delta and some other airlines. Asiana moved here from Terminal 1, so older guides are out of date. (checked 2026-12-08; source: Incheon Airport: airlines operating at Terminal 1 and Terminal 2 (read 8 Dec 2026) https://airport.kr/ap_en/1439/subview.do)
+2. Terminal 1: Jeju Air, Trinity Airways (called T'way Air until 10 Sep 2026), Eastar Jet, Air Premia, Parata Air and most other foreign airlines. (checked 2026-12-08; source: Incheon Airport: airlines operating at Terminal 1 and Terminal 2 (read 8 Dec 2026) https://airport.kr/ap_en/1439/subview.do; Korea JoongAng Daily: T'way Air flies as Trinity Airways from 10 Sep 2026 (31 Aug 2026) https://www.koreajoongangdaily.com/business/tway-air-to-operate-as-trinity-airways-from-sept-10/12851795)
+3. Codeshare flight? The terminal can differ from the airline on your ticket. Check the terminal on your e-ticket or search your flight number on the airport website. (checked 2026-12-08; source: Incheon Airport: airlines operating at Terminal 1 and Terminal 2 (read 8 Dec 2026) https://airport.kr/ap_en/1439/subview.do)
+4. Wrong terminal? The airport shuttle bus leaves from 3F exit 8 at Terminal 1 and from 3F between exits 4 and 5 at Terminal 2, about every 10 minutes from 05:00 to 23:00. It takes about 15 minutes to Terminal 2 and 18 to Terminal 1. AREX also links them: 6 minutes, 1,050 won. (checked 2026-12-08; source: Incheon Airport: moving between terminals, shuttle bus and AREX (read 8 Dec 2026) https://airport.kr/ap_ko/997/subview.do)
+
+Korean to show
+- 이 항공편은 몇 터미널이에요? = Which terminal is this flight?
+- 제2터미널 가는 셔틀버스는 어디서 타요? = Where do I take the shuttle bus to Terminal 2?
+- 제1터미널 가는 셔틀버스는 어디서 타요? = Where do I take the shuttle bus to Terminal 1?
+
 ## Card refused
 URL: https://easymodekorea.com/foreign-card-declined-korea.html
 Last checked: 2026-11-22

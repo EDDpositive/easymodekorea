@@ -32,7 +32,7 @@
 "d": "2026-12-01"
 },
 "foreign-card-declined-korea.html": {
-"h": "e033742af14daad5",
+"h": "f2684074849fbf26",
 "d": "2026-12-09"
 },
 "gimpo-airport-to-seoul.html": {
@@ -44,12 +44,16 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "3aab7ef3adf54762",
+"h": "abd725de5e1cd24f",
 "d": "2026-12-09"
 },
 "hosts.html": {
 "h": "6930a7151d11e9b0",
 "d": "2026-11-27"
+},
+"incheon-airport-terminal-1-or-2.html": {
+"h": "ad73908b7ec12b7e",
+"d": "2026-12-09"
 },
 "incheon-airport-to-seoul.html": {
 "h": "57c3f675dc50d15c",
@@ -88,7 +92,7 @@
 "d": "2026-12-01"
 },
 "ja/foreign-card-declined-korea.html": {
-"h": "1f9138dab2a0b5a7",
+"h": "39bc87b9f77af61f",
 "d": "2026-12-09"
 },
 "ja/gimpo-airport-to-seoul.html": {
@@ -100,7 +104,11 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "d6897c742b189940",
+"h": "a6d2580232b16dc7",
+"d": "2026-12-09"
+},
+"ja/incheon-airport-terminal-1-or-2.html": {
+"h": "6d1e37123f8f300e",
 "d": "2026-12-09"
 },
 "ja/incheon-airport-to-seoul.html": {
@@ -112,11 +120,11 @@
 "d": "2026-12-01"
 },
 "ja/k-eta-e-arrival-card-not-working.html": {
-"h": "6e5b0781b9def4f8",
+"h": "336e06379bda2740",
 "d": "2026-12-09"
 },
 "ja/k-eta-e-arrival-card-official-site.html": {
-"h": "c9c7b4b2b36f6b09",
+"h": "df1648e6bead4d71",
 "d": "2026-12-09"
 },
 "ja/k-eta-entry-requirements.html": {
@@ -124,7 +132,7 @@
 "d": "2026-12-09"
 },
 "ja/korea-customs-duty-free-allowance.html": {
-"h": "c42606d215c8a6ad",
+"h": "e8959f2073cc03d9",
 "d": "2026-12-09"
 },
 "ja/korea-emergency-alert.html": {
@@ -248,7 +256,7 @@
 "d": "2026-12-05"
 },
 "ja/korea-smart-entry-service.html": {
-"h": "d0a2d708dbe8ed29",
+"h": "6979f2055a34f94c",
 "d": "2026-12-09"
 },
 "ja/korea-without-korean-phone-number.html": {
@@ -264,7 +272,7 @@
 "d": "2026-12-01"
 },
 "ja/lost-phone-wallet-passport.html": {
-"h": "6d24d6949fb7f7fe",
+"h": "1fb89a650e544bf1",
 "d": "2026-12-09"
 },
 "ja/luggage-storage.html": {
@@ -276,7 +284,7 @@
 "d": "2026-12-01"
 },
 "ja/missed-last-train-seoul.html": {
-"h": "06370b790cfc79c8",
+"h": "17bed2dadd462e36",
 "d": "2026-12-09"
 },
 "ja/mobile-data-sim.html": {
@@ -308,7 +316,7 @@
 "d": "2026-11-25"
 },
 "ja/ready.html": {
-"h": "c6d7936e5a78cb84",
+"h": "0aa54064f7a6c7f2",
 "d": "2026-12-09"
 },
 "ja/refused.html": {
@@ -336,7 +344,7 @@
 "d": "2026-11-25"
 },
 "ja/sick-or-hurt-what-to-do.html": {
-"h": "5f22fde56b536d21",
+"h": "ce5948b7821a55bd",
 "d": "2026-12-09"
 },
 "ja/sos.html": {
@@ -348,7 +356,7 @@
 "d": "2026-12-01"
 },
 "ja/taxi-problem-overcharge-korea.html": {
-"h": "9693638d19054a8b",
+"h": "ad492df14fed7418",
 "d": "2026-12-09"
 },
 "ja/taxi.html": {
@@ -372,11 +380,11 @@
 "d": "2026-12-01"
 },
 "k-eta-e-arrival-card-not-working.html": {
-"h": "898c704756422405",
+"h": "f7271e4f17b887eb",
 "d": "2026-12-09"
 },
 "k-eta-e-arrival-card-official-site.html": {
-"h": "3f0f0556be615232",
+"h": "848b772dfa76bc65",
 "d": "2026-12-09"
 },
 "k-eta-entry-requirements.html": {
@@ -388,7 +396,7 @@
 "d": "2026-12-01"
 },
 "korea-customs-duty-free-allowance.html": {
-"h": "7b922676f456d29d",
+"h": "c0dc7f35daa5864b",
 "d": "2026-12-09"
 },
 "korea-emergency-alert.html": {
@@ -512,7 +520,7 @@
 "d": "2026-12-05"
 },
 "korea-smart-entry-service.html": {
-"h": "12ea692d56723602",
+"h": "34556e7b48a55888",
 "d": "2026-12-09"
 },
 "korea-without-korean-phone-number.html": {
@@ -528,7 +536,7 @@
 "d": "2026-12-01"
 },
 "lost-phone-wallet-passport.html": {
-"h": "25d61fae4e683287",
+"h": "f2e4fda1847e4e59",
 "d": "2026-12-09"
 },
 "luggage-storage.html": {
@@ -540,7 +548,7 @@
 "d": "2026-12-01"
 },
 "missed-last-train-seoul.html": {
-"h": "f39c879840232f75",
+"h": "f7e7f658f7e4edda",
 "d": "2026-12-09"
 },
 "mobile-data-sim.html": {
@@ -572,7 +580,7 @@
 "d": "2026-11-25"
 },
 "ready.html": {
-"h": "8b0ec71dca9d3ba9",
+"h": "0563d024c9f7322c",
 "d": "2026-12-09"
 },
 "refused.html": {
@@ -600,7 +608,7 @@
 "d": "2026-11-25"
 },
 "sick-or-hurt-what-to-do.html": {
-"h": "7f04389af6e8ea4b",
+"h": "499bf727bc055e94",
 "d": "2026-12-09"
 },
 "sos.html": {
@@ -612,7 +620,7 @@
 "d": "2026-12-01"
 },
 "taxi-problem-overcharge-korea.html": {
-"h": "ae81f0cb8ff7158d",
+"h": "252c2431e20d7faa",
 "d": "2026-12-09"
 },
 "taxi.html": {
@@ -664,7 +672,7 @@
 "d": "2026-12-01"
 },
 "vi/foreign-card-declined-korea.html": {
-"h": "166d690393d1c1b0",
+"h": "ed9e504e9b526ac0",
 "d": "2026-12-09"
 },
 "vi/gimpo-airport-to-seoul.html": {
@@ -676,7 +684,11 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "d1c84467a11dce8f",
+"h": "8f694d402c1d905a",
+"d": "2026-12-09"
+},
+"vi/incheon-airport-terminal-1-or-2.html": {
+"h": "a6c94c1d46049060",
 "d": "2026-12-09"
 },
 "vi/incheon-airport-to-seoul.html": {
@@ -688,11 +700,11 @@
 "d": "2026-12-01"
 },
 "vi/k-eta-e-arrival-card-not-working.html": {
-"h": "63da5ce7c1253172",
+"h": "b4fbe856a5d2314b",
 "d": "2026-12-09"
 },
 "vi/k-eta-e-arrival-card-official-site.html": {
-"h": "428a3f04d86a7778",
+"h": "d3cba5894292de80",
 "d": "2026-12-09"
 },
 "vi/k-eta-entry-requirements.html": {
@@ -700,7 +712,7 @@
 "d": "2026-12-09"
 },
 "vi/korea-customs-duty-free-allowance.html": {
-"h": "ce44e9867446b57c",
+"h": "0752462bf6a3051d",
 "d": "2026-12-09"
 },
 "vi/korea-emergency-alert.html": {
@@ -824,7 +836,7 @@
 "d": "2026-12-05"
 },
 "vi/korea-smart-entry-service.html": {
-"h": "0a6dcb7e94c21ae1",
+"h": "9d76de3526fa749b",
 "d": "2026-12-09"
 },
 "vi/korea-without-korean-phone-number.html": {
@@ -840,7 +852,7 @@
 "d": "2026-12-01"
 },
 "vi/lost-phone-wallet-passport.html": {
-"h": "322db518fde0cd6c",
+"h": "1af2b1ebfe62154d",
 "d": "2026-12-09"
 },
 "vi/luggage-storage.html": {
@@ -852,7 +864,7 @@
 "d": "2026-12-01"
 },
 "vi/missed-last-train-seoul.html": {
-"h": "489406d4eebb3159",
+"h": "bb05f3fb29474619",
 "d": "2026-12-09"
 },
 "vi/mobile-data-sim.html": {
@@ -884,7 +896,7 @@
 "d": "2026-11-25"
 },
 "vi/ready.html": {
-"h": "a6734c5829afb7ab",
+"h": "47093e192f2c009a",
 "d": "2026-12-09"
 },
 "vi/refused.html": {
@@ -912,7 +924,7 @@
 "d": "2026-11-25"
 },
 "vi/sick-or-hurt-what-to-do.html": {
-"h": "67a449a6db8eef56",
+"h": "b2a910e813703f3f",
 "d": "2026-12-09"
 },
 "vi/sos.html": {
@@ -924,7 +936,7 @@
 "d": "2026-12-01"
 },
 "vi/taxi-problem-overcharge-korea.html": {
-"h": "3b506f3e761efffd",
+"h": "ed663ed99eb39dc3",
 "d": "2026-12-09"
 },
 "vi/taxi.html": {
@@ -996,7 +1008,7 @@
 "d": "2026-12-01"
 },
 "zh-cn/foreign-card-declined-korea.html": {
-"h": "98046405f74dd20b",
+"h": "2683630c56a6cba1",
 "d": "2026-12-09"
 },
 "zh-cn/gimpo-airport-to-seoul.html": {
@@ -1008,7 +1020,11 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "496605faf604d51f",
+"h": "bff529f498fb8b86",
+"d": "2026-12-09"
+},
+"zh-cn/incheon-airport-terminal-1-or-2.html": {
+"h": "53d59b3456235e19",
 "d": "2026-12-09"
 },
 "zh-cn/incheon-airport-to-seoul.html": {
@@ -1020,11 +1036,11 @@
 "d": "2026-12-01"
 },
 "zh-cn/k-eta-e-arrival-card-not-working.html": {
-"h": "cad6e8d6f76034cc",
+"h": "2fa192a36a0250e5",
 "d": "2026-12-09"
 },
 "zh-cn/k-eta-e-arrival-card-official-site.html": {
-"h": "19c629ae0d461b9f",
+"h": "16bd33849f2bc31b",
 "d": "2026-12-09"
 },
 "zh-cn/k-eta-entry-requirements.html": {
@@ -1032,7 +1048,7 @@
 "d": "2026-12-09"
 },
 "zh-cn/korea-customs-duty-free-allowance.html": {
-"h": "3bd8ab6eb15dd401",
+"h": "ff9956a272b72cfb",
 "d": "2026-12-09"
 },
 "zh-cn/korea-emergency-alert.html": {
@@ -1156,7 +1172,7 @@
 "d": "2026-12-05"
 },
 "zh-cn/korea-smart-entry-service.html": {
-"h": "f39ab3859d6f373f",
+"h": "17c69f0eab3a059c",
 "d": "2026-12-09"
 },
 "zh-cn/korea-without-korean-phone-number.html": {
@@ -1172,7 +1188,7 @@
 "d": "2026-12-01"
 },
 "zh-cn/lost-phone-wallet-passport.html": {
-"h": "719c9a37b90f0f79",
+"h": "3a1f5845f672f0cd",
 "d": "2026-12-09"
 },
 "zh-cn/luggage-storage.html": {
@@ -1184,7 +1200,7 @@
 "d": "2026-12-01"
 },
 "zh-cn/missed-last-train-seoul.html": {
-"h": "3fb312ab1bd03dc5",
+"h": "df9f70aa3c9fe583",
 "d": "2026-12-09"
 },
 "zh-cn/mobile-data-sim.html": {
@@ -1216,7 +1232,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/ready.html": {
-"h": "df28e3501704301c",
+"h": "7fe2c42487768929",
 "d": "2026-12-09"
 },
 "zh-cn/refused.html": {
@@ -1244,7 +1260,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/sick-or-hurt-what-to-do.html": {
-"h": "2ae97fdc5bfa0ae5",
+"h": "f8d35f1de92e6015",
 "d": "2026-12-09"
 },
 "zh-cn/sos.html": {
@@ -1256,7 +1272,7 @@
 "d": "2026-12-01"
 },
 "zh-cn/taxi-problem-overcharge-korea.html": {
-"h": "84862d1d5ddc6a8e",
+"h": "cd571a7ecf4dfcf4",
 "d": "2026-12-09"
 },
 "zh-cn/taxi.html": {
@@ -1308,7 +1324,7 @@
 "d": "2026-12-01"
 },
 "zh-tw/foreign-card-declined-korea.html": {
-"h": "038e052d7323f6a6",
+"h": "14079a74e30a6958",
 "d": "2026-12-09"
 },
 "zh-tw/gimpo-airport-to-seoul.html": {
@@ -1320,7 +1336,11 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "71495bb6ce012147",
+"h": "78e9bad3f50c413d",
+"d": "2026-12-09"
+},
+"zh-tw/incheon-airport-terminal-1-or-2.html": {
+"h": "a319e80a5cdb4cf6",
 "d": "2026-12-09"
 },
 "zh-tw/incheon-airport-to-seoul.html": {
@@ -1332,11 +1352,11 @@
 "d": "2026-12-01"
 },
 "zh-tw/k-eta-e-arrival-card-not-working.html": {
-"h": "8731f14613efcf83",
+"h": "522e9498edb5be27",
 "d": "2026-12-09"
 },
 "zh-tw/k-eta-e-arrival-card-official-site.html": {
-"h": "bcf10b6f129d3a18",
+"h": "0c55e667a97651b7",
 "d": "2026-12-09"
 },
 "zh-tw/k-eta-entry-requirements.html": {
@@ -1344,7 +1364,7 @@
 "d": "2026-12-09"
 },
 "zh-tw/korea-customs-duty-free-allowance.html": {
-"h": "0b5be6961db6b09c",
+"h": "5f377ca436528abf",
 "d": "2026-12-09"
 },
 "zh-tw/korea-emergency-alert.html": {
@@ -1468,7 +1488,7 @@
 "d": "2026-12-05"
 },
 "zh-tw/korea-smart-entry-service.html": {
-"h": "82048790271d710c",
+"h": "134b657ed453fd5e",
 "d": "2026-12-09"
 },
 "zh-tw/korea-without-korean-phone-number.html": {
@@ -1484,7 +1504,7 @@
 "d": "2026-12-01"
 },
 "zh-tw/lost-phone-wallet-passport.html": {
-"h": "0d277fe2f9b5df55",
+"h": "3f3c17b186ff5d08",
 "d": "2026-12-09"
 },
 "zh-tw/luggage-storage.html": {
@@ -1496,7 +1516,7 @@
 "d": "2026-12-01"
 },
 "zh-tw/missed-last-train-seoul.html": {
-"h": "f3f572cef880fe59",
+"h": "87a6a3a6f605507c",
 "d": "2026-12-09"
 },
 "zh-tw/mobile-data-sim.html": {
@@ -1528,7 +1548,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/ready.html": {
-"h": "a99bcc1cc98db86b",
+"h": "de56c96fa1643a91",
 "d": "2026-12-09"
 },
 "zh-tw/refused.html": {
@@ -1556,7 +1576,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/sick-or-hurt-what-to-do.html": {
-"h": "183b33510d6beae6",
+"h": "a68dc6d9d3883fb9",
 "d": "2026-12-09"
 },
 "zh-tw/sos.html": {
@@ -1568,7 +1588,7 @@
 "d": "2026-12-01"
 },
 "zh-tw/taxi-problem-overcharge-korea.html": {
-"h": "8ba2dc171d17b038",
+"h": "ac315b0283299984",
 "d": "2026-12-09"
 },
 "zh-tw/taxi.html": {
