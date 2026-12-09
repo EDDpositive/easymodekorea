@@ -195,6 +195,7 @@ T = {
     "c_seo_k": t5("Do {c} passport holders need a visa or K-ETA for Korea in 2027?", "{c}のパスポートで韓国旅行、ビザ・K-ETAは必要?(2027年)", "{c}護照去韓國免簽嗎?要K-ETA嗎?(2027)", "{c}护照去韩国免签吗?要K-ETA吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc có cần visa hay K-ETA không? (2027)"),
     "c_seo_v": t5("Do {c} passport holders need a visa for Korea in 2027?", "{c}のパスポートで韓国旅行、ビザは必要?(2027年)", "{c}護照去韓國要簽證嗎?(2027)", "{c}护照去韩国要签证吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc có cần visa không? (2027)"),
     "c_seo_j": t5("Do {c} passport holders need a visa for Korea and Jeju in 2027?", "{c}のパスポートで韓国・済州島、ビザは必要?(2027年)", "{c}護照去韓國、濟州島要簽證嗎?(2027)", "{c}护照去韩国、济州岛要签证吗?(2027)", "Hộ chiếu {c} đi Hàn Quốc, đảo Jeju có cần visa không? (2027)"),
+    "c_seo_cn": t5("Korea visa-free for Chinese citizens? Group tours 15 days and Jeju 30 days (2027)", "中国のパスポートで韓国旅行、ビザは必要?団体15日・済州島30日の免除(2027年)", "中國大陸護照去韓國免簽嗎?團體15天、濟州島30天(2027)", "韩国免签吗?中国护照:团体免签15天、济州岛免签30天(2027)", "Hộ chiếu Trung Quốc đi Hàn Quốc có cần visa không? Đoàn 15 ngày, Jeju 30 ngày (2027)"),
     "c_lede": t5("For a visitor aged 18 to 64. Younger, older or only changing planes? See below.", "18〜64歳の旅行者の場合です。年齢が違うときや乗り継ぎだけのときは下を見てください。", "以18到64歲的旅客為準。年齡不同或只轉機,請看下方。", "以18到64岁的旅客为准。年龄不同或只转机,请看下方。", "Áp dụng cho khách từ 18 đến 64 tuổi. Nhỏ hơn, lớn hơn hoặc chỉ đổi máy bay? Xem bên dưới."),
     "c_age_h": t5("Aged 17 or younger, or 65 or older", "17歳以下か65歳以上なら", "17歲以下或65歲以上", "17岁以下或65岁以上", "Từ 17 tuổi trở xuống hoặc từ 65 tuổi trở lên"),
     "c_air_h": t5("Only changing planes", "乗り継ぎだけなら", "只轉機", "只转机", "Chỉ đổi máy bay"),
@@ -361,12 +362,12 @@ def build_country(B, lang, iso, key):
 {top_list(B, lang, skip=iso)}
 <p class="hint">{e(t['note'])}</p></div>"""
     h1 = t["c_h1"].replace("{c}", c)
-    seo = t["c_seo_j" if jj else "c_seo_v" if k in ("visa", "cn") else "c_seo_k"].replace("{c}", c)
+    seo = t["c_seo_j" if jj else "c_seo_cn" if k == "cn" else "c_seo_v" if k == "visa" else "c_seo_k"].replace("{c}", c)
     card_row = next(x for l, x in rows if l == "l_card"); stay_row = next(x for l, x in rows if l == "l_stay")
     stay_txt = T[stay_row][lang].replace("{x}", stay) + " " if stay else ""  # the title asks about a visa too
-    desc = f"{t[v]} {stay_txt}{t['jeju'] + ' ' if jj else ''}{T[card_row][lang]}"[:300]
+    desc = f"{t[v]} {stay_txt}{t['jeju'] + ' ' if jj else t['cn'] + ' ' if k == 'cn' else ''}{T[card_row][lang]}"[:300]
     path = L["dir"] + page_of(key) + ".html"
-    faq = [(seo, " ".join([t[v]] + [T[x][lang].replace("{x}", stay) for l, x in rows if l in ("l_keta", "l_visa") or (l == "l_stay" and stay) or x == "jeju"])),
+    faq = [(seo, " ".join([t[v]] + [T[x][lang].replace("{x}", stay) for l, x in rows if l in ("l_keta", "l_visa") or (l == "l_stay" and stay) or x in ("jeju", "cn")])),
            (t["c_q_card"].replace("{c}", c), T[card_row][lang]), (t["c_q_stay"].replace("{c}", c), T[stay_row][lang].replace("{x}", stay))]
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": B.SITE + path, "url": B.SITE + path, "name": h1, "inLanguage": L["html_lang"], "lastReviewed": CHK,
           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
