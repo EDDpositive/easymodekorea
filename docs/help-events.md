@@ -24,6 +24,7 @@ The weekly report (`tools/goatcounter_report.py`, PR #30) lists every event unde
 | `go/<site>` | a link to a Korean government site is tapped, such as `go/k-eta.go.kr` or `go/e-arrivalcard.go.kr` (after #58) | entry guides, passport picker, K-ETA screens |
 | `refused/<place>-<answer>` | Refused? gives its answer | Refused? |
 | `arrival-helper` | the e-Arrival Card window is worked out from the landing time | K-ETA guide |
+| `arrival-remind` | a calendar reminder for the moment the e-Arrival Card window opens is saved | K-ETA guide, My trip |
 | `ready/done` | the Korea Ready check is finished | Korea Ready |
 | `days/remind` | a calendar reminder is saved for a trip-day item | trip mode (home, My trip) |
 | `entry/answer` | the reader picks a passport and gets the entry answer (after #55) | passport picker |
