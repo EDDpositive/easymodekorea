@@ -902,7 +902,7 @@ def build_flow(lang, flow):
         acts = f"<div class=actions>{acts}</div>" if acts else ""
         steps.append(f'<li>{line}{acts}</li>')
     cards = "".join(say_row(lang, ko, m[lang]) for ko, m in flow_cards(flow))
-    others = "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if f["id"] != flow["id"])
+    others = "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if f["id"] != flow["id"] and f["id"] in TR.OTHER)
     go = "".join(f'<li><a href="{href}.html"><span class="ic">{icon("entry")}</span><span>{e(lbl[lang])}</span></a></li>' for href, lbl in flow.get("go", []))
     go = f'<section class="sec"><ul class="glist">{go}</ul></section>' if go else ""
     inner = f"""<section class="sec flow" aria-labelledby="fl-h"><h2 id="fl-h" class="sr">{e(tx_['steps_h'][lang])}</h2><ol class="flow-steps">{''.join(steps)}</ol></section>
@@ -1023,7 +1023,7 @@ def ready_data(lang):
         "lang": lang, "tasks": tasks, "plan": PLAN[lang], "tone": ux["tone"], "prof": S["prof"],
         "q1": ux["q1"], "q1o": ux["q1_opts"], "q2": ux["q2"], "ios": U["ios"], "android": U["android"], "back": ux["back"],
         "guides": {"icn": g("airport"), "gmp": g("gimpo"), "busan": g("busan"), "jeju": g("jeju"), "dmz": g("dmz"), "entry": g("entry"), "transit": g("transit"), "data": g("data"), "cash": g("cash")},
-        "flows": [[f["slug"], f["title"][lang]] for f in TR.FLOWS],
+        "flows": [[f["slug"], f["title"][lang]] for f in TR.FLOWS if f["id"] in TR.OTHER],
         "fails": U["fails"].strip().rstrip(":：").strip(),
         "x": {"checked": {"t": t["rd_x_checked"]}, "taxi": {"t": t["rd_x_taxi"], "d": TR.CHK, "src": ["Google Play: k.ride reviews", PLAY_KRIDE]},
               "wallet": {"t": t["rd_x_wallet"], "d": TR.CHK, "src": src("jad26")}, "card": {"t": t["rd_x_card"]},

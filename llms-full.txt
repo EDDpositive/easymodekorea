@@ -844,6 +844,21 @@ Korean to show
 - 입국신고서 쓰는 것을 도와주시겠어요? = Could you help me fill in the arrival card?
 - 환승객이에요. 짐을 찾아야 해요. = I'm in transit. I need to collect my bags.
 
+## Seoul Station check-in: drop your bags before the airport
+URL: https://easymodekorea.com/seoul-station-city-airport-check-in.html
+Last checked: 2026-12-08
+
+1. You need an AREX Express train ticket: scan its QR code at the gate on B2 of the AREX Seoul Station. It works for international flights leaving Incheon the same day. (checked 2026-12-08; source: AREX: Seoul Station City Airport Terminal, who can use it, airlines and hours (read 8 Dec 2026) https://www.airportrailroad.com/train/express/city/info; Incheon Airport: City Airport Terminal services (read 8 Dec 2026) https://www.airport.kr/ap_en/1420/subview.do)
+2. Airlines: Korean Air, Asiana, Jin Air, Air Busan, Air Seoul, Jeju Air, Trinity Airways and Eastar Jet, on flights they operate themselves. Jin Air, Air Seoul, Jeju Air and Trinity: not for flights to Guam, Saipan or the Americas. Foreign airlines are not on the list. (checked 2026-12-08; source: AREX: Seoul Station City Airport Terminal, who can use it, airlines and hours (read 8 Dec 2026) https://www.airportrailroad.com/train/express/city/info)
+3. Closes 3 hours before departure for Terminal 1 flights and 3 hours 20 minutes before for Terminal 2. Check-in runs 05:20 to 19:00 (last entry 18:50), immigration 05:30 to 19:00. Example: a 17:00 flight from Terminal 2 must check in by 13:40. (checked 2026-12-08; source: AREX: Seoul Station City Airport Terminal, who can use it, airlines and hours (read 8 Dec 2026) https://www.airportrailroad.com/train/express/city/info)
+4. Not accepted here: musical instruments, fragile sports gear and bags longer than 150 cm. Check those in at the airport. (checked 2026-12-08; source: AREX: Seoul Station City Airport Terminal, who can use it, airlines and hours (read 8 Dec 2026) https://www.airportrailroad.com/train/express/city/info)
+5. Did check-in and immigration at Seoul Station? At Incheon, use the dedicated departure lane on the 3rd floor. (checked 2026-12-08; source: AREX: Seoul Station City Airport Terminal, who can use it, airlines and hours (read 8 Dec 2026) https://www.airportrailroad.com/train/express/city/info; Incheon Airport: City Airport Terminal services (read 8 Dec 2026) https://www.airport.kr/ap_en/1420/subview.do)
+
+Korean to show
+- 도심공항터미널은 어디예요? = Where is the City Airport Terminal?
+- 제 항공편도 여기서 탑승수속이 되나요? = Can I check in for my flight here?
+- 직통열차 승차권은 어디서 사요? = Where do I buy the Express train ticket?
+
 ## K-ETA and e-Arrival Card: the official sites
 URL: https://easymodekorea.com/k-eta-e-arrival-card-official-site.html
 Last checked: 2026-12-01
