@@ -325,6 +325,7 @@ def build_picker(B, lang):
 <section class="sec"><h2 class="mc-h">{e(t['exempt_h'])}</h2><p>{e(exempt)}</p>{src_html(B, lang, ['keta_ext', 'keta_vk'])}</section>
 <section class="sec"><h2 class="mc-h">{e(t['l_more'])}</h2><p>{e(t['others'])}</p>{src_html(B, lang, SRCS['others'])}<p class="hint">{e(t['note'])}</p>{src_html(B, lang, ['keta_list'])}</section>
 {top_list(B, lang)}
+{holiday_row(B, lang)}
 {links_html(B, lang)}
 </div>
 <script type="application/json" id="en-data">{js_json(data)}</script>"""
@@ -350,6 +351,7 @@ def build_country(B, lang, iso, key):
         blocks.append(f'<section class="sec"><h2 class="mc-h">{e(t["gb_x"])}</h2>{rows_html(B, lang, [("l_keta", "gbx")], stay)}</section>')
     inner = f"""<div class="lp en">{''.join(blocks)}
 <p><a class="btn" href="{SLUG}.html">{e(t['c_pick'])}</a></p>
+{holiday_row(B, lang)}
 {links_html(B, lang)}
 {top_list(B, lang, skip=iso)}
 <p class="hint">{e(t['note'])}</p></div>"""
@@ -545,6 +547,11 @@ def entry_links(B, lang):
     li = f'<li><a href="{SLUG}.html"><span class="ic">{B.icon("entry")}</span><span>{B.e(T["title"][lang])}</span></a></li>'
     li += "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{B.icon("entry")}</span><span>{B.e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if f["id"] in ("keta", "ketaweb"))
     return f'<section class="sec"><ul class="glist">{li}</ul></section>'
+
+
+def holiday_row(B, lang):
+    """Passport pages: trip dates next, so the 2027 holidays page is one tap away."""
+    return f'<section class="sec"><ul class="glist"><li><a href="{HOL_SLUG}.html"><span class="ic">{B.icon("cal")}</span><span>{B.e(HT["title"][lang])}</span></a></li></ul></section>'
 
 
 def holiday_link(B, lang):
