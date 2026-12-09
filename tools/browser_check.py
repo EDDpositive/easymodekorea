@@ -452,6 +452,12 @@ def main():
         far = b.js(setv + "('2030-01-10T12:00')")
         soon = b.js(setv + "(new Date(Date.now() + 39 * 3600e3).toISOString().slice(0, 16))")
         check("Jan 7" in far and "12:00" in far and far.endswith("wait") and soon.endswith("open"), "arrival helper works out the 72-hour window in Korea time", far)
+        # Its reminder: a calendar file that rings when the window opens (7 Jan 2030 12:00 Korea time = 03:00 UTC), shown only while the window is still ahead.
+        bell = b.js(setv + "(new Date(Date.now() + 39 * 3600e3).toISOString().slice(0, 16))") and b.js("document.querySelector('.ar-bell').hidden")
+        b.js(setv + "('2030-01-10T12:00')")
+        ics = b.js("""(() => { let blob; URL.createObjectURL = x => { blob = x; return 'blob:x'; }; window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; window.__ev = [];
+          const btn = document.querySelector('.ar-bell'), shown = !btn.hidden; btn.click(); return blob.text().then(t => shown + '|' + /DTSTART:20300107T030000Z/.test(t) + '|' + /TRIGGER:PT0S/.test(t) + '|' + window.__ev.join(',')); })()""")
+        check(bell and ics == "true|true|true|arrival-remind", "the arrival helper's reminder rings when the window opens, in UTC, and counts once", f"{bell} / {ics}")
         b.js("localStorage.removeItem('emk-landing')")
         # Passport picker and 2027 holidays: the reader's own pick, trip dates and calendar file count once each as help done; the stored pick shown on load does not.
         spy = "window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; true"
@@ -512,6 +518,10 @@ def main():
         jj = [b.js(pick + "('VN')"), b.js(pick + "('PK')")]
         b.js("document.querySelector('.en-tg[data-k=trip] .tg[data-v=air]').click()"); jj.append(b.js(pick + "('VN')")); b.js("document.querySelector('.en-tg[data-k=trip] .tg[data-v=visit]').click(); localStorage.removeItem('emk-passport')")
         check(jj == ["2026-12-05", "-", "-"], "passport check: Vietnam sees the dated Jeju exception; Pakistan (one of the 23 left out) and a plane change inside the airport do not", str(jj))
+        # Smart Entry gates: Japan and Canada (on the official 42) see the dated row with their own name; the US (not on it) does not.
+        ses = "(c => { const s = document.getElementById('en-pass'); s.value = c; s.dispatchEvent(new Event('change')); const r = [...document.querySelectorAll('#en-out .en-row')].find(x => x.textContent.includes('Smart Entry')); return r ? r.querySelector('time').getAttribute('datetime') + (r.textContent.includes('{c}') ? '{c}' : '') : '-'; })"
+        sg = [b.js(ses + "('JP')"), b.js(ses + "('CA')"), b.js(ses + "('US')")]; b.js("localStorage.removeItem('emk-passport')")
+        check(sg == ["2026-12-08", "2026-12-08", "-"], "passport check: Japan and Canada see the dated Smart Entry gate row, the US does not", str(sg))
 
         # The sweep opened pages in five languages, so the worker may still be switching language packs: let it finish first.
         # A reader uses one language at a time: open the English home and wait until its worker is the active one and nothing is queued.
