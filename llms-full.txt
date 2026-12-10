@@ -1210,6 +1210,23 @@ Korean to show
 - 지금 정상까지 올라갈 수 있어요? = Can I still go up to the summit now?
 - 아이젠은 어디서 살 수 있어요? = Where can I buy crampons?
 
+## Skiing at Elysian Gangchon by subway: lift prices, discounts and rental
+URL: https://easymodekorea.com/elysian-gangchon-ski-subway-lift-prices.html
+Last checked: 2026-12-11
+
+1. Take the Gyeongchun Line subway to Baegyang-ri Station, then the free resort shuttle; ITX-Cheongchun riders change to the Gyeongchun Line at Gapyeong or Gangchon. (checked 2026-12-11; source: Elysian Gangchon: getting here by the Gyeongchun Line or ITX-Cheongchun (read 11 Dec 2026) https://www.elysian.co.kr/about-gangchon/way-to-come)
+2. Full adult lift prices for the 2026-27 season are 75,000 won for 4 hours on weekdays and 91,000 won on weekends and holidays (6 hours: 85,000 and 101,000 won). (checked 2026-12-11; source: Elysian Gangchon: 2026-27 ski season, lift and rental prices, discounts by period (read 11 Dec 2026) https://www.elysian.co.kr/about-gangchon/ski)
+3. At the ticket window lifts are 35% off until 18 December and 25% off from 19 December to 28 February; an ITX-Cheongchun ticket gets 40% off lifts and 50% off rental. (checked 2026-12-11; source: Elysian Gangchon: 2026-27 ski season, lift and rental prices, discounts by period (read 11 Dec 2026) https://www.elysian.co.kr/about-gangchon/ski)
+4. A full ski or board set is 33,000 won for up to 4 hours (38,000 won longer), clothes 25,000 won, a helmet 5,000 won; goggles are not rented. (checked 2026-12-11; source: Elysian Gangchon: 2026-27 ski season, lift and rental prices, discounts by period (read 11 Dec 2026) https://www.elysian.co.kr/about-gangchon/ski)
+5. Lift hours start at your first gate pass and skip the 17:00 to 18:30 grooming break; unused time does not carry over. (checked 2026-12-11; source: Elysian Gangchon: 2026-27 ski season, lift and rental prices, discounts by period (read 11 Dec 2026) https://www.elysian.co.kr/about-gangchon/ski)
+6. A paid ski bus from Seoul, run by a tour company, goes on weekends and holidays from 12 to 31 December and more often from 1 January to 21 February, if 6 or more book. (checked 2026-12-11; source: Elysian Gangchon: 2026-27 ski bus from Seoul and Gyeonggi, dates and minimum riders (read 11 Dec 2026) https://www.elysian.co.kr/shuttle-bus-reservation)
+
+Korean to show
+- 리프트 4시간권 어른 한 장 주세요. = One adult 4-hour lift ticket, please.
+- ITX 청춘 할인 돼요? = Do you give the ITX-Cheongchun discount?
+- 보드 풀세트 4시간 빌릴게요. = I'd like to rent a full snowboard set for 4 hours.
+- 백양리역 가는 셔틀 어디서 타요? = Where is the shuttle to Baegyang-ri Station?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
