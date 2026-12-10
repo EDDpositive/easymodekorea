@@ -193,6 +193,10 @@ SRC = {
     "ss_sun": ("Jeju World Heritage Office: sunrise and sunset times at Seongsan Ilchulbong, December 2026", "https://www.jeju.go.kr/jejuwnh/heritage/seongsan/sunrise.htm"),
     "mj_info": ("Jeju World Heritage Office: Manjanggul lava tube, open section, closed day, tickets, guides", "https://www.jeju.go.kr/jejuwnh/heritage/lavatube/manjanggul.htm"),
     "mj_open": ("Jeju World Heritage Office notice (18 May 2026): Manjanggul reopened after the closure from 29 Dec 2023", "https://www.jeju.go.kr/jejuwnh/board/notice.htm?act=view&seq=2019358"),
+    "hi_info": ("Herb Island (Pocheon): hours by season, closed Wednesdays, ticket prices", "https://www.herbisland.co.kr/%EF%BC%8A%EB%9E%9C%EB%93%9C%EC%A7%80%EB%8F%84"),
+    "hi_event": ("Herb Island: festival seasons, Light Fairy Tale Festival November to April", "https://www.herbisland.co.kr/%ED%96%89%EC%82%AC%EC%95%88%EB%82%B4"),
+    "hi_faq": ("Herb Island FAQ: closed on Wednesdays except public holidays and Christmas", "https://www.herbisland.co.kr/FAQ"),
+    "hi_way": ("Herb Island: getting there, bus 57, 57-1 and 87-1 timetables", "https://www.herbisland.co.kr/%EC%98%A4%EC%8B%9C%EB%8A%94%EA%B8%B8"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -2668,6 +2672,46 @@ FLOWS += [
          C("비발디파크 셔틀버스 타는 곳이 어디예요?", "Where do I catch the Vivaldi Park shuttle?", "ヴィヴァルディパークのシャトル乗り場はどこですか?", "維瓦爾第公園接駁車在哪裡搭?", "维瓦尔第公园接驳车在哪里坐?", "Bắt xe đưa đón Vivaldi Park ở đâu?"),
          C("서울 가는 셔틀은 몇 시에 출발해요?", "What time does the shuttle to Seoul leave?", "ソウル行きのシャトルは何時に出発しますか?", "回首爾的接駁車幾點出發?", "回首尔的接驳车几点出发?", "Xe đưa đón về Seoul mấy giờ chạy?"),
      ]},
+    {"id": "herbisland", "slug": "herb-island-pocheon-light-festival-bus", "icon": "cal",
+     "title": t5("Herb Island light festival in Pocheon: hours, tickets and the last bus", "抱川ハーブアイランドの光の祭り: 時間・料金・最終バス", "抱川香草島燈光節:開放時間、門票與末班車", "抱川香草岛灯光节:开放时间、门票与末班车", "Lễ hội ánh sáng Herb Island ở Pocheon: giờ mở, giá vé và chuyến xe cuối"),
+     "seo": t5("Herb Island Pocheon light festival (winter 2026-27): open to 21:00 (Sat 22:00), closed Wednesdays, 10,000 won, bus 57 from Soyosan, last bus back 18:50", "抱川ハーブアイランド(2026〜27年冬): 21:00まで(土22:00)、水曜休み、10,000ウォン、逍遥山から57番、帰りの最終18:50", "抱川香草島(2026-27冬):開到21:00(週六22:00)、週三休、10,000韓元、逍遙山搭57路、回程末班18:50", "抱川香草岛(2026-27冬):开到21:00(周六22:00)、周三休、10,000韩元、逍遥山坐57路、回程末班18:50", "Herb Island Pocheon (đông 2026-27): mở đến 21:00 (thứ Bảy 22:00), nghỉ thứ Tư, 10.000 won, xe 57 từ Soyosan, chuyến về cuối 18:50"),
+     "lede": t5("Herb garden and light festival north of Seoul.", "ソウル北部のハーブ園と光の祭り。", "首爾北部的香草園與燈光節。", "首尔北部的香草园与灯光节。", "Vườn thảo mộc và lễ hội ánh sáng phía bắc Seoul."),
+     "steps": [
+         S(t5("Herb Island's light festival runs from November to April, and in winter the park opens 10:00 to 21:00 (22:00 on Saturdays and public holidays). Ticket sales stop an hour before closing.",
+              "ハーブアイランドの光の童話祭りは11月〜4月で、冬は10:00〜21:00(土曜・祝日は22:00)まで開園。チケットは閉園1時間前まで。",
+              "香草島燈光童話節從11月到4月,冬季開放10:00到21:00(週六和國定假日到22:00)。關門前1小時停止售票。",
+              "香草岛灯光童话节从11月到4月,冬季开放10:00到21:00(周六和法定假日到22:00)。关门前1小时停止售票。",
+              "Lễ hội ánh sáng của Herb Island kéo dài từ tháng 11 đến tháng 4, mùa đông mở 10:00 đến 21:00 (thứ Bảy và ngày lễ đến 22:00). Ngừng bán vé 1 giờ trước khi đóng cửa."),
+           ["hi_event", "hi_info"], "2026-12-11"),
+         S(t5("It is closed on Wednesdays, except when a Wednesday is a public holiday or Christmas.",
+              "毎週水曜は休み(祝日・クリスマスと重なる水曜は営業)。",
+              "每週三休園,但遇國定假日或聖誕節照常開放。",
+              "每周三休园,但遇法定假日或圣诞节照常开放。",
+              "Đóng cửa thứ Tư, trừ khi thứ Tư trùng ngày lễ hoặc Giáng sinh."),
+           ["hi_faq", "hi_info"], "2026-12-11"),
+         S(t5("Tickets are 10,000 won on weekdays and 12,000 won at weekends and on public holidays, or 8,000 and 10,000 won for ages 37 months to middle school.",
+              "入場料は平日10,000ウォン、週末・祝日12,000ウォン(37か月〜中学生は8,000/10,000ウォン)。",
+              "門票平日10,000韓元,週末和國定假日12,000韓元(37個月到國中生8,000/10,000韓元)。",
+              "门票工作日10,000韩元,周末和法定假日12,000韩元(37个月到初中生8,000/10,000韩元)。",
+              "Vé 10.000 won ngày thường, 12.000 won cuối tuần và ngày lễ (trẻ từ 37 tháng đến cấp 2: 8.000 và 10.000 won)."),
+           ["hi_info"], "2026-12-11"),
+         S(t5("Bus 57 runs from Soyosan Station (Line 1) to the Herb Island car park, and the park lists its times on that route as 07:30, 10:30, 13:30, 16:40 and 19:30.",
+              "1号線逍遥山駅からハーブアイランド駐車場まで57番バスが走り、公式サイトの時刻は7:30・10:30・13:30・16:40・19:30。",
+              "從1號線逍遙山站有57路公車到香草島停車場,官網列出的時刻為7:30、10:30、13:30、16:40、19:30。",
+              "从1号线逍遥山站有57路公交到香草岛停车场,官网列出的时刻为7:30、10:30、13:30、16:40、19:30。",
+              "Xe buýt 57 chạy từ ga Soyosan (tuyến 1) đến bãi đỗ xe Herb Island, trang chính thức ghi giờ chiều này là 07:30, 10:30, 13:30, 16:40 và 19:30."),
+           ["hi_way"], "2026-12-11"),
+         S(t5("The lights look best after dark, but the last bus 57 back to Soyosan leaves the car park at 18:50. Bus 87-1 to Pocheon City Hall runs later, last at 20:40.",
+              "灯りは暗くなってからがきれいですが、逍遥山行き57番の最終は駐車場18:50発。抱川市庁行き87-1番は遅くまであり、最終20:40。",
+              "燈光天黑後最漂亮,但回逍遙山的57路末班車18:50從停車場發車。往抱川市廳的87-1路較晚,末班20:40。",
+              "灯光天黑后最漂亮,但回逍遥山的57路末班车18:50从停车场发车。往抱川市厅的87-1路较晚,末班20:40。",
+              "Đèn đẹp nhất khi trời tối, nhưng chuyến 57 cuối về Soyosan rời bãi đỗ xe lúc 18:50. Xe 87-1 đi Tòa thị chính Pocheon chạy muộn hơn, chuyến cuối 20:40."),
+           ["hi_way"], "2026-12-11"),
+     ],
+     "cards": [
+         C("소요산역 가는 마지막 버스 몇 시예요?", "What time is the last bus to Soyosan Station?", "逍遥山駅行きの最終バスは何時ですか?", "去逍遙山站的末班車幾點?", "去逍遥山站的末班车几点?", "Chuyến xe cuối về ga Soyosan mấy giờ?"),
+         C("57번 버스 어디서 타요?", "Where do I catch bus 57?", "57番バスはどこで乗りますか?", "57路公車在哪裡搭?", "57路公交在哪里坐?", "Bắt xe buýt 57 ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -2896,7 +2940,7 @@ OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
-PLACES = ("busancitytour", "gamcheon", "blueline", "busanluge", "busanlights", "gwangalli", "gyeongju", "jeonju", "nami", "railbike", "morningcalm", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "everland", "suwon", "folkvillage", "dmz", "namsan", "rink", "seoulcitytour", "hallasan", "seongsan")
+PLACES = ("busancitytour", "gamcheon", "blueline", "busanluge", "busanlights", "gwangalli", "gyeongju", "jeonju", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "everland", "suwon", "folkvillage", "dmz", "namsan", "rink", "seoulcitytour", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
