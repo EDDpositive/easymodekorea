@@ -208,6 +208,9 @@ SRC = {
     "yg_av": ("Busan Metropolitan City: Osiria self-driving bus A01 and A02, fare 1,550 won from 9 March 2026, weekday hours and times", "https://www.busan.go.kr/eng/bsnews01/1722261"),
     "tj_park": ("Visit Busan (Busan Tourism Organization): Taejongdae Park, free entry, Danubi train closed every Monday, Oct to Apr 09:20 to 18:00, buses 17, 88 and 101 from Busan Station", "https://www.visitbusan.net/en/index.do?menuCd=DOM_000000301001001000&uc_seq=258&lang_cd=en"),
     "tj_danubi": ("Visit Busan: Danubi train 3,000 won, every 20 minutes on weekdays, 20 to 25 minute loop, three stops, ticket counter 09:00 to 17:30, buses 66, 88 and 101 from Busan Station", "https://visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000302008001000&uc_seq=802"),
+    "sdc_time": ("Songdo Marine Cable Car (Busan Air Cruise): opening hours by month, ticket sales end 30 minutes before closing", "https://busanaircruise.co.kr/info/time?rank=2"),
+    "sdc_price": ("Songdo Marine Cable Car: 2026 fares for Air and Crystal cabins, one-way rule, Speedy Cruise", "https://busanaircruise.co.kr/info/price?rank=1"),
+    "sdc_way": ("Songdo Marine Cable Car: location and buses from Busan Station, Nampo and Jagalchi", "https://busanaircruise.co.kr/info/location?rank=5"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -2893,6 +2896,47 @@ FLOWS += [
          C("다누비열차 표는 어디서 사요?", "Where do I buy a Danubi train ticket?", "ダヌビ列車の切符はどこで買いますか?", "Danubi小火車的票在哪裡買?", "Danubi小火车的票在哪里买?", "Mua vé tàu Danubi ở đâu?"),
          C("태종대 가는 버스 어디서 타요?", "Where do I catch the bus to Taejongdae?", "太宗台行きのバスはどこで乗りますか?", "去太宗台的公車在哪裡搭?", "去太宗台的公交在哪里坐?", "Bắt xe buýt đi Taejongdae ở đâu?"),
      ]},
+    {"id": "songdo", "slug": "songdo-cable-car-busan-hours-prices", "icon": "transit",
+     "title": t5("Songdo cable car in Busan: winter hours, prices and buses", "釜山・松島海上ケーブルカー: 冬の時間・料金・バス", "釜山松島海上纜車:冬季時間、票價與公車", "釜山松岛海上缆车:冬季时间、票价与公交", "Cáp treo Songdo ở Busan: giờ mùa đông, giá vé và xe buýt"),
+     "seo": t5("Songdo Marine Cable Car Busan 2026: 09:00 to 20:00 Dec to Feb, round trip 19,000 won (Crystal 24,000), one-way only from the station you bought at, buses from Jagalchi", "松島海上ケーブルカー2026: 12〜2月9:00〜20:00、往復19,000ウォン(クリスタル24,000)、片道は購入駅のみ、チャガルチからバス", "松島海上纜車2026:12到2月9:00到20:00、來回19,000韓元(Crystal 24,000)、單程限購票站、札嘎其搭公車", "松岛海上缆车2026:12到2月9:00到20:00、往返19,000韩元(Crystal 24,000)、单程限购票站、札嘎其坐公交", "Cáp treo Songdo 2026: 09:00 đến 20:00 tháng 12 đến 2, khứ hồi 19.000 won (Crystal 24.000), vé một chiều chỉ ở ga đã mua, xe buýt từ Jagalchi"),
+     "lede": t5("Sea cable car over Songdo Beach.", "松島海水浴場の上を渡る海上ケーブルカー。", "橫越松島海水浴場的海上纜車。", "横越松岛海水浴场的海上缆车。", "Cáp treo trên biển qua bãi Songdo."),
+     "steps": [
+         S(t5("The Songdo cable car runs 09:00 to 20:00 from December to February (to 21:00 from March), and ticket sales stop 30 minutes before closing.",
+              "松島海上ケーブルカーは12〜2月9:00〜20:00(3月から21:00)、チケットは閉場30分前まで。",
+              "松島海上纜車12月到2月開9:00到20:00(3月起到21:00),關門前30分鐘停止售票。",
+              "松岛海上缆车12月到2月开9:00到20:00(3月起到21:00),关门前30分钟停止售票。",
+              "Cáp treo Songdo chạy 09:00 đến 20:00 từ tháng 12 đến tháng 2 (từ tháng 3 đến 21:00), ngừng bán vé 30 phút trước khi đóng cửa."),
+           ["sdc_time"], "2026-12-11"),
+         S(t5("A round trip is 19,000 won in a standard Air cabin or 24,000 won in a glass-floor Crystal cabin, or 14,000 and 18,000 won for children aged 3 to 12.",
+              "往復はエアキャビン19,000ウォン、床がガラスのクリスタル24,000ウォン(3〜12歳14,000/18,000ウォン)。",
+              "來回票一般Air車廂19,000韓元,玻璃地板Crystal車廂24,000韓元(3到12歲14,000/18,000韓元)。",
+              "往返票普通Air车厢19,000韩元,玻璃地板Crystal车厢24,000韩元(3到12岁14,000/18,000韩元)。",
+              "Khứ hồi 19.000 won cabin thường Air hoặc 24.000 won cabin sàn kính Crystal (trẻ 3 đến 12 tuổi 14.000 và 18.000 won)."),
+           ["sdc_price"], "2026-12-11"),
+         S(t5("One-way tickets (15,000 or 19,000 won) only work from the station where you bought them, so buy a round trip if you plan to ride back.",
+              "片道(15,000/19,000ウォン)は買った駅からしか乗れないので、戻るなら往復を。",
+              "單程票(15,000/19,000韓元)只能在購票的站搭乘,要搭回來就買來回票。",
+              "单程票(15,000/19,000韩元)只能在购票的站乘坐,要坐回来就买往返票。",
+              "Vé một chiều (15.000 hoặc 19.000 won) chỉ dùng được ở ga đã mua, nên nếu muốn đi về hãy mua vé khứ hồi."),
+           ["sdc_price"], "2026-12-11"),
+         S(t5("To skip the queue, Speedy Cruise costs 45,000 won (Air) or 55,000 won (Crystal) per person.",
+              "並ばずに乗るならスピーディクルーズ、1人45,000ウォン(エア)か55,000ウォン(クリスタル)。",
+              "想免排隊可買Speedy Cruise,每人45,000韓元(Air)或55,000韓元(Crystal)。",
+              "想免排队可买Speedy Cruise,每人45,000韩元(Air)或55,000韩元(Crystal)。",
+              "Muốn khỏi xếp hàng, vé Speedy Cruise 45.000 won (Air) hoặc 55.000 won (Crystal) mỗi người."),
+           ["sdc_price"], "2026-12-11"),
+         S(t5("Buses 26, 30, 71 and 96 run from Jagalchi Station (Line 1) to Songdo, where the lower station sits on Songdo Beach.",
+              "地下鉄1号線チャガルチ駅から26・30・71・96番バスで松島へ。乗り場は松島海水浴場にあります。",
+              "從1號線札嘎其站搭26、30、71或96路公車到松島,下站就在松島海水浴場。",
+              "从1号线札嘎其站坐26、30、71或96路公交到松岛,下站就在松岛海水浴场。",
+              "Xe buýt 26, 30, 71 và 96 chạy từ ga Jagalchi (tuyến 1) đến Songdo, ga dưới nằm ở bãi biển Songdo."),
+           ["sdc_way", "tj_danubi"], "2026-12-11"),
+     ],
+     "go": [("taejongdae-danubi-train-busan", t5("Taejongdae Danubi train in Busan: closed Mondays, fare and the bus there", "釜山・太宗台のダヌビ列車: 月曜運休・料金・行き方", "釜山太宗台Danubi小火車:週一停駛、票價與公車", "釜山太宗台Danubi小火车:周一停运、票价与公交", "Tàu Danubi ở Taejongdae, Busan: nghỉ thứ Hai, giá vé và xe buýt")), ("busan-station-to-gamcheon-culture-village", t5("Busan Station or Haeundae to Gamcheon Culture Village", "釜山駅・海雲台から甘川文化村へ", "從釜山站、海雲台到甘川文化村", "从釜山站、海云台到甘川文化村", "Từ ga Busan hay Haeundae đến làng văn hóa Gamcheon"))],
+     "cards": [
+         C("케이블카 왕복표 주세요.", "A round-trip cable car ticket, please.", "ケーブルカーの往復券をください。", "請給我纜車來回票。", "请给我缆车往返票。", "Cho tôi vé cáp treo khứ hồi."),
+         C("크리스탈 캐빈 기다리는 시간이 얼마나 돼요?", "How long is the wait for a Crystal cabin?", "クリスタルキャビンの待ち時間はどれくらいですか?", "Crystal車廂要等多久?", "Crystal车厢要等多久?", "Chờ cabin Crystal mất bao lâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3122,7 +3166,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "blueline", "busanluge", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "busanluge", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
