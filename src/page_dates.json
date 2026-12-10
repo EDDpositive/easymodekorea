@@ -92,7 +92,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "6eb0280a516d9659",
+"h": "d6cc12299040ece1",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -208,7 +208,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "8d43a7a99d9b0dc2",
+"h": "a82c32caf0ba44d6",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -454,6 +454,10 @@
 "ja/restaurant-reservations.html": {
 "h": "394c91d4d9faa00e",
 "d": "2026-12-01"
+},
+"ja/seoraksan-cable-car-tickets-bus.html": {
+"h": "ba9ad976fccce1ba",
+"d": "2026-12-11"
 },
 "ja/seoul-palace-hours-tickets.html": {
 "h": "feba87f2690d6f73",
@@ -775,6 +779,10 @@
 "h": "8ad4a905075ef2c6",
 "d": "2026-12-01"
 },
+"seoraksan-cable-car-tickets-bus.html": {
+"h": "cf4de48bfebe5155",
+"d": "2026-12-11"
+},
 "seoul-palace-hours-tickets.html": {
 "h": "922c00060659cb85",
 "d": "2026-12-11"
@@ -956,7 +964,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "66bff6d2e5f6476c",
+"h": "b7da7c5fe64d449a",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1203,6 +1211,10 @@
 "h": "bd94d964c8d8a0b5",
 "d": "2026-12-01"
 },
+"vi/seoraksan-cable-car-tickets-bus.html": {
+"h": "6379288bb5d3af35",
+"d": "2026-12-11"
+},
 "vi/seoul-palace-hours-tickets.html": {
 "h": "74b5e632d02f8346",
 "d": "2026-12-11"
@@ -1404,7 +1416,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "a42f8f4c3ee91cc1",
+"h": "62c5fd8663b47827",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1651,6 +1663,10 @@
 "h": "185dfd7683a89cf9",
 "d": "2026-12-01"
 },
+"zh-cn/seoraksan-cable-car-tickets-bus.html": {
+"h": "abdcf7224a8c4926",
+"d": "2026-12-11"
+},
 "zh-cn/seoul-palace-hours-tickets.html": {
 "h": "d8cebcaaab100334",
 "d": "2026-12-11"
@@ -1832,7 +1848,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "6d14e356a55735ae",
+"h": "41d6d5dc71ae05e8",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
@@ -2078,6 +2094,10 @@
 "zh-tw/restaurant-reservations.html": {
 "h": "f876dddacd038ce3",
 "d": "2026-12-01"
+},
+"zh-tw/seoraksan-cable-car-tickets-bus.html": {
+"h": "9fb5f616efbd373b",
+"d": "2026-12-11"
 },
 "zh-tw/seoul-palace-hours-tickets.html": {
 "h": "ede7808de02a3985",
