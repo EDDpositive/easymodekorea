@@ -954,6 +954,19 @@ Korean to show
 - 광안리 해수욕장은 어느 역에서 내려요? = Which station is for Gwangalli Beach?
 - 1일권 어디서 사요? = Where can I buy a 1-day pass?
 
+## Seoul Station to Incheon Airport by train
+URL: https://easymodekorea.com/seoul-station-to-incheon-airport.html
+Last checked: 2026-12-11
+
+1. Fastest: the AREX Express, 13,000 won, non-stop: 43 minutes to Terminal 1 and 51 to Terminal 2. On weekdays it leaves Seoul Station from 06:00 to 23:00, about every 30 to 45 minutes. Buy the Express ticket before you board. (checked 2026-12-11; source: AREX: Express fare and times (read 11 Dec 2026) https://www.airportrailroad.com/train/express/introduce; AREX: Seoul Station timetable toward the airport, weekdays (read 11 Dec 2026) https://www.airportrailroad.com/train/normal/info/010/0; AREX: all-stop trains, journey times and stations (read 11 Dec 2026) https://www.airportrailroad.com/train/normal/introduce)
+2. Cheapest: the all-stop train, 4,750 won to Terminal 1 and 5,350 won to Terminal 2 with a transport card such as T-money; 59 and 66 minutes. A single-journey card costs 100 won more, plus a 500 won deposit you get back. (checked 2026-12-11; source: AREX: all-stop fares between stations (read 11 Dec 2026) https://www.airportrailroad.com/train/normal/fare; AREX: all-stop trains, journey times and stations (read 11 Dec 2026) https://www.airportrailroad.com/train/normal/introduce)
+3. On weekdays all-stop trains leave Seoul Station for the airport from 05:20 to 23:40. The next ones are 05:40 and 05:49; the 23:50 and 00:00 trains end at Geomam, short of the airport. (checked 2026-12-11; source: AREX: Seoul Station timetable toward the airport, weekdays (read 11 Dec 2026) https://www.airportrailroad.com/train/normal/info/010/0)
+
+Korean to show
+- 직통열차 표 어디서 사요? = Where do I buy an Express train ticket?
+- 인천공항 가는 일반열차는 어디서 타요? = Where do I catch the all-stop train to Incheon Airport?
+- 이 열차 인천공항 2터미널 가요? = Does this train go to Incheon Airport Terminal 2?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
