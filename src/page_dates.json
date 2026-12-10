@@ -8,8 +8,8 @@
 "d": "2026-11-25"
 },
 "atm-foreign-card-cash.html": {
-"h": "669562a3b234223b",
-"d": "2026-12-01"
+"h": "1f112cd20e12c1da",
+"d": "2026-12-11"
 },
 "changes.html": {
 "h": "60e6b7b1633e0bec",
@@ -68,7 +68,7 @@
 "d": "2026-12-09"
 },
 "incheon-airport-to-seoul.html": {
-"h": "c15b7d6b359be9da",
+"h": "dbec4a1e6dddc717",
 "d": "2026-12-11"
 },
 "ja/": {
@@ -80,8 +80,8 @@
 "d": "2026-11-25"
 },
 "ja/atm-foreign-card-cash.html": {
-"h": "6af50a0ad639e3e5",
-"d": "2026-12-01"
+"h": "88325df122c36cf5",
+"d": "2026-12-11"
 },
 "ja/changes.html": {
 "h": "b81db614072e77f2",
@@ -136,7 +136,7 @@
 "d": "2026-12-09"
 },
 "ja/incheon-airport-to-seoul.html": {
-"h": "fbcec000c546fb02",
+"h": "fb2160aa71df054a",
 "d": "2026-12-11"
 },
 "ja/jeju-airport-to-seogwipo.html": {
@@ -144,8 +144,8 @@
 "d": "2026-12-10"
 },
 "ja/jeju-getting-around.html": {
-"h": "b48531fab42d036b",
-"d": "2026-12-01"
+"h": "c33542b0e98471dc",
+"d": "2026-12-11"
 },
 "ja/k-eta-e-arrival-card-not-working.html": {
 "h": "242233a5f03f5d34",
@@ -156,8 +156,8 @@
 "d": "2026-12-09"
 },
 "ja/k-eta-entry-requirements.html": {
-"h": "e84f07f9a078df4e",
-"d": "2026-12-09"
+"h": "07d72de41294f6f2",
+"d": "2026-12-11"
 },
 "ja/korea-customs-duty-free-allowance.html": {
 "h": "4b87f3798e873192",
@@ -280,8 +280,8 @@
 "d": "2026-12-09"
 },
 "ja/korea-power-plug-voltage.html": {
-"h": "bf41df13854ee67d",
-"d": "2026-12-01"
+"h": "39856e64eeb40391",
+"d": "2026-12-11"
 },
 "ja/korea-public-holidays-2027.html": {
 "h": "8fb86e1eb00058b0",
@@ -308,8 +308,8 @@
 "d": "2026-12-09"
 },
 "ja/luggage-storage.html": {
-"h": "2099701a9113430b",
-"d": "2026-12-01"
+"h": "31a595207285182a",
+"d": "2026-12-11"
 },
 "ja/maps.html": {
 "h": "8adf2329aaa826e2",
@@ -364,7 +364,7 @@
 "d": "2026-12-09"
 },
 "ja/seoul-to-busan-k-tour-pass.html": {
-"h": "045b4180b0dc3fe1",
+"h": "660a33ef8cea6e55",
 "d": "2026-12-11"
 },
 "ja/seoul-to-incheon-airport-early-morning.html": {
@@ -400,11 +400,11 @@
 "d": "2026-12-09"
 },
 "ja/taxi.html": {
-"h": "af1c0827b4a8ce1a",
-"d": "2026-12-01"
+"h": "36b8bb21250a1a69",
+"d": "2026-12-11"
 },
 "ja/tmoney-subway-bus.html": {
-"h": "b5869d5ee1941e83",
+"h": "d8540d5e4b0e4e29",
 "d": "2026-12-11"
 },
 "ja/translation.html": {
@@ -420,8 +420,8 @@
 "d": "2026-12-10"
 },
 "jeju-getting-around.html": {
-"h": "81f591f69615fa8e",
-"d": "2026-12-01"
+"h": "443963296db2be43",
+"d": "2026-12-11"
 },
 "k-eta-e-arrival-card-not-working.html": {
 "h": "7f5d2c06e69c5eed",
@@ -432,8 +432,8 @@
 "d": "2026-12-09"
 },
 "k-eta-entry-requirements.html": {
-"h": "cc5c36a799855b21",
-"d": "2026-12-09"
+"h": "84b80125db896022",
+"d": "2026-12-11"
 },
 "ko/japan-tax-refund.html": {
 "h": "da1879db673c2843",
@@ -560,8 +560,8 @@
 "d": "2026-12-09"
 },
 "korea-power-plug-voltage.html": {
-"h": "11f9ecc994a82f23",
-"d": "2026-12-01"
+"h": "0cebf09f24a87194",
+"d": "2026-12-11"
 },
 "korea-public-holidays-2027.html": {
 "h": "5c5cfb1314036007",
@@ -588,8 +588,8 @@
 "d": "2026-12-09"
 },
 "luggage-storage.html": {
-"h": "10402ef71fe4fa28",
-"d": "2026-12-01"
+"h": "28bd268e17f5c938",
+"d": "2026-12-11"
 },
 "maps.html": {
 "h": "02f587affea97c54",
@@ -644,7 +644,7 @@
 "d": "2026-12-09"
 },
 "seoul-to-busan-k-tour-pass.html": {
-"h": "47a472f8a99d0424",
+"h": "0d35fce1b2e73347",
 "d": "2026-12-11"
 },
 "seoul-to-incheon-airport-early-morning.html": {
@@ -680,11 +680,11 @@
 "d": "2026-12-09"
 },
 "taxi.html": {
-"h": "b0381555ab7e42e2",
-"d": "2026-12-01"
+"h": "35ea0b0075fc602a",
+"d": "2026-12-11"
 },
 "tmoney-subway-bus.html": {
-"h": "c2d57956264ebd61",
+"h": "619dbf2e8b9594ac",
 "d": "2026-12-11"
 },
 "translation.html": {
@@ -704,8 +704,8 @@
 "d": "2026-11-25"
 },
 "vi/atm-foreign-card-cash.html": {
-"h": "c6e517dc69777cb8",
-"d": "2026-12-01"
+"h": "e89231c7dfc5d036",
+"d": "2026-12-11"
 },
 "vi/changes.html": {
 "h": "cc77fffce0762c43",
@@ -760,7 +760,7 @@
 "d": "2026-12-09"
 },
 "vi/incheon-airport-to-seoul.html": {
-"h": "ccd9446ff3538af3",
+"h": "ec73129cd7f74dc9",
 "d": "2026-12-11"
 },
 "vi/jeju-airport-to-seogwipo.html": {
@@ -768,8 +768,8 @@
 "d": "2026-12-10"
 },
 "vi/jeju-getting-around.html": {
-"h": "eca74a9201ba7d31",
-"d": "2026-12-01"
+"h": "8e72b7a0cbb8bac2",
+"d": "2026-12-11"
 },
 "vi/k-eta-e-arrival-card-not-working.html": {
 "h": "b96457c400147555",
@@ -780,8 +780,8 @@
 "d": "2026-12-09"
 },
 "vi/k-eta-entry-requirements.html": {
-"h": "1a74dbbe940794ef",
-"d": "2026-12-09"
+"h": "2423cdd4619c9ca7",
+"d": "2026-12-11"
 },
 "vi/korea-customs-duty-free-allowance.html": {
 "h": "d1d6c5865a9345cc",
@@ -904,8 +904,8 @@
 "d": "2026-12-09"
 },
 "vi/korea-power-plug-voltage.html": {
-"h": "1fe86ea76ed8f562",
-"d": "2026-12-01"
+"h": "5fdc34247cd0d787",
+"d": "2026-12-11"
 },
 "vi/korea-public-holidays-2027.html": {
 "h": "c6b2b1fc40a55772",
@@ -932,8 +932,8 @@
 "d": "2026-12-09"
 },
 "vi/luggage-storage.html": {
-"h": "019eceb2dface548",
-"d": "2026-12-01"
+"h": "5eb8b45eaae05932",
+"d": "2026-12-11"
 },
 "vi/maps.html": {
 "h": "3baba75972962f92",
@@ -988,7 +988,7 @@
 "d": "2026-12-09"
 },
 "vi/seoul-to-busan-k-tour-pass.html": {
-"h": "e446d3b2ce3b7bdc",
+"h": "5036007f99bad425",
 "d": "2026-12-11"
 },
 "vi/seoul-to-incheon-airport-early-morning.html": {
@@ -1024,11 +1024,11 @@
 "d": "2026-12-09"
 },
 "vi/taxi.html": {
-"h": "68e4c1ea517110e2",
-"d": "2026-12-01"
+"h": "b70c89b6f031f3d5",
+"d": "2026-12-11"
 },
 "vi/tmoney-subway-bus.html": {
-"h": "b4f39247c18856b8",
+"h": "cb4c03ad18248d4b",
 "d": "2026-12-11"
 },
 "vi/translation.html": {
@@ -1068,8 +1068,8 @@
 "d": "2026-11-25"
 },
 "zh-cn/atm-foreign-card-cash.html": {
-"h": "20937cc2e1fa3793",
-"d": "2026-12-01"
+"h": "4405527b11d00fba",
+"d": "2026-12-11"
 },
 "zh-cn/changes.html": {
 "h": "acfbb991149e101d",
@@ -1124,7 +1124,7 @@
 "d": "2026-12-09"
 },
 "zh-cn/incheon-airport-to-seoul.html": {
-"h": "33b3a6b49cae7e02",
+"h": "74eaeb513b57af23",
 "d": "2026-12-11"
 },
 "zh-cn/jeju-airport-to-seogwipo.html": {
@@ -1132,8 +1132,8 @@
 "d": "2026-12-10"
 },
 "zh-cn/jeju-getting-around.html": {
-"h": "4fb283a9417f4097",
-"d": "2026-12-01"
+"h": "1cea3f3b4e883051",
+"d": "2026-12-11"
 },
 "zh-cn/k-eta-e-arrival-card-not-working.html": {
 "h": "f15716a3e3abedd6",
@@ -1144,8 +1144,8 @@
 "d": "2026-12-09"
 },
 "zh-cn/k-eta-entry-requirements.html": {
-"h": "10f479b7404e933d",
-"d": "2026-12-09"
+"h": "2b01767144b2d892",
+"d": "2026-12-11"
 },
 "zh-cn/korea-customs-duty-free-allowance.html": {
 "h": "3789faba41d51f46",
@@ -1268,8 +1268,8 @@
 "d": "2026-12-09"
 },
 "zh-cn/korea-power-plug-voltage.html": {
-"h": "7158456f5211ea70",
-"d": "2026-12-01"
+"h": "cb66c479786b9cdd",
+"d": "2026-12-11"
 },
 "zh-cn/korea-public-holidays-2027.html": {
 "h": "571ea3a20f93ca53",
@@ -1296,8 +1296,8 @@
 "d": "2026-12-09"
 },
 "zh-cn/luggage-storage.html": {
-"h": "e0a7a9f43ac59314",
-"d": "2026-12-01"
+"h": "b13ba4ee408c8ab8",
+"d": "2026-12-11"
 },
 "zh-cn/maps.html": {
 "h": "30b46ff556f2aece",
@@ -1352,7 +1352,7 @@
 "d": "2026-12-09"
 },
 "zh-cn/seoul-to-busan-k-tour-pass.html": {
-"h": "09862a2303871cca",
+"h": "d29ceb20130eef5d",
 "d": "2026-12-11"
 },
 "zh-cn/seoul-to-incheon-airport-early-morning.html": {
@@ -1388,11 +1388,11 @@
 "d": "2026-12-09"
 },
 "zh-cn/taxi.html": {
-"h": "22ec0c7ffe1dbea3",
-"d": "2026-12-01"
+"h": "e545cc3ae68d51ad",
+"d": "2026-12-11"
 },
 "zh-cn/tmoney-subway-bus.html": {
-"h": "388f4757205600a7",
+"h": "33ede0a02422bdec",
 "d": "2026-12-11"
 },
 "zh-cn/translation.html": {
@@ -1412,8 +1412,8 @@
 "d": "2026-11-25"
 },
 "zh-tw/atm-foreign-card-cash.html": {
-"h": "eec492cd10554ee4",
-"d": "2026-12-01"
+"h": "08fd00212edc75b0",
+"d": "2026-12-11"
 },
 "zh-tw/changes.html": {
 "h": "6889f4efa8d1de10",
@@ -1468,7 +1468,7 @@
 "d": "2026-12-09"
 },
 "zh-tw/incheon-airport-to-seoul.html": {
-"h": "43fabc70571f3fe3",
+"h": "395e6f9de160aebb",
 "d": "2026-12-11"
 },
 "zh-tw/jeju-airport-to-seogwipo.html": {
@@ -1476,8 +1476,8 @@
 "d": "2026-12-10"
 },
 "zh-tw/jeju-getting-around.html": {
-"h": "f057e381b7ec9b3a",
-"d": "2026-12-01"
+"h": "1d52c755d7e5278e",
+"d": "2026-12-11"
 },
 "zh-tw/k-eta-e-arrival-card-not-working.html": {
 "h": "cdabca750c28a909",
@@ -1488,8 +1488,8 @@
 "d": "2026-12-09"
 },
 "zh-tw/k-eta-entry-requirements.html": {
-"h": "54e0be988f87d97b",
-"d": "2026-12-09"
+"h": "b14b993671dc1a46",
+"d": "2026-12-11"
 },
 "zh-tw/korea-customs-duty-free-allowance.html": {
 "h": "75d03c4161b07b90",
@@ -1612,8 +1612,8 @@
 "d": "2026-12-09"
 },
 "zh-tw/korea-power-plug-voltage.html": {
-"h": "29b1ff54ba611fdb",
-"d": "2026-12-01"
+"h": "55f5653ca772bef2",
+"d": "2026-12-11"
 },
 "zh-tw/korea-public-holidays-2027.html": {
 "h": "186598036890a483",
@@ -1640,8 +1640,8 @@
 "d": "2026-12-09"
 },
 "zh-tw/luggage-storage.html": {
-"h": "6b142c676f530392",
-"d": "2026-12-01"
+"h": "535687d3ec29a4e5",
+"d": "2026-12-11"
 },
 "zh-tw/maps.html": {
 "h": "58b661c11e680fa5",
@@ -1696,7 +1696,7 @@
 "d": "2026-12-09"
 },
 "zh-tw/seoul-to-busan-k-tour-pass.html": {
-"h": "45e83d0b83643acd",
+"h": "092afffc9d9e7f81",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-to-incheon-airport-early-morning.html": {
@@ -1732,11 +1732,11 @@
 "d": "2026-12-09"
 },
 "zh-tw/taxi.html": {
-"h": "e56c5056e556c11f",
-"d": "2026-12-01"
+"h": "3805925ce87132e5",
+"d": "2026-12-11"
 },
 "zh-tw/tmoney-subway-bus.html": {
-"h": "88530a0d11c48126",
+"h": "2dbddf0d32fd70bc",
 "d": "2026-12-11"
 },
 "zh-tw/translation.html": {
