@@ -226,7 +226,7 @@ Sources
 
 ## How do I book a KTX train as a foreigner?
 URL: https://easymodekorea.com/ktx-train-booking.html
-Last checked: 2026-11-17
+Last checked: 2026-12-11
 
 ### All visitors
 Book on KORAIL's English website with a foreign card. It's the most reliable channel.
@@ -236,7 +236,7 @@ If that fails: If your card fails online, try the KORAIL+ app, a reseller like K
 
 Key facts
 - KORAIL's English website, with a foreign card (checked 2026-11-17)
-- Seoul to Busan: about 2.5 hours on the fastest trains (checked 2026-11-17)
+- Seoul to Busan: from 2.5 hours, 54,400 won standard (checked 2026-12-11)
 - Since 1 Sep 2026, all high-speed trains are sold as KTX (checked 2026-11-17)
 
 Changed in 2026
@@ -245,6 +245,7 @@ Changed in 2026
 - 2026-08: The KORAIL+ app replaced Korail Talk.
 
 Questions
+- How much is a KTX ticket? Since 1 Sep 2026, standard class is 54,400 won from Seoul to Busan and 42,000 won from Yongsan to Gwangju-Songjeong, after KTX fares were cut to the old SRT level (KORAIL, 20 Aug 2026). Trains with more stops cost a little less.
 - Do I still need to book SRT separately? No. SRT was folded into KORAIL on 1 Sep 2026, and all high-speed trains are sold as KTX.
 - Can I book KTX without a Korean phone number? Yes. The English website takes passport details and a foreign card.
 - Is the KR Pass worth it? Only for several long trips in a few days. See our KR Pass guide to compare.
@@ -255,10 +256,11 @@ Sources
 - Korea Times: KTX expands after SRT absorption (Aug 2026): https://koreatimes.co.kr/business/companies/20260831/ktx-expands-tuesday-following-srt-absorption
 - Korea.kr: two-month booking window: https://www.korea.kr/news/reporterView.do?newsId=148973714
 - Asia Economy: higher weekend cancellation fees (2025): https://www.asiae.co.kr/en/article/2025042711412342505
+- Newsis: KTX fares from 1 Sep 2026, Seoul to Busan 54,400 won (citing KORAIL, 20 Aug 2026): https://www.newsis.com/view/NISX20260820_0003755349
 
 ## How do I get from Seoul to Busan, and what is the K-Tour Pass?
 URL: https://easymodekorea.com/seoul-to-busan-k-tour-pass.html
-Last checked: 2026-11-30
+Last checked: 2026-12-11
 
 ### All visitors
 Take the KTX and buy the K-Tour Pass online first. For 15,000 won it gives free entry to one Busan attraction and a discount on the trip there.
@@ -268,14 +270,14 @@ Take the KTX and buy the K-Tour Pass online first. For 15,000 won it gives free 
 If that fails: If the pass is sold out or off sale, a normal KTX ticket still gets you there. The official notice gave no end date for the pilot.
 
 Key facts
-- KTX Seoul to Busan: about 2.5 hours (checked 2026-11-17)
+- KTX Seoul to Busan: about 2.5 hours, 54,400 won (checked 2026-12-11)
 - K-Tour Pass: 15,000 won; the official notice of 1 Oct 2026 gives no end date (checked 2026-11-30)
 
 Changed in 2026
 - 2026-09-01: SRT was folded into KORAIL. All high-speed trains are now sold as KTX.
 
 Questions
-- How long is the KTX from Seoul to Busan? About 2.5 hours on the fastest trains.
+- How long is the KTX from Seoul to Busan, and how much? About 2.5 hours on the fastest trains. Standard class is 54,400 won since 1 Sep 2026, down from 59,800 (KORAIL, 20 Aug 2026); trains with more stops cost a little less.
 - Is the K-Tour Pass only for foreigners? Yes, it is a pilot for foreign visitors run by the Ministry of Culture, Sports and Tourism and the Korea Tourism Organization.
 - Is the KR Pass better than single tickets for Busan? Only if you add more long trips. See our KR Pass guide.
 - Where do I store bags on a day trip? Lockers at Busan Station, or leave them at your Seoul accommodation. See our luggage guide.
@@ -285,6 +287,7 @@ Sources
 - Korea Times: new K-Tour Pass (1 Oct 2026): https://www.koreatimes.co.kr/lifestyle/travel-food/20261001/koreas-new-k-tour-pass-offers-foreign-travelers-gateway-beyond-seoul
 - Korea.net: pilot K-Tour Pass, the two types and where to get the card (1 Oct 2026): https://www.korea.net/NewsFocus/FoodTravel/view?articleId=300427
 - JoongAng Daily: Busan gets K-Tour Pass: https://www.koreajoongangdaily.com/lifestyle/busan-gets-ktour-pass-with-transit-discounts-free-attractions/12899918
+- Newsis: KTX fares from 1 Sep 2026, Seoul to Busan 54,400 won (citing KORAIL, 20 Aug 2026): https://www.newsis.com/view/NISX20260820_0003755349
 
 ## Is the KR Pass (Korail pass) worth it?
 URL: https://easymodekorea.com/kr-pass-korail-pass.html
