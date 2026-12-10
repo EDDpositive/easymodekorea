@@ -130,6 +130,7 @@ SRC = {
     "tt_course": ("Incheon Airport: Transit Tour courses", "https://www.airport.kr/ap_en/1471/subview.do"),
     "tt_book": ("Incheon Airport: Transit Tour booking and course change", "https://www.airport.kr/ap_en/1472/subview.do"),
     "seoul_yearend": ("Seoul City news (10 Dec 2026): year-end last buses to 01:00, extra night buses, temporary taxi stands", "https://mediahub.seoul.go.kr/archives/2020321"),
+    "busan_lights": ("Busan City news (2 Dec 2026): winter light festivals, dates and prices", "https://www.busan.go.kr/news/totalnews01/view?dataNo=73640"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -1894,6 +1895,47 @@ FLOWS += [
          C("환승 투어 접수처가 어디예요?", "Where is the Transit Tour desk?", "トランジットツアーの受付はどこですか?", "轉機導覽櫃檯在哪裡?", "转机导览柜台在哪里?", "Quầy Transit Tour ở đâu?"),
          C("환승 투어 하고 싶어요. 여권과 탑승권이에요.", "I'd like to join a transit tour. Here are my passport and boarding passes.", "トランジットツアーに参加したいです。パスポートと搭乗券です。", "我想參加轉機導覽,這是我的護照和登機證。", "我想参加转机导览,这是我的护照和登机牌。", "Tôi muốn đi tour quá cảnh. Đây là hộ chiếu và thẻ lên máy bay của tôi."),
      ]},
+    {"id": "busanlights", "slug": "busan-christmas-lights-festivals-2026", "icon": "cal",
+     "title": t5("Busan Christmas lights 2026: Haeundae, Gwangbok-ro and Christmas Village dates", "釜山のクリスマスイルミネーション2026: 海雲台・光復路・クリスマスビレッジの日程", "2026釜山聖誕燈飾:海雲台、光復路與聖誕村日期", "2026釜山圣诞灯饰:海云台、光复路与圣诞村日期", "Đèn Giáng sinh Busan 2026: lịch Haeundae, Gwangbok-ro và Christmas Village"),
+     "seo": t5("Busan Christmas lights 2026: Haeundae Light Festival to 10 Jan, Gwangbok-ro trees to 31 Jan, Christmas Village from 5,900 won", "釜山のイルミネーション2026: 海雲台光祭り1月10日まで、光復路ツリー1月31日まで、クリスマスビレッジ5,900ウォンから", "2026釜山燈飾:海雲台燈光節到1月10日、光復路聖誕樹到1月31日、聖誕村5,900韓元起", "2026釜山灯饰:海云台灯光节到1月10日、光复路圣诞树到1月31日、圣诞村5,900韩元起", "Đèn Busan 2026: lễ hội Haeundae đến 10/1, cây thông Gwangbok-ro đến 31/1, Christmas Village từ 5.900 won"),
+     "lede": t5("Busan's winter light shows, most of them free.", "釜山の冬のイルミネーション、ほとんど無料。", "釜山冬季燈飾,大多免費。", "釜山冬季灯饰,大多免费。", "Các lễ hội ánh sáng mùa đông ở Busan, phần lớn miễn phí."),
+     "go": [("busan-station-to-haeundae", t5("Busan Station to Haeundae or Gwangalli by subway", "釜山駅から海雲台・広安里へ地下鉄で", "從釜山站搭地鐵到海雲台、廣安里", "从釜山站坐地铁到海云台、广安里", "Từ ga Busan đến Haeundae hay Gwangalli bằng tàu điện"))],
+     "steps": [
+         S(t5("The Haeundae Light Festival runs from 28 November to 10 January along Gunam-ro and Haeundae Beach, free; Gunam-ro starts at Haeundae Station on Line 2.",
+              "海雲台光祭りは11月28日〜1月10日、九南路と海雲台海水浴場一帯で無料、九南路は地下鉄2号線海雲台駅から始まります。",
+              "海雲台燈光節11月28日到1月10日在九南路和海雲台海水浴場一帶舉行,免費;九南路從地鐵2號線海雲台站開始。",
+              "海云台灯光节11月28日到1月10日在九南路和海云台海水浴场一带举行,免费;九南路从地铁2号线海云台站开始。",
+              "Lễ hội ánh sáng Haeundae diễn ra từ 28/11 đến 10/1 dọc phố Gunam-ro và bãi biển Haeundae, miễn phí; Gunam-ro bắt đầu từ ga Haeundae tuyến 2."),
+           ["busan_lights"], "2026-12-11"),
+         S(t5("The Gwangbok-ro winter tree festival in the old town runs from 4 December to 31 January, free, a short walk from Nampo Station on Line 1.",
+              "旧市街の光復路ウィンターツリー祭りは12月4日〜1月31日で無料、地下鉄1号線南浦駅から歩いてすぐ。",
+              "舊城區的光復路冬季聖誕樹節12月4日到1月31日,免費,從地鐵1號線南浦站走一下就到。",
+              "旧城区的光复路冬季圣诞树节12月4日到1月31日,免费,从地铁1号线南浦站走一下就到。",
+              "Lễ hội cây thông mùa đông Gwangbok-ro ở phố cổ diễn ra từ 4/12 đến 31/1, miễn phí, đi bộ một đoạn ngắn từ ga Nampo tuyến 1."),
+           ["busan_lights"], "2026-12-11"),
+         S(t5("Christmas Village Busan at the Busan Cinema Center runs until 25 December, 16:00 to 22:00 on weekdays and 11:00 to 22:00 at weekends; tickets are 5,900 to 14,900 won on marketchango.com.",
+              "釜山映画の殿堂のクリスマスビレッジ釜山は12月25日まで、平日16:00〜22:00・週末11:00〜22:00、入場券は5,900〜14,900ウォン(marketchango.com)。",
+              "釜山電影殿堂的釜山聖誕村到12月25日,平日16:00到22:00、週末11:00到22:00,門票5,900到14,900韓元(marketchango.com)。",
+              "釜山电影殿堂的釜山圣诞村到12月25日,工作日16:00到22:00、周末11:00到22:00,门票5,900到14,900韩元(marketchango.com)。",
+              "Christmas Village Busan ở Trung tâm Điện ảnh Busan mở đến 25/12, 16:00 đến 22:00 ngày thường và 11:00 đến 22:00 cuối tuần; vé 5.900 đến 14.900 won trên marketchango.com."),
+           ["busan_lights"], "2026-12-11"),
+         S(t5("Millak Luce Festa lights up Millak Waterside Park, facing Gwangan Bridge, until 10 January, free.",
+              "ミルラク・ルーチェ・フェスタは1月10日まで、広安大橋が見える民楽水辺公園で無料。",
+              "民樂Luce Festa到1月10日在看得到廣安大橋的民樂水邊公園舉行,免費。",
+              "民乐Luce Festa到1月10日在看得到广安大桥的民乐水边公园举行,免费。",
+              "Millak Luce Festa thắp sáng công viên ven nước Millak, nhìn ra cầu Gwangan, đến 10/1, miễn phí."),
+           ["busan_lights"], "2026-12-11"),
+         S(t5("Seomyeon's light festival runs until 14 February, and the Oncheoncheon stream lights run from 18 December to 10 February, below Dongnae Station exit 4.",
+              "西面の光祭りは2月14日まで、温泉川の光祭りは12月18日〜2月10日で東莱駅4番出口の下。",
+              "西面燈光節到2月14日;溫泉川燈光節12月18日到2月10日,在東萊站4號出口下方。",
+              "西面灯光节到2月14日;温泉川灯光节12月18日到2月10日,在东莱站4号出口下方。",
+              "Lễ hội ánh sáng Seomyeon kéo dài đến 14/2, còn đèn suối Oncheoncheon từ 18/12 đến 10/2, ngay dưới lối ra 4 ga Dongnae."),
+           ["busan_lights"], "2026-12-11"),
+     ],
+     "cards": [
+         C("해운대 빛축제는 어디서 해요?", "Where is the Haeundae Light Festival?", "海雲台光祭りはどこでやっていますか?", "海雲台燈光節在哪裡?", "海云台灯光节在哪里?", "Lễ hội ánh sáng Haeundae ở đâu?"),
+         C("광복로 트리축제는 어느 출구로 나가요?", "Which exit for the Gwangbok-ro tree festival?", "光復路のツリー祭りは何番出口ですか?", "光復路聖誕樹節要從幾號出口出去?", "光复路圣诞树节要从几号出口出去?", "Lễ hội cây thông Gwangbok-ro ra lối nào?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -2121,7 +2163,7 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "gamcheon", "blueline", "gyeongju", "nami", "morningcalm", "elysian", "seorak", "hwacheon", "everland", "suwon", "namsan", "jejuair", "hallasan")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "gamcheon", "blueline", "busanlights", "gyeongju", "nami", "morningcalm", "elysian", "seorak", "hwacheon", "everland", "suwon", "namsan", "jejuair", "hallasan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
