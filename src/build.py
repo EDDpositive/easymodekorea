@@ -562,7 +562,7 @@ RELATED = {
 }
 # Help pages (trouble.py flows) listed first under a guide's related links, so a searcher who lands on the guide finds the step-by-step page.
 GUIDE_FLOWS = {"airport": ["icnbus", "icnnight", "icnearly"], "busan": ["gimhae"], "jeju": ["jejuair"], "entry": ["ketaweb", "ses", "customs"],
-               "transit": ["train"], "luggage": ["citycheckin"], "power": ["powerbank"], "taxi": ["taxi"], "cash": ["card"]}
+               "transit": ["train"], "luggage": ["citycheckin"], "power": ["powerbank"], "taxi": ["taxi"], "cash": ["card"], "gimpo": ["gimpoicn"]}
 assert all(f in {x["id"] for x in TR.FLOWS} for fs in GUIDE_FLOWS.values() for f in fs)
 
 

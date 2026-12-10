@@ -44,7 +44,11 @@
 "d": "2026-12-10"
 },
 "gimpo-airport-to-seoul.html": {
-"h": "6559aa6269605dad",
+"h": "fa052bc3cfc54a5b",
+"d": "2026-12-11"
+},
+"gimpo-to-incheon-airport-transfer.html": {
+"h": "2f9184bf3f65fd50",
 "d": "2026-12-11"
 },
 "gluten-free-card-korean.html": {
@@ -52,7 +56,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "2c1f254848e1ea93",
+"h": "153f807776f39d74",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -120,7 +124,11 @@
 "d": "2026-12-10"
 },
 "ja/gimpo-airport-to-seoul.html": {
-"h": "a4c677250296dc9f",
+"h": "37d372fcc1ce023f",
+"d": "2026-12-11"
+},
+"ja/gimpo-to-incheon-airport-transfer.html": {
+"h": "e088f987236880e6",
 "d": "2026-12-11"
 },
 "ja/gluten-free-card-korean.html": {
@@ -128,7 +136,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "7fc8218e0d82f8f0",
+"h": "ad37b4f4bad5e0a6",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -748,7 +756,11 @@
 "d": "2026-12-10"
 },
 "vi/gimpo-airport-to-seoul.html": {
-"h": "95f592c90d11cd6d",
+"h": "2375f7ff1e537f52",
+"d": "2026-12-11"
+},
+"vi/gimpo-to-incheon-airport-transfer.html": {
+"h": "a5f9718d5aa34119",
 "d": "2026-12-11"
 },
 "vi/gluten-free-card-korean.html": {
@@ -756,7 +768,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "77d8db0237e6533a",
+"h": "2055804e9820ef9d",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1116,7 +1128,11 @@
 "d": "2026-12-10"
 },
 "zh-cn/gimpo-airport-to-seoul.html": {
-"h": "5e2e7d0d82893ec9",
+"h": "db5c8e0103bce4b9",
+"d": "2026-12-11"
+},
+"zh-cn/gimpo-to-incheon-airport-transfer.html": {
+"h": "1ad5a611d161a7f0",
 "d": "2026-12-11"
 },
 "zh-cn/gluten-free-card-korean.html": {
@@ -1124,7 +1140,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "0f6cc70462359029",
+"h": "47b7dbcc0dc493b9",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1464,7 +1480,11 @@
 "d": "2026-12-10"
 },
 "zh-tw/gimpo-airport-to-seoul.html": {
-"h": "e2c5163b21bf1d1a",
+"h": "aa64803b4ad3b2eb",
+"d": "2026-12-11"
+},
+"zh-tw/gimpo-to-incheon-airport-transfer.html": {
+"h": "d029a56835439e8f",
 "d": "2026-12-11"
 },
 "zh-tw/gluten-free-card-korean.html": {
@@ -1472,7 +1492,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "5a5fbf89045f4e98",
+"h": "338b17358f119bf0",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {

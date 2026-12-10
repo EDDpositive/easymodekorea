@@ -56,6 +56,10 @@ SRC = {
     "al_6002": ("Airport Limousine (operator): route 6002, stops, times and fare (read 11 Dec 2026)", "https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=2"),
     "al_6015": ("Airport Limousine (operator): route 6015, stops, times and fare (read 11 Dec 2026)", "https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=21"),
     "al_n6000": ("Airport Limousine (operator): night bus N6000, times and how to pay (read 11 Dec 2026)", "https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=26"),
+    "arex_fare": ("AREX: all-stop fares between stations (read 11 Dec 2026)", "https://www.airportrailroad.com/train/normal/fare"),
+    "arex_intro": ("AREX: all-stop trains, journey times and stations (read 11 Dec 2026)", "https://www.airportrailroad.com/train/normal/introduce"),
+    "arex_gmp": ("AREX: Gimpo Airport station timetable, weekdays (read 11 Dec 2026)", "https://www.airportrailroad.com/train/normal/info/050/0"),
+    "kac_gmp_bus": ("Korea Airports Corporation: Gimpo Airport buses, including 6707A to Incheon Airport (read 11 Dec 2026)", "https://www.airport.co.kr/gimpoeng/cms/frCon/index.do?MENU_ID=270"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -727,6 +731,44 @@ FLOWS += [
          C("인천공항 1터미널에서 내려요.", "I'm getting off at Incheon Airport Terminal 1.", "仁川空港第1ターミナルで降ります。", "我在仁川機場第一航廈下車。", "我在仁川机场第一航站楼下车。", "Tôi xuống ở Nhà ga 1 sân bay Incheon."),
          C("인천공항 2터미널에서 내려요.", "I'm getting off at Incheon Airport Terminal 2.", "仁川空港第2ターミナルで降ります。", "我在仁川機場第二航廈下車。", "我在仁川机场第二航站楼下车。", "Tôi xuống ở Nhà ga 2 sân bay Incheon."),
      ]},
+    {"id": "gimpoicn", "slug": "gimpo-to-incheon-airport-transfer", "icon": "transit",
+     "title": t5("Between Gimpo and Incheon Airport", "金浦空港と仁川空港の移動", "金浦機場與仁川機場之間怎麼走", "金浦机场与仁川机场之间怎么走", "Đi giữa sân bay Gimpo và Incheon"),
+     "seo": t5("Gimpo Airport to Incheon Airport (2026): AREX 4,350 won, about 36 minutes, first and last trains, bus 6707A", "金浦空港から仁川空港へ(2026年): AREX 4,350ウォン、約36分、始発と最終、バス6707A", "金浦機場到仁川機場(2026):AREX 4,350韓元、約36分鐘、首末班車、巴士6707A", "金浦机场到仁川机场(2026):AREX 4,350韩元、约36分钟、首末班车、巴士6707A", "Sân bay Gimpo đến sân bay Incheon (2026): AREX 4.350 won, khoảng 36 phút, chuyến đầu và cuối, xe buýt 6707A"),
+     "lede": t5("Changing airports between a domestic and an international flight: the train, its fare and hours, and the bus for very early flights.", "国内線と国際線の乗り継ぎで空港を移るとき: 電車の運賃と時間、早朝便向けのバス。", "國內線和國際線之間換機場時:列車票價、時間,以及趕早班機的巴士。", "国内线和国际线之间换机场时:列车票价、时间,以及赶早班机的巴士。", "Đổi sân bay giữa chuyến bay nội địa và quốc tế: tàu, giá vé, giờ chạy và xe buýt cho chuyến bay rất sớm."),
+     "go": [("gimpo-airport-to-seoul", t5("Gimpo Airport to Seoul", "金浦空港からソウル市内へ", "金浦機場到首爾市區", "金浦机场到首尔市区", "Từ sân bay Gimpo vào Seoul")),
+            ("seoul-to-incheon-airport-early-morning", t5("Early flight from Incheon: first trains and night buses to the airport", "仁川空港から早朝便: 空港への始発と深夜バス", "仁川機場一早的班機:往機場的首班車與深夜巴士", "仁川机场一早的航班:往机场的首班车与夜间巴士", "Bay sớm từ Incheon: tàu đầu và xe buýt đêm ra sân bay"))],
+     "steps": [
+         S(t5("Take the AREX all-stop train: 4,350 won from Gimpo Airport to Incheon Airport Terminal 1 and 4,950 won to Terminal 2 with a transport card such as T-money. A single-journey card costs 100 won more, plus a 500 won deposit you get back. The Express train does not stop at Gimpo.",
+              "空港鉄道AREXの一般列車で、交通カード(T-moneyなど)なら金浦空港から仁川空港第1ターミナルまで4,350ウォン、第2ターミナルまで4,950ウォン。1回用カードは100ウォン高く、500ウォンの保証金(返金あり)が要ります。直通列車は金浦に止まりません。",
+              "搭機場鐵路AREX普通列車:用T-money等交通卡,金浦機場到仁川機場第一航廈4,350韓元,到第二航廈4,950韓元。單程票多100韓元,另付500韓元押金(可退)。直達列車不停金浦。",
+              "坐机场铁路AREX普通列车:用T-money等交通卡,金浦机场到仁川机场第一航站楼4,350韩元,到第二航站楼4,950韩元。单程票多100韩元,另付500韩元押金(可退)。直达列车不停金浦。",
+              "Đi tàu thường AREX: bằng thẻ giao thông như T-money, từ sân bay Gimpo đến Nhà ga 1 sân bay Incheon 4.350 won, đến Nhà ga 2 4.950 won. Vé một lượt đắt hơn 100 won, cộng 500 won tiền cọc được trả lại. Tàu Express không dừng ở Gimpo."),
+           ["arex_fare", "arex_intro"], "2026-12-11"),
+         S(t5("Gimpo to Incheon: on weekdays the first train leaves Gimpo Airport station at 05:43, then about every 10 minutes. The last train to Terminal 2 leaves at 00:02; the 00:12 and 00:22 trains end at Geomam. It takes about 36 minutes to Terminal 1 and 43 to Terminal 2.",
+              "金浦→仁川: 平日の始発は金浦空港駅05:43、その後は約10分おき。第2ターミナル行きの最終は00:02で、00:12と00:22は検岩止まり。第1ターミナルまで約36分、第2ターミナルまで約43分。",
+              "金浦→仁川:平日首班車05:43從金浦機場站出發,之後約10分鐘一班。往第二航廈的末班車00:02;00:12和00:22只到黔岩。到第一航廈約36分鐘,到第二航廈約43分鐘。",
+              "金浦→仁川:平日首班车05:43从金浦机场站出发,之后约10分钟一班。往第二航站楼的末班车00:02;00:12和00:22只到黔岩。到第一航站楼约36分钟,到第二航站楼约43分钟。",
+              "Gimpo → Incheon: ngày thường chuyến đầu rời ga sân bay Gimpo lúc 05:43, sau đó khoảng 10 phút một chuyến. Chuyến cuối đến Nhà ga 2 lúc 00:02; chuyến 00:12 và 00:22 chỉ đến Geomam. Mất khoảng 36 phút đến Nhà ga 1 và 43 phút đến Nhà ga 2."),
+           ["arex_gmp", "arex_intro"], "2026-12-11"),
+         S(t5("Incheon to Gimpo: on weekdays the first all-stop train leaves Terminal 1 at 05:14. The last ones are 23:38 (to Seoul Station) and 23:56 (ends at Digital Media City, still stops at Gimpo). From Terminal 2 the last trains leave at 23:32 and 23:50.",
+              "仁川→金浦: 平日、第1ターミナル発の一般列車の始発は05:14。最終は23:38(ソウル駅行き)と23:56(デジタルメディアシティ止まり、金浦には止まる)。第2ターミナル発の最終は23:32と23:50。",
+              "仁川→金浦:平日第一航廈的普通列車首班05:14。末班是23:38(往首爾站)和23:56(只到數位媒體城,但會停金浦)。第二航廈的末班是23:32和23:50。",
+              "仁川→金浦:平日第一航站楼的普通列车首班05:14。末班是23:38(往首尔站)和23:56(只到数码媒体城,但会停金浦)。第二航站楼的末班是23:32和23:50。",
+              "Incheon → Gimpo: ngày thường chuyến tàu thường đầu tiên rời Nhà ga 1 lúc 05:14. Chuyến cuối là 23:38 (đến ga Seoul) và 23:56 (chỉ đến Digital Media City, vẫn dừng ở Gimpo). Từ Nhà ga 2, chuyến cuối là 23:32 và 23:50."),
+           ["arex_t1", "arex_t2"], "2026-12-11"),
+         S(t5("Flight before 7 a.m. from Incheon? Airport bus 6707A leaves the Gimpo domestic terminal, stop 14, at 04:05 (to Terminal 1, then 2) and 04:40, then 05:35, 06:35, 07:50 and about every 80 minutes until 21:00. From the international terminal it leaves 10 minutes earlier.",
+              "仁川を朝7時前に出る便なら: 空港バス6707Aが金浦国内線ターミナル14番乗り場を04:05(第1→第2ターミナル)と04:40、その後05:35、06:35、07:50、以後約80分おきに21:00まで出ます。国際線ターミナルからは10分早く出ます。",
+              "仁川早上7點前的班機?機場巴士6707A從金浦國內線航廈14號站牌04:05(先到第一航廈再到第二航廈)和04:40發車,之後05:35、06:35、07:50,約80分鐘一班到21:00。國際線航廈早10分鐘發車。",
+              "仁川早上7点前的航班?机场巴士6707A从金浦国内航站楼14号站牌04:05(先到第一航站楼再到第二航站楼)和04:40发车,之后05:35、06:35、07:50,约80分钟一班到21:00。国际航站楼早10分钟发车。",
+              "Bay từ Incheon trước 7 giờ sáng? Xe buýt sân bay 6707A rời nhà ga quốc nội Gimpo, trạm số 14, lúc 04:05 (đến Nhà ga 1 rồi Nhà ga 2) và 04:40, rồi 05:35, 06:35, 07:50 và khoảng 80 phút một chuyến đến 21:00. Từ nhà ga quốc tế xe chạy sớm hơn 10 phút."),
+           ["kac_gmp_bus"], "2026-12-11"),
+     ],
+     "cards": [
+         C("인천공항 가는 공항철도 어디서 타요?", "Where do I catch the airport train to Incheon Airport?", "仁川空港行きの空港鉄道はどこで乗りますか?", "往仁川機場的機場鐵路在哪裡搭?", "往仁川机场的机场铁路在哪里坐?", "Tàu sân bay đi Incheon đón ở đâu?"),
+         C("김포공항 가는 공항철도 어디서 타요?", "Where do I catch the airport train to Gimpo Airport?", "金浦空港行きの空港鉄道はどこで乗りますか?", "往金浦機場的機場鐵路在哪裡搭?", "往金浦机场的机场铁路在哪里坐?", "Tàu sân bay đi Gimpo đón ở đâu?"),
+         C("6707A번 버스 어디서 타요?", "Where do I catch bus 6707A?", "6707A番のバスはどこで乗りますか?", "6707A號巴士在哪裡搭?", "6707A路巴士在哪里坐?", "Xe buýt 6707A đón ở đâu?"),
+         C("이 버스 인천공항 2터미널 가요?", "Does this bus go to Incheon Airport Terminal 2?", "このバスは仁川空港第2ターミナルに行きますか?", "這班巴士有到仁川機場第二航廈嗎?", "这班巴士到仁川机场第二航站楼吗?", "Xe này có đến Nhà ga 2 sân bay Incheon không?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -953,7 +995,7 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "icnbusback", "gimhae", "jejuair")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "icnbusback", "gimpoicn", "gimhae", "jejuair")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
