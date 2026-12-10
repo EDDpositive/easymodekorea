@@ -660,7 +660,7 @@ Sources
 
 ## How do I get from Gimpo Airport to Seoul?
 URL: https://easymodekorea.com/gimpo-airport-to-seoul.html
-Last checked: 2026-11-20
+Last checked: 2026-12-11
 
 ### All visitors
 Take AREX to Hongdae or Seoul Station, Line 9 to Yeouido or Gangnam, or Line 5 to Gwanghwamun. T-money works on all three.
@@ -673,6 +673,7 @@ Key facts
 - Gimpo Airport station, a short walk from both terminals (checked 2026-11-20)
 - AREX to Seoul Station: about 20 to 25 min (checked 2026-11-20)
 - T-money works on AREX, Line 5 and Line 9 (checked 2026-11-20)
+- AREX to Seoul Station: 1,750 won with a transport card (checked 2026-12-11)
 
 Questions
 - Is Gimpo or Incheon closer to Seoul? Gimpo is much closer. Most of Seoul is under an hour away by subway.
@@ -683,6 +684,7 @@ Questions
 Sources
 - Korea Airports Corporation: Gimpo International Airport: https://www.airport.co.kr/gimpoeng/main.do
 - AREX (Airport Railroad) official site: https://www.arex.or.kr/
+- AREX: all-stop fares by station (read 11 Dec 2026): https://www.airportrailroad.com/train/normal/fare
 - Seoul Metropolitan Government: getting around Gimpo Airport (Korean): https://mediahub.seoul.go.kr/archives/1108547
 
 ## Lost your phone, wallet or passport
