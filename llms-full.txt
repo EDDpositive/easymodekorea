@@ -1227,6 +1227,23 @@ Korean to show
 - 보드 풀세트 4시간 빌릴게요. = I'd like to rent a full snowboard set for 4 hours.
 - 백양리역 가는 셔틀 어디서 타요? = Where is the shuttle to Baegyang-ri Station?
 
+## Hangang Bus river boat: winter timetable, fare and weekend slips
+URL: https://easymodekorea.com/hangang-bus-river-boat-timetable-fare.html
+Last checked: 2026-12-11
+
+1. From 1 December to 28 February boats run once an hour: the east line between Yeouido and Jamsil from 11:00 to 21:04, and the west line between Magok and Yeouido from 11:22 to 20:42. (checked 2026-12-11; source: Hangang Bus notice: winter timetable from 1 December 2026 to 28 February 2027 (30 Nov 2026) https://www.hgbus.co.kr/posts/1/325?menuId=10)
+2. To go past Yeouido you get off and board the next boat, an 18-minute wait; the last boats leave Yeouido at 19:22 for Jamsil and 20:00 for Magok. (checked 2026-12-11; source: Hangang Bus notice: winter timetable from 1 December 2026 to 28 February 2027 (30 Nov 2026) https://www.hgbus.co.kr/posts/1/325?menuId=10; Seoul Future Hangang HQ: Hangang Bus winter service, 32 sailings, 18-minute change at Yeouido, pier works from January 2027 (updated 1 Dec 2026) https://hangang.seoul.go.kr/www/bbsPost/17/711/detail.do?mid=604)
+3. A ride is 3,000 won for adults (1,800 won ages 13 to 18, 1,100 won ages 6 to 12): tap T-money or any card that works on the subway, with transfer discounts; there is no booking. (checked 2026-12-11; source: Hangang Bus: fares and transfer discounts (read 11 Dec 2026) https://www.hgbus.co.kr/itc/information/fee?menuId=6; Hangang Bus FAQ: cards accepted, single tickets by card only, no booking (read 11 Dec 2026) https://www.hgbus.co.kr/posts/3?menuId=12)
+4. No transit card? The pier machine sells a paper single ticket by credit or debit card only, good that day at that pier. (checked 2026-12-11; source: Hangang Bus FAQ: cards accepted, single tickets by card only, no booking (read 11 Dec 2026) https://www.hgbus.co.kr/posts/3?menuId=12)
+5. On weekends and holidays, numbered slips for every boat that day are handed out first come, up to 10 each; boarding opens 15 minutes before and closes 5 minutes before. The slip is not a ticket. (checked 2026-12-11; source: Hangang Bus notice: weekend and holiday numbered boarding slips (30 Oct 2026) https://www.hgbus.co.kr/posts/1/317?menuId=10)
+6. Easiest piers by subway: Yeouido, 4 minutes from Yeouinaru (line 5), and Ttukseom, 3 minutes from Jayang (line 7); from January 2027 piers close in turn for repairs. (checked 2026-12-11; source: Hangang Bus: piers and nearest subway stations (read 11 Dec 2026) https://www.hgbus.co.kr/itc/information/location?menuId=25; Seoul Future Hangang HQ: Hangang Bus winter service, 32 sailings, 18-minute change at Yeouido, pier works from January 2027 (updated 1 Dec 2026) https://hangang.seoul.go.kr/www/bbsPost/17/711/detail.do?mid=604)
+
+Korean to show
+- 잠실 가는 배는 어디서 타요? = Where do I board the boat to Jamsil?
+- 다음 배 번호표 두 장 주세요. = Two numbered slips for the next boat, please.
+- 여의도에서 갈아타요? = Do I change boats at Yeouido?
+- 마지막 배는 몇 시예요? = What time is the last boat?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

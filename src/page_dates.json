@@ -87,8 +87,12 @@
 "h": "d7694b06edd4ac89",
 "d": "2026-12-11"
 },
+"hangang-bus-river-boat-timetable-fare.html": {
+"h": "b8f193b7bafdf2c3",
+"d": "2026-12-11"
+},
 "help.html": {
-"h": "7a6d67d55287954f",
+"h": "6eb0280a516d9659",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -199,8 +203,12 @@
 "h": "412e9d5818d7edc9",
 "d": "2026-12-11"
 },
+"ja/hangang-bus-river-boat-timetable-fare.html": {
+"h": "06b556cab1fbe2cc",
+"d": "2026-12-11"
+},
 "ja/help.html": {
-"h": "7484478d3c2201f1",
+"h": "8d43a7a99d9b0dc2",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -943,8 +951,12 @@
 "h": "66bada546d507857",
 "d": "2026-12-11"
 },
+"vi/hangang-bus-river-boat-timetable-fare.html": {
+"h": "76e02b248f072c71",
+"d": "2026-12-11"
+},
 "vi/help.html": {
-"h": "df41d8d472c0acdd",
+"h": "66bff6d2e5f6476c",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1387,8 +1399,12 @@
 "h": "5a860cf565862ae0",
 "d": "2026-12-11"
 },
+"zh-cn/hangang-bus-river-boat-timetable-fare.html": {
+"h": "d370c53f5c81192d",
+"d": "2026-12-11"
+},
 "zh-cn/help.html": {
-"h": "fd5e1ff1b6684c19",
+"h": "a42f8f4c3ee91cc1",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1811,8 +1827,12 @@
 "h": "e7a112cf00dd1288",
 "d": "2026-12-11"
 },
+"zh-tw/hangang-bus-river-boat-timetable-fare.html": {
+"h": "382c6f47acf5d421",
+"d": "2026-12-11"
+},
 "zh-tw/help.html": {
-"h": "bca1728498043349",
+"h": "6d14e356a55735ae",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
