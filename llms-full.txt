@@ -1017,6 +1017,23 @@ Korean to show
 - 이 열차 강남 가요? = Does this train go to Gangnam?
 - 택시 타는 곳이 어디예요? = Where can I get a taxi?
 
+## Seoul to Nami Island: train, shuttle bus, ferry and tickets
+URL: https://easymodekorea.com/seoul-to-nami-island.html
+Last checked: 2026-12-11
+
+1. Admission is 19,000 won and includes the round-trip ferry; the boat from the Gapyeong pier takes about 5 minutes. Middle and high school students and people 70 and over pay 16,000 won, children from 36 months to primary school 13,000 won. Open every day of the year. (checked 2026-12-11; source: Nami Island: admission fees, round-trip ferry included (read 11 Dec 2026) https://www.namisum.com/276; Nami Island: ferry times and intervals (read 11 Dec 2026) https://www.namisum.com/275)
+2. Ferries to the island run 08:00 to 21:00, and the last boat back leaves at 21:05. They go every 10 to 20 minutes from 09:00 to 18:00 and every 30 minutes before and after. (checked 2026-12-11; source: Nami Island: ferry times and intervals (read 11 Dec 2026) https://www.namisum.com/275)
+3. By train to Gapyeong: ITX-Cheongchun about 60 minutes from Yongsan or 42 minutes from Cheongnyangni; the Gyeongchun Line subway about 50 minutes from Sangbong. (checked 2026-12-11; source: Nami Island: how to get here, trains to Gapyeong, bus 10-4, Seoul shuttle bus times (read 11 Dec 2026) https://www.namisum.com/277)
+4. From Gapyeong Station to the pier is 1.5 km: about 20 minutes on foot, or about 5 minutes by bus 10-4 or taxi. (checked 2026-12-11; source: Nami Island: how to get here, trains to Gapyeong, bus 10-4, Seoul shuttle bus times (read 11 Dec 2026) https://www.namisum.com/277)
+5. A direct shuttle bus leaves Hongik University Station exit 4 at 09:00, Namsan Yejang bus park (Myeongdong) at 09:40 and Dongdaemun History & Culture Park exit 9 at 09:50, reaching the island at 11:30. It leaves the island at 16:30 and gets back to DDP at 18:00, Myeongdong 18:10 and Hongdae 18:50. Book ahead with the operator, Ktourstory; dogs are not allowed. (checked 2026-12-11; source: Nami Island: how to get here, trains to Gapyeong, bus 10-4, Seoul shuttle bus times (read 11 Dec 2026) https://www.namisum.com/277)
+6. The pier and ticket office are in Gapyeong, not Chuncheon: show a taxi driver 남이섬 선착장 (북한강변로 1024). Parking costs 6,000 won per car for the first 12 hours. (checked 2026-12-11; source: Nami Island: how to get here, trains to Gapyeong, bus 10-4, Seoul shuttle bus times (read 11 Dec 2026) https://www.namisum.com/277)
+
+Korean to show
+- 남이섬 선착장 가 주세요. = Please take me to the Nami Island pier.
+- 10-4번 버스 어디서 타요? = Where do I catch bus 10-4?
+- 남이섬 표 한 장 주세요. = One ticket to Nami Island, please.
+- 마지막 배가 몇 시예요? = What time is the last boat?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
