@@ -211,6 +211,7 @@ SRC = {
     "sdc_time": ("Songdo Marine Cable Car (Busan Air Cruise): opening hours by month, ticket sales end 30 minutes before closing", "https://busanaircruise.co.kr/info/time?rank=2"),
     "sdc_price": ("Songdo Marine Cable Car: 2026 fares for Air and Crystal cabins, one-way rule, Speedy Cruise", "https://busanaircruise.co.kr/info/price?rank=1"),
     "sdc_way": ("Songdo Marine Cable Car: location and buses from Busan Station, Nampo and Jagalchi", "https://busanaircruise.co.kr/info/location?rank=5"),
+    "xs_info": ("BUSAN X the SKY (official site): hours, fares, timed tickets, 99th-floor Starbucks inside, directions", "https://www.busanxthesky.com/xthesky/xthesky.php"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -2937,6 +2938,47 @@ FLOWS += [
          C("케이블카 왕복표 주세요.", "A round-trip cable car ticket, please.", "ケーブルカーの往復券をください。", "請給我纜車來回票。", "请给我缆车往返票。", "Cho tôi vé cáp treo khứ hồi."),
          C("크리스탈 캐빈 기다리는 시간이 얼마나 돼요?", "How long is the wait for a Crystal cabin?", "クリスタルキャビンの待ち時間はどれくらいですか?", "Crystal車廂要等多久?", "Crystal车厢要等多久?", "Chờ cabin Crystal mất bao lâu?"),
      ]},
+    {"id": "xsky", "slug": "busan-x-the-sky-observatory-tickets-hours", "icon": "maps",
+     "title": t5("BUSAN X the SKY in Haeundae: hours, tickets and entry times", "海雲台BUSAN X the SKY展望台: 時間・料金・入場時間", "海雲台BUSAN X the SKY觀景台:時間、票價與入場時段", "海云台BUSAN X the SKY观景台:时间、票价与入场时段", "Đài quan sát BUSAN X the SKY ở Haeundae: giờ, giá vé và giờ vào"),
+     "seo": t5("BUSAN X the SKY 2026: daily 10:00 to 21:00, last tickets 20:30, 29,000 won adults, 26,000 children and 65+, timed entry, the 99th-floor Starbucks needs a ticket", "BUSAN X the SKY 2026: 毎日10:00〜21:00、当日券20:30まで、大人29,000ウォン、子ども・65歳以上26,000、時間指定入場、99階スタバは入場券必要", "BUSAN X the SKY 2026:每天10:00到21:00、售票到20:30、成人29,000韓元、兒童和65歲以上26,000、指定時段入場、99樓星巴克需門票", "BUSAN X the SKY 2026:每天10:00到21:00、售票到20:30、成人29,000韩元、儿童和65岁以上26,000、指定时段入场、99楼星巴克需门票", "BUSAN X the SKY 2026: hằng ngày 10:00 đến 21:00, bán vé đến 20:30, người lớn 29.000 won, trẻ em và từ 65 tuổi 26.000, vào theo giờ, Starbucks tầng 99 cần vé"),
+     "lede": t5("Observatory on floors 98 to 100 of the 411.6 m LCT tower.", "高さ411.6mのLCTタワー98〜100階の展望台。", "411.6公尺高LCT大樓98到100樓的觀景台。", "411.6米高LCT大楼98到100楼的观景台。", "Đài quan sát tầng 98 đến 100 của tòa LCT cao 411,6 m."),
+     "steps": [
+         S(t5("BUSAN X the SKY is open every day from 10:00 to 21:00, and the last tickets on site are sold at 20:30.",
+              "BUSAN X the SKYは毎日10:00〜21:00、当日券は20:30まで。",
+              "BUSAN X the SKY每天10:00到21:00開放,現場售票到20:30。",
+              "BUSAN X the SKY每天10:00到21:00开放,现场售票到20:30。",
+              "BUSAN X the SKY mở cửa hằng ngày 10:00 đến 21:00, quầy bán vé tại chỗ đến 20:30."),
+           ["xs_info"], "2026-12-11"),
+         S(t5("Tickets are 29,000 won for ages 13 and up and 26,000 won for children aged 3 to 12 and people 65 and over (bring ID), and under-3s go free.",
+              "料金は13歳以上29,000ウォン、3〜12歳と65歳以上26,000ウォン(証明書持参)、3歳未満無料。",
+              "票價13歲以上29,000韓元,3到12歲和65歲以上26,000韓元(需帶證件),未滿3歲免費。",
+              "票价13岁以上29,000韩元,3到12岁和65岁以上26,000韩元(需带证件),未满3岁免费。",
+              "Vé 29.000 won từ 13 tuổi, 26.000 won cho trẻ 3 đến 12 tuổi và người từ 65 tuổi (mang giấy tờ), dưới 3 tuổi miễn phí."),
+           ["xs_info"], "2026-12-11"),
+         S(t5("Each ticket is printed with a date and entry time, you can only go up at that time, and you cannot leave and come back on the same ticket.",
+              "チケットには日付と入場時間が印字され、その時間しか入れず、再入場もできません。",
+              "門票上印有日期和入場時間,只能在該時段入場,也不能重新入場。",
+              "门票上印有日期和入场时间,只能在该时段入场,也不能重新入场。",
+              "Vé in sẵn ngày và giờ vào, chỉ được lên đúng giờ đó và không được ra vào lại."),
+           ["xs_info"], "2026-12-11"),
+         S(t5("The Starbucks on the 99th floor is inside the observatory, so you need an entry ticket to buy a coffee there.",
+              "99階のスターバックスは展望台の中なので、入場券がないと利用できません。",
+              "99樓的星巴克在觀景台裡面,要買門票才能進去。",
+              "99楼的星巴克在观景台里面,要买门票才能进去。",
+              "Starbucks tầng 99 nằm bên trong đài quan sát, nên phải có vé vào cửa mới dùng được."),
+           ["xs_info"], "2026-12-11"),
+         S(t5("Walk along Haeundae Beach toward Mipo, or take Line 2 to Jung-dong or Haeundae Station, to the LCT Landmark Tower at 30 Dalmaji-gil.",
+              "海雲台海水浴場を尾浦方面へ歩くか、地下鉄2号線中洞駅・海雲台駅からLCTランドマークタワーへ。",
+              "沿海雲台海水浴場往尾浦方向走,或搭2號線到中洞站、海雲台站,前往LCT地標大樓。",
+              "沿海云台海水浴场往尾浦方向走,或坐2号线到中洞站、海云台站,前往LCT地标大楼。",
+              "Đi bộ dọc bãi biển Haeundae về hướng Mipo, hoặc đi tuyến 2 đến ga Jung-dong hay Haeundae, tới tòa LCT Landmark Tower."),
+           ["xs_info"], "2026-12-11"),
+     ],
+     "go": [("haeundae-blueline-park-beach-train-sky-capsule", t5("Haeundae Blueline Park: Beach Train and Sky Capsule prices and hours", "海雲台ブルーラインパーク: 海辺列車とスカイカプセルの料金・時間", "海雲台藍線公園:海邊列車與天空膠囊的票價和時間", "海云台蓝线公园:海边列车与天空胶囊的票价和时间", "Haeundae Blueline Park: giá vé và giờ chạy tàu ven biển, Sky Capsule")), ("gwangalli-drone-show-times", t5("Gwangalli drone show: Saturday times, December 2026 shows and cancellations", "広安里ドローンショー: 土曜の時間、2026年12月の演目、中止のとき", "廣安里無人機表演:週六時間、2026年12月節目與取消", "广安里无人机表演:周六时间、2026年12月节目与取消", "Trình diễn drone Gwangalli: giờ thứ Bảy, lịch tháng 12/2026 và khi bị hủy"))],
+     "cards": [
+         C("지금 바로 입장할 수 있는 표 있어요?", "Do you have tickets for entry right now?", "今すぐ入れるチケットはありますか?", "有現在就能入場的票嗎?", "有现在就能入场的票吗?", "Có vé vào ngay bây giờ không?"),
+         C("어른 두 명, 어린이 한 명이요.", "Two adults and one child, please.", "大人2枚、子ども1枚お願いします。", "兩張成人票、一張兒童票。", "两张成人票、一张儿童票。", "Hai người lớn và một trẻ em."),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3166,7 +3208,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "busanluge", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "busanluge", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
