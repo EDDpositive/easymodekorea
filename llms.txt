@@ -114,6 +114,7 @@
 - [Smart Entry gates: skip the immigration queue](https://easymodekorea.com/korea-smart-entry-service.html): Who can use them, where they are, and the one-time registration. (checked 2026-12-08)
 
 ## Public holidays that affect a visit (table updated each December)
+- Christmas and New Year holidays: 2026-12-24 to 2027-01-01. Christmas Day (Friday 25 December 2026) and New Year's Day (Friday 1 January 2027) are public holidays. Government offices and banks are closed.
 - Seollal (Lunar New Year) holiday: 2027-02-06 to 2027-02-09. Public holiday from Sat 6 to Tue 9 Feb 2027. Seollal itself is Sun 7 Feb. Government offices and banks are closed.
 - Chuseok holiday: 2027-09-14 to 2027-09-16. Public holiday from Tue 14 to Thu 16 Sep 2027. Chuseok itself is Wed 15 Sep. Government offices and banks are closed.
 
