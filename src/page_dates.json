@@ -124,7 +124,7 @@
 "d": "2026-12-09"
 },
 "incheon-airport-to-seoul.html": {
-"h": "dbec4a1e6dddc717",
+"h": "dc74f0d5a5f50b6b",
 "d": "2026-12-11"
 },
 "ja/": {
@@ -248,7 +248,7 @@
 "d": "2026-12-09"
 },
 "ja/incheon-airport-to-seoul.html": {
-"h": "fb2160aa71df054a",
+"h": "8e0c41297921d404",
 "d": "2026-12-11"
 },
 "ja/jeju-airport-to-seogwipo.html": {
@@ -412,7 +412,7 @@
 "d": "2026-12-01"
 },
 "ja/ktx-train-booking.html": {
-"h": "39cda025edf20dcc",
+"h": "b510ae7095bd60fc",
 "d": "2026-12-11"
 },
 "ja/lost-phone-wallet-passport.html": {
@@ -736,7 +736,7 @@
 "d": "2026-12-01"
 },
 "ktx-train-booking.html": {
-"h": "949bc1d017ecb9a5",
+"h": "d926f9e90145f75d",
 "d": "2026-12-11"
 },
 "lost-phone-wallet-passport.html": {
@@ -1016,7 +1016,7 @@
 "d": "2026-12-09"
 },
 "vi/incheon-airport-to-seoul.html": {
-"h": "ec73129cd7f74dc9",
+"h": "200779100afbc4c3",
 "d": "2026-12-11"
 },
 "vi/jeju-airport-to-seogwipo.html": {
@@ -1180,7 +1180,7 @@
 "d": "2026-12-01"
 },
 "vi/ktx-train-booking.html": {
-"h": "c78efac5370df3d1",
+"h": "d2073cfa3b1438b4",
 "d": "2026-12-11"
 },
 "vi/lost-phone-wallet-passport.html": {
@@ -1480,7 +1480,7 @@
 "d": "2026-12-09"
 },
 "zh-cn/incheon-airport-to-seoul.html": {
-"h": "74eaeb513b57af23",
+"h": "12cead1b97dfd4ca",
 "d": "2026-12-11"
 },
 "zh-cn/jeju-airport-to-seogwipo.html": {
@@ -1644,7 +1644,7 @@
 "d": "2026-12-01"
 },
 "zh-cn/ktx-train-booking.html": {
-"h": "51408fb6f342d46d",
+"h": "185ab46262ed16e2",
 "d": "2026-12-11"
 },
 "zh-cn/lost-phone-wallet-passport.html": {
@@ -1924,7 +1924,7 @@
 "d": "2026-12-09"
 },
 "zh-tw/incheon-airport-to-seoul.html": {
-"h": "395e6f9de160aebb",
+"h": "1a0af626d5c16cc4",
 "d": "2026-12-11"
 },
 "zh-tw/jeju-airport-to-seogwipo.html": {
@@ -2088,7 +2088,7 @@
 "d": "2026-12-01"
 },
 "zh-tw/ktx-train-booking.html": {
-"h": "5201ab70f72931d4",
+"h": "1b44bc73b01e08a1",
 "d": "2026-12-11"
 },
 "zh-tw/lost-phone-wallet-passport.html": {
