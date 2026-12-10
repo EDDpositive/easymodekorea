@@ -15,6 +15,10 @@
 "h": "1f112cd20e12c1da",
 "d": "2026-12-11"
 },
+"busan-station-to-haeundae.html": {
+"h": "00f8844a617121ce",
+"d": "2026-12-11"
+},
 "changes.html": {
 "h": "60e6b7b1633e0bec",
 "d": "2026-12-11"
@@ -56,7 +60,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "153f807776f39d74",
+"h": "8f83d2b03c32afee",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -93,6 +97,10 @@
 },
 "ja/atm-foreign-card-cash.html": {
 "h": "88325df122c36cf5",
+"d": "2026-12-11"
+},
+"ja/busan-station-to-haeundae.html": {
+"h": "58b00f56dd59a430",
 "d": "2026-12-11"
 },
 "ja/changes.html": {
@@ -136,7 +144,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "ad37b4f4bad5e0a6",
+"h": "7439c9cbe77cd937",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -380,7 +388,7 @@
 "d": "2026-12-09"
 },
 "ja/seoul-to-busan-k-tour-pass.html": {
-"h": "660a33ef8cea6e55",
+"h": "cc2d44dbae3d4dfb",
 "d": "2026-12-11"
 },
 "ja/seoul-to-incheon-airport-early-morning.html": {
@@ -660,7 +668,7 @@
 "d": "2026-12-09"
 },
 "seoul-to-busan-k-tour-pass.html": {
-"h": "0d35fce1b2e73347",
+"h": "dc0446bf76fb6916",
 "d": "2026-12-11"
 },
 "seoul-to-incheon-airport-early-morning.html": {
@@ -727,6 +735,10 @@
 "h": "e89231c7dfc5d036",
 "d": "2026-12-11"
 },
+"vi/busan-station-to-haeundae.html": {
+"h": "c8677b972410517a",
+"d": "2026-12-11"
+},
 "vi/changes.html": {
 "h": "cc77fffce0762c43",
 "d": "2026-12-11"
@@ -768,7 +780,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "2055804e9820ef9d",
+"h": "6e051eaa54959cbc",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1012,7 +1024,7 @@
 "d": "2026-12-09"
 },
 "vi/seoul-to-busan-k-tour-pass.html": {
-"h": "5036007f99bad425",
+"h": "8d4387c1c0416a5f",
 "d": "2026-12-11"
 },
 "vi/seoul-to-incheon-airport-early-morning.html": {
@@ -1099,6 +1111,10 @@
 "h": "4405527b11d00fba",
 "d": "2026-12-11"
 },
+"zh-cn/busan-station-to-haeundae.html": {
+"h": "c97bf42d80a29733",
+"d": "2026-12-11"
+},
 "zh-cn/changes.html": {
 "h": "acfbb991149e101d",
 "d": "2026-12-11"
@@ -1140,7 +1156,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "47b7dbcc0dc493b9",
+"h": "19f498d3de7dea6b",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1384,7 +1400,7 @@
 "d": "2026-12-09"
 },
 "zh-cn/seoul-to-busan-k-tour-pass.html": {
-"h": "d29ceb20130eef5d",
+"h": "39e87ef304846d89",
 "d": "2026-12-11"
 },
 "zh-cn/seoul-to-incheon-airport-early-morning.html": {
@@ -1451,6 +1467,10 @@
 "h": "08fd00212edc75b0",
 "d": "2026-12-11"
 },
+"zh-tw/busan-station-to-haeundae.html": {
+"h": "d9b3d65f5f3cc0c3",
+"d": "2026-12-11"
+},
 "zh-tw/changes.html": {
 "h": "6889f4efa8d1de10",
 "d": "2026-12-11"
@@ -1492,7 +1512,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "338b17358f119bf0",
+"h": "aa49034c7fb8b062",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
@@ -1736,7 +1756,7 @@
 "d": "2026-12-09"
 },
 "zh-tw/seoul-to-busan-k-tour-pass.html": {
-"h": "092afffc9d9e7f81",
+"h": "9889dbefa60944de",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-to-incheon-airport-early-morning.html": {

@@ -60,6 +60,11 @@ SRC = {
     "arex_intro": ("AREX: all-stop trains, journey times and stations (read 11 Dec 2026)", "https://www.airportrailroad.com/train/normal/introduce"),
     "arex_gmp": ("AREX: Gimpo Airport station timetable, weekdays (read 11 Dec 2026)", "https://www.airportrailroad.com/train/normal/info/050/0"),
     "kac_gmp_bus": ("Korea Airports Corporation: Gimpo Airport buses, including 6707A to Incheon Airport (read 11 Dec 2026)", "https://www.airport.co.kr/gimpoeng/cms/frCon/index.do?MENU_ID=270"),
+    "humetro_route": ("Busan Transportation Corporation: route search, Busan Station to Haeundae, Gwangan and Jagalchi, time and fare (read 11 Dec 2026)", "https://www.humetro.busan.kr/homepage/cyberstation/map.do"),
+    "humetro_t113": ("Busan Transportation Corporation: Busan Station (Line 1) timetable (read 11 Dec 2026)", "https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=1&S_STATION=113"),
+    "humetro_t219": ("Busan Transportation Corporation: Seomyeon (Line 2) timetable (read 11 Dec 2026)", "https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=2&S_STATION=219"),
+    "humetro_t203": ("Busan Transportation Corporation: Haeundae (Line 2) timetable (read 11 Dec 2026)", "https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=2&S_STATION=203"),
+    "humetro_t119": ("Busan Transportation Corporation: Seomyeon (Line 1) timetable (read 11 Dec 2026)", "https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=1&S_STATION=119"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -769,6 +774,50 @@ FLOWS += [
          C("6707A번 버스 어디서 타요?", "Where do I catch bus 6707A?", "6707A番のバスはどこで乗りますか?", "6707A號巴士在哪裡搭?", "6707A路巴士在哪里坐?", "Xe buýt 6707A đón ở đâu?"),
          C("이 버스 인천공항 2터미널 가요?", "Does this bus go to Incheon Airport Terminal 2?", "このバスは仁川空港第2ターミナルに行きますか?", "這班巴士有到仁川機場第二航廈嗎?", "这班巴士到仁川机场第二航站楼吗?", "Xe này có đến Nhà ga 2 sân bay Incheon không?"),
      ]},
+    {"id": "busanhae", "slug": "busan-station-to-haeundae", "icon": "transit",
+     "title": t5("Busan Station to Haeundae or Gwangalli by subway", "釜山駅から海雲台・広安里へ地下鉄で", "從釜山站搭地鐵到海雲台、廣安里", "从釜山站坐地铁到海云台、广安里", "Từ ga Busan đến Haeundae hay Gwangalli bằng tàu điện"),
+     "seo": t5("Busan Station to Haeundae by subway (2026): 54 minutes, 1,800 won, change at Seomyeon, last trains", "釜山駅から海雲台へ地下鉄で(2026年): 54分、1,800ウォン、西面乗り換え、最終電車", "釜山站到海雲台搭地鐵(2026):54分鐘、1,800韓元、西面轉車、末班車", "釜山站到海云台坐地铁(2026):54分钟、1,800韩元、西面换乘、末班车", "Ga Busan đến Haeundae bằng tàu điện (2026): 54 phút, 1.800 won, đổi tàu ở Seomyeon, chuyến cuối"),
+     "lede": t5("Off the KTX at Busan Station: the subway to the beaches, its fare and the last trains, from Busan Transportation Corporation.", "釜山駅でKTXを降りたら: ビーチへの地下鉄、運賃と最終電車。釜山交通公社の情報から。", "在釜山站下了KTX之後:往海灘的地鐵、票價和末班車,資料來自釜山交通公社。", "在釜山站下了KTX之后:往海滩的地铁、票价和末班车,资料来自釜山交通公社。", "Xuống KTX ở ga Busan: tàu điện ra biển, giá vé và chuyến cuối, theo Tổng công ty Giao thông Busan."),
+     "go": [("seoul-to-busan-k-tour-pass", t5("Seoul to Busan and the K-Tour Pass", "ソウルから釜山へ、K-Tour Pass", "首爾到釜山與K-Tour Pass", "首尔到釜山与K-Tour Pass", "Từ Seoul đến Busan và K-Tour Pass")),
+            ("gimhae-airport-to-busan", t5("Gimhae Airport to Busan Station, Seomyeon or Haeundae", "金海空港から釜山駅・西面・海雲台へ", "金海機場到釜山站、西面、海雲台", "金海机场到釜山站、西面、海云台", "Sân bay Gimhae đến ga Busan, Seomyeon hay Haeundae"))],
+     "steps": [
+         S(t5("Take Line 1 from Busan Station toward Nopo, change at Seomyeon to Line 2 toward Jangsan, and get off at Haeundae: about 54 minutes and 20.1 km. 1,800 won with a transport card such as T-money, 1,900 won with a QR ticket from the machine.",
+              "釜山駅から1号線(老圃方面)に乗り、西面で2号線(萇山方面)に乗り換えて海雲台で降ります。約54分、20.1km。T-moneyなどの交通カードで1,800ウォン、券売機のQR乗車券なら1,900ウォン。",
+              "從釜山站搭1號線(往老圃),在西面轉2號線(往萇山),到海雲台下車:約54分鐘、20.1公里。用T-money等交通卡1,800韓元,售票機的QR車票1,900韓元。",
+              "从釜山站坐1号线(往老圃),在西面换2号线(往苌山),到海云台下车:约54分钟、20.1公里。用T-money等交通卡1,800韩元,售票机的QR车票1,900韩元。",
+              "Từ ga Busan đi tuyến 1 hướng Nopo, đổi sang tuyến 2 hướng Jangsan ở Seomyeon, xuống ở Haeundae: khoảng 54 phút, 20,1 km. 1.800 won bằng thẻ giao thông như T-money, 1.900 won bằng vé QR mua ở máy."),
+           ["humetro_route", "humetro_fare"], "2026-12-11"),
+         S(t5("Gwangalli Beach: the same change at Seomyeon, then get off at Gwangan; about 42 minutes, 1,800 won. Nampo and Jagalchi Market are the other way on Line 1, 4 to 5 minutes, 1,600 won.",
+              "広安里ビーチ: 同じく西面で乗り換え、広安で降ります。約42分、1,800ウォン。南浦・チャガルチ市場は1号線の逆方向で4〜5分、1,600ウォン。",
+              "廣安里海灘:一樣在西面轉車,在廣安下車;約42分鐘,1,800韓元。南浦和札嘎其市場在1號線反方向,4到5分鐘,1,600韓元。",
+              "广安里海滩:一样在西面换乘,在广安下车;约42分钟,1,800韩元。南浦和札嘎其市场在1号线反方向,4到5分钟,1,600韩元。",
+              "Bãi biển Gwangalli: cũng đổi tàu ở Seomyeon, xuống ở ga Gwangan; khoảng 42 phút, 1.800 won. Nampo và chợ Jagalchi ở hướng ngược lại trên tuyến 1, 4 đến 5 phút, 1.600 won."),
+           ["humetro_route"], "2026-12-11"),
+         S(t5("First and last trains on weekdays: Line 1 from Busan Station toward Seomyeon runs 05:26 to 23:49. Line 2 from Seomyeon toward Haeundae runs 05:36 to 00:00; the 00:16 goes only one stop, to Jeonpo.",
+              "平日の始発と最終: 釜山駅から西面方面の1号線は05:26〜23:49。西面から海雲台方面の2号線は05:36〜00:00。00:16発は1駅先の田浦止まりです。",
+              "平日首末班車:1號線從釜山站往西面05:26到23:49。2號線從西面往海雲台05:36到00:00;00:16那班只開到下一站田浦。",
+              "平日首末班车:1号线从釜山站往西面05:26到23:49。2号线从西面往海云台05:36到00:00;00:16那班只开到下一站田浦。",
+              "Chuyến đầu và cuối ngày thường: tuyến 1 từ ga Busan hướng Seomyeon chạy 05:26 đến 23:49. Tuyến 2 từ Seomyeon hướng Haeundae chạy 05:36 đến 00:00; chuyến 00:16 chỉ đi một ga đến Jeonpo."),
+           ["humetro_t113", "humetro_t219"], "2026-12-11"),
+         S(t5("Coming back late: the last Line 2 train from Haeundae that reaches Seomyeon leaves at 23:29 on weekdays; the 23:46 ends at Gwangan. The last Line 1 train from Seomyeon toward Busan Station leaves at 00:00.",
+              "夜遅く戻るとき: 平日、海雲台から西面まで行く2号線の最終は23:29。23:46発は広安止まりです。西面から釜山駅方面の1号線の最終は00:00。",
+              "晚上回程:平日從海雲台能到西面的2號線末班是23:29;23:46那班只到廣安。從西面往釜山站的1號線末班是00:00。",
+              "晚上回程:平日从海云台能到西面的2号线末班是23:29;23:46那班只到广安。从西面往釜山站的1号线末班是00:00。",
+              "Về muộn: ngày thường chuyến tuyến 2 cuối cùng từ Haeundae đến được Seomyeon rời lúc 23:29; chuyến 23:46 chỉ đến Gwangan. Chuyến tuyến 1 cuối từ Seomyeon về ga Busan rời lúc 00:00."),
+           ["humetro_t203", "humetro_t119"], "2026-12-11"),
+         S(t5("Four or more rides in a day? A Busan metro 1-day pass is 6,000 won and a 3-day pass 13,000 won, with no limit on rides from the first gate you pass.",
+              "1日に4回以上乗るなら: 釜山地下鉄の1日券は6,000ウォン、3日券は13,000ウォン。最初に改札を通ってから乗り放題です。",
+              "一天搭4次以上?釜山地鐵1日券6,000韓元、3日券13,000韓元,從第一次進站起不限次數。",
+              "一天坐4次以上?釜山地铁1日券6,000韩元、3日券13,000韩元,从第一次进站起不限次数。",
+              "Đi từ 4 lượt trở lên trong ngày? Vé 1 ngày tàu điện Busan 6.000 won, vé 3 ngày 13.000 won, đi không giới hạn từ lần qua cổng đầu tiên."),
+           ["humetro_fare"], "2026-12-11"),
+     ],
+     "cards": [
+         C("해운대 가려면 어디서 갈아타요?", "Where do I change for Haeundae?", "海雲台へはどこで乗り換えますか?", "去海雲台要在哪裡轉車?", "去海云台要在哪里换乘?", "Đi Haeundae thì đổi tàu ở đâu?"),
+         C("2호선 장산 방면은 어디서 타요?", "Where do I catch Line 2 toward Jangsan?", "2号線の萇山方面はどこで乗りますか?", "2號線往萇山方向在哪裡搭?", "2号线往苌山方向在哪里坐?", "Tuyến 2 hướng Jangsan đón ở đâu?"),
+         C("광안리 해수욕장은 어느 역에서 내려요?", "Which station is for Gwangalli Beach?", "広安里ビーチはどの駅で降りますか?", "廣安里海灘要在哪一站下車?", "广安里海滩要在哪一站下车?", "Bãi biển Gwangalli xuống ga nào?"),
+         C("1일권 어디서 사요?", "Where can I buy a 1-day pass?", "1日券はどこで買えますか?", "1日券在哪裡買?", "1日券在哪里买?", "Mua vé 1 ngày ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -995,7 +1044,7 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "icnbusback", "gimpoicn", "gimhae", "jejuair")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "icnbusback", "gimpoicn", "gimhae", "busanhae", "jejuair")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
@@ -1006,7 +1055,7 @@ TX = {
     "checked": t5("checked", "確認", "確認", "确认", "kiểm tra"),
     "call": t5("Call", "電話する", "撥打", "拨打", "Gọi"),
     "guide": t5("Open the guide", "ガイドを開く", "打開指南", "打开指南", "Mở hướng dẫn"),
-    "trip_h": t5("Airport and entry", "空港と入国", "機場與入境", "机场与入境", "Sân bay và nhập cảnh"),
+    "trip_h": t5("Airports, entry and getting around", "空港・入国・交通", "機場、入境與交通", "机场、入境与交通", "Sân bay, nhập cảnh và đi lại"),
     "other_h": t5("Other problems", "ほかのトラブル", "其他狀況", "其他状况", "Sự cố khác"),
 }
 
