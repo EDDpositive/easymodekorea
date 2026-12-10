@@ -1552,6 +1552,21 @@ Korean to show
 - 소요산역 가는 마지막 버스 몇 시예요? = What time is the last bus to Soyosan Station?
 - 57번 버스 어디서 타요? = Where do I catch bus 57?
 
+## The Hyundai Seoul Christmas village 2026: booking, walk-in queue and hours
+URL: https://easymodekorea.com/the-hyundai-seoul-christmas-village-booking.html
+Last checked: 2026-12-11
+
+1. H Village, the Christmas street at The Hyundai Seoul, runs until 31 December 2026 on the 5th floor (Sounds Forest), open 10:30 to 20:00 Monday to Thursday and 10:30 to 20:30 Friday to Sunday. (checked 2026-12-11; source: Hyundai Department Store: Christmas in New York City, 1 Nov to 31 Dec 2026, opening date by store https://www.ehyundai.com/newPortal/EV/EV000003_14_V.do?eventNo=37057&eventCd=B0349900; Hyundai Department Store press release: H Village at The Hyundai Seoul from 10 Nov, booking on The Hyundai Hi, QR waiting on floors 2 to 4, Klook and a waiting desk for foreign visitors https://www.ehyundai.com/newPortal/group/GN/GNN000010_V.do?seq=1216; The Hyundai Seoul: opening hours by day and how to get there (Yeouido and Yeouinaru stations) https://thehyundaiseoul.ehyundai.com/about)
+2. Entry is by time slot: slots are released in rounds on The Hyundai Hi app or Naver, and foreign visitors can also book through Klook. (checked 2026-12-11; source: Hyundai Department Store press release: H Village at The Hyundai Seoul from 10 Nov, booking on The Hyundai Hi, QR waiting on floors 2 to 4, Klook and a waiting desk for foreign visitors https://www.ehyundai.com/newPortal/group/GN/GNN000010_V.do?seq=1216; Hyundai Department Store newsroom: H Village booking on Naver or The Hyundai Hi, about 6,000 visitors a weekday and 10,000 a weekend day https://www.ehyundai.com/newPortal/group/GN/GNN000020_V.do?seq=573)
+3. No booking? Scan the QR code on floor 2, 3 or 4 to join the on-site waiting list, or go to the waiting desk for foreign visitors. (checked 2026-12-11; source: Hyundai Department Store press release: H Village at The Hyundai Seoul from 10 Nov, booking on The Hyundai Hi, QR waiting on floors 2 to 4, Klook and a waiting desk for foreign visitors https://www.ehyundai.com/newPortal/group/GN/GNN000010_V.do?seq=1216; Hyundai Department Store newsroom: H Village booking on Naver or The Hyundai Hi, about 6,000 visitors a weekday and 10,000 a weekend day https://www.ehyundai.com/newPortal/group/GN/GNN000020_V.do?seq=573)
+4. About 6,000 people a day come on weekdays and about 10,000 at weekends, so a weekday is the easier day to go. (checked 2026-12-11; source: Hyundai Department Store newsroom: H Village booking on Naver or The Hyundai Hi, about 6,000 visitors a weekday and 10,000 a weekend day https://www.ehyundai.com/newPortal/group/GN/GNN000020_V.do?seq=573)
+5. Take subway Line 5 or 9 to Yeouido Station, or Line 5 to Yeouinaru Station. (checked 2026-12-11; source: The Hyundai Seoul: opening hours by day and how to get there (Yeouido and Yeouinaru stations) https://thehyundaiseoul.ehyundai.com/about)
+6. For a tree without a queue, Hyundai's Apgujeong main store and Trade Center store (by COEX) have 13 m trees and photo zones in their front plazas. (checked 2026-12-11; source: Hyundai Department Store press release: H Village at The Hyundai Seoul from 10 Nov, booking on The Hyundai Hi, QR waiting on floors 2 to 4, Klook and a waiting desk for foreign visitors https://www.ehyundai.com/newPortal/group/GN/GNN000010_V.do?seq=1216)
+
+Korean to show
+- H빌리지 현장 대기는 어디서 등록해요? = Where do I join the walk-in queue for H Village?
+- 외국인 대기 데스크는 어디에 있어요? = Where is the waiting desk for foreign visitors?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

@@ -116,7 +116,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "f50916ecef57d6dd",
+"h": "745f2ce227875af2",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -268,7 +268,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "18ba73205e898bb5",
+"h": "28eb6b13297e1818",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -643,6 +643,10 @@
 "h": "36b8bb21250a1a69",
 "d": "2026-12-11"
 },
+"ja/the-hyundai-seoul-christmas-village-booking.html": {
+"h": "59a3299a6522510b",
+"d": "2026-12-11"
+},
 "ja/tmoney-subway-bus.html": {
 "h": "4d44006a6065348c",
 "d": "2026-12-11"
@@ -1007,6 +1011,10 @@
 "h": "35ea0b0075fc602a",
 "d": "2026-12-11"
 },
+"the-hyundai-seoul-christmas-village-booking.html": {
+"h": "4355e2f8a172535d",
+"d": "2026-12-11"
+},
 "tmoney-subway-bus.html": {
 "h": "fee0b0498f4dfac2",
 "d": "2026-12-11"
@@ -1136,7 +1144,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "9d720c6ecf07d16b",
+"h": "4aec84c484625b0c",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1511,6 +1519,10 @@
 "h": "b70c89b6f031f3d5",
 "d": "2026-12-11"
 },
+"vi/the-hyundai-seoul-christmas-village-booking.html": {
+"h": "056290d494f1937b",
+"d": "2026-12-11"
+},
 "vi/tmoney-subway-bus.html": {
 "h": "36c60266150af1e4",
 "d": "2026-12-11"
@@ -1668,7 +1680,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "a8ab27d65c62fbc8",
+"h": "8ceaefe0da71437f",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2043,6 +2055,10 @@
 "h": "e545cc3ae68d51ad",
 "d": "2026-12-11"
 },
+"zh-cn/the-hyundai-seoul-christmas-village-booking.html": {
+"h": "df3ef9008eefd400",
+"d": "2026-12-11"
+},
 "zh-cn/tmoney-subway-bus.html": {
 "h": "f2a1d832366b114b",
 "d": "2026-12-11"
@@ -2176,7 +2192,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "b88edf1bf7d4fb93",
+"h": "3551717927d29ff3",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2549,6 +2565,10 @@
 },
 "zh-tw/taxi.html": {
 "h": "3805925ce87132e5",
+"d": "2026-12-11"
+},
+"zh-tw/the-hyundai-seoul-christmas-village-booking.html": {
+"h": "d05a003519c831e4",
 "d": "2026-12-11"
 },
 "zh-tw/tmoney-subway-bus.html": {
