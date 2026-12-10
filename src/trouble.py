@@ -818,6 +818,38 @@ FLOWS += [
          C("광안리 해수욕장은 어느 역에서 내려요?", "Which station is for Gwangalli Beach?", "広安里ビーチはどの駅で降りますか?", "廣安里海灘要在哪一站下車?", "广安里海滩要在哪一站下车?", "Bãi biển Gwangalli xuống ga nào?"),
          C("1일권 어디서 사요?", "Where can I buy a 1-day pass?", "1日券はどこで買えますか?", "1日券在哪裡買?", "1日券在哪里买?", "Mua vé 1 ngày ở đâu?"),
      ]},
+    {"id": "seoulicn", "slug": "seoul-station-to-incheon-airport", "icon": "transit",
+     "title": t5("Seoul Station to Incheon Airport by train", "ソウル駅から仁川空港へ電車で", "從首爾站搭火車到仁川機場", "从首尔站坐火车到仁川机场", "Từ ga Seoul đến sân bay Incheon bằng tàu"),
+     "seo": t5("Seoul Station to Incheon Airport (2026): AREX Express 13,000 won, 43 minutes, all-stop 4,750 won, first and last trains", "ソウル駅から仁川空港へ(2026年): AREX直通13,000ウォン・43分、一般4,750ウォン、始発と最終", "首爾站到仁川機場(2026):AREX直達13,000韓元、43分鐘,普通車4,750韓元,首末班車", "首尔站到仁川机场(2026):AREX直达13,000韩元、43分钟,普通车4,750韩元,首末班车", "Ga Seoul đến sân bay Incheon (2026): AREX Express 13.000 won, 43 phút, tàu thường 4.750 won, chuyến đầu và cuối"),
+     "lede": t5("Express or all-stop, what each costs, and the first and last trains from Seoul Station, from AREX's own timetable.", "直通か一般か、それぞれの運賃、ソウル駅の始発と最終。AREXの公式時刻表から。", "直達車還是普通車、各自票價,以及首爾站的首末班車,資料來自AREX官方時刻表。", "直达车还是普通车、各自票价,以及首尔站的首末班车,资料来自AREX官方时刻表。", "Tàu Express hay tàu thường, giá mỗi loại, chuyến đầu và cuối từ ga Seoul, theo lịch chính thức của AREX."),
+     "go": [("seoul-station-city-airport-check-in", t5("Seoul Station check-in: drop your bags before the airport", "ソウル駅で搭乗手続き: 空港の前に荷物を預ける", "首爾站預辦登機:到機場前先托運行李", "首尔站预办登机:到机场前先托运行李", "Làm thủ tục ở ga Seoul: gửi hành lý trước khi ra sân bay")),
+            ("incheon-airport-terminal-1-or-2", t5("Terminal 1 or 2? Find your airline", "第1か第2か: 航空会社で確認", "第一還是第二航廈?查你的航空公司", "第一还是第二航站楼?查你的航空公司", "Nhà ga 1 hay 2? Tra theo hãng bay")),
+            ("seoul-to-incheon-airport-early-morning", t5("Early flight from Incheon: first trains and night buses to the airport", "仁川空港から早朝便: 空港への始発と深夜バス", "仁川機場一早的班機:往機場的首班車與深夜巴士", "仁川机场一早的航班:往机场的首班车与夜间巴士", "Bay sớm từ Incheon: tàu đầu và xe buýt đêm ra sân bay"))],
+     "steps": [
+         S(t5("Fastest: the AREX Express, 13,000 won, non-stop: 43 minutes to Terminal 1 and 51 to Terminal 2. On weekdays it leaves Seoul Station from 06:00 to 23:00, about every 30 to 45 minutes. Buy the Express ticket before you board.",
+              "最速はAREX直通列車: 13,000ウォン、ノンストップで第1ターミナルまで43分、第2ターミナルまで51分。平日はソウル駅を06:00〜23:00、約30〜45分おきに出ます。乗る前に直通列車の乗車券を買います。",
+              "最快:AREX直達列車,13,000韓元,中途不停:到第一航廈43分鐘,到第二航廈51分鐘。平日06:00到23:00從首爾站發車,約30到45分鐘一班。上車前要先買直達列車車票。",
+              "最快:AREX直达列车,13,000韩元,中途不停:到第一航站楼43分钟,到第二航站楼51分钟。平日06:00到23:00从首尔站发车,约30到45分钟一班。上车前要先买直达列车车票。",
+              "Nhanh nhất: tàu AREX Express, 13.000 won, chạy thẳng: 43 phút đến Nhà ga 1 và 51 phút đến Nhà ga 2. Ngày thường tàu rời ga Seoul từ 06:00 đến 23:00, khoảng 30 đến 45 phút một chuyến. Mua vé Express trước khi lên tàu."),
+           ["arex_x", "arex_seoul", "arex_intro"], "2026-12-11"),
+         S(t5("Cheapest: the all-stop train, 4,750 won to Terminal 1 and 5,350 won to Terminal 2 with a transport card such as T-money; 59 and 66 minutes. A single-journey card costs 100 won more, plus a 500 won deposit you get back.",
+              "最安は一般列車: T-moneyなどの交通カードで第1ターミナルまで4,750ウォン、第2ターミナルまで5,350ウォン。59分と66分。1回用カードは100ウォン高く、500ウォンの保証金(返金あり)が要ります。",
+              "最便宜:普通列車,用T-money等交通卡到第一航廈4,750韓元,到第二航廈5,350韓元;59分鐘和66分鐘。單程票多100韓元,另付500韓元押金(可退)。",
+              "最便宜:普通列车,用T-money等交通卡到第一航站楼4,750韩元,到第二航站楼5,350韩元;59分钟和66分钟。单程票多100韩元,另付500韩元押金(可退)。",
+              "Rẻ nhất: tàu thường, 4.750 won đến Nhà ga 1 và 5.350 won đến Nhà ga 2 bằng thẻ giao thông như T-money; 59 và 66 phút. Vé một lượt đắt hơn 100 won, cộng 500 won tiền cọc được trả lại."),
+           ["arex_fare", "arex_intro"], "2026-12-11"),
+         S(t5("On weekdays all-stop trains leave Seoul Station for the airport from 05:20 to 23:40. The next ones are 05:40 and 05:49; the 23:50 and 00:00 trains end at Geomam, short of the airport.",
+              "平日の一般列車はソウル駅から空港へ05:20〜23:40。始発の次は05:40と05:49。23:50と00:00は空港の手前の検岩止まりです。",
+              "平日普通列車從首爾站開往機場的時間是05:20到23:40。首班之後是05:40和05:49;23:50和00:00那兩班只到機場前的黔岩。",
+              "平日普通列车从首尔站开往机场的时间是05:20到23:40。首班之后是05:40和05:49;23:50和00:00那两班只到机场前的黔岩。",
+              "Ngày thường tàu thường rời ga Seoul đi sân bay từ 05:20 đến 23:40. Sau chuyến đầu là 05:40 và 05:49; chuyến 23:50 và 00:00 chỉ đến Geomam, chưa tới sân bay."),
+           ["arex_seoul"], "2026-12-11"),
+     ],
+     "cards": [
+         C("직통열차 표 어디서 사요?", "Where do I buy an Express train ticket?", "直通列車の切符はどこで買えますか?", "直達列車的車票在哪裡買?", "直达列车的车票在哪里买?", "Mua vé tàu Express ở đâu?"),
+         C("인천공항 가는 일반열차는 어디서 타요?", "Where do I catch the all-stop train to Incheon Airport?", "仁川空港行きの一般列車はどこで乗りますか?", "往仁川機場的普通列車在哪裡搭?", "往仁川机场的普通列车在哪里坐?", "Tàu thường đi sân bay Incheon đón ở đâu?"),
+         C("이 열차 인천공항 2터미널 가요?", "Does this train go to Incheon Airport Terminal 2?", "この電車は仁川空港第2ターミナルに行きますか?", "這班車有到仁川機場第二航廈嗎?", "这班车到仁川机场第二航站楼吗?", "Tàu này có đến Nhà ga 2 sân bay Incheon không?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -1044,7 +1076,7 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "icnbusback", "gimpoicn", "gimhae", "busanhae", "jejuair")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "gimhae", "busanhae", "jejuair")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {

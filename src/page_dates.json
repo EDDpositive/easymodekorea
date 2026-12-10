@@ -60,7 +60,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "8f83d2b03c32afee",
+"h": "f3de63b0d182d517",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -144,7 +144,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "7439c9cbe77cd937",
+"h": "17369f86840b7f3a",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -386,6 +386,10 @@
 "ja/seoul-station-city-airport-check-in.html": {
 "h": "6e18ae185d58cc52",
 "d": "2026-12-09"
+},
+"ja/seoul-station-to-incheon-airport.html": {
+"h": "0d0cd3c0c0a47563",
+"d": "2026-12-11"
 },
 "ja/seoul-to-busan-k-tour-pass.html": {
 "h": "cc2d44dbae3d4dfb",
@@ -667,6 +671,10 @@
 "h": "faca5100eea555d2",
 "d": "2026-12-09"
 },
+"seoul-station-to-incheon-airport.html": {
+"h": "3881fff760d3df0f",
+"d": "2026-12-11"
+},
 "seoul-to-busan-k-tour-pass.html": {
 "h": "dc0446bf76fb6916",
 "d": "2026-12-11"
@@ -780,7 +788,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "6e051eaa54959cbc",
+"h": "f81a44748ddf61db",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1023,6 +1031,10 @@
 "h": "a64d9183c649831e",
 "d": "2026-12-09"
 },
+"vi/seoul-station-to-incheon-airport.html": {
+"h": "82b3deedc449c743",
+"d": "2026-12-11"
+},
 "vi/seoul-to-busan-k-tour-pass.html": {
 "h": "8d4387c1c0416a5f",
 "d": "2026-12-11"
@@ -1156,7 +1168,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "19f498d3de7dea6b",
+"h": "cf1316eb1add4184",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1399,6 +1411,10 @@
 "h": "860f066452c551a2",
 "d": "2026-12-09"
 },
+"zh-cn/seoul-station-to-incheon-airport.html": {
+"h": "35ce073ec7b9422d",
+"d": "2026-12-11"
+},
 "zh-cn/seoul-to-busan-k-tour-pass.html": {
 "h": "39e87ef304846d89",
 "d": "2026-12-11"
@@ -1512,7 +1528,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "aa49034c7fb8b062",
+"h": "c93fe36a8b4f4fe9",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
@@ -1754,6 +1770,10 @@
 "zh-tw/seoul-station-city-airport-check-in.html": {
 "h": "38f9d6b3253f2286",
 "d": "2026-12-09"
+},
+"zh-tw/seoul-station-to-incheon-airport.html": {
+"h": "88a9b86d38679aa6",
+"d": "2026-12-11"
 },
 "zh-tw/seoul-to-busan-k-tour-pass.html": {
 "h": "9889dbefa60944de",
