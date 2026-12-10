@@ -1386,6 +1386,21 @@ Korean to show
 - 시티투어 버스 매표소가 어디예요? = Where is the City Tour Bus ticket booth?
 - 예약했어요. 이름은 이거예요. = I booked online. Here is the name on the booking.
 
+## Korean Folk Village: foreigner price, hours and buses from Seoul
+URL: https://easymodekorea.com/korean-folk-village-tickets-hours-bus.html
+Last checked: 2026-12-11
+
+1. Foreign visitors pay 22,000 won with a passport until the end of 2026. The normal day ticket is 39,000 won at weekends and 37,000 won on weekdays (children 32,000 and 30,000 won). (checked 2026-12-11; source: Korean Folk Village: ticket prices, foreigner price and rules https://www.koreanfolk.co.kr/ticket/admission-fees)
+2. In December it is open 10:00 to 19:00 on weekdays and 10:00 to 20:00 on Fridays, weekends and public holidays. Hours change with the season and the weather. (checked 2026-12-11; source: Korean Folk Village: opening hours by day https://www.koreanfolk.co.kr/operation)
+3. The winter event, Winter Wonder Village, runs from 28 November 2026 to 24 January 2027. (checked 2026-12-11; source: Korean Folk Village: Winter Wonder Village dates https://www.koreanfolk.co.kr/)
+4. Direct buses from Seoul stop at the village: 4101 from Sungnyemun near Seoul Station, 1560 from Gangnam Station and 5001-1 from Sinnonhyeon Station. From Incheon Airport, take airport bus A8877. (checked 2026-12-11; source: Korean Folk Village: getting there by bus and subway https://www.koreanfolk.co.kr/operation/transportation)
+5. By subway, go to Suwon Station (exit 4) on Line 1 or Sanggal Station (exit 3) on the Suin-Bundang Line, then take bus 37 or 10-5. (checked 2026-12-11; source: Korean Folk Village: getting there by bus and subway https://www.koreanfolk.co.kr/operation/transportation)
+6. Rides open 30 minutes after the gates, and you cannot re-enter once you leave. (checked 2026-12-11; source: Korean Folk Village: ticket prices, foreigner price and rules https://www.koreanfolk.co.kr/ticket/admission-fees)
+
+Korean to show
+- 외국인 할인 돼요? 여권 여기 있어요. = Is there a foreigner price? Here is my passport.
+- 민속촌 가는 버스 어디서 타요? = Where do I catch the bus to the Folk Village?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

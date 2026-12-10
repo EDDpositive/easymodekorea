@@ -108,7 +108,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "163cd703df1de500",
+"h": "4a542e8c5133ef5e",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -248,7 +248,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "839108db54ce0999",
+"h": "74feb40e25051904",
 "d": "2026-12-11"
 },
 "ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -434,6 +434,10 @@
 "ja/korea-without-korean-phone-number.html": {
 "h": "14ccd3b073c8bbc3",
 "d": "2026-11-25"
+},
+"ja/korean-folk-village-tickets-hours-bus.html": {
+"h": "23cf6ab49c1e1b85",
+"d": "2026-12-11"
 },
 "ja/kr-pass-korail-pass.html": {
 "h": "bfc79b93c6fcaa2a",
@@ -767,6 +771,10 @@
 "h": "67367c95119ef637",
 "d": "2026-11-25"
 },
+"korean-folk-village-tickets-hours-bus.html": {
+"h": "07e60d85c63fdf24",
+"d": "2026-12-11"
+},
 "kr-pass-korail-pass.html": {
 "h": "b8b33fefc9a150de",
 "d": "2026-12-01"
@@ -1044,7 +1052,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "841c557f997a81cf",
+"h": "7649403aa3b4db0e",
 "d": "2026-12-11"
 },
 "vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1230,6 +1238,10 @@
 "vi/korea-without-korean-phone-number.html": {
 "h": "643d1a84f3ad59f6",
 "d": "2026-11-25"
+},
+"vi/korean-folk-village-tickets-hours-bus.html": {
+"h": "056bfb3ab196f2d4",
+"d": "2026-12-11"
 },
 "vi/kr-pass-korail-pass.html": {
 "h": "8d80864cd6c0b917",
@@ -1528,7 +1540,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "ee8b6aaaef21c8ec",
+"h": "ec7a24e1f00b3fed",
 "d": "2026-12-11"
 },
 "zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1714,6 +1726,10 @@
 "zh-cn/korea-without-korean-phone-number.html": {
 "h": "aaa3063e31f0b459",
 "d": "2026-11-25"
+},
+"zh-cn/korean-folk-village-tickets-hours-bus.html": {
+"h": "14b7cb961ba42f51",
+"d": "2026-12-11"
 },
 "zh-cn/kr-pass-korail-pass.html": {
 "h": "f943dc9dfc3fecb2",
@@ -1992,7 +2008,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "b92daeefa8adab3a",
+"h": "ee5703f69540c5c9",
 "d": "2026-12-11"
 },
 "zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -2178,6 +2194,10 @@
 "zh-tw/korea-without-korean-phone-number.html": {
 "h": "c347d2dedbaf0d14",
 "d": "2026-11-25"
+},
+"zh-tw/korean-folk-village-tickets-hours-bus.html": {
+"h": "7bd02c76981ef707",
+"d": "2026-12-11"
 },
 "zh-tw/kr-pass-korail-pass.html": {
 "h": "6c1e4dfd3ede09be",
