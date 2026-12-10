@@ -76,7 +76,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "6e5a9ce6a933b461",
+"h": "da8d43302e60ceaa",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -176,7 +176,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "5e2b3f489c30ac1b",
+"h": "35c1d5bc1b9b2ebb",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -478,6 +478,10 @@
 "ja/sos.html": {
 "h": "6b093e17ebc3060d",
 "d": "2026-11-25"
+},
+"ja/suwon-hwaseong-fortress-tickets-bus.html": {
+"h": "91b2e22fafb0bed2",
+"d": "2026-12-11"
 },
 "ja/tax-free-shopping.html": {
 "h": "04f35fe3b66b4b33",
@@ -791,6 +795,10 @@
 "h": "706b22bc9b3f021f",
 "d": "2026-12-04"
 },
+"suwon-hwaseong-fortress-tickets-bus.html": {
+"h": "09ba72687b6c6b4b",
+"d": "2026-12-11"
+},
 "tax-free-shopping.html": {
 "h": "11b922fdbc1e54ae",
 "d": "2026-12-01"
@@ -892,7 +900,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "3f5bba71b534e3a1",
+"h": "03d5ece650572d25",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1195,6 +1203,10 @@
 "h": "45d48121889e5b0b",
 "d": "2026-11-25"
 },
+"vi/suwon-hwaseong-fortress-tickets-bus.html": {
+"h": "fecd19c69ba782cc",
+"d": "2026-12-11"
+},
 "vi/tax-free-shopping.html": {
 "h": "4ce5ea8df7e40fda",
 "d": "2026-12-01"
@@ -1316,7 +1328,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "6feafb3d44d0390f",
+"h": "18ac5e342bfea5b4",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1619,6 +1631,10 @@
 "h": "47a4fb214716729a",
 "d": "2026-11-25"
 },
+"zh-cn/suwon-hwaseong-fortress-tickets-bus.html": {
+"h": "1c84845e9e235677",
+"d": "2026-12-11"
+},
 "zh-cn/tax-free-shopping.html": {
 "h": "82f6a56c7ebc5eb8",
 "d": "2026-12-01"
@@ -1720,7 +1736,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "6535aa68f32f7cd2",
+"h": "84728c31278388a6",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
@@ -2022,6 +2038,10 @@
 "zh-tw/sos.html": {
 "h": "ea17a87f5bfe90c9",
 "d": "2026-11-25"
+},
+"zh-tw/suwon-hwaseong-fortress-tickets-bus.html": {
+"h": "81cdf95db386f353",
+"d": "2026-12-11"
 },
 "zh-tw/tax-free-shopping.html": {
 "h": "cb1519c3b2be9592",
