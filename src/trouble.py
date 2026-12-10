@@ -203,6 +203,8 @@ SRC = {
     "hv_store": ("The Hyundai Seoul: opening hours by day and how to get there (Yeouido and Yeouinaru stations)", "https://thehyundaiseoul.ehyundai.com/about"),
     "sg_press": ("Shinsegae Department Store press release (5 Nov 2026): Christmas film on Shinsegae Square daily 17:00 to midnight until 31 Jan 2027, 3 min 40 s, holiday markets by store", "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/"),
     "sg_tour": ("Shinsegae Group newsroom (1 Dec 2026): Shinsegae Square address and show times, best viewing spot, Gangnam holiday market dates", "https://www.shinsegaegroupnewsroom.com/2026-shinsegae-group-christmas-photo-spot-tour/"),
+    "yg_info": ("Visit Busan (Busan Tourism Organization): Haedong Yonggungsa hours, free entry, buses from Osiria and Haeundae, city tour bus", "https://www.visitbusan.net/en/index.do?menuCd=DOM_000000301001001000&uc_seq=261&lang_cd=en"),
+    "yg_av": ("Busan Metropolitan City: Osiria self-driving bus A01 and A02, fare 1,550 won from 9 March 2026, weekday hours and times", "https://www.busan.go.kr/eng/bsnews01/1722261"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -2806,6 +2808,47 @@ FLOWS += [
          C("신세계 미디어 파사드 잘 보이는 곳이 어디예요?", "Where is the best place to watch the Shinsegae screen?", "新世界の映像がよく見える場所はどこですか?", "哪裡看新世界螢幕最清楚?", "哪里看新世界屏幕最清楚?", "Xem màn hình Shinsegae ở đâu rõ nhất?"),
          C("서울중앙우체국이 어디예요?", "Where is Seoul Central Post Office?", "ソウル中央郵便局はどこですか?", "首爾中央郵局在哪裡?", "首尔中央邮局在哪里?", "Bưu điện Trung tâm Seoul ở đâu?"),
      ]},
+    {"id": "yonggungsa", "slug": "haedong-yonggungsa-temple-bus-hours", "icon": "transit",
+     "title": t5("Haedong Yonggungsa by bus: free entry, hours and the Osiria buses", "海東龍宮寺へバスで: 無料・時間・オシリアのバス", "搭公車去海東龍宮寺:免費、開放時間與Osiria公車", "坐公交去海东龙宫寺:免费、开放时间与Osiria公交", "Đi xe buýt đến chùa Haedong Yonggungsa: miễn phí, giờ mở và xe từ Osiria"),
+     "seo": t5("Haedong Yonggungsa Temple Busan: free, 04:30 to 19:20 (last entry 18:50), bus 139 from Osiria Station exit 1, 181 from Haeundae, self-driving bus A02 1,550 won on weekdays", "海東龍宮寺(釜山): 無料、4:30〜19:20、オシリア駅1番出口から139番、海雲台から181番、平日は自動運転バスA02 1,550ウォン", "海東龍宮寺(釜山):免費、4:30到19:20、Osiria站1號出口搭139路、海雲台搭181路、平日自動駕駛巴士A02 1,550韓元", "海东龙宫寺(釜山):免费、4:30到19:20、Osiria站1号出口坐139路、海云台坐181路、工作日自动驾驶巴士A02 1,550韩元", "Chùa Haedong Yonggungsa (Busan): miễn phí, 04:30 đến 19:20, xe 139 từ ga Osiria lối ra 1, 181 từ Haeundae, xe tự lái A02 1.550 won ngày thường"),
+     "lede": t5("Seaside temple north of Haeundae.", "海雲台の北、海辺の寺。", "海雲台北邊的海邊寺廟。", "海云台北边的海边寺庙。", "Ngôi chùa bên biển phía bắc Haeundae."),
+     "steps": [
+         S(t5("Haedong Yonggungsa is free and open every day 04:30 to 19:20 (last entry 18:50), early enough to watch the sunrise over the sea.",
+              "海東龍宮寺は無料で毎日4:30〜19:20(入場18:50まで)、海の日の出にも間に合います。",
+              "海東龍宮寺免費參觀,每天4:30到19:20開放(18:50前入場),趕得上海上日出。",
+              "海东龙宫寺免费参观,每天4:30到19:20开放(18:50前入场),赶得上海上日出。",
+              "Chùa Haedong Yonggungsa vào cửa miễn phí, mở mỗi ngày 04:30 đến 19:20 (vào trước 18:50), kịp ngắm bình minh trên biển."),
+           ["yg_info"], "2026-12-11"),
+         S(t5("From Osiria Station (Donghae Line) exit 1, take bus 139 to the Haedong Yonggungsa Temple stop; from Haeundae Station (Line 2) exit 7, take bus 181, 100 or Haeundae 9.",
+              "東海線オシリア駅1番出口から139番バスで「海東龍宮寺」下車。2号線海雲台駅7番出口からは181・100番か海雲台9番。",
+              "從東海線Osiria站1號出口搭139路到「海東龍宮寺」站;從2號線海雲台站7號出口搭181、100路或海雲台9路。",
+              "从东海线Osiria站1号出口坐139路到“海东龙宫寺”站;从2号线海云台站7号出口坐181、100路或海云台9路。",
+              "Từ ga Osiria (tuyến Donghae) lối ra 1, đi xe buýt 139 đến trạm Haedong Yonggungsa; từ ga Haeundae (tuyến 2) lối ra 7, đi xe 181, 100 hoặc Haeundae 9."),
+           ["yg_info"], "2026-12-11"),
+         S(t5("On weekdays the self-driving bus A02 also runs from Osiria Station to the Yonggungsa stop, 09:17 to 17:25, for 1,550 won by transit card, but not at weekends, on public holidays or the first Friday of the month. Children under 6 cannot ride.",
+              "平日はオシリア駅から龍宮寺へ自動運転バスA02も走り、9:17〜17:25、交通カードで1,550ウォン(週末・祝日・毎月第1金曜は運休)。6歳未満は乗れません。",
+              "平日另有自動駕駛巴士A02從Osiria站開到龍宮寺,9:17到17:25,交通卡1,550韓元(週末、國定假日和每月第一個週五停駛)。6歲以下不能搭。",
+              "工作日另有自动驾驶巴士A02从Osiria站开到龙宫寺,9:17到17:25,交通卡1,550韩元(周末、法定假日和每月第一个周五停运)。6岁以下不能坐。",
+              "Ngày thường còn có xe buýt tự lái A02 từ ga Osiria đến trạm Yonggungsa, 09:17 đến 17:25, 1.550 won bằng thẻ giao thông (không chạy cuối tuần, ngày lễ và thứ Sáu đầu tiên của tháng). Trẻ dưới 6 tuổi không được đi."),
+           ["yg_av"], "2026-12-11"),
+         S(t5("Past the 12 zodiac statues at the entrance, 108 steps lead through pine trees to the temple; for the best sea view, climb the stairs beside the main hall (Daeungjeon).",
+              "入口の十二支像を過ぎ、松林の108段を進むと寺に着きます。海の眺めは大雄殿横の階段の上がおすすめ。",
+              "經過入口的十二生肖像,穿過松林走108階到寺廟;最美海景在大雄殿旁的階梯上。",
+              "经过入口的十二生肖像,穿过松林走108级台阶到寺庙;最美海景在大雄殿旁的台阶上。",
+              "Qua tượng 12 con giáp ở cổng, đi 108 bậc qua rừng thông tới chùa; cảnh biển đẹp nhất ở trên cầu thang cạnh điện chính Daeungjeon."),
+           ["yg_info"], "2026-12-11"),
+         S(t5("The Busan City Tour Bus blue line (Haeundae) also stops at the temple.",
+              "釜山シティツアーバスのブルーライン(海雲台)も龍宮寺に停まります。",
+              "釜山城市觀光巴士藍線(海雲台線)也停靠龍宮寺。",
+              "釜山城市观光巴士蓝线(海云台线)也停靠龙宫寺。",
+              "Xe buýt Busan City Tour tuyến xanh (Haeundae) cũng dừng ở chùa."),
+           ["yg_info"], "2026-12-11"),
+     ],
+     "go": [("skyline-luge-busan-tickets-hours", t5("Skyline Luge Busan: ticket prices, child rules and how to get there", "スカイラインルージュ釜山: 料金・子どもの条件・行き方", "釜山Skyline Luge斜坡滑車:票價、兒童規定與交通", "釜山Skyline Luge斜坡滑车:票价、儿童规定与交通", "Skyline Luge Busan: giá vé, quy định cho trẻ em và cách đi")), ("busan-city-tour-bus-tickets-timetable", t5("Busan City Tour bus: day ticket, days it runs and the Red and Green lines", "釜山シティツアーバス: 1日券・運行日・レッドとグリーンライン", "釜山城市觀光巴士:一日票、行駛日與紅線、綠線", "釜山城市观光巴士:一日票、运行日与红线、绿线", "Xe buýt City Tour Busan: vé ngày, ngày chạy và tuyến Đỏ, Xanh lá"))],
+     "cards": [
+         C("용궁사 가는 139번 버스 어디서 타요?", "Where do I catch bus 139 to Yonggungsa?", "龍宮寺行きの139番バスはどこで乗りますか?", "去龍宮寺的139路在哪裡搭?", "去龙宫寺的139路在哪里坐?", "Bắt xe 139 đi chùa Yonggungsa ở đâu?"),
+         C("자율주행버스는 어디서 타요?", "Where does the self-driving bus leave from?", "自動運転バスはどこから乗りますか?", "自動駕駛巴士在哪裡搭?", "自动驾驶巴士在哪里坐?", "Xe buýt tự lái đón ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3035,7 +3078,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "blueline", "busanluge", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "blueline", "busanluge", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
