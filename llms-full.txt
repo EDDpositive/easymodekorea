@@ -877,6 +877,22 @@ Korean to show
 - 부산역으로 가 주세요. = Please take me to Busan Station.
 - 공항 리무진 타는 곳이 어디예요? = Where do I catch the airport limousine?
 
+## Jeju Airport to Jungmun, Seogwipo or Jeju City
+URL: https://easymodekorea.com/jeju-airport-to-seogwipo.html
+Last checked: 2026-12-10
+
+1. Jungmun hotels and Seogwipo: Airport Limousine 600, from the stop in front of Gate 5, 06:00 to 22:40, every 16 to 40 minutes. It costs 1,300 to 5,500 won by distance, stops at the Jungmun resort hotels and ends at Seogwipo KAL Hotel. (checked 2026-12-10; source: Korea Airports Corporation: Jeju Airport limousine 600, stop and times (read 10 Dec 2026) https://www.airport.co.kr/jejueng/cms/frCon/index.do?MENU_ID=90; Jeju bus information system: routes, fares and transfers (read 10 Dec 2026) https://bus.jeju.go.kr/publicTrafficInformation/generalBusSchedule; Jeju bus information system: airport limousines 600 and 800 (read 10 Dec 2026) https://bus.jeju.go.kr/publicTrafficInformation/airportBusInfo)
+2. Seogwipo Bus Terminal without Jungmun: Limousine 800, 1,300 to 5,000 won, or express bus 181 or 182: 2,000 won by card for the first 20 km, never more than 3,000. Cash always pays 3,000. (checked 2026-12-10; source: Jeju bus information system: routes, fares and transfers (read 10 Dec 2026) https://bus.jeju.go.kr/publicTrafficInformation/generalBusSchedule; Jeju bus information system: airport limousines 600 and 800 (read 10 Dec 2026) https://bus.jeju.go.kr/publicTrafficInformation/airportBusInfo)
+3. Jeju City: city buses cost 1,150 won by card (1,200 cash). A second bus within 40 minutes of tapping off is free or discounted, up to two changes. (checked 2026-12-10; source: Jeju bus information system: routes, fares and transfers (read 10 Dec 2026) https://bus.jeju.go.kr/publicTrafficInformation/generalBusSchedule)
+4. Tap a T-money or any Korean transport card, or a credit card with the transit function: Jeju buses take them, and only cards get the transfer discount. (checked 2026-12-10; source: Jeju bus information system: routes, fares and transfers (read 10 Dec 2026) https://bus.jeju.go.kr/publicTrafficInformation/generalBusSchedule)
+5. Taxi, the airport's own estimates: Jeju City Hall about 9,000 won and 30 minutes, Jungmun 35,000 won and 80 minutes, Seongsan 45,000 won and 100 minutes. (checked 2026-12-10; source: Korea Airports Corporation: Jeju Airport taxi estimates (read 10 Dec 2026) https://www.airport.co.kr/jejueng/cms/frCon/index.do?MENU_ID=90&CONTENTS_NO=2)
+
+Korean to show
+- 600번 리무진 타는 곳이 어디예요? = Where is the stop for Limousine 600?
+- 이 버스 서귀포 가요? = Does this bus go to Seogwipo?
+- 중문관광단지로 가 주세요. = Please take me to Jungmun Resort.
+- 제주시청으로 가 주세요. = Please take me to Jeju City Hall.
+
 ## K-ETA and e-Arrival Card: the official sites
 URL: https://easymodekorea.com/k-eta-e-arrival-card-official-site.html
 Last checked: 2026-12-01

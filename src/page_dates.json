@@ -48,7 +48,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "a1de27a33f655e30",
+"h": "5c8613bece67e5f0",
 "d": "2026-12-10"
 },
 "hosts.html": {
@@ -112,7 +112,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "363e242ef409f9d4",
+"h": "f4c3c22588b5e18f",
 "d": "2026-12-10"
 },
 "ja/incheon-airport-terminal-1-or-2.html": {
@@ -122,6 +122,10 @@
 "ja/incheon-airport-to-seoul.html": {
 "h": "7c0e334ce96755fe",
 "d": "2026-12-11"
+},
+"ja/jeju-airport-to-seogwipo.html": {
+"h": "989eb070e4f52b88",
+"d": "2026-12-10"
 },
 "ja/jeju-getting-around.html": {
 "h": "b48531fab42d036b",
@@ -390,6 +394,10 @@
 "ja/vegetarian-vegan-card-korean.html": {
 "h": "b8f18b47c6af8214",
 "d": "2026-11-25"
+},
+"jeju-airport-to-seogwipo.html": {
+"h": "dc70070e5ae491c7",
+"d": "2026-12-10"
 },
 "jeju-getting-around.html": {
 "h": "81f591f69615fa8e",
@@ -712,7 +720,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "2bcccb76f08ecc5b",
+"h": "91394ae89fbe1474",
 "d": "2026-12-10"
 },
 "vi/incheon-airport-terminal-1-or-2.html": {
@@ -722,6 +730,10 @@
 "vi/incheon-airport-to-seoul.html": {
 "h": "09a5dadf8d7d7810",
 "d": "2026-12-11"
+},
+"vi/jeju-airport-to-seogwipo.html": {
+"h": "57af56007e8e75c2",
+"d": "2026-12-10"
 },
 "vi/jeju-getting-around.html": {
 "h": "eca74a9201ba7d31",
@@ -1060,7 +1072,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "aa1a7bb8d11dff60",
+"h": "4810e423240f25bf",
 "d": "2026-12-10"
 },
 "zh-cn/incheon-airport-terminal-1-or-2.html": {
@@ -1070,6 +1082,10 @@
 "zh-cn/incheon-airport-to-seoul.html": {
 "h": "5d639d31703df6c6",
 "d": "2026-12-11"
+},
+"zh-cn/jeju-airport-to-seogwipo.html": {
+"h": "74b00c143b00fb9d",
+"d": "2026-12-10"
 },
 "zh-cn/jeju-getting-around.html": {
 "h": "4fb283a9417f4097",
@@ -1388,7 +1404,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "57a46dddbfef9d6c",
+"h": "d57216ee15591d00",
 "d": "2026-12-10"
 },
 "zh-tw/incheon-airport-terminal-1-or-2.html": {
@@ -1398,6 +1414,10 @@
 "zh-tw/incheon-airport-to-seoul.html": {
 "h": "09356fe3665fcd2d",
 "d": "2026-12-11"
+},
+"zh-tw/jeju-airport-to-seogwipo.html": {
+"h": "3276401c754420c3",
+"d": "2026-12-10"
 },
 "zh-tw/jeju-getting-around.html": {
 "h": "f057e381b7ec9b3a",
