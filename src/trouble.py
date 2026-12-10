@@ -77,6 +77,9 @@ SRC = {
     "royal_hours": ("Royal Palaces and Tombs Center (Korea Heritage Service): opening hours and closing days (read 11 Dec 2026)", "https://royal.khs.go.kr/ROYAL/contents/R702000000.do"),
     "royal_fees": ("Royal Palaces and Tombs Center: admission fees, integrated pass, free admission (read 11 Dec 2026)", "https://royal.khs.go.kr/ROYAL/contents/R703000000.do?schGroupCode=gbg"),
     "royal_guard": ("Royal Palaces and Tombs Center: Gyeongbokgung changing of the royal guard (read 11 Dec 2026)", "https://royal.khs.go.kr/ROYAL/contents/R201000000.do?act=view&ceIdx=202401240062"),
+    "nst_hours": ("N Seoul Tower (CJ Foodville): opening hours (read 11 Dec 2026)", "https://www.nseoultower.co.kr/visit/use.asp"),
+    "nst_fee": ("N Seoul Tower: observatory admission fees (read 11 Dec 2026)", "https://www.nseoultower.co.kr/visit/use2.asp"),
+    "nst_bus": ("N Seoul Tower: getting here by Namsan circular bus 01A and 01B (read 11 Dec 2026)", "https://www.nseoultower.co.kr/visit/traffic.asp"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -1147,6 +1150,7 @@ FLOWS += [
      "title": t5("Seoul palaces: hours, closing days and tickets", "ソウルの宮殿: 開館時間・休み・入場料", "首爾古宮:開放時間、休館日與門票", "首尔古宫:开放时间、闭馆日与门票", "Các cung điện Seoul: giờ mở, ngày nghỉ và vé"),
      "seo": t5("Gyeongbokgung hours and tickets (2026): closed Tuesdays, 3,000 won, free in hanbok, guard ceremony 10:00 and 14:00", "景福宮の開館時間と入場料(2026年): 火曜休み、3,000ウォン、韓服で無料、守門将交代10:00と14:00", "景福宮開放時間與門票(2026):週二休館、3,000韓元、穿韓服免費、換崗儀式10:00和14:00", "景福宫开放时间与门票(2026):周二闭馆、3,000韩元、穿韩服免费、换岗仪式10:00和14:00", "Giờ mở cửa và vé Gyeongbokgung (2026): đóng thứ Ba, 3.000 won, mặc hanbok miễn phí, đổi gác 10:00 và 14:00"),
      "lede": t5("Which palace is closed today, what it costs, and when to see the guards.", "今日休みの宮殿、料金、衛兵の時間。", "今天哪個宮休館、門票多少、換崗幾點。", "今天哪个宫闭馆、门票多少、换岗几点。", "Hôm nay cung nào đóng, giá vé, và giờ đổi gác."),
+     "go": [("n-seoul-tower-hours-tickets-bus", t5("N Seoul Tower: hours, tickets and the bus up Namsan", "Nソウルタワー: 営業時間・料金・南山へのバス", "N首爾塔:開放時間、門票與上南山的公車", "N首尔塔:开放时间、门票与上南山的公交", "Tháp N Seoul: giờ mở cửa, vé và xe buýt lên Namsan"))],
      "steps": [
          S(t5("Gyeongbokgung and Jongmyo are closed on Tuesdays; Changdeokgung, Deoksugung and Changgyeonggung are closed on Mondays. When that day is a public holiday they open, and close on the next working day instead.",
               "景福宮と宗廟は火曜休み、昌徳宮・徳寿宮・昌慶宮は月曜休み。休みの日が祝日なら開き、次の平日が休みになります。",
@@ -1190,6 +1194,43 @@ FLOWS += [
          C("궁궐 통합관람권 주세요.", "An integrated palace pass, please.", "宮殿統合観覧券をください。", "請給我宮殿聯票。", "请给我宫殿联票。", "Cho tôi vé liên cung."),
          C("한복 입으면 무료예요?", "Is it free if I wear hanbok?", "韓服を着ていたら無料ですか?", "穿韓服免費嗎?", "穿韩服免费吗?", "Mặc hanbok có miễn phí không?"),
          C("수문장 교대식은 어디서 해요?", "Where is the changing of the guard?", "守門将交代儀式はどこですか?", "換崗儀式在哪裡?", "换岗仪式在哪里?", "Lễ đổi gác ở đâu?"),
+     ]},
+    {"id": "namsan", "slug": "n-seoul-tower-hours-tickets-bus", "icon": "maps",
+     "title": t5("N Seoul Tower: hours, tickets and the bus up Namsan", "Nソウルタワー: 営業時間・料金・南山へのバス", "N首爾塔:開放時間、門票與上南山的公車", "N首尔塔:开放时间、门票与上南山的公交", "Tháp N Seoul: giờ mở cửa, vé và xe buýt lên Namsan"),
+     "seo": t5("N Seoul Tower observatory (2026): 29,000 won, open to 22:30 (weekends 23:00), bus 01A or 01B up Namsan", "Nソウルタワー展望台(2026年): 29,000ウォン、22:30まで(週末23:00)、南山へはバス01A・01B", "N首爾塔展望台(2026):29,000韓元、開到22:30(週末23:00)、搭01A或01B公車上南山", "N首尔塔展望台(2026):29,000韩元、开到22:30(周末23:00)、坐01A或01B公交上南山", "Đài quan sát tháp N Seoul (2026): 29.000 won, mở đến 22:30 (cuối tuần 23:00), xe buýt 01A hoặc 01B lên Namsan"),
+     "lede": t5("What the observatory costs, when it closes, and the bus that goes up the hill.", "展望台の料金と閉館時間、山を上るバス。", "展望台門票、關門時間和上山的公車。", "展望台门票、关门时间和上山的公交。", "Giá vé đài quan sát, giờ đóng cửa và xe buýt lên đồi."),
+     "go": [("seoul-palace-hours-tickets", t5("Seoul palaces: hours, closing days and tickets", "ソウルの宮殿: 開館時間・休み・入場料", "首爾古宮:開放時間、休館日與門票", "首尔古宫:开放时间、闭馆日与门票", "Các cung điện Seoul: giờ mở, ngày nghỉ và vé"))],
+     "steps": [
+         S(t5("The observatory is open every day, 10:00 to 22:30 on weekdays and 10:00 to 23:00 on weekends and public holidays; last entry is 30 minutes before closing, and hours can change with the weather.",
+              "展望台は年中無休で、平日10:00〜22:30、土日祝10:00〜23:00(入場は閉館30分前まで)。天候で変わることがあります。",
+              "展望台全年無休,平日10:00到22:30,週末和國定假日10:00到23:00(關門前30分鐘停止入場);天氣不好時可能變動。",
+              "展望台全年无休,平日10:00到22:30,周末和公共假日10:00到23:00(关门前30分钟停止入场);天气不好时可能变动。",
+              "Đài quan sát mở mọi ngày, 10:00 đến 22:30 ngày thường và 10:00 đến 23:00 cuối tuần, ngày lễ (vào cửa cuối 30 phút trước giờ đóng); giờ có thể đổi theo thời tiết."),
+           ["nst_hours"], "2026-12-11"),
+         S(t5("Observatory tickets are 29,000 won from age 13 and 23,000 won for ages 3 to 12 and 65 and over; babies under 36 months go free (one per adult).",
+              "展望台は13歳以上29,000ウォン、3〜12歳と65歳以上23,000ウォン、36か月未満は無料(大人1人につき1人)。",
+              "展望台門票13歲以上29,000韓元,3到12歲和65歲以上23,000韓元,未滿36個月免費(每位大人限1名)。",
+              "展望台门票13岁以上29,000韩元,3到12岁和65岁以上23,000韩元,未满36个月免费(每位大人限1名)。",
+              "Vé đài quan sát 29.000 won từ 13 tuổi, 23.000 won cho trẻ 3 đến 12 tuổi và người từ 65 tuổi; bé dưới 36 tháng miễn phí (mỗi người lớn một bé)."),
+           ["nst_fee"], "2026-12-11"),
+         S(t5("Private cars cannot drive up Namsan, so take Namsan circular bus 01A or 01B from Chungmuro Station (Lines 3 and 4) or Dongguk University Station (Line 3): 1,500 won by transport card with free transfers, 06:30 to 23:00 every day.",
+              "南山は一般車が上れないので、忠武路駅(3・4号線)か東大入口駅(3号線)から南山循環バス01Aか01Bに乗り、交通カードで1,500ウォン(乗り換え可)、毎日06:30〜23:00です。",
+              "南山一般車輛不能開上去,從忠武路站(3、4號線)或東大入口站(3號線)搭南山循環公車01A或01B,刷交通卡1,500韓元可轉乘,每天06:30到23:00。",
+              "南山一般车辆不能开上去,从忠武路站(3、4号线)或东大入口站(3号线)坐南山循环公交01A或01B,刷交通卡1,500韩元可换乘,每天06:30到23:00。",
+              "Xe riêng không được lên Namsan, nên hãy đi xe buýt vòng Namsan 01A hoặc 01B từ ga Chungmuro (tuyến 3 và 4) hoặc ga Dongguk University (tuyến 3): 1.500 won bằng thẻ giao thông, được chuyển tuyến, 06:30 đến 23:00 mỗi ngày."),
+           ["nst_bus"], "2026-12-11"),
+         S(t5("Bus 01A runs one way round a loop that also stops at Namdaemun Market, Gwanghwamun, Gyeongbokgung and Anguk Station (Insadong), so it links the palaces and the tower without changing; 01B is a shorter loop that also stops at the Namsan cable car.",
+              "01Aは一方向の循環で、南大門市場・光化門・景福宮・安国駅(仁寺洞)にも止まり、宮殿とタワーを乗り換えなしで結びます。01Bは短い循環で、南山ケーブルカーにも止まります。",
+              "01A單向循環,也停南大門市場、光化門、景福宮和安國站(仁寺洞),宮殿和南山塔之間不用轉車;01B是短程循環,也停南山纜車。",
+              "01A单向循环,也停南大门市场、光化门、景福宫和安国站(仁寺洞),宫殿和南山塔之间不用换车;01B是短程循环,也停南山缆车。",
+              "Xe 01A chạy một chiều theo vòng, dừng cả ở chợ Namdaemun, Gwanghwamun, Gyeongbokgung và ga Anguk (Insadong), nên đi giữa các cung điện và tháp không cần đổi xe; 01B là vòng ngắn, có dừng ở cáp treo Namsan."),
+           ["nst_bus"], "2026-12-11"),
+     ],
+     "cards": [
+         C("전망대 표 두 장 주세요.", "Two observatory tickets, please.", "展望台のチケットを2枚ください。", "請給我兩張展望台門票。", "请给我两张展望台门票。", "Cho tôi hai vé đài quan sát."),
+         C("01A 버스 어디서 타요?", "Where do I catch bus 01A?", "01Aバスはどこで乗りますか?", "01A公車在哪裡搭?", "01A公交在哪里坐?", "Bắt xe buýt 01A ở đâu?"),
+         C("이 버스 남산서울타워 가요?", "Does this bus go to N Seoul Tower?", "このバスはNソウルタワーに行きますか?", "這班公車到N首爾塔嗎?", "这趟公交到N首尔塔吗?", "Xe này có đến tháp N Seoul không?"),
+         C("마지막 입장 몇 시예요?", "What time is last entry?", "最終入場は何時ですか?", "最後入場是幾點?", "最后入场是几点?", "Vào cửa cuối lúc mấy giờ?"),
      ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
@@ -1418,7 +1459,7 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "nami", "everland", "jejuair")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "nami", "everland", "namsan", "jejuair")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {

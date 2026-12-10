@@ -1083,6 +1083,21 @@ Korean to show
 - 한복 입으면 무료예요? = Is it free if I wear hanbok?
 - 수문장 교대식은 어디서 해요? = Where is the changing of the guard?
 
+## N Seoul Tower: hours, tickets and the bus up Namsan
+URL: https://easymodekorea.com/n-seoul-tower-hours-tickets-bus.html
+Last checked: 2026-12-11
+
+1. The observatory is open every day, 10:00 to 22:30 on weekdays and 10:00 to 23:00 on weekends and public holidays; last entry is 30 minutes before closing, and hours can change with the weather. (checked 2026-12-11; source: N Seoul Tower (CJ Foodville): opening hours (read 11 Dec 2026) https://www.nseoultower.co.kr/visit/use.asp)
+2. Observatory tickets are 29,000 won from age 13 and 23,000 won for ages 3 to 12 and 65 and over; babies under 36 months go free (one per adult). (checked 2026-12-11; source: N Seoul Tower: observatory admission fees (read 11 Dec 2026) https://www.nseoultower.co.kr/visit/use2.asp)
+3. Private cars cannot drive up Namsan, so take Namsan circular bus 01A or 01B from Chungmuro Station (Lines 3 and 4) or Dongguk University Station (Line 3): 1,500 won by transport card with free transfers, 06:30 to 23:00 every day. (checked 2026-12-11; source: N Seoul Tower: getting here by Namsan circular bus 01A and 01B (read 11 Dec 2026) https://www.nseoultower.co.kr/visit/traffic.asp)
+4. Bus 01A runs one way round a loop that also stops at Namdaemun Market, Gwanghwamun, Gyeongbokgung and Anguk Station (Insadong), so it links the palaces and the tower without changing; 01B is a shorter loop that also stops at the Namsan cable car. (checked 2026-12-11; source: N Seoul Tower: getting here by Namsan circular bus 01A and 01B (read 11 Dec 2026) https://www.nseoultower.co.kr/visit/traffic.asp)
+
+Korean to show
+- 전망대 표 두 장 주세요. = Two observatory tickets, please.
+- 01A 버스 어디서 타요? = Where do I catch bus 01A?
+- 이 버스 남산서울타워 가요? = Does this bus go to N Seoul Tower?
+- 마지막 입장 몇 시예요? = What time is last entry?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
