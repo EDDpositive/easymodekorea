@@ -1325,6 +1325,21 @@ Korean to show
 - 해운대 빛축제는 어디서 해요? = Where is the Haeundae Light Festival?
 - 광복로 트리축제는 어느 출구로 나가요? = Which exit for the Gwangbok-ro tree festival?
 
+## Busan City Tour bus: day ticket, days it runs and the Red and Green lines
+URL: https://easymodekorea.com/busan-city-tour-bus-tickets-timetable.html
+Last checked: 2026-12-11
+
+1. A day ticket costs 20,000 won (children 10,000), or 19,000 won if you buy it online first, and covers the Red, Green and Orange loops all day. Buses run Wednesday to Sunday, not on Mondays or Tuesdays. (checked 2026-12-11; source: Busan City Tour: fares and online discount https://www.citytourbusan.com/ko/03vr/01.php; Busan City Tour: closed Mondays and Tuesdays https://www.citytourbusan.com/ko/00main/main.php)
+2. Board at Busan Station opposite the Ramada Encore hotel (KTX station exit 1, or subway exit 6); seats are first come, first served, even with an online ticket. (checked 2026-12-11; source: Busan City Tour: Red line stops, timetable and boarding point https://www.citytourbusan.com/ko/02course/02.php)
+3. The Red line loops to Gwangalli, Haeundae and Centum City every 50 minutes, leaving Busan Station from 09:45 to 16:35; the Green line runs to Huinnyeoul Village, Taejongdae and Oryukdo from 09:30 to 16:20. (checked 2026-12-11; source: Busan City Tour: Red line stops, timetable and boarding point https://www.citytourbusan.com/ko/02course/02.php; Busan City Tour: Green line stops and timetable https://www.citytourbusan.com/ko/02course/04.php)
+4. The double-decker night tour leaves Busan Station at 19:00 from November to March and is back about 21:10, for 25,000 won; book it online, and it does not run on 31 December 2026. (checked 2026-12-11; source: Busan City Tour: night tour times, price and refunds https://www.citytourbusan.com/ko/09theme/03.php; Busan City Tour notice (9 Dec 2026): no night tour on 31 Dec https://www.citytourbusan.com/ko/06cscenter/01.php?idx=79679934772&bbscode=notice&kind=view)
+5. From 25 December to 3 January some Red and Green line stops are skipped; the operator's notice lists which ones. (checked 2026-12-11; source: Busan City Tour notice (3 Dec 2026): stops skipped 25 Dec to 3 Jan https://www.citytourbusan.com/ko/06cscenter/01.php?idx=79628733144&bbscode=notice&kind=view)
+
+Korean to show
+- 시티투어 버스 타는 곳이 어디예요? = Where do I catch the City Tour bus?
+- 당일권 한 장 주세요. = One day ticket, please.
+- 이 버스 해운대 가요? = Does this bus go to Haeundae?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
