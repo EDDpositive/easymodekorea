@@ -47,6 +47,10 @@
 "h": "2b684bd71f82b884",
 "d": "2026-11-25"
 },
+"daegwallyeong-sheep-farm-winter.html": {
+"h": "fda68cebb1cb3d13",
+"d": "2026-12-11"
+},
 "dmz-jsa-tour-booking.html": {
 "h": "f6c99d89a535f093",
 "d": "2026-12-01"
@@ -112,7 +116,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "140c072d94d4fcd9",
+"h": "87fe90b0ad5f636f",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -191,6 +195,10 @@
 "h": "cd9c43592b703508",
 "d": "2026-11-25"
 },
+"ja/daegwallyeong-sheep-farm-winter.html": {
+"h": "a8afbe713eca2bd0",
+"d": "2026-12-11"
+},
 "ja/dmz-jsa-tour-booking.html": {
 "h": "8149e64c63845ed9",
 "d": "2026-12-01"
@@ -256,7 +264,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "a9c3563b690248fa",
+"h": "232d66329b8e8e58",
 "d": "2026-12-11"
 },
 "ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1023,6 +1031,10 @@
 "h": "d1aa81ea175e710d",
 "d": "2026-11-25"
 },
+"vi/daegwallyeong-sheep-farm-winter.html": {
+"h": "cf51c59c73b9f3e6",
+"d": "2026-12-11"
+},
 "vi/dmz-jsa-tour-booking.html": {
 "h": "a3bbff9a8de47506",
 "d": "2026-12-01"
@@ -1088,7 +1100,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "b8cad289e4fc8385",
+"h": "6f499e8632f48344",
 "d": "2026-12-11"
 },
 "vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1527,6 +1539,10 @@
 "h": "0e61483f8c103461",
 "d": "2026-11-25"
 },
+"zh-cn/daegwallyeong-sheep-farm-winter.html": {
+"h": "5aa44c222ed274b4",
+"d": "2026-12-11"
+},
 "zh-cn/dmz-jsa-tour-booking.html": {
 "h": "8cae87b72afc22e7",
 "d": "2026-12-01"
@@ -1592,7 +1608,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "9698b310fa23623c",
+"h": "e93e0493b447e1a0",
 "d": "2026-12-11"
 },
 "zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -2011,6 +2027,10 @@
 "h": "5eea4513c44db19b",
 "d": "2026-11-25"
 },
+"zh-tw/daegwallyeong-sheep-farm-winter.html": {
+"h": "49a858d724a60405",
+"d": "2026-12-11"
+},
 "zh-tw/dmz-jsa-tour-booking.html": {
 "h": "22e91c9ebd1e52ba",
 "d": "2026-12-01"
@@ -2076,7 +2096,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "1d94e140e654a4d3",
+"h": "febd72f35417201f",
 "d": "2026-12-11"
 },
 "zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
