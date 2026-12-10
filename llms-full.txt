@@ -967,13 +967,13 @@ Korean to show
 - 인천공항 가는 일반열차는 어디서 타요? = Where do I catch the all-stop train to Incheon Airport?
 - 이 열차 인천공항 2터미널 가요? = Does this train go to Incheon Airport Terminal 2?
 
-## Busan Station to Gimhae Airport
+## Busan Station or Haeundae to Gimhae Airport
 URL: https://easymodekorea.com/busan-station-to-gimhae-airport.html
 Last checked: 2026-12-11
 
 1. Take Line 1 from Busan Station toward Nopo to Seomyeon, Line 2 toward Yangsan to Sasang, then the Busan-Gimhae Light Rail to Airport station. The route search gives about 38 minutes on the trains, 17.1 km; allow extra for the two changes. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
 2. Tap the same transport card such as T-money at every gate: 1,800 won for the whole trip with the transfer discount. Paying cash for each part costs 3,600 won. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do; Busan Transportation Corporation: metro fares and the light-rail transfer (read 10 Dec 2026) https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010501)
-3. Staying in Seomyeon? Line 2 to Sasang, then the light rail: about 26 minutes on the trains, 1,600 won. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
+3. From elsewhere, take Line 2 to Sasang, then the light rail: from Seomyeon about 26 minutes and 1,600 won; from Gwangan (Gwangalli) about 43 minutes and from Haeundae about 56 minutes, both 1,800 won. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
 4. Early flight? The light rail leaves Sasang for the airport from 05:00 to 23:41 and takes 6 minutes. On weekdays the first Line 1 train from Busan Station toward Seomyeon leaves at 05:26. (checked 2026-12-11; source: Busan-Gimhae Light Rail: first and last trains by station (read 11 Dec 2026) https://www.bglrt.com/00014/00161/00364.web; Busan Transportation Corporation: Busan Station (Line 1) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=1&S_STATION=113)
 5. Taxi: from Nampo-dong and Jagalchi Market, near Busan Station, the airport estimates about 20,000 won and 60 minutes. (checked 2026-12-11; source: Korea Airports Corporation: Gimhae Airport taxi fares and estimates (read 10 Dec 2026) https://www.airport.co.kr/gimhaeeng/cms/frCon/index.do?MENU_ID=110&CONTENTS_NO=4)
 
