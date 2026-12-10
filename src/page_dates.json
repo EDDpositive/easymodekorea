@@ -72,7 +72,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "cbe0cf6786299462",
+"h": "6851671b332fd7f6",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -168,7 +168,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "8d9daab20b4da651",
+"h": "6721a3affdb97061",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -355,6 +355,10 @@
 "h": "14d619f0fb11ce3b",
 "d": "2026-12-09"
 },
+"ja/lotte-world-tickets-hours.html": {
+"h": "c301ceb0d26b6fd4",
+"d": "2026-12-11"
+},
 "ja/luggage-storage.html": {
 "h": "31a595207285182a",
 "d": "2026-12-11"
@@ -413,6 +417,10 @@
 },
 "ja/seoul-palace-hours-tickets.html": {
 "h": "feba87f2690d6f73",
+"d": "2026-12-11"
+},
+"ja/seoul-sky-lotte-world-tower-tickets.html": {
+"h": "0f134097d7e8407d",
 "d": "2026-12-11"
 },
 "ja/seoul-station-city-airport-check-in.html": {
@@ -659,6 +667,10 @@
 "h": "4fb23edc70a146b5",
 "d": "2026-12-09"
 },
+"lotte-world-tickets-hours.html": {
+"h": "8d250088cfde2f7b",
+"d": "2026-12-11"
+},
 "luggage-storage.html": {
 "h": "28bd268e17f5c938",
 "d": "2026-12-11"
@@ -717,6 +729,10 @@
 },
 "seoul-palace-hours-tickets.html": {
 "h": "922c00060659cb85",
+"d": "2026-12-11"
+},
+"seoul-sky-lotte-world-tower-tickets.html": {
+"h": "92becc32aa11193e",
 "d": "2026-12-11"
 },
 "seoul-station-city-airport-check-in.html": {
@@ -864,7 +880,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "8c1cb61f788f0a5f",
+"h": "ea4ea8f1f4395bfb",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1051,6 +1067,10 @@
 "h": "2a8eb76fb6b41ada",
 "d": "2026-12-09"
 },
+"vi/lotte-world-tickets-hours.html": {
+"h": "86b59870b0ecfc50",
+"d": "2026-12-11"
+},
 "vi/luggage-storage.html": {
 "h": "5eb8b45eaae05932",
 "d": "2026-12-11"
@@ -1109,6 +1129,10 @@
 },
 "vi/seoul-palace-hours-tickets.html": {
 "h": "74b5e632d02f8346",
+"d": "2026-12-11"
+},
+"vi/seoul-sky-lotte-world-tower-tickets.html": {
+"h": "ef84bce175242974",
 "d": "2026-12-11"
 },
 "vi/seoul-station-city-airport-check-in.html": {
@@ -1276,7 +1300,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "3f012f2f48634167",
+"h": "c82bef53878af465",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1463,6 +1487,10 @@
 "h": "7382ca0c8e966195",
 "d": "2026-12-09"
 },
+"zh-cn/lotte-world-tickets-hours.html": {
+"h": "acc681af109b95e2",
+"d": "2026-12-11"
+},
 "zh-cn/luggage-storage.html": {
 "h": "b13ba4ee408c8ab8",
 "d": "2026-12-11"
@@ -1521,6 +1549,10 @@
 },
 "zh-cn/seoul-palace-hours-tickets.html": {
 "h": "d8cebcaaab100334",
+"d": "2026-12-11"
+},
+"zh-cn/seoul-sky-lotte-world-tower-tickets.html": {
+"h": "d83c9247a48c5aa2",
 "d": "2026-12-11"
 },
 "zh-cn/seoul-station-city-airport-check-in.html": {
@@ -1668,7 +1700,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "f2afb3350898e54b",
+"h": "7e2def3f54e8c548",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
@@ -1855,6 +1887,10 @@
 "h": "a620c0b35b03a39d",
 "d": "2026-12-09"
 },
+"zh-tw/lotte-world-tickets-hours.html": {
+"h": "4ca34f8aef412913",
+"d": "2026-12-11"
+},
 "zh-tw/luggage-storage.html": {
 "h": "535687d3ec29a4e5",
 "d": "2026-12-11"
@@ -1913,6 +1949,10 @@
 },
 "zh-tw/seoul-palace-hours-tickets.html": {
 "h": "ede7808de02a3985",
+"d": "2026-12-11"
+},
+"zh-tw/seoul-sky-lotte-world-tower-tickets.html": {
+"h": "c3e402844a909ece",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-station-city-airport-check-in.html": {

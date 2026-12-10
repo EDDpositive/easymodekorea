@@ -1098,6 +1098,38 @@ Korean to show
 - 이 버스 남산서울타워 가요? = Does this bus go to N Seoul Tower?
 - 마지막 입장 몇 시예요? = What time is last entry?
 
+## Lotte World Adventure: tickets, hours and getting there
+URL: https://easymodekorea.com/lotte-world-tickets-hours.html
+Last checked: 2026-12-11
+
+1. One-day park pass: 64,000 won for adults (19 and over), 56,000 won for ages 13 to 18, 49,000 won for children (36 months to 12) and for 65 and over. (checked 2026-12-11; source: Lotte World Adventure: ticket prices, park pass, After4 and the pass with the Folk Museum (read 11 Dec 2026) https://adventure.lotteworld.com/price/price)
+2. The After4 pass, for entry from 16:00, is 52,000 won for adults, 45,000 won for ages 13 to 18 and 38,000 won for children; babies under 36 months enter free, and a 17,000 won baby ticket adds the toddler rides. (checked 2026-12-11; source: Lotte World Adventure: ticket prices, park pass, After4 and the pass with the Folk Museum (read 11 Dec 2026) https://adventure.lotteworld.com/price/price)
+3. The pass that also covers the Lotte World Folk Museum is 67,000 won for adults (58,000 won ages 13 to 18, 50,000 won children); bring the printed ticket, because screenshots are not accepted. (checked 2026-12-11; source: Lotte World Adventure: ticket prices, park pass, After4 and the pass with the Folk Museum (read 11 Dec 2026) https://adventure.lotteworld.com/price/price)
+4. In December 2026 the park opens 10:00 and closes 21:00 Sunday to Thursday, 22:00 on Fridays and Saturdays and 23:59 on 31 December, with ticket sales and entry ending one hour before; in winter some outdoor Magic Island rides stop below 0°C, in strong wind or rain. (checked 2026-12-11; source: Lotte World Adventure: daily opening hours calendar and weather closures (read 11 Dec 2026) https://adventure.lotteworld.com/usage-guide/service/closed)
+5. Take subway Line 2 or Line 8 to Jamsil Station and use exit 4; airport buses 6000, 6006, 6705 and 6706A also stop nearby. (checked 2026-12-11; source: Lotte World Adventure: directions by subway and bus (read 11 Dec 2026) https://adventure.lotteworld.com/usage-guide/service/location)
+
+Korean to show
+- 어른 두 장, 어린이 한 장 주세요. = Two adults and one child, please.
+- 애프터4 표 주세요. = An After4 ticket, please.
+- 오늘 몇 시에 닫아요? = What time do you close today?
+- 매직아일랜드 오늘 운행해요? = Is Magic Island running today?
+
+## Seoul Sky (Lotte World Tower): tickets and hours
+URL: https://easymodekorea.com/seoul-sky-lotte-world-tower-tickets.html
+Last checked: 2026-12-11
+
+1. Seoul Sky tickets are 33,000 won from age 13 and 29,000 won for children from 36 months to 12; under 36 months enter free with an adult (bring proof of age). (checked 2026-12-11; source: Seoul Sky (Lotte World): ticket prices, Fast Pass, aquarium package and ticket rules (read 11 Dec 2026) https://seoulsky.lotteworld.com/price/info/ticket)
+2. The Fast Pass, 62,000 won for any age, lets you in without a booked time; the Seoul Sky and Lotte World Aquarium package is 62,000 won (56,000 won for children and 65 and over), both on the same day. (checked 2026-12-11; source: Seoul Sky (Lotte World): ticket prices, Fast Pass, aquarium package and ticket rules (read 11 Dec 2026) https://seoulsky.lotteworld.com/price/info/ticket)
+3. In December 2026 it opens 10:30 and closes 22:00 Sunday to Thursday, 23:00 on Fridays and Saturdays and 23:59 on 24, 25 and 31 December; ticket sales and entry end one hour before closing. (checked 2026-12-11; source: Seoul Sky: daily opening hours calendar (read 11 Dec 2026) https://seoulsky.lotteworld.com/guide/hours)
+4. Copies and screenshots of tickets are not accepted, and with a timed ticket you must reach the observatory by your entry time; booking opens on the 1st of the month you visit. (checked 2026-12-11; source: Seoul Sky (Lotte World): ticket prices, Fast Pass, aquarium package and ticket rules (read 11 Dec 2026) https://seoulsky.lotteworld.com/price/info/ticket)
+5. Take Line 2 to Jamsil Station exit 1 or 2, or Line 8 to exit 10 or 11; the entrance is on B1 of the Lotte World Mall entertainment building, and airport buses 6006, 6200 and 6705A stop nearby. (checked 2026-12-11; source: Seoul Sky: directions by subway and bus, entrance (read 11 Dec 2026) https://seoulsky.lotteworld.com/guide/location)
+
+Korean to show
+- 서울스카이 표 두 장 주세요. = Two Seoul Sky tickets, please.
+- 서울스카이 입구가 어디예요? = Where is the Seoul Sky entrance?
+- 오늘 몇 시까지 해요? = How late are you open today?
+- 지금 바로 들어갈 수 있어요? = Can I go in right now?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
