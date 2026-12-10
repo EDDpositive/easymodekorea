@@ -60,7 +60,7 @@ VI = {
 "If a check fails, confirm your number is registered to your ARC with your carrier.": "Nếu xác minh không qua, hãy hỏi nhà mạng xem số đã đăng ký theo ARC của bạn chưa.",
 "Korean apps gate features on four things: an ARC, a Korean number in your own name, a Korean payment method, and identity verification.": "Ứng dụng Hàn Quốc giới hạn tính năng dựa trên bốn thứ: thẻ ARC, số Hàn Quốc đứng tên bạn, phương thức thanh toán Hàn Quốc và xác minh danh tính.",
 "Airport to the city": "Từ sân bay vào thành phố",
-"Incheon Airport to Seoul: AREX, bus and taxi (2026)": "Từ sân bay Incheon về Seoul: AREX, xe buýt, taxi, không cần số Hàn Quốc (2026)",
+"Incheon Airport to Seoul (2026): AREX Express 13,000 won, all-stop 4,750 won, bus and taxi": "Từ sân bay Incheon về Seoul (2026): AREX Express 13.000 won, tàu thường 4.750 won, xe buýt, taxi",
 "Trains, airport buses and visitor taxi apps all work without a Korean number or a Korean card.": "Tàu, xe buýt sân bay và ứng dụng taxi cho du khách đều dùng được khi không có số hay thẻ Hàn Quốc.",
 "Every option works for visitors. The AREX train is the simplest.": "Cách nào du khách cũng dùng được. Tàu AREX là đơn giản nhất.",
 "AREX Express: non-stop to Seoul Station, about 43 minutes from Terminal 1 and 51 from Terminal 2. Buy the ticket at the machine or counter.": "AREX Express: chạy thẳng đến ga Seoul, khoảng 43 phút từ Nhà ga 1 và 51 phút từ Nhà ga 2. Mua vé ở máy bán vé hoặc quầy.",

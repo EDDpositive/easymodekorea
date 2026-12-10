@@ -53,7 +53,7 @@ AT = {
              ["note", {"en": "A data-only eSIM can't receive Korean SMS codes"}, D17]],
     "airport": [["where", {"en": "AREX train from the arrivals floor; follow the Train signs"}, D17],
                 ["time", {"en": "AREX Express: about 43 min (T1) or 51 min (T2) to Seoul Station"}, D17],
-                ["cost", {"en": "Fares change; check arex.or.kr"}, D17]],
+                ["cost", {"en": "AREX Express 13,000 won; all-stop train 4,750 won (T1) or 5,350 won (T2) to Seoul Station"}, "2026-12-11"]],
     "gimpo": [["where", {"en": "Gimpo Airport station, a short walk from both terminals"}, D20],
               ["time", {"en": "AREX to Seoul Station: about 20 to 25 min"}, D20],
               ["note", {"en": "T-money works on AREX, Line 5 and Line 9"}, D20]],

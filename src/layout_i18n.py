@@ -48,7 +48,7 @@ AT_TX = {
              {"ja": "データ専用eSIMでは韓国のSMS認証コードを受け取れません", "zh-tw": "純上網eSIM收不到韓國的簡訊驗證碼", "vi": "eSIM chỉ có dữ liệu không nhận được mã SMS Hàn Quốc"}],
     "airport": [{"ja": "到着フロアから空港鉄道(AREX)へ。「Train」の案内に従う", "zh-tw": "從入境樓層搭機場鐵路(AREX),跟著「Train」指標走", "vi": "Đi tàu AREX từ tầng đến; theo biển Train"},
                 {"ja": "AREX直通: ソウル駅まで約43分(T1)・51分(T2)", "zh-tw": "AREX直達車:到首爾站約43分鐘(T1)、51分鐘(T2)", "vi": "AREX tốc hành: khoảng 43 phút (T1) hoặc 51 phút (T2) đến ga Seoul"},
-                {"ja": "運賃は変わるので arex.or.kr で確認", "zh-tw": "票價會變動,請看 arex.or.kr", "vi": "Giá vé thay đổi; xem arex.or.kr"}],
+                {"ja": "AREX直通13,000ウォン、一般列車はソウル駅まで4,750ウォン(T1)・5,350ウォン(T2)", "zh-tw": "AREX直達車13,000韓元;普通車到首爾站4,750韓元(T1)、5,350韓元(T2)", "vi": "AREX Express 13.000 won; tàu thường đến ga Seoul 4.750 won (T1) hoặc 5.350 won (T2)"}],
     "gimpo": [{"ja": "金浦空港駅。どちらのターミナルからも歩いてすぐ", "zh-tw": "金浦機場站,兩個航廈走過去都很近", "vi": "Ga Sân bay Gimpo, cách cả hai nhà ga một đoạn đi bộ ngắn"},
               {"ja": "AREXでソウル駅まで約20〜25分", "zh-tw": "搭AREX到首爾站約20到25分鐘", "vi": "AREX đến ga Seoul: khoảng 20 đến 25 phút"},
               {"ja": "AREX・5号線・9号線でT-moneyが使える", "zh-tw": "AREX、5號線、9號線都能用T-money", "vi": "T-money dùng được trên AREX, tuyến 5 và tuyến 9"}],
