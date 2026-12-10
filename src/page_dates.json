@@ -104,7 +104,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "b4d592fcb5a0456c",
+"h": "81c1c116348a12ff",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -240,7 +240,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "569c90734353c010",
+"h": "0d34ffda19646df2",
 "d": "2026-12-11"
 },
 "ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -273,6 +273,10 @@
 },
 "ja/jeju-getting-around.html": {
 "h": "4daa6524331ecc6c",
+"d": "2026-12-11"
+},
+"ja/jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
+"h": "7d9b630fb99dd1b3",
 "d": "2026-12-11"
 },
 "ja/k-eta-e-arrival-card-not-working.html": {
@@ -428,7 +432,7 @@
 "d": "2026-12-01"
 },
 "ja/ktx-train-booking.html": {
-"h": "b510ae7095bd60fc",
+"h": "f5c4b4ba8af6d72a",
 "d": "2026-12-11"
 },
 "ja/lost-phone-wallet-passport.html": {
@@ -595,6 +599,10 @@
 "h": "25eed7a72baf8122",
 "d": "2026-12-11"
 },
+"jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
+"h": "49d350e148398b3b",
+"d": "2026-12-11"
+},
 "k-eta-e-arrival-card-not-working.html": {
 "h": "7f5d2c06e69c5eed",
 "d": "2026-12-09"
@@ -752,7 +760,7 @@
 "d": "2026-12-01"
 },
 "ktx-train-booking.html": {
-"h": "d926f9e90145f75d",
+"h": "f631bc84239f5d26",
 "d": "2026-12-11"
 },
 "lost-phone-wallet-passport.html": {
@@ -1016,7 +1024,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "cc4e37ea10d4ca6d",
+"h": "a1c7aed594a86ec1",
 "d": "2026-12-11"
 },
 "vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1049,6 +1057,10 @@
 },
 "vi/jeju-getting-around.html": {
 "h": "64da6ab2a8434405",
+"d": "2026-12-11"
+},
+"vi/jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
+"h": "8232228f7ce97f4b",
 "d": "2026-12-11"
 },
 "vi/k-eta-e-arrival-card-not-working.html": {
@@ -1204,7 +1216,7 @@
 "d": "2026-12-01"
 },
 "vi/ktx-train-booking.html": {
-"h": "d2073cfa3b1438b4",
+"h": "a4548f963faf5b99",
 "d": "2026-12-11"
 },
 "vi/lost-phone-wallet-passport.html": {
@@ -1488,7 +1500,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "196c17e3108696f1",
+"h": "825de98fb4edd2b1",
 "d": "2026-12-11"
 },
 "zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1521,6 +1533,10 @@
 },
 "zh-cn/jeju-getting-around.html": {
 "h": "66271b77af81a8ca",
+"d": "2026-12-11"
+},
+"zh-cn/jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
+"h": "f77b82e99be114cf",
 "d": "2026-12-11"
 },
 "zh-cn/k-eta-e-arrival-card-not-working.html": {
@@ -1676,7 +1692,7 @@
 "d": "2026-12-01"
 },
 "zh-cn/ktx-train-booking.html": {
-"h": "185ab46262ed16e2",
+"h": "543fa5bc15a1f891",
 "d": "2026-12-11"
 },
 "zh-cn/lost-phone-wallet-passport.html": {
@@ -1940,7 +1956,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "2bdc645b565967ac",
+"h": "9ce08dd48a6776bb",
 "d": "2026-12-11"
 },
 "zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1973,6 +1989,10 @@
 },
 "zh-tw/jeju-getting-around.html": {
 "h": "49fdeb53dab51c4a",
+"d": "2026-12-11"
+},
+"zh-tw/jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
+"h": "31c750dacea9ad9d",
 "d": "2026-12-11"
 },
 "zh-tw/k-eta-e-arrival-card-not-working.html": {
@@ -2128,7 +2148,7 @@
 "d": "2026-12-01"
 },
 "zh-tw/ktx-train-booking.html": {
-"h": "1b44bc73b01e08a1",
+"h": "77c99efdbd705bc3",
 "d": "2026-12-11"
 },
 "zh-tw/lost-phone-wallet-passport.html": {
