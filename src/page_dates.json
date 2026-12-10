@@ -96,12 +96,16 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "f897ae53390190a7",
+"h": "f9f61136881f4145",
 "d": "2026-12-11"
 },
 "hosts.html": {
 "h": "6930a7151d11e9b0",
 "d": "2026-11-27"
+},
+"hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
+"h": "0114039d3d38ac75",
+"d": "2026-12-11"
 },
 "incheon-airport-bus-to-seoul.html": {
 "h": "de8ee2d72464969b",
@@ -216,7 +220,11 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "e63fd1f2a35f6f63",
+"h": "32313ea37019686a",
+"d": "2026-12-11"
+},
+"ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
+"h": "1470644a5d823887",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -976,7 +984,11 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "669053fd2ed3392b",
+"h": "0b7739c039d93bd6",
+"d": "2026-12-11"
+},
+"vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
+"h": "5894e9f60f13c74a",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1432,7 +1444,11 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "5941c332111bc7d6",
+"h": "0a5634c7481c8d49",
+"d": "2026-12-11"
+},
+"zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
+"h": "25c930b0ee68b32f",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1868,7 +1884,11 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "1999c4899870097a",
+"h": "cf325e8e525e220b",
+"d": "2026-12-11"
+},
+"zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
+"h": "a2e36d21e78cb6bb",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
