@@ -1371,6 +1371,21 @@ Korean to show
 - 김유정 레일바이크 타는 곳이 어디예요? = Where do I board the Gimyujeong rail bike?
 - 셔틀버스는 어디서 타요? = Where do I catch the shuttle bus back?
 
+## Seoul City Tour Bus: where to board, timetable, Monday closures and night tour
+URL: https://easymodekorea.com/seoul-city-tour-bus-tickets-timetable.html
+Last checked: 2026-12-11
+
+1. Buses leave from the Gwanghwamun ticket booth near the Koreana Hotel, 100 m from exit 6 of Gwanghwamun Station (line 5) or 300 m from exit 3 of City Hall Station. (checked 2026-12-11; source: Seoul City Tour Bus: FAQ, ticket booth, same-day tickets and refunds https://www.seoulcitybus.com/ko/support/faq)
+2. Tour 01 (downtown, palaces and Namsan) leaves every 25 minutes from 09:20 to 16:50 and loops in 90 minutes past 15 stops, including Myeongdong, N Seoul Tower, DDP, Changdeokgung, Insadong and Gyeongbokgung. Tour 02 (panorama and Hangang) leaves hourly from 09:10 to 16:10. (checked 2026-12-11; source: Seoul City Tour Bus: Tour 01 downtown, palaces and Namsan, stops, timetable and rules https://www.seoulcitybus.com/ko/tours/1; Seoul City Tour Bus: Tour 02 panorama and Hangang timetable https://www.seoulcitybus.com/ko/tours/3)
+3. There are no buses on Mondays, or on Tuesday instead when Monday is a public holiday. Seats are first come, first served even with a ticket, and buses run in rain and snow. (checked 2026-12-11; source: Seoul City Tour Bus: Tour 01 downtown, palaces and Namsan, stops, timetable and rules https://www.seoulcitybus.com/ko/tours/1)
+4. The site lists adult day tickets at 36,000 won, shown reduced to 27,000 won (children 22,000 and 19,000 won). Online booking closes the day before; on the day, buy at the booth. (checked 2026-12-11; source: Seoul City Tour Bus: FAQ, ticket booth, same-day tickets and refunds https://www.seoulcitybus.com/ko/support/faq; Seoul City Tour Bus (English): tours and prices https://www.seoulcitybus.com/en/tours)
+5. The night tour leaves at 19:00 from September to April and runs non-stop for 90 minutes, with a 25-minute stop at N Seoul Tower. It is cancelled if fewer than 10 people book, and you should be at the booth 40 minutes early. (checked 2026-12-11; source: Seoul City Tour Bus: night Hangang and Namsan course https://www.seoulcitybus.com/ko/tours/2; Seoul City Tour Bus: FAQ, ticket booth, same-day tickets and refunds https://www.seoulcitybus.com/ko/support/faq)
+6. Cancel 3 days ahead for a full refund; 2 days before you get 90% back, 1 day before 80% and on the day 70%. Night tours get no refund after 12:00 on the day. (checked 2026-12-11; source: Seoul City Tour Bus: FAQ, ticket booth, same-day tickets and refunds https://www.seoulcitybus.com/ko/support/faq)
+
+Korean to show
+- 시티투어 버스 매표소가 어디예요? = Where is the City Tour Bus ticket booth?
+- 예약했어요. 이름은 이거예요. = I booked online. Here is the name on the booking.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
