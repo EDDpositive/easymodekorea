@@ -983,6 +983,23 @@ Korean to show
 - 김해공항 국제선 가 주세요. = Gimhae Airport, international terminal, please.
 - 김해공항 국내선 가 주세요. = Gimhae Airport, domestic terminal, please.
 
+## Busan Station or Haeundae to Gamcheon Culture Village
+URL: https://easymodekorea.com/busan-station-to-gamcheon-culture-village.html
+Last checked: 2026-12-11
+
+1. Take Line 1 from Busan Station toward Dadaepo Beach and get off at Toseong: 8 minutes, 1,600 won by card. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
+2. From Haeundae, take Line 2 to Seomyeon and change to Line 1 toward Dadaepo Beach: about 55 minutes to Toseong, 1,800 won. From Gwangan (Gwangalli) about 47 minutes, 1,800 won; from Seomyeon 20 minutes, 1,600 won. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
+3. At Toseong, leave by exit 6 (Pusan National University Hospital) and take village bus 서구2, 서구2-2 or 사하구1-1 (Seo-gu 2, Seo-gu 2-2, Saha-gu 1-1) up the hill to the village. (checked 2026-12-11; source: Gamcheon Culture Village (village residents' association): how to get here, village buses from Toseong and Jagalchi, information centre hours (read 11 Dec 2026) https://www.gamcheon.or.kr/gamcheon/page/user/intro4)
+4. Tap the same transport card on the bus within 30 minutes of leaving the metro and you pay nothing more: in Busan a transfer costs only the highest fare, up to twice. (checked 2026-12-11; source: Busan Transportation Corporation: downtown transfer fare, 30 minutes, highest fare only (read 11 Dec 2026) https://www2.humetro.busan.kr/homepage/english/page/subLocation.do?menu_no=100601040201)
+5. Coming from Nampo or Jagalchi Market? The same village buses stop at Jagalchi Station exit 1 (Chungmu Market stop). City bus 61 also goes to the village. (checked 2026-12-11; source: Gamcheon Culture Village (village residents' association): how to get here, village buses from Toseong and Jagalchi, information centre hours (read 11 Dec 2026) https://www.gamcheon.or.kr/gamcheon/page/user/intro4)
+6. The village information centre is open 09:00 to 18:00 every day: 감내2로 203, phone 051-204-1444. Parking is short, so the village asks visitors to come by public transport. (checked 2026-12-11; source: Gamcheon Culture Village (village residents' association): how to get here, village buses from Toseong and Jagalchi, information centre hours (read 11 Dec 2026) https://www.gamcheon.or.kr/gamcheon/page/user/intro4)
+
+Korean to show
+- 감천문화마을 가요? = Does this go to Gamcheon Culture Village?
+- 감천문화마을에서 내려 주세요. = Please let me off at Gamcheon Culture Village.
+- 토성역 6번 출구가 어디예요? = Where is exit 6 of Toseong Station?
+- 안내센터가 어디예요? = Where is the information centre?
+
 ## Seoul subway last trains: weekdays and weekends
 URL: https://easymodekorea.com/seoul-subway-last-train.html
 Last checked: 2026-12-11
