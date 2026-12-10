@@ -259,8 +259,9 @@ FLOWS = [
      ]},
     {"id": "train", "slug": "missed-last-train-seoul", "icon": "transit",
      "title": t5("Missed the last train", "終電を逃したら", "錯過末班車", "错过末班车", "Lỡ chuyến tàu cuối"),
-     "seo": t5("Seoul subway last train time: missed it? Night bus, taxi or first train", "ソウル地下鉄の終電時間: 逃したら深夜バス、タクシー、始発", "首爾地鐵末班車時間:錯過了就搭深夜公車、計程車或首班車", "首尔地铁末班车时间:错过了就坐夜间公交、出租车或首班车", "Giờ tàu cuối tàu điện ngầm Seoul: lỡ rồi thì xe buýt đêm, taxi hay chuyến đầu"),  # the browser tab and search result; the page heading keeps "title"
+     "seo": t5("Missed the last train in Seoul? Night bus, taxi or first train", "ソウルで終電を逃したら: 深夜バス、タクシー、始発", "在首爾錯過末班車:深夜公車、計程車或首班車", "在首尔错过末班车:夜间公交、出租车或首班车", "Lỡ tàu cuối ở Seoul: xe buýt đêm, taxi hay chuyến đầu"),  # the browser tab and search result; the page heading keeps "title"
      "lede": t5("Three ways home in Seoul after the subway stops, cheapest first.", "ソウルで地下鉄が終わった後の帰り方3つ。安い順です。", "首爾地鐵收班後回去的三個方法,從便宜的開始。", "首尔地铁收班后回去的三个方法,从便宜的开始。", "Ba cách về sau khi tàu điện ngầm Seoul ngừng chạy, rẻ nhất trước."),
+     "go": [("seoul-subway-last-train", t5("Seoul subway last trains: weekdays and weekends", "ソウル地下鉄の終電: 平日と土日", "首爾地鐵末班車:平日與週末", "首尔地铁末班车:平日与周末", "Chuyến tàu điện cuối ở Seoul: ngày thường và cuối tuần"))],
      "steps": [
          S(t5("Check there really is no train. On weekdays Seoul subway trains run until about 1 a.m. at their final stop; on weekends and public holidays they finish earlier. Your station's last train is on the platform timetable and in Naver Map.",
               "本当に電車がないか確認します。ソウルの地下鉄は平日、終着駅に午前1時ごろ着くまで走り、土日・祝日はそれより早く終わります。自分の駅の終電はホームの時刻表かNaver Mapで分かります。",
@@ -955,7 +956,7 @@ FLOWS += [
      "title": t5("Seoul subway last trains: weekdays and weekends", "ソウル地下鉄の終電: 平日と土日", "首爾地鐵末班車:平日與週末", "首尔地铁末班车:平日与周末", "Chuyến tàu điện cuối ở Seoul: ngày thường và cuối tuần"),
      "seo": t5("Seoul subway last train (2026): about 00:50 on weekdays, an hour earlier on weekends, Hongdae, Gangnam, Myeongdong", "ソウル地下鉄の終電(2026年): 平日は00:50ごろ、土日は1時間早い。弘大・江南・明洞", "首爾地鐵末班車(2026):平日約00:50,週末早1小時,弘大、江南、明洞", "首尔地铁末班车(2026):平日约00:50,周末早1小时,弘大、江南、明洞", "Tàu điện cuối ở Seoul (2026): khoảng 00:50 ngày thường, cuối tuần sớm hơn 1 tiếng, Hongdae, Gangnam, Myeongdong"),
      "lede": t5("The last train between the areas visitors stay in, weekday and weekend, from Seoul Metro's own station timetables.", "旅行者が泊まるエリア間の終電、平日と土日。ソウル交通公社の駅時刻表から。", "旅客常住區域之間的末班車,平日與週末,資料來自首爾交通公社各站時刻表。", "游客常住区域之间的末班车,平日与周末,资料来自首尔交通公社各站时刻表。", "Chuyến cuối giữa các khu du khách hay ở, ngày thường và cuối tuần, theo lịch từng ga của Seoul Metro."),
-     "go": [("taxi-problem-overcharge-korea", t5("Taxi trouble: overcharged or refused", "タクシーのトラブル: 高い料金・乗車拒否", "計程車糾紛:多收錢或拒載", "出租车纠纷:多收钱或拒载", "Rắc rối taxi: thu quá giá hay từ chối chở")),
+     "go": [("missed-last-train-seoul", t5("Missed the last train", "終電を逃したら", "錯過末班車", "错过末班车", "Lỡ chuyến tàu cuối")),
             ("tmoney-subway-bus", t5("T-money: subway and bus fares", "T-money: 地下鉄とバスの運賃", "T-money:地鐵與公車票價", "T-money:地铁与公交票价", "T-money: giá tàu điện và xe buýt"))],
      "steps": [
          S(t5("On weekdays the last trains leave central stations as late as about 00:50. On Saturdays and Sundays they stop about an hour earlier, around 23:50. The first trains start around 05:30.",
