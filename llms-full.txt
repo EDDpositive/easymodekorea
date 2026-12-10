@@ -942,8 +942,8 @@ Korean to show
 URL: https://easymodekorea.com/busan-station-to-haeundae.html
 Last checked: 2026-12-11
 
-1. Take Line 1 from Busan Station toward Nopo, change at Seomyeon to Line 2 toward Jangsan, and get off at Haeundae: about 54 minutes and 20.1 km. 1,800 won with a transport card such as T-money, 1,900 won with a QR ticket from the machine. (checked 2026-12-11; source: Busan Transportation Corporation: route search, Busan Station to Haeundae, Gwangan and Jagalchi, time and fare (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do; Busan Transportation Corporation: metro fares and the light-rail transfer (read 10 Dec 2026) https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010501)
-2. Gwangalli Beach: the same change at Seomyeon, then get off at Gwangan; about 42 minutes, 1,800 won. Nampo and Jagalchi Market are the other way on Line 1, 4 to 5 minutes, 1,600 won. (checked 2026-12-11; source: Busan Transportation Corporation: route search, Busan Station to Haeundae, Gwangan and Jagalchi, time and fare (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
+1. Take Line 1 from Busan Station toward Nopo, change at Seomyeon to Line 2 toward Jangsan, and get off at Haeundae: about 54 minutes and 20.1 km. 1,800 won with a transport card such as T-money, 1,900 won with a QR ticket from the machine. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do; Busan Transportation Corporation: metro fares and the light-rail transfer (read 10 Dec 2026) https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010501)
+2. Gwangalli Beach: the same change at Seomyeon, then get off at Gwangan; about 42 minutes, 1,800 won. Nampo and Jagalchi Market are the other way on Line 1, 4 to 5 minutes, 1,600 won. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
 3. First and last trains on weekdays: Line 1 from Busan Station toward Seomyeon runs 05:26 to 23:49. Line 2 from Seomyeon toward Haeundae runs 05:36 to 00:00; the 00:16 goes only one stop, to Jeonpo. (checked 2026-12-11; source: Busan Transportation Corporation: Busan Station (Line 1) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=1&S_STATION=113; Busan Transportation Corporation: Seomyeon (Line 2) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=2&S_STATION=219)
 4. Coming back late: the last Line 2 train from Haeundae that reaches Seomyeon leaves at 23:29 on weekdays; the 23:46 ends at Gwangan. The last Line 1 train from Seomyeon toward Busan Station leaves at 00:00. (checked 2026-12-11; source: Busan Transportation Corporation: Haeundae (Line 2) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=2&S_STATION=203; Busan Transportation Corporation: Seomyeon (Line 1) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=1&S_STATION=119)
 5. Four or more rides in a day? A Busan metro 1-day pass is 6,000 won and a 3-day pass 13,000 won, with no limit on rides from the first gate you pass. (checked 2026-12-11; source: Busan Transportation Corporation: metro fares and the light-rail transfer (read 10 Dec 2026) https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010501)
@@ -966,6 +966,22 @@ Korean to show
 - 직통열차 표 어디서 사요? = Where do I buy an Express train ticket?
 - 인천공항 가는 일반열차는 어디서 타요? = Where do I catch the all-stop train to Incheon Airport?
 - 이 열차 인천공항 2터미널 가요? = Does this train go to Incheon Airport Terminal 2?
+
+## Busan Station to Gimhae Airport
+URL: https://easymodekorea.com/busan-station-to-gimhae-airport.html
+Last checked: 2026-12-11
+
+1. Take Line 1 from Busan Station toward Nopo to Seomyeon, Line 2 toward Yangsan to Sasang, then the Busan-Gimhae Light Rail to Airport station. The route search gives about 38 minutes on the trains, 17.1 km; allow extra for the two changes. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
+2. Tap the same transport card such as T-money at every gate: 1,800 won for the whole trip with the transfer discount. Paying cash for each part costs 3,600 won. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do; Busan Transportation Corporation: metro fares and the light-rail transfer (read 10 Dec 2026) https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010501)
+3. Staying in Seomyeon? Line 2 to Sasang, then the light rail: about 26 minutes on the trains, 1,600 won. (checked 2026-12-11; source: Busan Transportation Corporation: route search, time and fare between stations (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
+4. Early flight? The light rail leaves Sasang for the airport from 05:00 to 23:41 and takes 6 minutes. On weekdays the first Line 1 train from Busan Station toward Seomyeon leaves at 05:26. (checked 2026-12-11; source: Busan-Gimhae Light Rail: first and last trains by station (read 11 Dec 2026) https://www.bglrt.com/00014/00161/00364.web; Busan Transportation Corporation: Busan Station (Line 1) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=1&S_STATION=113)
+5. Taxi: from Nampo-dong and Jagalchi Market, near Busan Station, the airport estimates about 20,000 won and 60 minutes. (checked 2026-12-11; source: Korea Airports Corporation: Gimhae Airport taxi fares and estimates (read 10 Dec 2026) https://www.airport.co.kr/gimhaeeng/cms/frCon/index.do?MENU_ID=110&CONTENTS_NO=4)
+
+Korean to show
+- 김해공항 가려면 어디서 갈아타요? = Where do I change for Gimhae Airport?
+- 공항 가는 경전철 어디서 타요? = Where do I catch the light rail to the airport?
+- 김해공항 국제선 가 주세요. = Gimhae Airport, international terminal, please.
+- 김해공항 국내선 가 주세요. = Gimhae Airport, domestic terminal, please.
 
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
