@@ -356,8 +356,8 @@
 "d": "2026-12-01"
 },
 "ja/missed-last-train-seoul.html": {
-"h": "557a0e31baa4730b",
-"d": "2026-12-10"
+"h": "4242c3b811bfc984",
+"d": "2026-12-11"
 },
 "ja/mobile-data-sim.html": {
 "h": "7679b83d9b136ee6",
@@ -408,7 +408,7 @@
 "d": "2026-12-11"
 },
 "ja/seoul-subway-last-train.html": {
-"h": "51c915584f441516",
+"h": "d48862129427eecb",
 "d": "2026-12-11"
 },
 "ja/seoul-to-busan-k-tour-pass.html": {
@@ -648,8 +648,8 @@
 "d": "2026-12-01"
 },
 "missed-last-train-seoul.html": {
-"h": "eb2ef66bc18b1bab",
-"d": "2026-12-10"
+"h": "b17ba61f11d0c41c",
+"d": "2026-12-11"
 },
 "mobile-data-sim.html": {
 "h": "9ab1ef7b2f787932",
@@ -700,7 +700,7 @@
 "d": "2026-12-11"
 },
 "seoul-subway-last-train.html": {
-"h": "a1721d53cce1bb7e",
+"h": "f453064af93e1cd2",
 "d": "2026-12-11"
 },
 "seoul-to-busan-k-tour-pass.html": {
@@ -1024,8 +1024,8 @@
 "d": "2026-12-01"
 },
 "vi/missed-last-train-seoul.html": {
-"h": "77cbebfe0623a3c8",
-"d": "2026-12-10"
+"h": "bd2c742b4db8bfbc",
+"d": "2026-12-11"
 },
 "vi/mobile-data-sim.html": {
 "h": "4b3104d7882748f1",
@@ -1076,7 +1076,7 @@
 "d": "2026-12-11"
 },
 "vi/seoul-subway-last-train.html": {
-"h": "91efcbe3b633cc08",
+"h": "a1cc3882e40ef4ba",
 "d": "2026-12-11"
 },
 "vi/seoul-to-busan-k-tour-pass.html": {
@@ -1420,8 +1420,8 @@
 "d": "2026-12-01"
 },
 "zh-cn/missed-last-train-seoul.html": {
-"h": "53a3945702afd607",
-"d": "2026-12-10"
+"h": "3b5046deed575321",
+"d": "2026-12-11"
 },
 "zh-cn/mobile-data-sim.html": {
 "h": "37a0828a0a1a0077",
@@ -1472,7 +1472,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/seoul-subway-last-train.html": {
-"h": "69c830dfe28fcf03",
+"h": "af15c0351cd386ef",
 "d": "2026-12-11"
 },
 "zh-cn/seoul-to-busan-k-tour-pass.html": {
@@ -1796,8 +1796,8 @@
 "d": "2026-12-01"
 },
 "zh-tw/missed-last-train-seoul.html": {
-"h": "8863f1271e3f2e80",
-"d": "2026-12-10"
+"h": "9eb68680af021264",
+"d": "2026-12-11"
 },
 "zh-tw/mobile-data-sim.html": {
 "h": "4ca29dd2fcd227f5",
@@ -1848,7 +1848,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/seoul-subway-last-train.html": {
-"h": "24d680de82aba3f3",
+"h": "10cabf73db541a19",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-to-busan-k-tour-pass.html": {
