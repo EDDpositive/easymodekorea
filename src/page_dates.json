@@ -7,6 +7,10 @@
 "h": "5247402d356a1473",
 "d": "2026-11-25"
 },
+"airport-bus-myeongdong-hongdae-to-incheon.html": {
+"h": "a79a760bd84e764e",
+"d": "2026-12-11"
+},
 "atm-foreign-card-cash.html": {
 "h": "1f112cd20e12c1da",
 "d": "2026-12-11"
@@ -48,7 +52,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "19a36819a367cb7e",
+"h": "2c1f254848e1ea93",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -78,6 +82,10 @@
 "ja/about.html": {
 "h": "c5e97961602f0b34",
 "d": "2026-11-25"
+},
+"ja/airport-bus-myeongdong-hongdae-to-incheon.html": {
+"h": "e4606068916555fe",
+"d": "2026-12-11"
 },
 "ja/atm-foreign-card-cash.html": {
 "h": "88325df122c36cf5",
@@ -120,7 +128,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "e810e99a2d10db39",
+"h": "7fc8218e0d82f8f0",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -368,7 +376,7 @@
 "d": "2026-12-11"
 },
 "ja/seoul-to-incheon-airport-early-morning.html": {
-"h": "e2cc01ca651f0ad2",
+"h": "25f68e32c57a7651",
 "d": "2026-12-11"
 },
 "ja/seoul-tourist-transit-pass.html": {
@@ -648,7 +656,7 @@
 "d": "2026-12-11"
 },
 "seoul-to-incheon-airport-early-morning.html": {
-"h": "9ee909cffd5dff47",
+"h": "de45667ee544610c",
 "d": "2026-12-11"
 },
 "seoul-tourist-transit-pass.html": {
@@ -703,6 +711,10 @@
 "h": "2851973823212558",
 "d": "2026-11-25"
 },
+"vi/airport-bus-myeongdong-hongdae-to-incheon.html": {
+"h": "1cc9fef819213804",
+"d": "2026-12-11"
+},
 "vi/atm-foreign-card-cash.html": {
 "h": "e89231c7dfc5d036",
 "d": "2026-12-11"
@@ -744,7 +756,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "04e88ee36e7c5781",
+"h": "77d8db0237e6533a",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -992,7 +1004,7 @@
 "d": "2026-12-11"
 },
 "vi/seoul-to-incheon-airport-early-morning.html": {
-"h": "5933c62b323645f6",
+"h": "79aac76ae6936122",
 "d": "2026-12-11"
 },
 "vi/seoul-tourist-transit-pass.html": {
@@ -1067,6 +1079,10 @@
 "h": "bd808641ff8208d2",
 "d": "2026-11-25"
 },
+"zh-cn/airport-bus-myeongdong-hongdae-to-incheon.html": {
+"h": "0a7ee60e546d04fc",
+"d": "2026-12-11"
+},
 "zh-cn/atm-foreign-card-cash.html": {
 "h": "4405527b11d00fba",
 "d": "2026-12-11"
@@ -1108,7 +1124,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "7bf2f3a30f715ef3",
+"h": "0f6cc70462359029",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1356,7 +1372,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/seoul-to-incheon-airport-early-morning.html": {
-"h": "077c17db0d8667fd",
+"h": "704b887ef15cce31",
 "d": "2026-12-11"
 },
 "zh-cn/seoul-tourist-transit-pass.html": {
@@ -1411,6 +1427,10 @@
 "h": "ee6c56c3d4b5911e",
 "d": "2026-11-25"
 },
+"zh-tw/airport-bus-myeongdong-hongdae-to-incheon.html": {
+"h": "b005016b3647745e",
+"d": "2026-12-11"
+},
 "zh-tw/atm-foreign-card-cash.html": {
 "h": "08fd00212edc75b0",
 "d": "2026-12-11"
@@ -1452,7 +1472,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "4c706c3f63373267",
+"h": "5a5fbf89045f4e98",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
@@ -1700,7 +1720,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/seoul-to-incheon-airport-early-morning.html": {
-"h": "c1270b5a920a31b7",
+"h": "0d2394859de1b8ec",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-tourist-transit-pass.html": {

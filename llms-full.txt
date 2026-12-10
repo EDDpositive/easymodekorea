@@ -897,7 +897,7 @@ Last checked: 2026-12-11
 2. Need to be there earlier? Four night buses run to the airport. The times below are when each leaves its first stop, with the arrival at Terminal 1 in brackets; Terminal 2 is 15 to 20 minutes after that. (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do; Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026) https://www.airport.kr/ap_en/1510/subview.do)
 3. N6701 from Dongdaemun Design Plaza: 23:00 (00:20), 01:05 (02:25), 01:55 (03:15), 02:55 (04:15). N6002 from Cheongnyangni: 22:20 (23:50), 23:10 (00:40), 01:40 (03:10), 02:10 (03:40), 02:40 (04:10), 03:20 (04:50). (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do)
 4. N6000 from Gangnam Express Bus Terminal: 23:20 (00:30), 00:00 (01:10), 01:40 (02:50), 02:20 (03:30), 03:00 (04:10), 03:30 (04:40). N6703 from Gwangnaru Station: 22:20 (23:50), 23:00 (00:30), 01:10 (02:40), 01:50 (03:20), 02:35 (04:05), 03:15 (04:45). (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do)
-5. To board partway along a route, search the bus number in Naver Map and pick the stop nearest you; the bus passes there later than the times above. Adult fares: 17,000 won (N6000, N6002), 18,000 won (N6701, N6703). (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do; https://easymodekorea.com/maps.html)
+5. To board partway along a route, search the bus number in Naver Map and pick the stop nearest you; the bus passes there later than the times above. Adult fares: 17,000 won (N6000, N6002), 18,000 won (N6701, N6703); N6000 takes cash or T-money only. (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do; Airport Limousine (operator): night bus N6000, times and how to pay (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=26; https://easymodekorea.com/maps.html)
 6. With a lot of luggage or a group, a taxi is the simple fallback; night surcharges apply until 04:00. Show the driver the card below. (checked 2026-12-11; source: Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026) https://www.airport.kr/ap_en/1514/subview.do; https://easymodekorea.com/taxi.html)
 
 Korean to show
@@ -905,6 +905,23 @@ Korean to show
 - 카드로 내도 돼요? = Can I pay by card?
 - 인천공항 1터미널로 가 주세요. = Please take me to Incheon Airport Terminal 1.
 - 인천공항 2터미널로 가 주세요. = Please take me to Incheon Airport Terminal 2.
+
+## Airport bus to Incheon from Myeongdong, Hongdae or Seoul Station
+URL: https://easymodekorea.com/airport-bus-myeongdong-hongdae-to-incheon.html
+Last checked: 2026-12-11
+
+1. Pay on board with a transport card (T-money) or cash: 17,000 won for adults, 12,000 for children. Seats are first come, first served; there is no online booking. The bus stops at Terminal 1 first, then Terminal 2. (checked 2026-12-11; source: Airport Limousine (operator): route 6001, stops, times and fare (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=1; Airport Limousine (operator): route 6015, stops, times and fare (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=21)
+2. Myeongdong: buses 6015 and 6001 stop at Myeong-dong Station exit 8, in front of Kookmin Bank. 6015 runs from about 04:30 to 20:03, 6001 from 04:34 to 20:07. (checked 2026-12-11; source: Airport Limousine (operator): route 6015, stops, times and fare (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=21; Airport Limousine (operator): route 6001, stops, times and fare (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=1)
+3. Seoul Station: bus 6001 from the Seoul Station Transfer Center, platform 3 (exit 1), about 04:35 to 20:16. (checked 2026-12-11; source: Airport Limousine (operator): route 6001, stops, times and fare (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=1)
+4. Hongdae and Sinchon: bus 6002 from the bus-lane stop at Hongik University Station (by the Mercure and L7 hotels), about 04:26 to 21:11; Sinchon Station exit 4, 04:26 to 21:06; Gwanghwamun, Four Seasons Hotel (exit 7), 04:15 to 20:52. (checked 2026-12-11; source: Airport Limousine (operator): route 6002, stops, times and fare (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=2)
+5. Dongdaemun: bus 6001 from Dongdaemun History & Culture Park Station exit 10, by the Nike store, about 04:36 to 19:56. (checked 2026-12-11; source: Airport Limousine (operator): route 6001, stops, times and fare (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=1)
+6. The last buses leave central Seoul around 8 to 9 p.m. Later than that, take the AREX train or a night bus; N6000 from Gangnam Express Bus Terminal (exit 8-1) takes cash or T-money only. (checked 2026-12-11; source: Airport Limousine (operator): route 6015, stops, times and fare (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=21; Airport Limousine (operator): route 6002, stops, times and fare (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=2; Airport Limousine (operator): night bus N6000, times and how to pay (read 11 Dec 2026) https://www.airportlimousine.co.kr/sub/sub01.php?cat_no=26)
+
+Korean to show
+- 인천공항 가는 리무진 정류장이 어디예요? = Where is the stop for the Incheon Airport bus?
+- 교통카드로 낼게요. = I'll pay with my transport card.
+- 인천공항 1터미널에서 내려요. = I'm getting off at Incheon Airport Terminal 1.
+- 인천공항 2터미널에서 내려요. = I'm getting off at Incheon Airport Terminal 2.
 
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
