@@ -1681,6 +1681,21 @@ Korean to show
 - 정설 시간 끝나면 이용 시간이 연장되나요? = Is my lift time extended after the grooming break?
 - 진부역 가는 셔틀은 어디서 타요? = Where do I catch the shuttle to Jinbu Station?
 
+## Spa Land Centum City, Busan: hours, prices, kids, suitcases
+URL: https://easymodekorea.com/spa-land-centum-city-busan-hours-prices.html
+Last checked: 2026-12-11
+
+1. Spa Land is open 08:00 to 23:00, with last entry at 22:00. (checked 2026-12-11; source: Shinsegae Centum City: Spa Land hours, fares, age rule, 4-hour limit, suitcase lockers https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008)
+2. Adults pay 26,000 won and students born 2008 to 2019 pay 21,000 won, every day. (checked 2026-12-11; source: Shinsegae Centum City: Spa Land hours, fares, age rule, 4-hour limit, suitcase lockers https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008)
+3. Children may enter from elementary school age, only with a same-sex guardian. (checked 2026-12-11; source: Shinsegae Centum City: Spa Land hours, fares, age rule, 4-hour limit, suitcase lockers https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008)
+4. A ticket covers 4 hours (6 if you spend 10,000 won inside), then 5,000 won per extra hour. (checked 2026-12-11; source: Shinsegae Centum City: Spa Land hours, fares, age rule, 4-hour limit, suitcase lockers https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008)
+5. Suitcases can't go in the changing-room lockers, so use the luggage lockers by the ticket office (3,000 won for 5 hours). (checked 2026-12-11; source: Shinsegae Centum City: Spa Land hours, fares, age rule, 4-hour limit, suitcase lockers https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008)
+6. The store is connected directly to Centum City Station on Line 2. (checked 2026-12-11; source: Shinsegae Centum City: directions, connected to Centum City Station (Line 2) https://www.shinsegae.com/store/main.do?storeCd=SC00008)
+
+Korean to show
+- 캐리어 보관함은 어디 있어요? = Where are the suitcase lockers?
+- 4시간 넘으면 얼마 더 내요? = How much extra if I stay over 4 hours?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
