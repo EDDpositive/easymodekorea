@@ -1161,6 +1161,22 @@ Korean to show
 - 이 버스 장안문 가요? = Does this bus go to Janganmun?
 - 화성어차 타는 곳이 어디예요? = Where do I board the Hwaseong Eocha trolley?
 
+## Garden of Morning Calm lights: hours, tickets and the last bus
+URL: https://easymodekorea.com/garden-of-morning-calm-lights-bus.html
+Last checked: 2026-12-11
+
+1. During the winter lighting show (4 December to 14 March) the garden is open 10:00 to 21:00, and to 23:00 on Saturdays; last entry is one hour before closing, and there is no re-entry. (checked 2026-12-11; source: The Garden of Morning Calm: hours, lighting show season and admission fees (read 11 Dec 2026) https://www.morningcalm.co.kr/use/use01.php)
+2. Tickets are sold only at the gate: 11,000 won for adults, 8,500 won for teens, 7,500 won for children (36 months to primary school) and 9,000 won for 65 and over with ID. (checked 2026-12-11; source: The Garden of Morning Calm: hours, lighting show season and admission fees (read 11 Dec 2026) https://www.morningcalm.co.kr/use/use01.php)
+3. First get to Cheongpyeong: the Gyeongchun Line subway or the ITX-Cheongchun train from Yongsan or Cheongnyangni to Cheongpyeong Station, or an intercity bus to Cheongpyeong Terminal. (checked 2026-12-11; source: The Garden of Morning Calm: getting here, bus 30-6 times and the Gapyeong City Tour Bus (read 11 Dec 2026) https://www.morningcalm.co.kr/about/about03.php)
+4. Bus 30-6 runs from Cheongpyeong Terminal via Cheongpyeong Station to the garden, its last stop, 17 times a day from 09:00 to 19:30. (checked 2026-12-11; source: The Garden of Morning Calm: getting here, bus 30-6 times and the Gapyeong City Tour Bus (read 11 Dec 2026) https://www.morningcalm.co.kr/about/about03.php)
+5. The last 30-6 back leaves the garden at 20:00, so if you stay later for the lights, plan a taxi (about 20 minutes to Cheongpyeong); the Gapyeong City Tour Bus (8,000 won day pass, no service on Wednesdays) last leaves the garden at 18:25. (checked 2026-12-11; source: The Garden of Morning Calm: getting here, bus 30-6 times and the Gapyeong City Tour Bus (read 11 Dec 2026) https://www.morningcalm.co.kr/about/about03.php)
+
+Korean to show
+- 어른 두 장 주세요. = Two adult tickets, please.
+- 30-6번 버스 어디서 타요? = Where do I catch bus 30-6?
+- 청평역까지 택시 불러 주세요. = Please call me a taxi to Cheongpyeong Station.
+- 불빛은 몇 시에 켜져요? = What time do the lights come on?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

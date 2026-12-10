@@ -94,6 +94,8 @@ SRC = {
     "suwon_hg": ("Suwon City tourism: Hwaseong Haenggung hours, fees and free admission (read 11 Dec 2026)", "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-02/sw-visitsuwon-01-02-01.jsp"),
     "suwon_way": ("Suwon City tourism: how to get to Yeonmudae and Janganmun by bus and subway (read 11 Dec 2026)", "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-01/sw-visitsuwon-01-01-02.jsp"),
     "suwon_eocha": ("Suwon City tourism: Hwaseong Eocha tour trolley fares and stops (read 11 Dec 2026)", "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-02/sw-visitsuwon-02-04/sw-visitsuwon-02-04-01.jsp"),
+    "mc_use": ("The Garden of Morning Calm: hours, lighting show season and admission fees (read 11 Dec 2026)", "https://www.morningcalm.co.kr/use/use01.php"),
+    "mc_way": ("The Garden of Morning Calm: getting here, bus 30-6 times and the Gapyeong City Tour Bus (read 11 Dec 2026)", "https://www.morningcalm.co.kr/about/about03.php"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -1411,6 +1413,49 @@ FLOWS += [
          C("이 버스 장안문 가요?", "Does this bus go to Janganmun?", "このバスは長安門に行きますか?", "這班公車到長安門嗎?", "这趟公交到长安门吗?", "Xe này có đến Janganmun không?"),
          C("화성어차 타는 곳이 어디예요?", "Where do I board the Hwaseong Eocha trolley?", "華城御車の乗り場はどこですか?", "華城御車在哪裡搭?", "华城御车在哪里坐?", "Lên xe Hwaseong Eocha ở đâu?"),
      ]},
+    {"id": "morningcalm", "slug": "garden-of-morning-calm-lights-bus", "icon": "transit",
+     "title": t5("Garden of Morning Calm lights: hours, tickets and the last bus", "アチムゴヨ樹木園のイルミネーション: 時間・料金・最終バス", "晨靜樹木園燈光展:開放時間、門票與末班車", "晨静树木园灯光展:开放时间、门票与末班车", "Lễ hội ánh sáng vườn Morning Calm: giờ mở, vé và chuyến xe cuối"),
+     "seo": t5("Garden of Morning Calm lighting (2026-27): 10:00 to 21:00 (Sat 23:00), 11,000 won, bus 30-6 from Cheongpyeong, last bus 20:00", "アチムゴヨ樹木園イルミネーション(2026〜27年): 10:00〜21:00(土23:00)、11,000ウォン、清平からバス30-6、最終20:00", "晨靜樹木園燈光展(2026-27):10:00到21:00(週六23:00)、11,000韓元、清平搭30-6、末班20:00", "晨静树木园灯光展(2026-27):10:00到21:00(周六23:00)、11,000韩元、清平坐30-6、末班20:00", "Lễ hội ánh sáng vườn Morning Calm (2026-27): 10:00 đến 21:00 (thứ Bảy 23:00), 11.000 won, xe 30-6 từ Cheongpyeong, chuyến cuối 20:00"),
+     "lede": t5("Opening hours, gate prices and the last bus back.", "営業時間、窓口の料金、帰りの最終バス。", "開放時間、現場票價和回程末班車。", "开放时间、现场票价和回程末班车。", "Giờ mở cửa, giá vé tại cổng và chuyến xe cuối về."),
+     "go": [("seoul-to-nami-island", t5("Seoul to Nami Island", "ソウルから南怡島へ", "從首爾到南怡島", "从首尔到南怡岛", "Từ Seoul đến đảo Nami"))],
+     "steps": [
+         S(t5("During the winter lighting show (4 December to 14 March) the garden is open 10:00 to 21:00, and to 23:00 on Saturdays; last entry is one hour before closing, and there is no re-entry.",
+              "冬のイルミネーション(12月4日〜3月14日)の間は10:00〜21:00、土曜は23:00まで。入場は閉園1時間前までで、再入場はできません。",
+              "冬季燈光展(12月4日到3月14日)期間10:00到21:00,週六到23:00;關門前1小時停止入場,出去後不能再進。",
+              "冬季灯光展(12月4日到3月14日)期间10:00到21:00,周六到23:00;关门前1小时停止入场,出去后不能再进。",
+              "Trong mùa lễ hội ánh sáng mùa đông (4/12 đến 14/3), vườn mở 10:00 đến 21:00, thứ Bảy đến 23:00; vào cửa cuối 1 giờ trước khi đóng và không được vào lại."),
+           ["mc_use"], "2026-12-11"),
+         S(t5("Tickets are sold only at the gate: 11,000 won for adults, 8,500 won for teens, 7,500 won for children (36 months to primary school) and 9,000 won for 65 and over with ID.",
+              "入場券は現地窓口のみで、大人11,000ウォン、青少年8,500ウォン、子ども(36か月〜小学生)7,500ウォン、身分証のある65歳以上9,000ウォン。",
+              "門票只在現場售票處賣:成人11,000韓元、青少年8,500韓元、兒童(36個月到小學生)7,500韓元,帶證件的65歲以上9,000韓元。",
+              "门票只在现场售票处卖:成人11,000韩元、青少年8,500韩元、儿童(36个月到小学生)7,500韩元,带证件的65岁以上9,000韩元。",
+              "Vé chỉ bán tại cổng: 11.000 won người lớn, 8.500 won thanh thiếu niên, 7.500 won trẻ em (36 tháng đến tiểu học) và 9.000 won cho người từ 65 tuổi có giấy tờ."),
+           ["mc_use"], "2026-12-11"),
+         S(t5("First get to Cheongpyeong: the Gyeongchun Line subway or the ITX-Cheongchun train from Yongsan or Cheongnyangni to Cheongpyeong Station, or an intercity bus to Cheongpyeong Terminal.",
+              "まず清平へ: 京春線の電車か、龍山・清涼里発のITX青春で清平駅へ、または市外バスで清平ターミナルへ。",
+              "先到清平:搭京春線電車,或從龍山、清涼里搭ITX青春列車到清平站,也可搭市外巴士到清平客運站。",
+              "先到清平:坐京春线电车,或从龙山、清凉里坐ITX青春列车到清平站,也可坐长途汽车到清平客运站。",
+              "Trước tiên đến Cheongpyeong: đi tàu điện tuyến Gyeongchun hoặc tàu ITX-Cheongchun từ Yongsan hay Cheongnyangni đến ga Cheongpyeong, hoặc xe buýt liên tỉnh đến bến Cheongpyeong."),
+           ["mc_way"], "2026-12-11"),
+         S(t5("Bus 30-6 runs from Cheongpyeong Terminal via Cheongpyeong Station to the garden, its last stop, 17 times a day from 09:00 to 19:30.",
+              "バス30-6が清平ターミナルから清平駅を通って樹木園(終点)まで、09:00〜19:30に1日17本。",
+              "30-6路公車從清平客運站經清平站開到樹木園(終點),09:00到19:30每天17班。",
+              "30-6路公交从清平客运站经清平站开到树木园(终点),09:00到19:30每天17班。",
+              "Xe buýt 30-6 chạy từ bến Cheongpyeong qua ga Cheongpyeong đến vườn (trạm cuối), 17 chuyến mỗi ngày từ 09:00 đến 19:30."),
+           ["mc_way"], "2026-12-11"),
+         S(t5("The last 30-6 back leaves the garden at 20:00, so if you stay later for the lights, plan a taxi (about 20 minutes to Cheongpyeong); the Gapyeong City Tour Bus (8,000 won day pass, no service on Wednesdays) last leaves the garden at 18:25.",
+              "帰りの30-6の最終は樹木園発20:00なので、それより遅くまで光を見るならタクシー(清平まで約20分)を。加平シティツアーバス(1日券8,000ウォン、水曜運休)の樹木園発最終は18:25。",
+              "回程30-6末班20:00從樹木園開出,看燈光待到更晚就要搭計程車(到清平約20分鐘);加平城市觀光巴士(一日票8,000韓元,週三停駛)從樹木園的末班是18:25。",
+              "回程30-6末班20:00从树木园开出,看灯光待到更晚就要打车(到清平约20分钟);加平城市观光巴士(一日票8,000韩元,周三停运)从树木园的末班是18:25。",
+              "Chuyến 30-6 cuối rời vườn lúc 20:00, nên nếu ở lại xem đèn muộn hơn hãy tính đi taxi (khoảng 20 phút về Cheongpyeong); xe buýt Gapyeong City Tour (vé ngày 8.000 won, không chạy thứ Tư) rời vườn chuyến cuối lúc 18:25."),
+           ["mc_way"], "2026-12-11"),
+     ],
+     "cards": [
+         C("어른 두 장 주세요.", "Two adult tickets, please.", "大人2枚ください。", "請給我兩張成人票。", "请给我两张成人票。", "Cho tôi hai vé người lớn."),
+         C("30-6번 버스 어디서 타요?", "Where do I catch bus 30-6?", "30-6番バスはどこで乗りますか?", "30-6路公車在哪裡搭?", "30-6路公交在哪里坐?", "Bắt xe buýt 30-6 ở đâu?"),
+         C("청평역까지 택시 불러 주세요.", "Please call me a taxi to Cheongpyeong Station.", "清平駅までタクシーを呼んでください。", "請幫我叫計程車到清平站。", "请帮我叫出租车到清平站。", "Làm ơn gọi giúp tôi taxi đến ga Cheongpyeong."),
+         C("불빛은 몇 시에 켜져요?", "What time do the lights come on?", "ライトは何時につきますか?", "燈幾點亮?", "灯几点亮?", "Mấy giờ đèn bật?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -1638,7 +1683,7 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "blueline", "nami", "everland", "suwon", "namsan", "jejuair")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "blueline", "nami", "morningcalm", "everland", "suwon", "namsan", "jejuair")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {

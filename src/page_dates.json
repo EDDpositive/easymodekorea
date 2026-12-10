@@ -55,6 +55,10 @@
 "h": "07542036ecb1df16",
 "d": "2026-12-09"
 },
+"garden-of-morning-calm-lights-bus.html": {
+"h": "57299d48c451ab25",
+"d": "2026-12-11"
+},
 "gimhae-airport-to-busan.html": {
 "h": "e2fc57cbaac434eb",
 "d": "2026-12-11"
@@ -76,7 +80,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "da8d43302e60ceaa",
+"h": "92d0ea24d8c61f74",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -155,6 +159,10 @@
 "h": "3ad8a4600b39031e",
 "d": "2026-12-09"
 },
+"ja/garden-of-morning-calm-lights-bus.html": {
+"h": "34603712a2b16c1e",
+"d": "2026-12-11"
+},
 "ja/gimhae-airport-to-busan.html": {
 "h": "1bdfc42a90c8449a",
 "d": "2026-12-11"
@@ -176,7 +184,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "35c1d5bc1b9b2ebb",
+"h": "dad3ed5415f067e5",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -879,6 +887,10 @@
 "h": "90a23155d839eced",
 "d": "2026-12-09"
 },
+"vi/garden-of-morning-calm-lights-bus.html": {
+"h": "979e9e46b90640b0",
+"d": "2026-12-11"
+},
 "vi/gimhae-airport-to-busan.html": {
 "h": "7bf4a1ff63823296",
 "d": "2026-12-11"
@@ -900,7 +912,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "03d5ece650572d25",
+"h": "538e0457c6016891",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1307,6 +1319,10 @@
 "h": "ccdadf591973d06d",
 "d": "2026-12-09"
 },
+"zh-cn/garden-of-morning-calm-lights-bus.html": {
+"h": "bf2eda144f583cca",
+"d": "2026-12-11"
+},
 "zh-cn/gimhae-airport-to-busan.html": {
 "h": "06aed77eae29ebdd",
 "d": "2026-12-11"
@@ -1328,7 +1344,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "18ac5e342bfea5b4",
+"h": "57a99014f632df45",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1715,6 +1731,10 @@
 "h": "7f82456c7ebca8ea",
 "d": "2026-12-09"
 },
+"zh-tw/garden-of-morning-calm-lights-bus.html": {
+"h": "e72ae4e4cb314a7b",
+"d": "2026-12-11"
+},
 "zh-tw/gimhae-airport-to-busan.html": {
 "h": "e6e0062de0b71797",
 "d": "2026-12-11"
@@ -1736,7 +1756,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "84728c31278388a6",
+"h": "3534167782e6dc8e",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
