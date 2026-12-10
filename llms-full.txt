@@ -1244,6 +1244,23 @@ Korean to show
 - 여의도에서 갈아타요? = Do I change boats at Yeouido?
 - 마지막 배는 몇 시예요? = What time is the last boat?
 
+## Seoraksan cable car: round-trip tickets, no booking and the bus
+URL: https://easymodekorea.com/seoraksan-cable-car-tickets-bus.html
+Last checked: 2026-12-11
+
+1. Tickets are round trip only, because there is no trail down from Gwongeumseong: 16,000 won from middle school age, 12,000 won from 36 months to primary school, free under 36 months. (checked 2026-12-11; source: Seorak Cable Car: round-trip fares, refunds and discounts (read 11 Dec 2026) https://www.sorakcablecar.co.kr/guide#price)
+2. There is no booking: buy at the ground-floor ticket office on the day, and your ticket shows a boarding time; be at the second-floor platform 5 minutes before. (checked 2026-12-11; source: Seorak Cable Car FAQ: no booking, boarding times, last car, strollers and pets (read 11 Dec 2026) https://www.sorakcablecar.co.kr/guide#faq; Seorak Cable Car: getting here by bus 7 or 7-1 from Sokcho, boarding steps (read 11 Dec 2026) https://www.sorakcablecar.co.kr/guide#directions)
+3. Hours change with the weather and are posted on the official site a day ahead; on 11 December 2026 it did not run because of heavy snow, and unused tickets are refunded if it stops. (checked 2026-12-11; source: Seorak Cable Car: daily operating hours posted a day ahead, closed 11 Dec 2026 for heavy snow (read 11 Dec 2026) https://www.sorakcablecar.co.kr/; Seorak Cable Car: round-trip fares, refunds and discounts (read 11 Dec 2026) https://www.sorakcablecar.co.kr/guide#price)
+4. Refunds are full until 10 minutes before your boarding time; after that, changing or refunding costs 20%. (checked 2026-12-11; source: Seorak Cable Car: round-trip fares, refunds and discounts (read 11 Dec 2026) https://www.sorakcablecar.co.kr/guide#price)
+5. The ride takes 5 minutes each way, standing, and cars run every 10 to 15 minutes; if you take the last car up you get only about 10 minutes at the top. (checked 2026-12-11; source: Seorak Cable Car FAQ: no booking, boarding times, last car, strollers and pets (read 11 Dec 2026) https://www.sorakcablecar.co.kr/guide#faq)
+6. From Sokcho intercity bus terminal take city bus 7 or 7-1 to the last stop, Seoraksan car park, then walk 5 minutes from the park gate; there is no entrance fee. (checked 2026-12-11; source: Seorak Cable Car: getting here by bus 7 or 7-1 from Sokcho, boarding steps (read 11 Dec 2026) https://www.sorakcablecar.co.kr/guide#directions)
+
+Korean to show
+- 케이블카 어른 두 장 주세요. = Two adult cable car tickets, please.
+- 제일 빠른 탑승 시간이 몇 시예요? = What is the earliest boarding time?
+- 오늘 케이블카 운행해요? = Is the cable car running today?
+- 7번 버스 어디서 타요? = Where do I catch bus 7?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
