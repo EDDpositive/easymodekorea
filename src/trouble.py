@@ -2844,7 +2844,8 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "busancitytour", "gamcheon", "blueline", "busanluge", "busanlights", "gwangalli", "gyeongju", "jeonju", "nami", "railbike", "morningcalm", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "everland", "suwon", "folkvillage", "dmz", "namsan", "rink", "seoulcitytour", "jejuair", "hallasan")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
+PLACES = ("busancitytour", "gamcheon", "blueline", "busanluge", "busanlights", "gwangalli", "gyeongju", "jeonju", "nami", "railbike", "morningcalm", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "everland", "suwon", "folkvillage", "dmz", "namsan", "rink", "seoulcitytour", "hallasan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
@@ -2855,7 +2856,8 @@ TX = {
     "checked": t5("checked", "確認", "確認", "确认", "kiểm tra"),
     "call": t5("Call", "電話する", "撥打", "拨打", "Gọi"),
     "guide": t5("Open the guide", "ガイドを開く", "打開指南", "打开指南", "Mở hướng dẫn"),
-    "trip_h": t5("Airports, entry and getting around", "空港・入国・交通", "機場、入境與交通", "机场、入境与交通", "Sân bay, nhập cảnh và đi lại"),
+    "trip_h": t5("Airports and transport", "空港・入国・交通", "機場、入境與交通", "机场、入境与交通", "Sân bay và đi lại"),
+    "places_h": t5("Places and day trips", "観光地・日帰り旅行", "景點與一日遊", "景点与一日游", "Điểm tham quan và đi trong ngày"),
     "other_h": t5("Other problems", "ほかのトラブル", "其他狀況", "其他状况", "Sự cố khác"),
 }
 
