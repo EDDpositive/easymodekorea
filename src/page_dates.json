@@ -72,7 +72,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "f6fc1fe14d83df6b",
+"h": "83bfd5afab4f68eb",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -168,7 +168,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "8061c353c9a7fb59",
+"h": "58a503881c9a81cd",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -406,6 +406,10 @@
 "ja/restaurant-reservations.html": {
 "h": "394c91d4d9faa00e",
 "d": "2026-12-01"
+},
+"ja/seoul-palace-hours-tickets.html": {
+"h": "b18e596439a4b522",
+"d": "2026-12-11"
 },
 "ja/seoul-station-city-airport-check-in.html": {
 "h": "6e18ae185d58cc52",
@@ -703,6 +707,10 @@
 "h": "8ad4a905075ef2c6",
 "d": "2026-12-01"
 },
+"seoul-palace-hours-tickets.html": {
+"h": "ec79e965a498747a",
+"d": "2026-12-11"
+},
 "seoul-station-city-airport-check-in.html": {
 "h": "faca5100eea555d2",
 "d": "2026-12-09"
@@ -848,7 +856,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "355f911eb7729589",
+"h": "cdef47235efc358a",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1087,6 +1095,10 @@
 "h": "bd94d964c8d8a0b5",
 "d": "2026-12-01"
 },
+"vi/seoul-palace-hours-tickets.html": {
+"h": "166294d54941eea3",
+"d": "2026-12-11"
+},
 "vi/seoul-station-city-airport-check-in.html": {
 "h": "a64d9183c649831e",
 "d": "2026-12-09"
@@ -1252,7 +1264,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "6c75eb7b7e59482e",
+"h": "4435a9e3b120b11f",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1491,6 +1503,10 @@
 "h": "185dfd7683a89cf9",
 "d": "2026-12-01"
 },
+"zh-cn/seoul-palace-hours-tickets.html": {
+"h": "f7b09871bbf8f30a",
+"d": "2026-12-11"
+},
 "zh-cn/seoul-station-city-airport-check-in.html": {
 "h": "860f066452c551a2",
 "d": "2026-12-09"
@@ -1636,7 +1652,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "90c5801dc8b2abea",
+"h": "77392842fd404004",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
@@ -1874,6 +1890,10 @@
 "zh-tw/restaurant-reservations.html": {
 "h": "f876dddacd038ce3",
 "d": "2026-12-01"
+},
+"zh-tw/seoul-palace-hours-tickets.html": {
+"h": "f1c2fc08b98b94b0",
+"d": "2026-12-11"
 },
 "zh-tw/seoul-station-city-airport-check-in.html": {
 "h": "38f9d6b3253f2286",
