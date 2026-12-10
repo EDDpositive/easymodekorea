@@ -859,6 +859,22 @@ Korean to show
 - 제 항공편도 여기서 탑승수속이 되나요? = Can I check in for my flight here?
 - 직통열차 승차권은 어디서 사요? = Where do I buy the Express train ticket?
 
+## Gimhae Airport to Busan Station, Seomyeon or Haeundae
+URL: https://easymodekorea.com/gimhae-airport-to-busan.html
+Last checked: 2026-12-10
+
+1. Seomyeon: Airport Limousine 2, 6,000 won (cut from 7,500 on 5 Jan 2026). About every 70 minutes, 07:20 to 21:30, from Platform 3 on the 1st floor of both terminals. Card only, no cash. (checked 2026-12-10; source: Korea Airports Corporation: Gimhae Airport limousine buses, stops and times (read 10 Dec 2026) https://www.airport.co.kr/gimhaeeng/cms/frCon/index.do?MENU_ID=110; Busan city: airport limousine routes and fares from 5 Jan 2026 (13 Jan 2026) https://www.busan.go.kr/eng/bsnews01/1714674)
+2. Haeundae: Airport Limousine 1, 9,500 won, about hourly from 07:10 to 21:40, same Platform 3. It stops at Centum City, BEXCO, Park Hyatt and Haeundae Beach. Book in the Bustago app, buy at the kiosk by Gate 4 on the 1st floor, or tap a transport or credit card if seats are left. (checked 2026-12-10; source: Korea Airports Corporation: Gimhae Airport limousine buses, stops and times (read 10 Dec 2026) https://www.airport.co.kr/gimhaeeng/cms/frCon/index.do?MENU_ID=110; Busan city: airport limousine routes and fares from 5 Jan 2026 (13 Jan 2026) https://www.busan.go.kr/eng/bsnews01/1714674)
+3. Busan Station, or the cheapest way: light rail to Sasang, then Metro Line 2 to Seomyeon and Line 1 to Busan Station. Tap one transport card the whole way: the metro costs 1,600 won (up to 10 km) or 1,800 won, and the change from the light rail gets the transfer discount. Airport kiosks sell the card. (checked 2026-12-10; source: Korea Airports Corporation: Gimhae Airport light rail, change at Sasang (Line 2) or Daejeo (Line 3) (read 10 Dec 2026) https://www.airport.co.kr/gimhaeeng/cms/frCon/index.do?MENU_ID=110&CONTENTS_NO=3; Busan Transportation Corporation: metro fares and the light-rail transfer (read 10 Dec 2026) https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010501; https://easymodekorea.com/seoul-to-busan-k-tour-pass.html)
+4. Taxi: about 18,000 won and 45 minutes to Seomyeon, 25,000 won and 70 minutes to Haeundae (the airport's own estimates). Base fare 4,800 won; +20% 11 p.m. to midnight and 2 to 4 a.m., +30% midnight to 2 a.m. (checked 2026-12-10; source: Korea Airports Corporation: Gimhae Airport taxi fares and estimates (read 10 Dec 2026) https://www.airport.co.kr/gimhaeeng/cms/frCon/index.do?MENU_ID=110&CONTENTS_NO=4)
+5. Landing late? The last limousines leave at 21:30 (Seomyeon) and 21:40 (Haeundae). After that, take the light rail or a taxi, and show the driver the card below. (checked 2026-12-10; source: Korea Airports Corporation: Gimhae Airport limousine buses, stops and times (read 10 Dec 2026) https://www.airport.co.kr/gimhaeeng/cms/frCon/index.do?MENU_ID=110)
+
+Korean to show
+- 해운대 해수욕장으로 가 주세요. = Please take me to Haeundae Beach.
+- 서면역으로 가 주세요. = Please take me to Seomyeon Station.
+- 부산역으로 가 주세요. = Please take me to Busan Station.
+- 공항 리무진 타는 곳이 어디예요? = Where do I catch the airport limousine?
+
 ## K-ETA and e-Arrival Card: the official sites
 URL: https://easymodekorea.com/k-eta-e-arrival-card-official-site.html
 Last checked: 2026-12-01
