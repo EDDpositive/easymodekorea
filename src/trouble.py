@@ -641,6 +641,9 @@ FLOWS += [
 # The short "Other problems" lists (flow pages, Korea Ready result). Every flow stays on the help hub and in search.
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
+# Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank")
+assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
     "hub_h": t5("What went wrong?", "何がありましたか?", "發生什麼事?", "发生什么事?", "Chuyện gì đã xảy ra?"),
@@ -650,6 +653,7 @@ TX = {
     "checked": t5("checked", "確認", "確認", "确认", "kiểm tra"),
     "call": t5("Call", "電話する", "撥打", "拨打", "Gọi"),
     "guide": t5("Open the guide", "ガイドを開く", "打開指南", "打开指南", "Mở hướng dẫn"),
+    "trip_h": t5("Airport and entry", "空港と入国", "機場與入境", "机场与入境", "Sân bay và nhập cảnh"),
     "other_h": t5("Other problems", "ほかのトラブル", "其他狀況", "其他状况", "Sự cố khác"),
 }
 
