@@ -938,6 +938,22 @@ Korean to show
 - 6707A번 버스 어디서 타요? = Where do I catch bus 6707A?
 - 이 버스 인천공항 2터미널 가요? = Does this bus go to Incheon Airport Terminal 2?
 
+## Busan Station to Haeundae or Gwangalli by subway
+URL: https://easymodekorea.com/busan-station-to-haeundae.html
+Last checked: 2026-12-11
+
+1. Take Line 1 from Busan Station toward Nopo, change at Seomyeon to Line 2 toward Jangsan, and get off at Haeundae: about 54 minutes and 20.1 km. 1,800 won with a transport card such as T-money, 1,900 won with a QR ticket from the machine. (checked 2026-12-11; source: Busan Transportation Corporation: route search, Busan Station to Haeundae, Gwangan and Jagalchi, time and fare (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do; Busan Transportation Corporation: metro fares and the light-rail transfer (read 10 Dec 2026) https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010501)
+2. Gwangalli Beach: the same change at Seomyeon, then get off at Gwangan; about 42 minutes, 1,800 won. Nampo and Jagalchi Market are the other way on Line 1, 4 to 5 minutes, 1,600 won. (checked 2026-12-11; source: Busan Transportation Corporation: route search, Busan Station to Haeundae, Gwangan and Jagalchi, time and fare (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/cyberstation/map.do)
+3. First and last trains on weekdays: Line 1 from Busan Station toward Seomyeon runs 05:26 to 23:49. Line 2 from Seomyeon toward Haeundae runs 05:36 to 00:00; the 00:16 goes only one stop, to Jeonpo. (checked 2026-12-11; source: Busan Transportation Corporation: Busan Station (Line 1) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=1&S_STATION=113; Busan Transportation Corporation: Seomyeon (Line 2) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=2&S_STATION=219)
+4. Coming back late: the last Line 2 train from Haeundae that reaches Seomyeon leaves at 23:29 on weekdays; the 23:46 ends at Gwangan. The last Line 1 train from Seomyeon toward Busan Station leaves at 00:00. (checked 2026-12-11; source: Busan Transportation Corporation: Haeundae (Line 2) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=2&S_STATION=203; Busan Transportation Corporation: Seomyeon (Line 1) timetable (read 11 Dec 2026) https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do?menu_no=1001010301&S_HO=1&S_STATION=119)
+5. Four or more rides in a day? A Busan metro 1-day pass is 6,000 won and a 3-day pass 13,000 won, with no limit on rides from the first gate you pass. (checked 2026-12-11; source: Busan Transportation Corporation: metro fares and the light-rail transfer (read 10 Dec 2026) https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010501)
+
+Korean to show
+- 해운대 가려면 어디서 갈아타요? = Where do I change for Haeundae?
+- 2호선 장산 방면은 어디서 타요? = Where do I catch Line 2 toward Jangsan?
+- 광안리 해수욕장은 어느 역에서 내려요? = Which station is for Gwangalli Beach?
+- 1일권 어디서 사요? = Where can I buy a 1-day pass?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
