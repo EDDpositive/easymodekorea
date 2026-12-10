@@ -15,8 +15,12 @@
 "h": "1f112cd20e12c1da",
 "d": "2026-12-11"
 },
+"busan-station-to-gimhae-airport.html": {
+"h": "82612deade8232c5",
+"d": "2026-12-11"
+},
 "busan-station-to-haeundae.html": {
-"h": "00f8844a617121ce",
+"h": "9732385ff64e6faf",
 "d": "2026-12-11"
 },
 "changes.html": {
@@ -44,8 +48,8 @@
 "d": "2026-12-09"
 },
 "gimhae-airport-to-busan.html": {
-"h": "4caddf7b28d347a3",
-"d": "2026-12-10"
+"h": "e2fc57cbaac434eb",
+"d": "2026-12-11"
 },
 "gimpo-airport-to-seoul.html": {
 "h": "fa052bc3cfc54a5b",
@@ -60,7 +64,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "f3de63b0d182d517",
+"h": "ea76e7ef7530cd8b",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -99,8 +103,12 @@
 "h": "88325df122c36cf5",
 "d": "2026-12-11"
 },
+"ja/busan-station-to-gimhae-airport.html": {
+"h": "5dc46e85d8d7f201",
+"d": "2026-12-11"
+},
 "ja/busan-station-to-haeundae.html": {
-"h": "58b00f56dd59a430",
+"h": "6b722753bb2da519",
 "d": "2026-12-11"
 },
 "ja/changes.html": {
@@ -128,8 +136,8 @@
 "d": "2026-12-09"
 },
 "ja/gimhae-airport-to-busan.html": {
-"h": "0a39f75e60c904d5",
-"d": "2026-12-10"
+"h": "1bdfc42a90c8449a",
+"d": "2026-12-11"
 },
 "ja/gimpo-airport-to-seoul.html": {
 "h": "37d372fcc1ce023f",
@@ -144,7 +152,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "17369f86840b7f3a",
+"h": "3cb36c5d5aa0abed",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -743,8 +751,12 @@
 "h": "e89231c7dfc5d036",
 "d": "2026-12-11"
 },
+"vi/busan-station-to-gimhae-airport.html": {
+"h": "753de33c5f0dc39b",
+"d": "2026-12-11"
+},
 "vi/busan-station-to-haeundae.html": {
-"h": "c8677b972410517a",
+"h": "6f0ba73e3283f259",
 "d": "2026-12-11"
 },
 "vi/changes.html": {
@@ -772,8 +784,8 @@
 "d": "2026-12-09"
 },
 "vi/gimhae-airport-to-busan.html": {
-"h": "e66fb40bdfe669c7",
-"d": "2026-12-10"
+"h": "7bf4a1ff63823296",
+"d": "2026-12-11"
 },
 "vi/gimpo-airport-to-seoul.html": {
 "h": "2375f7ff1e537f52",
@@ -788,7 +800,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "f81a44748ddf61db",
+"h": "706355eb79c27f95",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1123,8 +1135,12 @@
 "h": "4405527b11d00fba",
 "d": "2026-12-11"
 },
+"zh-cn/busan-station-to-gimhae-airport.html": {
+"h": "5a34cf88b28c69ef",
+"d": "2026-12-11"
+},
 "zh-cn/busan-station-to-haeundae.html": {
-"h": "c97bf42d80a29733",
+"h": "2ebf9a9da1ac741c",
 "d": "2026-12-11"
 },
 "zh-cn/changes.html": {
@@ -1152,8 +1168,8 @@
 "d": "2026-12-09"
 },
 "zh-cn/gimhae-airport-to-busan.html": {
-"h": "e2dcb59521829416",
-"d": "2026-12-10"
+"h": "06aed77eae29ebdd",
+"d": "2026-12-11"
 },
 "zh-cn/gimpo-airport-to-seoul.html": {
 "h": "db5c8e0103bce4b9",
@@ -1168,7 +1184,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "cf1316eb1add4184",
+"h": "75f5e87b4a877e42",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1483,8 +1499,12 @@
 "h": "08fd00212edc75b0",
 "d": "2026-12-11"
 },
+"zh-tw/busan-station-to-gimhae-airport.html": {
+"h": "79a67183141b259e",
+"d": "2026-12-11"
+},
 "zh-tw/busan-station-to-haeundae.html": {
-"h": "d9b3d65f5f3cc0c3",
+"h": "0e8bf23bfb796651",
 "d": "2026-12-11"
 },
 "zh-tw/changes.html": {
@@ -1512,8 +1532,8 @@
 "d": "2026-12-09"
 },
 "zh-tw/gimhae-airport-to-busan.html": {
-"h": "fd097d7f2c9c3584",
-"d": "2026-12-10"
+"h": "e6e0062de0b71797",
+"d": "2026-12-11"
 },
 "zh-tw/gimpo-airport-to-seoul.html": {
 "h": "aa64803b4ad3b2eb",
@@ -1528,7 +1548,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "c93fe36a8b4f4fe9",
+"h": "a5579eef05e5b05b",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
