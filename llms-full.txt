@@ -1538,6 +1538,20 @@ Korean to show
 - 비발디파크 셔틀버스 타는 곳이 어디예요? = Where do I catch the Vivaldi Park shuttle?
 - 서울 가는 셔틀은 몇 시에 출발해요? = What time does the shuttle to Seoul leave?
 
+## Herb Island light festival in Pocheon: hours, tickets and the last bus
+URL: https://easymodekorea.com/herb-island-pocheon-light-festival-bus.html
+Last checked: 2026-12-11
+
+1. Herb Island's light festival runs from November to April, and in winter the park opens 10:00 to 21:00 (22:00 on Saturdays and public holidays). Ticket sales stop an hour before closing. (checked 2026-12-11; source: Herb Island: festival seasons, Light Fairy Tale Festival November to April https://www.herbisland.co.kr/%ED%96%89%EC%82%AC%EC%95%88%EB%82%B4; Herb Island (Pocheon): hours by season, closed Wednesdays, ticket prices https://www.herbisland.co.kr/%EF%BC%8A%EB%9E%9C%EB%93%9C%EC%A7%80%EB%8F%84)
+2. It is closed on Wednesdays, except when a Wednesday is a public holiday or Christmas. (checked 2026-12-11; source: Herb Island FAQ: closed on Wednesdays except public holidays and Christmas https://www.herbisland.co.kr/FAQ; Herb Island (Pocheon): hours by season, closed Wednesdays, ticket prices https://www.herbisland.co.kr/%EF%BC%8A%EB%9E%9C%EB%93%9C%EC%A7%80%EB%8F%84)
+3. Tickets are 10,000 won on weekdays and 12,000 won at weekends and on public holidays, or 8,000 and 10,000 won for ages 37 months to middle school. (checked 2026-12-11; source: Herb Island (Pocheon): hours by season, closed Wednesdays, ticket prices https://www.herbisland.co.kr/%EF%BC%8A%EB%9E%9C%EB%93%9C%EC%A7%80%EB%8F%84)
+4. Bus 57 runs from Soyosan Station (Line 1) to the Herb Island car park, and the park lists its times on that route as 07:30, 10:30, 13:30, 16:40 and 19:30. (checked 2026-12-11; source: Herb Island: getting there, bus 57, 57-1 and 87-1 timetables https://www.herbisland.co.kr/%EC%98%A4%EC%8B%9C%EB%8A%94%EA%B8%B8)
+5. The lights look best after dark, but the last bus 57 back to Soyosan leaves the car park at 18:50. Bus 87-1 to Pocheon City Hall runs later, last at 20:40. (checked 2026-12-11; source: Herb Island: getting there, bus 57, 57-1 and 87-1 timetables https://www.herbisland.co.kr/%EC%98%A4%EC%8B%9C%EB%8A%94%EA%B8%B8)
+
+Korean to show
+- 소요산역 가는 마지막 버스 몇 시예요? = What time is the last bus to Soyosan Station?
+- 57번 버스 어디서 타요? = Where do I catch bus 57?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
