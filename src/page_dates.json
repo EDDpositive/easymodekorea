@@ -128,7 +128,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "b2767744059e3946",
+"h": "54dafbe07d5f9052",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -292,7 +292,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "ac861f58ec1bf8f2",
+"h": "e9ede6921a962a13",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -701,6 +701,10 @@
 },
 "ja/vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "6cc90a5bace7a15f",
+"d": "2026-12-11"
+},
+"ja/yongpyong-ski-lift-prices-ktx-shuttle.html": {
+"h": "0ef61aa06ce3e65f",
 "d": "2026-12-11"
 },
 "jeju-airport-to-seogwipo.html": {
@@ -1212,7 +1216,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "053d46e3587c9fd0",
+"h": "d6521db97852126a",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1623,6 +1627,10 @@
 "h": "509f56dffe460cfa",
 "d": "2026-12-11"
 },
+"vi/yongpyong-ski-lift-prices-ktx-shuttle.html": {
+"h": "90d6ea810375fce0",
+"d": "2026-12-11"
+},
 "vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "a3d0f2ea4952933b",
 "d": "2026-12-11"
@@ -1646,6 +1654,10 @@
 "won/zh-tw/": {
 "h": "446606d937de29d1",
 "d": "2026-12-05"
+},
+"yongpyong-ski-lift-prices-ktx-shuttle.html": {
+"h": "2da4edb30958f594",
+"d": "2026-12-11"
 },
 "zh-cn/": {
 "h": "48e1f4617fd8b468",
@@ -1776,7 +1788,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "f5afba8b7c4dd48e",
+"h": "559128991ae73280",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2187,6 +2199,10 @@
 "h": "3b3718b498320cf4",
 "d": "2026-12-11"
 },
+"zh-cn/yongpyong-ski-lift-prices-ktx-shuttle.html": {
+"h": "7e0abfe9ab66284d",
+"d": "2026-12-11"
+},
 "zh-tw/": {
 "h": "9445172ed5cf749f",
 "d": "2026-12-11"
@@ -2316,7 +2332,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "ab221072f597ac6e",
+"h": "c89343d58758caff",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2725,6 +2741,10 @@
 },
 "zh-tw/vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "95a1040429945cf8",
+"d": "2026-12-11"
+},
+"zh-tw/yongpyong-ski-lift-prices-ktx-shuttle.html": {
+"h": "9d31a15aaf7841f3",
 "d": "2026-12-11"
 }
 }
