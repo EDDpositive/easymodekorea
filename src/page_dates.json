@@ -116,7 +116,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "0eb8db7f226827da",
+"h": "98c0388c691f6973",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -264,7 +264,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "007f8536e3a05f3c",
+"h": "c591d56e1bbd4566",
 "d": "2026-12-11"
 },
 "ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -549,6 +549,10 @@
 },
 "ja/seoul-palace-hours-tickets.html": {
 "h": "feba87f2690d6f73",
+"d": "2026-12-11"
+},
+"ja/seoul-plaza-ice-skating-rink-2026.html": {
+"h": "0ef23dce643d1925",
 "d": "2026-12-11"
 },
 "ja/seoul-sky-lotte-world-tower-tickets.html": {
@@ -907,6 +911,10 @@
 "h": "922c00060659cb85",
 "d": "2026-12-11"
 },
+"seoul-plaza-ice-skating-rink-2026.html": {
+"h": "827a44224e826b0e",
+"d": "2026-12-11"
+},
 "seoul-sky-lotte-world-tower-tickets.html": {
 "h": "92becc32aa11193e",
 "d": "2026-12-11"
@@ -1112,7 +1120,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "aa873ba7dfea7efa",
+"h": "7dc659f5315c1bfa",
 "d": "2026-12-11"
 },
 "vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1399,6 +1407,10 @@
 "h": "74b5e632d02f8346",
 "d": "2026-12-11"
 },
+"vi/seoul-plaza-ice-skating-rink-2026.html": {
+"h": "4017c913b30d5089",
+"d": "2026-12-11"
+},
 "vi/seoul-sky-lotte-world-tower-tickets.html": {
 "h": "ef84bce175242974",
 "d": "2026-12-11"
@@ -1632,7 +1644,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "98c3ed18a587b499",
+"h": "86c760531b4894b5",
 "d": "2026-12-11"
 },
 "zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1919,6 +1931,10 @@
 "h": "d8cebcaaab100334",
 "d": "2026-12-11"
 },
+"zh-cn/seoul-plaza-ice-skating-rink-2026.html": {
+"h": "6565a8be9c4ea78b",
+"d": "2026-12-11"
+},
 "zh-cn/seoul-sky-lotte-world-tower-tickets.html": {
 "h": "d83c9247a48c5aa2",
 "d": "2026-12-11"
@@ -2128,7 +2144,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "f0624a0aade7911d",
+"h": "3ff1363f1afe2f9f",
 "d": "2026-12-11"
 },
 "zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -2413,6 +2429,10 @@
 },
 "zh-tw/seoul-palace-hours-tickets.html": {
 "h": "ede7808de02a3985",
+"d": "2026-12-11"
+},
+"zh-tw/seoul-plaza-ice-skating-rink-2026.html": {
+"h": "d0622cf839718361",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-sky-lotte-world-tower-tickets.html": {
