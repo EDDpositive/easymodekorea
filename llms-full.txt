@@ -68,6 +68,8 @@ Sources
 - AREX press release: a transport card with 10,000 won loaded, bought by credit card at the Incheon Airport stations (23 Nov 2026): https://www.arex.or.kr/contentView.do?menuNo=MN202602270000000001&contentNo=CT202611230000000001&etcNo=
 - AREX: Express fare and times (read 11 Dec 2026): https://www.airportrailroad.com/train/express/introduce
 - AREX: all-stop fares by station (read 11 Dec 2026): https://www.airportrailroad.com/train/normal/fare
+- AREX: Incheon Airport Terminal 1 timetable (read 11 Dec 2026): https://www.airportrailroad.com/train/normal/info/100/0
+- Incheon Airport: Seoul late-night buses from Terminal 1 (read 11 Dec 2026): https://www.airport.kr/ap_en/1507/subview.do
 - AREX: Express ticket machines and the cards they take (read 11 Dec 2026): https://www.airportrailroad.com/train/express/guide
 
 ## Does Google Maps work in Korea?
@@ -864,6 +866,23 @@ Korean to show
 - 도심공항터미널은 어디예요? = Where is the City Airport Terminal?
 - 제 항공편도 여기서 탑승수속이 되나요? = Can I check in for my flight here?
 - 직통열차 승차권은 어디서 사요? = Where do I buy the Express train ticket?
+
+## Landing late at Incheon: night buses and the last train
+URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
+Last checked: 2026-12-11
+
+1. Last trains (weekday timetable): from Terminal 1, the Express at 22:48 and the last all-stop train to Seoul Station at 23:38; a 23:56 train ends at Digital Media City. From Terminal 2: 22:40, 23:32 and 23:50. (checked 2026-12-11; source: AREX: Incheon Airport Terminal 1 station timetable, weekdays (read 11 Dec 2026) https://www.airportrailroad.com/train/normal/info/100/0; AREX: Incheon Airport Terminal 2 station timetable, weekdays (read 11 Dec 2026) https://www.airportrailroad.com/train/normal/info/110/0)
+2. After that, four night buses run to Seoul until about 5 a.m. Buy the ticket first at a bus ticket booth or machine: 17,000 won for N6000 and N6002, 18,000 won for N6701 and N6703 (adults; children 10,000 or 12,000). (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do)
+3. Pick by area. N6002: Hongdae (45 min), the Four Seasons Hotel near Gwanghwamun (60), Dongdaemun (75). N6701: Mapo, Seoul Station (60), Euljiro, Dongdaemun Design Plaza (70). N6000: Gangnam Express Bus Terminal (70). N6703: COEX (65), Jamsil Lotte World (70). Traffic can make it longer. (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do)
+4. No bus leaves Terminal 1 between 02:10 and 03:40. Departures: N6002 00:00, 00:30, 01:00, 01:40, 04:00, 04:40; N6701 23:50, 00:40, 01:40, 03:45, 04:40; N6000 00:10, 00:50, 01:30, 02:10, 03:40, 04:20; N6703 23:40, 00:20, 01:05, 01:45, 03:50, 04:50. The buses start at Terminal 2, 20 minutes earlier. (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do; Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026) https://www.airport.kr/ap_en/1510/subview.do)
+5. Terminal 1: the bus stops are outside the 1st-floor arrivals hall; ask at the ticket booth for your stop number. Terminal 2: the bus area is on B1. (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do; Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026) https://www.airport.kr/ap_en/1510/subview.do)
+6. Or take a taxi from the rank outside arrivals, or call k.ride or Uber. Night surcharges apply; show the driver the card below. (checked 2026-12-11; source: https://easymodekorea.com/taxi.html)
+
+Korean to show
+- 심야버스 표는 어디서 사요? = Where do I buy a night bus ticket?
+- N6701 버스는 몇 번 정류장에서 타요? = Which stop is the N6701 bus?
+- 서울역 가는 막차가 몇 시예요? = What time is the last train to Seoul Station?
+- 이 버스 홍대 가요? = Does this bus go to Hongdae?
 
 ## Gimhae Airport to Busan Station, Seomyeon or Haeundae
 URL: https://easymodekorea.com/gimhae-airport-to-busan.html
