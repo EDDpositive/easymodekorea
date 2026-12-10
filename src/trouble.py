@@ -201,6 +201,8 @@ SRC = {
     "hv_story": ("Hyundai Department Store newsroom: H Village booking on Naver or The Hyundai Hi, about 6,000 visitors a weekday and 10,000 a weekend day", "https://www.ehyundai.com/newPortal/group/GN/GNN000020_V.do?seq=573"),
     "hv_event": ("Hyundai Department Store: Christmas in New York City, 1 Nov to 31 Dec 2026, opening date by store", "https://www.ehyundai.com/newPortal/EV/EV000003_14_V.do?eventNo=37057&eventCd=B0349900"),
     "hv_store": ("The Hyundai Seoul: opening hours by day and how to get there (Yeouido and Yeouinaru stations)", "https://thehyundaiseoul.ehyundai.com/about"),
+    "sg_press": ("Shinsegae Department Store press release (5 Nov 2026): Christmas film on Shinsegae Square daily 17:00 to midnight until 31 Jan 2027, 3 min 40 s, holiday markets by store", "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/"),
+    "sg_tour": ("Shinsegae Group newsroom (1 Dec 2026): Shinsegae Square address and show times, best viewing spot, Gangnam holiday market dates", "https://www.shinsegaegroupnewsroom.com/2026-shinsegae-group-christmas-photo-spot-tour/"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -2763,6 +2765,47 @@ FLOWS += [
          C("H빌리지 현장 대기는 어디서 등록해요?", "Where do I join the walk-in queue for H Village?", "Hビレッジの当日待ちはどこで登録しますか?", "H Village現場候位在哪裡登記?", "H Village现场排队在哪里登记?", "Đăng ký xếp hàng tại chỗ H Village ở đâu?"),
          C("외국인 대기 데스크는 어디에 있어요?", "Where is the waiting desk for foreign visitors?", "外国人用の受付デスクはどこですか?", "外國旅客候位櫃台在哪裡?", "外国游客排队柜台在哪里?", "Quầy chờ cho khách nước ngoài ở đâu?"),
      ]},
+    {"id": "shinsegae", "slug": "shinsegae-christmas-media-facade-myeongdong", "icon": "cal",
+     "title": t5("Shinsegae Christmas screen in Myeongdong: show times and where to watch", "明洞・新世界のクリスマス映像: 時間と見る場所", "明洞新世界聖誕螢幕:播放時間與觀賞位置", "明洞新世界圣诞屏幕:播放时间与观赏位置", "Màn hình Giáng sinh Shinsegae ở Myeongdong: giờ chiếu và chỗ xem"),
+     "seo": t5("Shinsegae Square Christmas media facade 2026-27, Myeongdong: daily 17:00 to midnight until 31 Jan 2027, 3 min 40 s loop, best spot by Seoul Central Post Office", "新世界スクエアのクリスマス映像2026-27(明洞): 1/31まで毎日17時〜24時、3分40秒、ソウル中央郵便局前がベスト", "新世界廣場聖誕影片2026-27(明洞):到1/31每天17:00到午夜、3分40秒、首爾中央郵局前最佳", "新世界广场圣诞影片2026-27(明洞):到1/31每天17:00到午夜、3分40秒、首尔中央邮局前最佳", "Màn hình Giáng sinh Shinsegae Square 2026-27, Myeongdong: 17:00 đến nửa đêm mỗi ngày đến 31/1/2027, phim 3 phút 40 giây, chỗ đẹp trước Bưu điện Trung tâm Seoul"),
+     "lede": t5("Free Christmas film on a giant screen in Myeongdong.", "明洞の巨大スクリーンの無料クリスマス映像。", "明洞巨型螢幕上的免費聖誕影片。", "明洞巨型屏幕上的免费圣诞影片。", "Phim Giáng sinh miễn phí trên màn hình khổng lồ ở Myeongdong."),
+     "steps": [
+         S(t5("Shinsegae Square, the giant screen on the Shinsegae main store in Myeongdong, plays its Christmas film every day from 17:00 to midnight until 31 January 2027.",
+              "明洞の新世界本店の巨大スクリーンは、2027年1月31日まで毎日17〜24時にクリスマス映像を上映。",
+              "明洞新世界百貨本店外牆的巨型螢幕「新世界廣場」到2027年1月31日,每天17:00到午夜播放聖誕影片。",
+              "明洞新世界百货本店外墙的巨型屏幕“新世界广场”到2027年1月31日,每天17:00到午夜播放圣诞影片。",
+              "Shinsegae Square, màn hình khổng lồ trên cửa hàng chính Shinsegae ở Myeongdong, chiếu phim Giáng sinh mỗi ngày từ 17:00 đến nửa đêm cho đến 31/1/2027."),
+           ["sg_press", "sg_tour"], "2026-12-11"),
+         S(t5("The film is 3 minutes 40 seconds long and repeats, so you never wait long for the start.",
+              "映像は3分40秒の繰り返しなので、待ち時間は短めです。",
+              "影片長3分40秒並重複播放,不用等很久就能從頭看。",
+              "影片长3分40秒并重复播放,不用等很久就能从头看。",
+              "Phim dài 3 phút 40 giây và chiếu lặp lại, nên không phải chờ lâu để xem từ đầu."),
+           ["sg_press"], "2026-12-11"),
+         S(t5("For the whole screen in one photo, stand in front of Seoul Central Post Office, between exits 1 and 2 of the Hoehyeon Underground Shopping Center.",
+              "全体を撮るならソウル中央郵便局前(会賢地下街1・2番出口の間)へ。",
+              "想拍下整個螢幕,站在首爾中央郵局前、會賢地下商街1號和2號出口之間。",
+              "想拍下整个屏幕,站在首尔中央邮局前、会贤地下商街1号和2号出口之间。",
+              "Muốn chụp trọn màn hình, hãy đứng trước Bưu điện Trung tâm Seoul, giữa lối ra 1 và 2 của khu mua sắm ngầm Hoehyeon."),
+           ["sg_tour"], "2026-12-11"),
+         S(t5("To watch out of the cold, the 2nd-floor windows of the Starbucks at Seoul Central Post Office, across the road, face the screen.",
+              "寒い日は向かいのスターバックス(ソウル中央郵便局店)2階窓際から。",
+              "怕冷的話,對面星巴克首爾中央郵局店2樓窗邊就看得到螢幕。",
+              "怕冷的话,对面星巴克首尔中央邮局店2楼窗边就看得到屏幕。",
+              "Muốn tránh lạnh, tầng 2 cạnh cửa kính của Starbucks Bưu điện Trung tâm Seoul, bên kia đường, nhìn thẳng ra màn hình."),
+           ["sg_tour"], "2026-12-11"),
+         S(t5("Inside, Shinsegae's holiday market runs at the main store until 31 December and at the Gangnam store (B1, Sweet Park) until 28 December.",
+              "店内のホリデーマーケットは本店が12月31日まで、江南店(地下1階スイートパーク)が12月28日まで。",
+              "店內的聖誕假日市集,本店到12月31日,江南店(B1 Sweet Park)到12月28日。",
+              "店内的圣诞假日市集,本店到12月31日,江南店(B1 Sweet Park)到12月28日。",
+              "Trong cửa hàng, chợ Holiday Market mở ở cửa hàng chính đến 31/12 và ở cửa hàng Gangnam (B1, Sweet Park) đến 28/12."),
+           ["sg_press", "sg_tour"], "2026-12-11"),
+     ],
+     "go": [("myeongdong-cathedral-christmas-mass-2026", t5("Myeongdong Cathedral Christmas 2026: Mass times and the English Mass", "明洞大聖堂のクリスマス2026: ミサの時間と英語ミサ", "2026明洞大教堂聖誕節:彌撒時間與英語彌撒", "2026明洞大教堂圣诞节:弥撒时间与英语弥撒", "Nhà thờ lớn Myeongdong Giáng sinh 2026: giờ lễ và lễ tiếng Anh")), ("seoul-winter-festival-lanterns-ice-rink", t5("Seoul Winter Festival 2026: lanterns, market, ice rink and New Year bell", "ソウル冬祭り2026: ランタン、マーケット、スケート、除夜の鐘", "2026首爾冬季慶典:燈節、市集、溜冰場與跨年敲鐘", "2026首尔冬季庆典:灯节、市集、滑冰场与跨年敲钟", "Lễ hội mùa đông Seoul 2026: đèn lồng, chợ, sân trượt băng và chuông năm mới"))],
+     "cards": [
+         C("신세계 미디어 파사드 잘 보이는 곳이 어디예요?", "Where is the best place to watch the Shinsegae screen?", "新世界の映像がよく見える場所はどこですか?", "哪裡看新世界螢幕最清楚?", "哪里看新世界屏幕最清楚?", "Xem màn hình Shinsegae ở đâu rõ nhất?"),
+         C("서울중앙우체국이 어디예요?", "Where is Seoul Central Post Office?", "ソウル中央郵便局はどこですか?", "首爾中央郵局在哪裡?", "首尔中央邮局在哪里?", "Bưu điện Trung tâm Seoul ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -2992,7 +3035,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "blueline", "busanluge", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "blueline", "busanluge", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
