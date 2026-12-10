@@ -72,7 +72,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "83bfd5afab4f68eb",
+"h": "cbe0cf6786299462",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -168,7 +168,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "58a503881c9a81cd",
+"h": "8d9daab20b4da651",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -375,6 +375,10 @@
 "h": "a36f9345d2b14f06",
 "d": "2026-12-09"
 },
+"ja/n-seoul-tower-hours-tickets-bus.html": {
+"h": "7cda1debfacdb890",
+"d": "2026-12-11"
+},
 "ja/no-pork-halal-card-korean.html": {
 "h": "f120033ccaa340eb",
 "d": "2026-11-25"
@@ -408,7 +412,7 @@
 "d": "2026-12-01"
 },
 "ja/seoul-palace-hours-tickets.html": {
-"h": "b18e596439a4b522",
+"h": "feba87f2690d6f73",
 "d": "2026-12-11"
 },
 "ja/seoul-station-city-airport-check-in.html": {
@@ -675,6 +679,10 @@
 "h": "e9ef52804db3626d",
 "d": "2026-12-09"
 },
+"n-seoul-tower-hours-tickets-bus.html": {
+"h": "30a4ca0065ffb585",
+"d": "2026-12-11"
+},
 "no-pork-halal-card-korean.html": {
 "h": "ae4640dcb09026b8",
 "d": "2026-11-25"
@@ -708,7 +716,7 @@
 "d": "2026-12-01"
 },
 "seoul-palace-hours-tickets.html": {
-"h": "ec79e965a498747a",
+"h": "922c00060659cb85",
 "d": "2026-12-11"
 },
 "seoul-station-city-airport-check-in.html": {
@@ -856,7 +864,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "cdef47235efc358a",
+"h": "8c1cb61f788f0a5f",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1063,6 +1071,10 @@
 "h": "59c7c77b28748ada",
 "d": "2026-12-09"
 },
+"vi/n-seoul-tower-hours-tickets-bus.html": {
+"h": "e71a9631f4f2d6b4",
+"d": "2026-12-11"
+},
 "vi/no-pork-halal-card-korean.html": {
 "h": "6c63d1662555323b",
 "d": "2026-11-25"
@@ -1096,7 +1108,7 @@
 "d": "2026-12-01"
 },
 "vi/seoul-palace-hours-tickets.html": {
-"h": "166294d54941eea3",
+"h": "74b5e632d02f8346",
 "d": "2026-12-11"
 },
 "vi/seoul-station-city-airport-check-in.html": {
@@ -1264,7 +1276,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "4435a9e3b120b11f",
+"h": "3f012f2f48634167",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1471,6 +1483,10 @@
 "h": "5b7c7585d57589f0",
 "d": "2026-12-09"
 },
+"zh-cn/n-seoul-tower-hours-tickets-bus.html": {
+"h": "a22e21e8593dc27e",
+"d": "2026-12-11"
+},
 "zh-cn/no-pork-halal-card-korean.html": {
 "h": "099a56862a5e73f4",
 "d": "2026-11-25"
@@ -1504,7 +1520,7 @@
 "d": "2026-12-01"
 },
 "zh-cn/seoul-palace-hours-tickets.html": {
-"h": "f7b09871bbf8f30a",
+"h": "d8cebcaaab100334",
 "d": "2026-12-11"
 },
 "zh-cn/seoul-station-city-airport-check-in.html": {
@@ -1652,7 +1668,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "77392842fd404004",
+"h": "f2afb3350898e54b",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
@@ -1859,6 +1875,10 @@
 "h": "9b6b2b0b8b394a89",
 "d": "2026-12-09"
 },
+"zh-tw/n-seoul-tower-hours-tickets-bus.html": {
+"h": "dcc908fe112a89a0",
+"d": "2026-12-11"
+},
 "zh-tw/no-pork-halal-card-korean.html": {
 "h": "ec4f99af59f7a74d",
 "d": "2026-11-25"
@@ -1892,7 +1912,7 @@
 "d": "2026-12-01"
 },
 "zh-tw/seoul-palace-hours-tickets.html": {
-"h": "f1c2fc08b98b94b0",
+"h": "ede7808de02a3985",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-station-city-airport-check-in.html": {
