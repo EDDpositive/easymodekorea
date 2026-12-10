@@ -10,7 +10,7 @@
 
 ## Guides (answer for a visitor with no Korean number)
 - [Do I need a Korean phone number in Korea?](https://easymodekorea.com/mobile-data-sim.html): Data works anywhere. Apps that send a Korean SMS code will not reach you. (checked 2026-11-17)
-- [How do I get from Incheon Airport to Seoul?](https://easymodekorea.com/incheon-airport-to-seoul.html): Every option works for visitors. The AREX train is the simplest. (checked 2026-11-17)
+- [How do I get from Incheon Airport to Seoul?](https://easymodekorea.com/incheon-airport-to-seoul.html): Every option works for visitors. The AREX train is the simplest. (checked 2026-12-11)
 - [Does Google Maps work in Korea?](https://easymodekorea.com/maps.html): Naver Map works for everyone, in English, Japanese and Chinese. (checked 2026-11-17)
 - [Can I call a taxi in Korea without a Korean number?](https://easymodekorea.com/taxi.html): Use the taxi apps built for visitors. They take a foreign number and card. (checked 2026-11-20)
 - [Can I top up T-money with a foreign card?](https://easymodekorea.com/tmoney-subway-bus.html): On iPhone, Mobile T-money can now top up with some foreign cards. Not every card brand is supported. (checked 2026-11-20)

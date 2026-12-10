@@ -41,7 +41,7 @@ Sources
 
 ## How do I get from Incheon Airport to Seoul?
 URL: https://easymodekorea.com/incheon-airport-to-seoul.html
-Last checked: 2026-11-17
+Last checked: 2026-12-11
 
 ### All visitors
 Every option works for visitors. The AREX train is the simplest.
@@ -52,20 +52,22 @@ Every option works for visitors. The AREX train is the simplest.
 If that fails: Trains don't run all night. After the last train, take a taxi or a late-night airport bus.
 
 Key facts
-- AREX train from the arrivals floor; follow the Train signs (checked 2026-11-17)
-- AREX Express: about 43 min (T1) or 51 min (T2) to Seoul Station (checked 2026-11-17)
-- Fares change; check arex.or.kr (checked 2026-11-17)
+- AREX train: follow the Train signs from arrivals (checked 2026-11-17)
+- Express to Seoul Station: about 43 min (T1), 51 min (T2) (checked 2026-11-17)
+- Express 13,000 won; all-stop 4,750 (T1), 5,350 won (T2) (checked 2026-12-11)
 
 Questions
 - Express or all-stop train? Express if you are going to Seoul Station and want a seat with no stops. All-stop if your hotel is near Hongik Univ. or Gongdeok, or to save money.
-- How much is the AREX Express? Fares changed in 2026 and sources disagree, so we don't quote one. Check arex.or.kr or the counter.
+- How much is the AREX Express? 13,000 won for an adult and 9,500 won for a child (6 to 12), on the official AREX site on 11 Dec 2026. The all-stop train to Seoul Station is 4,750 won from Terminal 1 and 5,350 won from Terminal 2 with a transport card.
 - Can I use T-money on the Express? The Express needs its own ticket. T-money works on the all-stop train.
 - Is Gimpo Airport different? Yes. Gimpo is closer to Seoul and on subway lines 5 and 9 as well as AREX. This guide covers Incheon.
 
 Sources
 - AREX (airport railroad) official site: https://www.arex.or.kr
 - Incheon International Airport: transport to the city: https://www.airport.kr/ap_en/1448/subview.do
-- Trip.com: AREX timetable and fares guide: https://sg.trip.com/guide/transport/arex.html
+- AREX: Express fare and times (read 11 Dec 2026): https://www.airportrailroad.com/train/express/introduce
+- AREX: all-stop fares by station (read 11 Dec 2026): https://www.airportrailroad.com/train/normal/fare
+- AREX: Express ticket machines and the cards they take (read 11 Dec 2026): https://www.airportrailroad.com/train/express/guide
 
 ## Does Google Maps work in Korea?
 URL: https://easymodekorea.com/maps.html
