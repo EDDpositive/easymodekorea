@@ -108,7 +108,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "4a542e8c5133ef5e",
+"h": "f9aa89f3789f952a",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -248,7 +248,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "74feb40e25051904",
+"h": "5d3ce9ca314fa5e1",
 "d": "2026-12-11"
 },
 "ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -474,6 +474,10 @@
 "ja/my-card.html": {
 "h": "a36f9345d2b14f06",
 "d": "2026-12-09"
+},
+"ja/myeongdong-cathedral-christmas-mass-2026.html": {
+"h": "bd24e24ada1f29ad",
+"d": "2026-12-11"
 },
 "ja/n-seoul-tower-hours-tickets-bus.html": {
 "h": "7cda1debfacdb890",
@@ -811,6 +815,10 @@
 "h": "e9ef52804db3626d",
 "d": "2026-12-09"
 },
+"myeongdong-cathedral-christmas-mass-2026.html": {
+"h": "5198d283ce3be462",
+"d": "2026-12-11"
+},
 "n-seoul-tower-hours-tickets-bus.html": {
 "h": "30a4ca0065ffb585",
 "d": "2026-12-11"
@@ -1052,7 +1060,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "7649403aa3b4db0e",
+"h": "e7e4afbe6850dd52",
 "d": "2026-12-11"
 },
 "vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1278,6 +1286,10 @@
 "vi/my-card.html": {
 "h": "59c7c77b28748ada",
 "d": "2026-12-09"
+},
+"vi/myeongdong-cathedral-christmas-mass-2026.html": {
+"h": "a295e7b5cf7a5881",
+"d": "2026-12-11"
 },
 "vi/n-seoul-tower-hours-tickets-bus.html": {
 "h": "e71a9631f4f2d6b4",
@@ -1540,7 +1552,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "ec7a24e1f00b3fed",
+"h": "663b04b615672245",
 "d": "2026-12-11"
 },
 "zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1766,6 +1778,10 @@
 "zh-cn/my-card.html": {
 "h": "5b7c7585d57589f0",
 "d": "2026-12-09"
+},
+"zh-cn/myeongdong-cathedral-christmas-mass-2026.html": {
+"h": "6621780b35384f2b",
+"d": "2026-12-11"
 },
 "zh-cn/n-seoul-tower-hours-tickets-bus.html": {
 "h": "a22e21e8593dc27e",
@@ -2008,7 +2024,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "ee5703f69540c5c9",
+"h": "6080e6a3df1644c2",
 "d": "2026-12-11"
 },
 "zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -2234,6 +2250,10 @@
 "zh-tw/my-card.html": {
 "h": "9b6b2b0b8b394a89",
 "d": "2026-12-09"
+},
+"zh-tw/myeongdong-cathedral-christmas-mass-2026.html": {
+"h": "225df9ae0a043809",
+"d": "2026-12-11"
 },
 "zh-tw/n-seoul-tower-hours-tickets-bus.html": {
 "h": "dcc908fe112a89a0",
