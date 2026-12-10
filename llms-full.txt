@@ -1340,6 +1340,21 @@ Korean to show
 - 당일권 한 장 주세요. = One day ticket, please.
 - 이 버스 해운대 가요? = Does this bus go to Haeundae?
 
+## Jeonju Hanok Village: bus from Jeonju Station, Gyeonggijeon hours and fees
+URL: https://easymodekorea.com/jeonju-hanok-village-bus-gyeonggijeon-hours.html
+Last checked: 2026-12-11
+
+1. Jeonju is about 1 hour 40 minutes from Seoul by KTX to Jeonju Station. Express buses from Seoul's Central City terminal take about 2 hours 40 minutes, and the airport limousine from Incheon about 3 hours 50 minutes. (checked 2026-12-11; source: Visit Jeonju: getting to Jeonju from Incheon Airport and Seoul https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000106012001000; Jeonju Hanok Village: getting there, buses from Jeonju Station and the bus terminal https://hanok.jeonju.go.kr/contents/map)
+2. At Incheon Airport, the Jeonju bus leaves from zone 12 or 13 at Terminal 1, or zone 8 at Terminal 2. The T1 stop is outside arrivals and the T2 stop is in the B1 transport centre; buy the ticket at the counter or kiosk with a foreign card. (checked 2026-12-11; source: Visit Jeonju: getting to Jeonju from Incheon Airport and Seoul https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000106012001000)
+3. From Jeonju Station, buses 79, 999, 101, 112 and others reach the Jeondong Cathedral stop at the Hanok Village in about 25 minutes. A taxi is about 7,000 to 8,000 won. From the express bus terminal, take bus 79, 999 or 1994 (about 15 minutes). (checked 2026-12-11; source: Jeonju Hanok Village: getting there, buses from Jeonju Station and the bus terminal https://hanok.jeonju.go.kr/contents/map)
+4. Gyeonggijeon, the shrine for King Taejo's portrait, is open 09:00 to 18:00 from November to February, with last entry at 17:00. It stays open to 19:00 in spring and autumn and to 20:00 in summer. (checked 2026-12-11; source: Visit Jeonju: Gyeonggijeon opening hours and fees https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006001000&dataSid=10115)
+5. Entry is 3,000 won for adults, 2,000 won for teens and 1,000 won for children. It is free on the last Wednesday of each month and half price on the fourth Saturday. (checked 2026-12-11; source: Visit Jeonju: Gyeonggijeon opening hours and fees https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006001000&dataSid=10115)
+6. Free one-hour Gyeonggijeon tours in English, Chinese and Japanese start daily at 11:00 and 14:00 just inside the main gate. Groups under 20 need no booking, but the entry fee is extra. (checked 2026-12-11; source: Jeonju Hanok Village: free guided tours, times and languages https://hanok.jeonju.go.kr/contents/tour)
+
+Korean to show
+- 전동성당 가는 버스 어디서 타요? = Where do I catch the bus to Jeondong Cathedral?
+- 경기전 입장권 어른 두 장 주세요. = Two adult tickets for Gyeonggijeon, please.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
