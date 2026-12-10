@@ -871,6 +871,24 @@ Korean to show
 - 제 항공편도 여기서 탑승수속이 되나요? = Can I check in for my flight here?
 - 직통열차 승차권은 어디서 사요? = Where do I buy the Express train ticket?
 
+## Airport bus from Incheon: which number to your area
+URL: https://easymodekorea.com/incheon-airport-bus-to-seoul.html
+Last checked: 2026-12-11
+
+1. Find your area below, then buy the ticket at a bus ticket booth or machine in the arrivals hall: 17,000 won on buses 6001 to 6020, 18,000 won on 6103 and 6701 to 6705 (adults). (checked 2026-12-11; source: Incheon Airport: Bus Search, Seoul routes with fares, stops and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1504/subview.do)
+2. Myeongdong: bus 6015, stop 5 at Terminal 1 or B1-28 at Terminal 2; last bus 23:19 from Terminal 1. Bus 6001 also stops at Seoul Station, Myeong-dong Station and Dongdaemun DDP (stop 5 / B1-29, last 23:09). (checked 2026-12-11; source: Incheon Airport: Bus Search, Seoul routes with fares, stops and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1504/subview.do)
+3. Hongdae and Sinchon: bus 6002, stop 6 / B1-30, last 23:29. It goes on to Gwanghwamun (Four Seasons Hotel), Jongno and Dongdaemun Station. (checked 2026-12-11; source: Incheon Airport: Bus Search, Seoul routes with fares, stops and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1504/subview.do)
+4. City Hall, Gwanghwamun and Myeongdong hotels: bus 6701, stop 3 / B1-18, last 22:25. Itaewon, Namsan and Dongdaemun DDP: bus 6702, stop 3 / B1-18, last 23:05. (checked 2026-12-11; source: Incheon Airport: Bus Search, Seoul routes with fares, stops and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1504/subview.do)
+5. Gangnam Station and Yeoksam: bus 6020, stop 4 / B1-16, last 23:02. COEX and Samseong, nonstop: bus 6103, stop 7 / B1-21, last 23:30. Gangnam hotels to COEX: bus 6703, stop 3 / B1-19, last 22:55. (checked 2026-12-11; source: Incheon Airport: Bus Search, Seoul routes with fares, stops and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1504/subview.do)
+6. Jamsil Lotte World and Gwangnaru: bus 6705, stop 4 / B1-19, last 23:15. Yeouido: bus 6007, stop 6 / B1-27, last 22:54. (checked 2026-12-11; source: Incheon Airport: Bus Search, Seoul routes with fares, stops and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1504/subview.do)
+7. Where: at Terminal 1 the Seoul buses stop outside exits 3 to 7 on the 1st floor; at Terminal 2, in the Transportation Center on B1. The last buses above are from Terminal 1; at Terminal 2 they leave 20 minutes earlier. (checked 2026-12-11; source: Incheon Airport: Bus Search, Seoul routes with fares, stops and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1504/subview.do)
+
+Korean to show
+- 6015번 버스 어디서 타요? = Where do I catch bus 6015?
+- 공항버스 표 한 장 주세요. = One airport bus ticket, please.
+- 명동역에서 내려 주세요. = Please let me off at Myeong-dong Station.
+- 이 버스 홍대입구역 가요? = Does this bus go to Hongik University Station?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

@@ -48,12 +48,16 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "79784c7c3bbee748",
+"h": "897124179e69ddf0",
 "d": "2026-12-11"
 },
 "hosts.html": {
 "h": "6930a7151d11e9b0",
 "d": "2026-11-27"
+},
+"incheon-airport-bus-to-seoul.html": {
+"h": "de8ee2d72464969b",
+"d": "2026-12-11"
 },
 "incheon-airport-late-night-bus.html": {
 "h": "07151be58692cb8f",
@@ -116,7 +120,11 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "9ff92cbcb343b35a",
+"h": "63dfe4130317d218",
+"d": "2026-12-11"
+},
+"ja/incheon-airport-bus-to-seoul.html": {
+"h": "1497bb09382c3bae",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-late-night-bus.html": {
@@ -728,7 +736,11 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "5c4e1b5bdfd48b79",
+"h": "536c87ac1968569a",
+"d": "2026-12-11"
+},
+"vi/incheon-airport-bus-to-seoul.html": {
+"h": "afa2d757018f36e7",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-late-night-bus.html": {
@@ -1084,7 +1096,11 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "a856c4e64f51e1be",
+"h": "f3985c17fcb3f872",
+"d": "2026-12-11"
+},
+"zh-cn/incheon-airport-bus-to-seoul.html": {
+"h": "ce63a7c983a364ce",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-late-night-bus.html": {
@@ -1420,7 +1436,11 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "bffe9a56aae77ed0",
+"h": "6a5a71596045a9b3",
+"d": "2026-12-11"
+},
+"zh-tw/incheon-airport-bus-to-seoul.html": {
+"h": "9444bd97025d4481",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-late-night-bus.html": {
