@@ -116,7 +116,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "7a365646f0e728db",
+"h": "e24de6cd097a82d5",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -264,7 +264,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "0b4cf87781e9f9d3",
+"h": "1ee2b2050d8f65da",
 "d": "2026-12-11"
 },
 "ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -534,6 +534,10 @@
 "ja/restaurant-reservations.html": {
 "h": "394c91d4d9faa00e",
 "d": "2026-12-01"
+},
+"ja/seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
+"h": "5e6fa4161f8eb037",
+"d": "2026-12-11"
 },
 "ja/seoraksan-cable-car-tickets-bus.html": {
 "h": "ba9ad976fccce1ba",
@@ -895,6 +899,10 @@
 "h": "8ad4a905075ef2c6",
 "d": "2026-12-01"
 },
+"seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
+"h": "cf8b94ba4b04acf4",
+"d": "2026-12-11"
+},
 "seoraksan-cable-car-tickets-bus.html": {
 "h": "cf4de48bfebe5155",
 "d": "2026-12-11"
@@ -1120,7 +1128,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "425bef8dd2968580",
+"h": "5d4ebb0057a70db1",
 "d": "2026-12-11"
 },
 "vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1391,6 +1399,10 @@
 "h": "bd94d964c8d8a0b5",
 "d": "2026-12-01"
 },
+"vi/seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
+"h": "a609795fba2743af",
+"d": "2026-12-11"
+},
 "vi/seoraksan-cable-car-tickets-bus.html": {
 "h": "6379288bb5d3af35",
 "d": "2026-12-11"
@@ -1644,7 +1656,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "06e27c935f490af1",
+"h": "59309fd12b3343dc",
 "d": "2026-12-11"
 },
 "zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1915,6 +1927,10 @@
 "h": "185dfd7683a89cf9",
 "d": "2026-12-01"
 },
+"zh-cn/seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
+"h": "83a50da9ff449d16",
+"d": "2026-12-11"
+},
 "zh-cn/seoraksan-cable-car-tickets-bus.html": {
 "h": "abdcf7224a8c4926",
 "d": "2026-12-11"
@@ -2144,7 +2160,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "262caaf0def9b48c",
+"h": "7f1d5ddd4fcc3a8e",
 "d": "2026-12-11"
 },
 "zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -2414,6 +2430,10 @@
 "zh-tw/restaurant-reservations.html": {
 "h": "f876dddacd038ce3",
 "d": "2026-12-01"
+},
+"zh-tw/seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
+"h": "ddb3e1fdd750dc51",
+"d": "2026-12-11"
 },
 "zh-tw/seoraksan-cable-car-tickets-bus.html": {
 "h": "9fb5f616efbd373b",
