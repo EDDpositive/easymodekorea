@@ -1356,6 +1356,21 @@ Korean to show
 - 전동성당 가는 버스 어디서 타요? = Where do I catch the bus to Jeondong Cathedral?
 - 경기전 입장권 어른 두 장 주세요. = Two adult tickets for Gyeonggijeon, please.
 
+## Gangchon Rail Park rail bikes: Gimyujeong and Gapyeong times, prices and trains
+URL: https://easymodekorea.com/gangchon-rail-park-rail-bike-gimyujeong-gapyeong.html
+Last checked: 2026-12-11
+
+1. Book on the English site at least a day ahead: same-day online booking is not possible, and on-site tickets are first come, first served until sold out. Arrive 20 minutes early with your booking number. (checked 2026-12-11; source: Gangchon Rail Park (English): booking, same-day and on-site tickets https://en.railpark.co.kr/reserve/guide)
+2. The Gimyujeong rail bike leaves at 09:00, 10:00, 11:00, 12:00, 13:30, 14:30, 15:30, 16:30 and 17:30, and costs 40,000 won per 2-seat bike or 56,000 won per 4-seat bike. (checked 2026-12-11; source: Gangchon Rail Park: Gimyujeong rail bike times, prices and refunds https://www.railpark.co.kr/course/gimyujeong/schedule)
+3. It is one way: 6 km of pedalling through themed tunnels, then 2.5 km on the Romantic Train, then a free shuttle bus back to the start. (checked 2026-12-11; source: Gangchon Rail Park: Gimyujeong course, Romantic Train and free shuttle back https://www.railpark.co.kr/course/gimyujeong/intro)
+4. Take the Gyeongchun Line subway to Gimyujeong Station and walk 3 minutes. On the faster ITX-Cheongchun from Yongsan or Cheongnyangni, get off at Gangchon or Namchuncheon and change to the subway. (checked 2026-12-11; source: Gangchon Rail Park: getting to Gimyujeong https://www.railpark.co.kr/course/gimyujeong/map)
+5. The electric-assisted Gapyeong rail bike, in the town for Nami Island, leaves at 10:00, 11:30, 13:30, 15:00, 16:30 and 18:00, for 36,000 won (2 seats) or 48,000 won (4 seats). It runs 8 km out and back, about 10 minutes by taxi from Gapyeong Station. (checked 2026-12-11; source: Gangchon Rail Park: Gapyeong rail bike times and prices https://www.railpark.co.kr/course/gapyeong/schedule; Gangchon Rail Park: Gapyeong electric rail bike course https://www.railpark.co.kr/course/gapyeong/intro; Gangchon Rail Park: getting to Gapyeong https://www.railpark.co.kr/course/gapyeong/map)
+6. Cancel 3 or more days ahead for a full refund; 2 days before costs 20%, the day before 30%, and up to 1 hour before 50%. Dates cannot be changed, and bikes run in the rain. (checked 2026-12-11; source: Gangchon Rail Park: Gimyujeong rail bike times, prices and refunds https://www.railpark.co.kr/course/gimyujeong/schedule; Gangchon Rail Park (English): booking, same-day and on-site tickets https://en.railpark.co.kr/reserve/guide)
+
+Korean to show
+- 김유정 레일바이크 타는 곳이 어디예요? = Where do I board the Gimyujeong rail bike?
+- 셔틀버스는 어디서 타요? = Where do I catch the shuttle bus back?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
