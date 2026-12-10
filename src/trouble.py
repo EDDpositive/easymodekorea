@@ -31,6 +31,7 @@ SRC = {
     "icn_move": ("Incheon Airport: moving between terminals, shuttle bus and AREX (read 8 Dec 2026)", "https://airport.kr/ap_ko/997/subview.do"),
     "trinity": ("Korea JoongAng Daily: T'way Air flies as Trinity Airways from 10 Sep 2026 (31 Aug 2026)", "https://www.koreajoongangdaily.com/business/tway-air-to-operate-as-trinity-airways-from-sept-10/12851795"),
     "kasa27": ("Korea AeroSpace Administration: 2027 official calendar (29 Jun 2026)", "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474"),
+    "kasa26": ("Korea AeroSpace Administration: 2026 official calendar (30 Jun 2025)", "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156738544"),
     "korail26": ("Hankyung: KORAIL Seollal 2026 ticket sale (7 Jan 2026)", "https://www.hankyung.com/article/202601075989h"),
     "jad26": ("Korea JoongAng Daily: digital barriers for visitors (12 May 2026)", "https://www.koreajoongangdaily.com/business/declined-cards-reservation-hassles-digital-barriers-still-undermine-the-korea-travel-experience/12519453"),
     "palace26": ("Asia Business Daily: palaces free for Seollal 2026 (22 Jan 2026)", "https://view.asiae.co.kr/en/article/2026012209564811302"),
@@ -3140,6 +3141,14 @@ TX = {
 # Yearly holiday table. Update each December: dates from the official calendar, examples from the year just ended.
 A = lambda text, src: {"t": text, "src": src}
 ALERTS = [
+    {"id": "yearend-2026", "from": "2026-12-24", "to": "2027-01-01",
+     "title": t5("Christmas and New Year holidays", "クリスマスと年末年始", "聖誕節與新年假期", "圣诞节与新年假期", "Giáng sinh và Năm mới"),
+     "points": [
+         A(t5("Christmas Day (Friday 25 December 2026) and New Year's Day (Friday 1 January 2027) are public holidays. Government offices and banks are closed.", "クリスマス(2026年12月25日金)と元日(2027年1月1日金)は祝日です。官公庁と銀行は休みです。", "聖誕節(2026年12月25日週五)和元旦(2027年1月1日週五)是國定假日,公家機關和銀行休息。", "圣诞节(2026年12月25日周五)和元旦(2027年1月1日周五)是法定假日,政府机关和银行休息。", "Giáng sinh (thứ Sáu 25/12/2026) và Tết Dương lịch (thứ Sáu 1/1/2027) là ngày nghỉ lễ. Cơ quan nhà nước và ngân hàng đóng cửa."), ["kasa26", "kasa27"]),
+         A(t5("Myeongdong Cathedral's Christmas night Mass is at 23:00 on 24 December, a new time from 2026.", "明洞聖堂のクリスマス夜ミサは12月24日23:00(2026年からの新しい時間)。", "明洞聖堂聖誕夜彌撒在12月24日23:00(2026年起的新時間)。", "明洞圣堂圣诞夜弥撒在12月24日23:00(2026年起的新时间)。", "Thánh lễ đêm Giáng sinh ở Nhà thờ Myeongdong lúc 23:00 ngày 24/12, giờ mới từ năm 2026."), ["mds_xmas"]),
+         A(t5("Getting home late: from 17 to 31 December, last buses on 87 Seoul routes run until 01:00, except on Sundays and holidays.", "夜遅い帰り: 12月17日〜31日はソウルの87路線で最終バスが1:00まで(日曜・祝日を除く)。", "晚歸:12月17日到31日,首爾87條路線的末班公車延長到1:00(週日和國定假日除外)。", "晚归:12月17日到31日,首尔87条线路的末班公交延长到1:00(周日和法定假日除外)。", "Về muộn: từ 17 đến 31/12, xe buýt cuối của 87 tuyến ở Seoul chạy đến 01:00 (trừ Chủ nhật và ngày lễ)."), ["seoul_yearend"]),
+         A(t5("Sick during the holiday? Open clinics and pharmacies are listed on E-Gen, or call 119.", "連休中に体調を崩したら、開いている病院・薬局をE-Genで探すか、119に電話します。", "連假期間生病?有開的診所和藥局可以在E-Gen查,或打119。", "假期生病?开着的诊所和药店可以在E-Gen查,或拨打119。", "Ốm trong kỳ nghỉ? Phòng khám và hiệu thuốc đang mở có trên E-Gen, hoặc gọi 119."), ["egen"]),
+     ]},
     {"id": "seollal-2027", "from": "2027-02-06", "to": "2027-02-09",
      "title": t5("Seollal (Lunar New Year) holiday", "ソルラル(旧正月)連休", "春節(農曆新年)連假", "春节(农历新年)假期", "Kỳ nghỉ Seollal (Tết âm lịch)"),
      "points": [
