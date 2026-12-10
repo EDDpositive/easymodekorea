@@ -108,7 +108,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "364c34b06b191e17",
+"h": "163cd703df1de500",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -248,7 +248,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "7b734d5c9cd2d812",
+"h": "839108db54ce0999",
 "d": "2026-12-11"
 },
 "ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -509,6 +509,10 @@
 },
 "ja/seoraksan-cable-car-tickets-bus.html": {
 "h": "ba9ad976fccce1ba",
+"d": "2026-12-11"
+},
+"ja/seoul-city-tour-bus-tickets-timetable.html": {
+"h": "3433b4ff081152a9",
 "d": "2026-12-11"
 },
 "ja/seoul-palace-hours-tickets.html": {
@@ -839,6 +843,10 @@
 "h": "cf4de48bfebe5155",
 "d": "2026-12-11"
 },
+"seoul-city-tour-bus-tickets-timetable.html": {
+"h": "cff4f615be1b667f",
+"d": "2026-12-11"
+},
 "seoul-palace-hours-tickets.html": {
 "h": "922c00060659cb85",
 "d": "2026-12-11"
@@ -1036,7 +1044,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "ae1071a27fab5a03",
+"h": "841c557f997a81cf",
 "d": "2026-12-11"
 },
 "vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1299,6 +1307,10 @@
 "h": "6379288bb5d3af35",
 "d": "2026-12-11"
 },
+"vi/seoul-city-tour-bus-tickets-timetable.html": {
+"h": "d5dd236650513c7b",
+"d": "2026-12-11"
+},
 "vi/seoul-palace-hours-tickets.html": {
 "h": "74b5e632d02f8346",
 "d": "2026-12-11"
@@ -1516,7 +1528,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "9d0ca2b0817dc22d",
+"h": "ee8b6aaaef21c8ec",
 "d": "2026-12-11"
 },
 "zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1779,6 +1791,10 @@
 "h": "abdcf7224a8c4926",
 "d": "2026-12-11"
 },
+"zh-cn/seoul-city-tour-bus-tickets-timetable.html": {
+"h": "55c61f154ed52750",
+"d": "2026-12-11"
+},
 "zh-cn/seoul-palace-hours-tickets.html": {
 "h": "d8cebcaaab100334",
 "d": "2026-12-11"
@@ -1976,7 +1992,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "d6d0848b8c5c80c5",
+"h": "b92daeefa8adab3a",
 "d": "2026-12-11"
 },
 "zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -2237,6 +2253,10 @@
 },
 "zh-tw/seoraksan-cable-car-tickets-bus.html": {
 "h": "9fb5f616efbd373b",
+"d": "2026-12-11"
+},
+"zh-tw/seoul-city-tour-bus-tickets-timetable.html": {
+"h": "388aed33159ab8ba",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-palace-hours-tickets.html": {
