@@ -35,6 +35,10 @@
 "h": "07542036ecb1df16",
 "d": "2026-12-09"
 },
+"gimhae-airport-to-busan.html": {
+"h": "4caddf7b28d347a3",
+"d": "2026-12-10"
+},
 "gimpo-airport-to-seoul.html": {
 "h": "5859a72e648aa35d",
 "d": "2026-12-01"
@@ -44,7 +48,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "121334104edcb422",
+"h": "a1de27a33f655e30",
 "d": "2026-12-10"
 },
 "hosts.html": {
@@ -95,6 +99,10 @@
 "h": "3ad8a4600b39031e",
 "d": "2026-12-09"
 },
+"ja/gimhae-airport-to-busan.html": {
+"h": "0a39f75e60c904d5",
+"d": "2026-12-10"
+},
 "ja/gimpo-airport-to-seoul.html": {
 "h": "9173429f9350df47",
 "d": "2026-12-01"
@@ -104,7 +112,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "5eedfb82a8437291",
+"h": "363e242ef409f9d4",
 "d": "2026-12-10"
 },
 "ja/incheon-airport-terminal-1-or-2.html": {
@@ -691,6 +699,10 @@
 "h": "90a23155d839eced",
 "d": "2026-12-09"
 },
+"vi/gimhae-airport-to-busan.html": {
+"h": "e66fb40bdfe669c7",
+"d": "2026-12-10"
+},
 "vi/gimpo-airport-to-seoul.html": {
 "h": "fe3fbcb022b992d5",
 "d": "2026-12-01"
@@ -700,7 +712,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "b7d371835eb5184d",
+"h": "2bcccb76f08ecc5b",
 "d": "2026-12-10"
 },
 "vi/incheon-airport-terminal-1-or-2.html": {
@@ -1035,6 +1047,10 @@
 "h": "ccdadf591973d06d",
 "d": "2026-12-09"
 },
+"zh-cn/gimhae-airport-to-busan.html": {
+"h": "e2dcb59521829416",
+"d": "2026-12-10"
+},
 "zh-cn/gimpo-airport-to-seoul.html": {
 "h": "64818adb0945c46e",
 "d": "2026-12-01"
@@ -1044,7 +1060,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "0c4033e43b8746cc",
+"h": "aa1a7bb8d11dff60",
 "d": "2026-12-10"
 },
 "zh-cn/incheon-airport-terminal-1-or-2.html": {
@@ -1359,6 +1375,10 @@
 "h": "7f82456c7ebca8ea",
 "d": "2026-12-09"
 },
+"zh-tw/gimhae-airport-to-busan.html": {
+"h": "fd097d7f2c9c3584",
+"d": "2026-12-10"
+},
 "zh-tw/gimpo-airport-to-seoul.html": {
 "h": "0a9d6993ead00dd1",
 "d": "2026-12-01"
@@ -1368,7 +1388,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "d1556d21f5d99c60",
+"h": "57a46dddbfef9d6c",
 "d": "2026-12-10"
 },
 "zh-tw/incheon-airport-terminal-1-or-2.html": {
