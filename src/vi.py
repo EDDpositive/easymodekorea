@@ -365,7 +365,7 @@ VI = {
 "Is the KR Pass (Korail pass) worth it?": "KR Pass (thẻ tàu Korail) có đáng mua không?",
 "Is this train ticket for a reserved seat?": "Vé tàu này có chỗ ngồi chỉ định không?",
 "Seoul to Busan and the K-Tour Pass": "Seoul đi Busan và K-Tour Pass",
-"Seoul to Busan: KTX booking and the K-Tour Pass (2026)": "Từ Seoul đến Busan cho du khách: đặt vé KTX và K-Tour Pass (2026)",
+"Seoul to Busan by KTX (2026): 54,400 won, 2.5 hours, and the K-Tour Pass": "Từ Seoul đến Busan bằng KTX (2026): 54.400 won, 2,5 giờ và K-Tour Pass",
 "Busan is the most popular trip beyond Seoul. A pilot pass for foreign visitors, sold since 1 Oct 2026, bundles a free attraction and a discount on the trip there.": "Busan là điểm đến được ưa chuộng nhất ngoài Seoul. Một thẻ thí điểm cho du khách nước ngoài, bán từ 1/10/2026, gồm vé vào cửa miễn phí một điểm tham quan và giảm giá chuyến đi đến đó.",
 "Take the KTX and buy the K-Tour Pass online first. For 15,000 won it gives free entry to one Busan attraction and a discount on the trip there.": "Hãy đi KTX và mua trước K-Tour Pass trên mạng. Với 15.000 won, thẻ cho vào cửa miễn phí một điểm tham quan ở Busan và giảm giá chuyến đi đến đó.",
 "If the pass is sold out or off sale, a normal KTX ticket still gets you there. The official notice gave no end date for the pilot.": "Nếu thẻ hết hoặc ngừng bán, vé KTX thường vẫn đưa bạn đến Busan. Thông báo chính thức không ghi ngày kết thúc thí điểm.",
