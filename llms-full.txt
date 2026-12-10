@@ -1293,6 +1293,22 @@ Korean to show
 - 여권 있어요. 외국인 할인 돼요? = I have my passport. Can I get the foreigner discount?
 - 현장 접수 낚시터는 어디예요? = Where is the walk-in fishing area?
 
+## Incheon Airport free transit tour: who can join, where to sign up, courses
+URL: https://easymodekorea.com/incheon-airport-free-transit-tour-layover.html
+Last checked: 2026-12-11
+
+1. Foreign transit passengers with a layover of 24 hours or less can join free tours from Incheon Airport. Bring your passport, both boarding passes and a K-ETA if you need one. (checked 2026-12-11; source: Incheon Airport: Transit Tour guide https://www.airport.kr/ap_en/1469/subview.do)
+2. Register at least 30 minutes before the start at the Transit Tour desk, 1st floor after immigration: T1 desks 19 and 20 (gates 1 and 2), T2 desks 5 and 6 (exit 4). (checked 2026-12-11; source: Incheon Airport: Transit Tour guide https://www.airport.kr/ap_en/1469/subview.do)
+3. Booking on airport.kr is optional, and a sold-out tour may still have seats on arrival. Fewer than half the seats are sold online. (checked 2026-12-11; source: Incheon Airport: Transit Tour booking and course change https://www.airport.kr/ap_en/1472/subview.do)
+4. Gyeongbokgung and Insadong run 09:00 to 14:00, Tuesday to Sunday (Changdeokgung on Tuesdays); Hongdae 14:00 to 18:00 (Saturday to Tuesday); Sinpo Market 15:00 to 18:00. Most courses are free; a few charge a small entry fee. (checked 2026-12-11; source: Incheon Airport: Transit Tour courses https://www.airport.kr/ap_en/1471/subview.do)
+5. DMZ courses leave at 09:00: the Third Tunnel and Dora Observatory on Thursdays, Odusan and Imjingak on Wednesdays and Fridays, Aegibong on Mondays. (checked 2026-12-11; source: Incheon Airport: Transit Tour courses https://www.airport.kr/ap_en/1471/subview.do)
+6. Until 28 February 2027, the seagull ferry course is replaced by a Songdo course (Central Park, the writing museum and Hyundai Premium Outlet), 09:00 to 13:00. (checked 2026-12-11; source: Incheon Airport: Transit Tour booking and course change https://www.airport.kr/ap_en/1472/subview.do)
+7. Can't leave the airport? The K-Culture Zone in the T1 transit area (east wing, 4th floor) offers free hanbok try-ons and crafts, 09:00 to 20:00. (checked 2026-12-11; source: Incheon Airport: Transit Tour courses https://www.airport.kr/ap_en/1471/subview.do)
+
+Korean to show
+- 환승 투어 접수처가 어디예요? = Where is the Transit Tour desk?
+- 환승 투어 하고 싶어요. 여권과 탑승권이에요. = I'd like to join a transit tour. Here are my passport and boarding passes.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
