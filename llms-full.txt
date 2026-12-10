@@ -889,6 +889,23 @@ Korean to show
 - 명동역에서 내려 주세요. = Please let me off at Myeong-dong Station.
 - 이 버스 홍대입구역 가요? = Does this bus go to Hongik University Station?
 
+## Early flight from Incheon: first trains and night buses to the airport
+URL: https://easymodekorea.com/seoul-to-incheon-airport-early-morning.html
+Last checked: 2026-12-11
+
+1. First trains from Seoul Station (weekday timetable): all-stop at 05:20, 05:40 and 05:49, about an hour to the airport; the first Express leaves at 06:00 and takes about 43 minutes to Terminal 1, 51 to Terminal 2. (checked 2026-12-11; source: AREX: Seoul Station timetable toward the airport, weekdays (read 11 Dec 2026) https://www.airportrailroad.com/train/normal/info/010/0; AREX: Express fare and times (read 11 Dec 2026) https://www.airportrailroad.com/train/express/introduce)
+2. Need to be there earlier? Four night buses run to the airport. The times below are when each leaves its first stop, with the arrival at Terminal 1 in brackets; Terminal 2 is 15 to 20 minutes after that. (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do; Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026) https://www.airport.kr/ap_en/1510/subview.do)
+3. N6701 from Dongdaemun Design Plaza: 23:00 (00:20), 01:05 (02:25), 01:55 (03:15), 02:55 (04:15). N6002 from Cheongnyangni: 22:20 (23:50), 23:10 (00:40), 01:40 (03:10), 02:10 (03:40), 02:40 (04:10), 03:20 (04:50). (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do)
+4. N6000 from Gangnam Express Bus Terminal: 23:20 (00:30), 00:00 (01:10), 01:40 (02:50), 02:20 (03:30), 03:00 (04:10), 03:30 (04:40). N6703 from Gwangnaru Station: 22:20 (23:50), 23:00 (00:30), 01:10 (02:40), 01:50 (03:20), 02:35 (04:05), 03:15 (04:45). (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do)
+5. To board partway along a route, search the bus number in Naver Map and pick the stop nearest you; the bus passes there later than the times above. Adult fares: 17,000 won (N6000, N6002), 18,000 won (N6701, N6703). (checked 2026-12-11; source: Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026) https://www.airport.kr/ap_en/1507/subview.do; https://easymodekorea.com/maps.html)
+6. With a lot of luggage or a group, a taxi is the simple fallback; night surcharges apply until 04:00. Show the driver the card below. (checked 2026-12-11; source: Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026) https://www.airport.kr/ap_en/1514/subview.do; https://easymodekorea.com/taxi.html)
+
+Korean to show
+- 인천공항 가는 심야버스 정류장이 어디예요? = Where is the night bus stop for Incheon Airport?
+- 카드로 내도 돼요? = Can I pay by card?
+- 인천공항 1터미널로 가 주세요. = Please take me to Incheon Airport Terminal 1.
+- 인천공항 2터미널로 가 주세요. = Please take me to Incheon Airport Terminal 2.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
