@@ -983,6 +983,23 @@ Korean to show
 - 김해공항 국제선 가 주세요. = Gimhae Airport, international terminal, please.
 - 김해공항 국내선 가 주세요. = Gimhae Airport, domestic terminal, please.
 
+## Seoul subway last trains: weekdays and weekends
+URL: https://easymodekorea.com/seoul-subway-last-train.html
+Last checked: 2026-12-11
+
+1. On weekdays the last trains leave central stations as late as about 00:50. On Saturdays and Sundays they stop about an hour earlier, around 23:50. The first trains start around 05:30. (checked 2026-12-11; source: Seoul Metro Cyber Station: first and last trains for Hongik Univ., Gangnam, Euljiro 1-ga, Dongdaemun History & Culture Park and Myeong-dong (read 11 Dec 2026) https://www.seoulmetro.co.kr/en/cyberStation.do?menuIdx=352)
+2. Hongdae (Hongik Univ., Line 2): the last train that reaches Gangnam leaves at 00:15 on weekdays and 23:16 on Saturdays and Sundays. Toward Euljiro 1-ga (Myeongdong area): 00:49 and 23:49. (checked 2026-12-11; source: Seoul Metro Cyber Station: first and last trains for Hongik Univ., Gangnam, Euljiro 1-ga, Dongdaemun History & Culture Park and Myeong-dong (read 11 Dec 2026) https://www.seoulmetro.co.kr/en/cyberStation.do?menuIdx=352)
+3. Gangnam (Line 2): the last train that reaches Hongik University (Hongdae) leaves at 00:21 on weekdays and 23:24 on Saturdays and Sundays. (checked 2026-12-11; source: Seoul Metro Cyber Station: first and last trains for Hongik Univ., Gangnam, Euljiro 1-ga, Dongdaemun History & Culture Park and Myeong-dong (read 11 Dec 2026) https://www.seoulmetro.co.kr/en/cyberStation.do?menuIdx=352)
+4. Myeongdong (Line 4): the last train to Seoul Station leaves at 00:57 on weekdays and 23:57 on Saturdays and Sundays; toward Dongdaemun History & Culture Park, 00:50 and 23:48. To Hongdae, Line 2 from Euljiro 1-ga: 00:49 and 23:48. (checked 2026-12-11; source: Seoul Metro Cyber Station: first and last trains for Hongik Univ., Gangnam, Euljiro 1-ga, Dongdaemun History & Culture Park and Myeong-dong (read 11 Dec 2026) https://www.seoulmetro.co.kr/en/cyberStation.do?menuIdx=352)
+5. Dongdaemun History & Culture Park (Line 2): the last train that reaches Hongik Univ. leaves at 00:44 on weekdays and 23:43 on Saturdays and Sundays. (checked 2026-12-11; source: Seoul Metro Cyber Station: first and last trains for Hongik Univ., Gangnam, Euljiro 1-ga, Dongdaemun History & Culture Park and Myeong-dong (read 11 Dec 2026) https://www.seoulmetro.co.kr/en/cyberStation.do?menuIdx=352)
+6. Late trains often end part way, for example at Seongsu, Samseong or Sindorim on Line 2. Check the destination on the platform screen before you board; the times above are for trains that get there. (checked 2026-12-11; source: Seoul Metro Cyber Station: first and last trains for Hongik Univ., Gangnam, Euljiro 1-ga, Dongdaemun History & Culture Park and Myeong-dong (read 11 Dec 2026) https://www.seoulmetro.co.kr/en/cyberStation.do?menuIdx=352)
+
+Korean to show
+- 막차 몇 시예요? = What time is the last train?
+- 이 열차 홍대입구 가요? = Does this train go to Hongik Univ.?
+- 이 열차 강남 가요? = Does this train go to Gangnam?
+- 택시 타는 곳이 어디예요? = Where can I get a taxi?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
