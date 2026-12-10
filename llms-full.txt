@@ -1130,6 +1130,21 @@ Korean to show
 - 오늘 몇 시까지 해요? = How late are you open today?
 - 지금 바로 들어갈 수 있어요? = Can I go in right now?
 
+## Haeundae Blueline Park: Beach Train and Sky Capsule prices and hours
+URL: https://easymodekorea.com/haeundae-blueline-park-beach-train-sky-capsule.html
+Last checked: 2026-12-11
+
+1. Beach Train: one ride 10,000 won from Mipo or Songjeong (8,000 won from other stops), two rides 14,000 won, every stop 16,000 won; children 7,000, 11,000 or 13,000 won. Everyone must get off at the end stations, so a round trip needs the two-ride or every-stop ticket. (checked 2026-12-11; source: Haeundae Blueline Park: fares for the Beach Train, Sky Capsule and package (read 11 Dec 2026) https://www.bluelinepark.com/fare.do)
+2. The Sky Capsule (Mipo to Cheongsapo, about 30 minutes) is priced per capsule: 50,000 won for 2, 55,000 won for 3, 60,000 won for 4; with an every-stop train ticket it is 73,000, 92,000 or 111,000 won. (checked 2026-12-11; source: Haeundae Blueline Park: fares for the Beach Train, Sky Capsule and package (read 11 Dec 2026) https://www.bluelinepark.com/fare.do; Haeundae Blueline Park: Sky Capsule operating hours by season (read 11 Dec 2026) https://www.bluelinepark.com/skyCapsuleTime.do)
+3. From November to February the train runs 09:00 to 19:00 and the Sky Capsule 08:30 to 18:00; both run in rain but stop in storms, and hours get longer from March. (checked 2026-12-11; source: Haeundae Blueline Park: Beach Train operating hours by season (read 11 Dec 2026) https://www.bluelinepark.com/beachTramTime.do; Haeundae Blueline Park: Sky Capsule operating hours by season (read 11 Dec 2026) https://www.bluelinepark.com/skyCapsuleTime.do)
+4. To reach Mipo, walk about 800 m (10 to 15 minutes) from Jung-dong Station exit 7 on Line 2, or take express bus 1003 from Busan Station, Jagalchi or Nampo; Songjeong station is about 800 m from Songjeong Station exit 2 on the Donghae Line. (checked 2026-12-11; source: Haeundae Blueline Park: directions to Mipo, Cheongsapo and Songjeong stations (read 11 Dec 2026) https://www.bluelinepark.com/mapList.do)
+
+Korean to show
+- 해변열차 모든역 탑승권 두 장 주세요. = Two every-stop Beach Train tickets, please.
+- 스카이캡슐 2인승 몇 시 표 있어요? = What times are left for a 2-person Sky Capsule?
+- 미포 정거장은 어느 쪽이에요? = Which way is Mipo station?
+- 1003번 버스 어디서 타요? = Where do I catch bus 1003?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
