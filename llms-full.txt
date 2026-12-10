@@ -1623,6 +1623,20 @@ Korean to show
 - 케이블카 왕복표 주세요. = A round-trip cable car ticket, please.
 - 크리스탈 캐빈 기다리는 시간이 얼마나 돼요? = How long is the wait for a Crystal cabin?
 
+## BUSAN X the SKY in Haeundae: hours, tickets and entry times
+URL: https://easymodekorea.com/busan-x-the-sky-observatory-tickets-hours.html
+Last checked: 2026-12-11
+
+1. BUSAN X the SKY is open every day from 10:00 to 21:00, and the last tickets on site are sold at 20:30. (checked 2026-12-11; source: BUSAN X the SKY (official site): hours, fares, timed tickets, 99th-floor Starbucks inside, directions https://www.busanxthesky.com/xthesky/xthesky.php)
+2. Tickets are 29,000 won for ages 13 and up and 26,000 won for children aged 3 to 12 and people 65 and over (bring ID), and under-3s go free. (checked 2026-12-11; source: BUSAN X the SKY (official site): hours, fares, timed tickets, 99th-floor Starbucks inside, directions https://www.busanxthesky.com/xthesky/xthesky.php)
+3. Each ticket is printed with a date and entry time, you can only go up at that time, and you cannot leave and come back on the same ticket. (checked 2026-12-11; source: BUSAN X the SKY (official site): hours, fares, timed tickets, 99th-floor Starbucks inside, directions https://www.busanxthesky.com/xthesky/xthesky.php)
+4. The Starbucks on the 99th floor is inside the observatory, so you need an entry ticket to buy a coffee there. (checked 2026-12-11; source: BUSAN X the SKY (official site): hours, fares, timed tickets, 99th-floor Starbucks inside, directions https://www.busanxthesky.com/xthesky/xthesky.php)
+5. Walk along Haeundae Beach toward Mipo, or take Line 2 to Jung-dong or Haeundae Station, to the LCT Landmark Tower at 30 Dalmaji-gil. (checked 2026-12-11; source: BUSAN X the SKY (official site): hours, fares, timed tickets, 99th-floor Starbucks inside, directions https://www.busanxthesky.com/xthesky/xthesky.php)
+
+Korean to show
+- 지금 바로 입장할 수 있는 표 있어요? = Do you have tickets for entry right now?
+- 어른 두 명, 어린이 한 명이요. = Two adults and one child, please.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
