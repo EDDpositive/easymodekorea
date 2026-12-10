@@ -1652,6 +1652,20 @@ Korean to show
 - 오늘 운휴하는 놀이기구가 있어요? = Are any rides closed today?
 - 애프터3 표 두 장 주세요. = Two After3 tickets, please.
 
+## Gwangmyeong Cave near Seoul: hours, tickets and buses
+URL: https://easymodekorea.com/gwangmyeong-cave-tickets-hours-bus.html
+Last checked: 2026-12-11
+
+1. Gwangmyeong Cave is open 09:00 to 18:00 with last entry at 17:00, and it is closed every Monday. (checked 2026-12-11; source: Gwangmyeong Cave (Gwangmyeong City): hours, Monday closing, fares from 1 Jan 2024, visit time https://www.gm.go.kr/cv/gc/CVGC_14000.jsp)
+2. Entry is 10,000 won for adults, 5,000 won for teenagers and 3,000 won for children and people 65 and over, and under-3s go free. (checked 2026-12-11; source: Gwangmyeong Cave (Gwangmyeong City): hours, Monday closing, fares from 1 Jan 2024, visit time https://www.gm.go.kr/cv/gc/CVGC_14000.jsp)
+3. Visitors from outside Gwangmyeong get a 3,000 won paper voucher in the city's local currency with each adult ticket, so ask for it at the counter. (checked 2026-12-11; source: Gwangmyeong Cave notice (17 Nov 2026): paper local-currency voucher with adult tickets, 3,000 won for non-residents https://www.gm.go.kr/cv/user/bbs/BD_selectBbs.do?q_bbsCode=1005&q_bbscttSn=20261117143223100)
+4. The visit takes 30 to 90 minutes, and you must go in at least an hour before closing. (checked 2026-12-11; source: Gwangmyeong Cave (Gwangmyeong City): hours, Monday closing, fares from 1 Jan 2024, visit time https://www.gm.go.kr/cv/gc/CVGC_14000.jsp)
+5. From KTX Gwangmyeong Station exit 8, bus 77 goes to the Gwangmyeong Cave terminus, or take bus 17 from Cheolsan Station (Line 7) exit 2. (checked 2026-12-11; source: Gwangmyeong Cave: directions by subway, KTX and bus https://www.gm.go.kr/cv/gc/CVGC_16000.jsp)
+
+Korean to show
+- 지역화폐도 주세요. = May I have the local-currency voucher too?
+- 광명역 가는 77번 버스는 어디서 타요? = Where do I catch bus 77 to Gwangmyeong Station?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

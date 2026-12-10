@@ -103,6 +103,10 @@
 "h": "53bc10d877c077eb",
 "d": "2026-12-11"
 },
+"gwangmyeong-cave-tickets-hours-bus.html": {
+"h": "2abbbf591b406577",
+"d": "2026-12-11"
+},
 "gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "5d80d52067288ae0",
 "d": "2026-12-11"
@@ -124,7 +128,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "1e562fc01cbbf60e",
+"h": "b2767744059e3946",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -263,6 +267,10 @@
 "h": "fdfc8d29f654c022",
 "d": "2026-12-11"
 },
+"ja/gwangmyeong-cave-tickets-hours-bus.html": {
+"h": "f880e08223fefd1f",
+"d": "2026-12-11"
+},
 "ja/gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "b46eac76e172b176",
 "d": "2026-12-11"
@@ -284,7 +292,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "ac21f3551bd4ef64",
+"h": "ac861f58ec1bf8f2",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -1179,6 +1187,10 @@
 "h": "08098471112557bb",
 "d": "2026-12-11"
 },
+"vi/gwangmyeong-cave-tickets-hours-bus.html": {
+"h": "afacd53218efecd3",
+"d": "2026-12-11"
+},
 "vi/gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "36369f0acd9400d8",
 "d": "2026-12-11"
@@ -1200,7 +1212,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "0a90170e78af6d22",
+"h": "053d46e3587c9fd0",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1739,6 +1751,10 @@
 "h": "e9b7e55b398f2831",
 "d": "2026-12-11"
 },
+"zh-cn/gwangmyeong-cave-tickets-hours-bus.html": {
+"h": "d9f1bad9d2528865",
+"d": "2026-12-11"
+},
 "zh-cn/gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "70dc6e874bb6ff40",
 "d": "2026-12-11"
@@ -1760,7 +1776,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "8da09cd5ab7120b9",
+"h": "f5afba8b7c4dd48e",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2275,6 +2291,10 @@
 "h": "43e0470bf3477720",
 "d": "2026-12-11"
 },
+"zh-tw/gwangmyeong-cave-tickets-hours-bus.html": {
+"h": "8ffc59cc5d9269ab",
+"d": "2026-12-11"
+},
 "zh-tw/gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "c92472c85b26ab89",
 "d": "2026-12-11"
@@ -2296,7 +2316,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "e13a22cfe4a22de0",
+"h": "ab221072f597ac6e",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {

@@ -216,6 +216,9 @@ SRC = {
     "lwb_closed": ("Lotte World Adventure Busan: daily hours, ride closures and weather rules", "https://adventurebusan.lotteworld.com/usage-guide/service/closed"),
     "lwb_season": ("Lotte World Adventure Busan: season contents (fireworks with Glorry Lights to 26 Dec 2026)", "https://adventurebusan.lotteworld.com/enjoy/season-contents/list"),
     "lwb_way": ("Lotte World Adventure Busan: directions by bus", "https://adventurebusan.lotteworld.com/usage-guide/service/location"),
+    "gmc_info": ("Gwangmyeong Cave (Gwangmyeong City): hours, Monday closing, fares from 1 Jan 2024, visit time", "https://www.gm.go.kr/cv/gc/CVGC_14000.jsp"),
+    "gmc_voucher": ("Gwangmyeong Cave notice (17 Nov 2026): paper local-currency voucher with adult tickets, 3,000 won for non-residents", "https://www.gm.go.kr/cv/user/bbs/BD_selectBbs.do?q_bbsCode=1005&q_bbscttSn=20261117143223100"),
+    "gmc_way": ("Gwangmyeong Cave: directions by subway, KTX and bus", "https://www.gm.go.kr/cv/gc/CVGC_16000.jsp"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3030,6 +3033,47 @@ FLOWS += [
          C("오늘 운휴하는 놀이기구가 있어요?", "Are any rides closed today?", "今日運休のアトラクションはありますか?", "今天有停駛的設施嗎?", "今天有停运的设施吗?", "Hôm nay có trò nào tạm ngưng không?"),
          C("애프터3 표 두 장 주세요.", "Two After3 tickets, please.", "After3チケットを2枚ください。", "請給我兩張After3票。", "请给我两张After3票。", "Cho tôi hai vé After3."),
      ]},
+    {"id": "gmcave", "slug": "gwangmyeong-cave-tickets-hours-bus", "icon": "transit",
+     "title": t5("Gwangmyeong Cave near Seoul: hours, tickets and buses", "ソウル近郊・光明洞窟: 時間・料金・バス", "首爾近郊光明洞窟:時間、門票與公車", "首尔近郊光明洞窟:时间、门票与公交", "Hang Gwangmyeong gần Seoul: giờ, vé và xe buýt"),
+     "seo": t5("Gwangmyeong Cave 2026: 09:00 to 18:00, last entry 17:00, closed Mondays, adults 10,000 won with a 3,000 won local voucher, bus 77 from KTX Gwangmyeong", "光明洞窟2026: 9:00〜18:00、最終入場17:00、月曜休み、大人10,000ウォン(3,000ウォン地域通貨付き)、KTX光明駅から77番", "光明洞窟2026:9:00到18:00、最後入場17:00、週一休、成人10,000韓元(送3,000韓元地區貨幣)、KTX光明站搭77路", "光明洞窟2026:9:00到18:00、最后入场17:00、周一休、成人10,000韩元(送3,000韩元地区货币)、KTX光明站坐77路", "Hang Gwangmyeong 2026: 09:00 đến 18:00, vào lần cuối 17:00, nghỉ thứ Hai, người lớn 10.000 won kèm phiếu 3.000 won, xe 77 từ KTX Gwangmyeong"),
+     "lede": t5("Old gold mine turned cave park, indoors all year.", "金鉱跡を生かした洞窟テーマパーク、一年中屋内。", "由舊金礦改建的洞窟樂園,全年室內。", "由旧金矿改建的洞窟乐园,全年室内。", "Mỏ vàng cũ thành công viên hang động, trong nhà quanh năm."),
+     "steps": [
+         S(t5("Gwangmyeong Cave is open 09:00 to 18:00 with last entry at 17:00, and it is closed every Monday.",
+              "光明洞窟は9:00〜18:00(最終入場17:00)、毎週月曜休み。",
+              "光明洞窟開放9:00到18:00(最後入場17:00),每週一休息。",
+              "光明洞窟开放9:00到18:00(最后入场17:00),每周一休息。",
+              "Hang Gwangmyeong mở 09:00 đến 18:00 (vào cửa lần cuối 17:00), nghỉ mỗi thứ Hai."),
+           ["gmc_info"], "2026-12-11"),
+         S(t5("Entry is 10,000 won for adults, 5,000 won for teenagers and 3,000 won for children and people 65 and over, and under-3s go free.",
+              "入場料は大人10,000ウォン、青少年5,000ウォン、子どもと65歳以上3,000ウォン、3歳未満無料。",
+              "門票成人10,000韓元,青少年5,000韓元,兒童和65歲以上3,000韓元,未滿3歲免費。",
+              "门票成人10,000韩元,青少年5,000韩元,儿童和65岁以上3,000韩元,未满3岁免费。",
+              "Vé vào 10.000 won người lớn, 5.000 won thiếu niên, 3.000 won trẻ em và người từ 65 tuổi, dưới 3 tuổi miễn phí."),
+           ["gmc_info"], "2026-12-11"),
+         S(t5("Visitors from outside Gwangmyeong get a 3,000 won paper voucher in the city's local currency with each adult ticket, so ask for it at the counter.",
+              "市外の人は大人券1枚につき3,000ウォン分の紙の地域通貨がもらえるので窓口で受け取りを。",
+              "光明市以外的遊客每買一張成人票可拿到3,000韓元的紙本地區貨幣,記得在售票處領取。",
+              "光明市以外的游客每买一张成人票可拿到3,000韩元的纸质地区货币,记得在售票处领取。",
+              "Khách ngoài Gwangmyeong được tặng phiếu tiền địa phương bằng giấy trị giá 3.000 won cho mỗi vé người lớn, hãy hỏi lấy ở quầy vé."),
+           ["gmc_voucher"], "2026-12-11"),
+         S(t5("The visit takes 30 to 90 minutes, and you must go in at least an hour before closing.",
+              "見学は30〜90分、閉場1時間前までに入場。",
+              "參觀約30到90分鐘,關門前1小時要入場。",
+              "参观约30到90分钟,关门前1小时要入场。",
+              "Tham quan mất 30 đến 90 phút, phải vào trước giờ đóng cửa ít nhất 1 tiếng."),
+           ["gmc_info"], "2026-12-11"),
+         S(t5("From KTX Gwangmyeong Station exit 8, bus 77 goes to the Gwangmyeong Cave terminus, or take bus 17 from Cheolsan Station (Line 7) exit 2.",
+              "KTX光明駅8番出口から77番バスで終点「光明洞窟」へ、または地下鉄7号線鉄山駅2番出口から17番バス。",
+              "從KTX光明站8號出口搭77路公車到終點「光明洞窟」,或從7號線鐵山站2號出口搭17路。",
+              "从KTX光明站8号出口坐77路公交到终点“光明洞窟”,或从7号线铁山站2号出口坐17路。",
+              "Từ ga KTX Gwangmyeong lối ra 8, xe buýt 77 đến trạm cuối Gwangmyeong Cave, hoặc đi xe 17 từ ga Cheolsan (tuyến 7) lối ra 2."),
+           ["gmc_way"], "2026-12-11"),
+     ],
+     "go": [("suwon-hwaseong-fortress-tickets-bus", t5("Suwon Hwaseong: free walls, palace tickets and buses from Seoul", "水原華城: 無料の城壁、行宮の料金、ソウルからのバス", "水原華城:免費城牆、行宮門票與首爾出發的公車", "水原华城:免费城墙、行宫门票与首尔出发的公交", "Pháo đài Hwaseong Suwon: tường thành miễn phí, vé cung và xe buýt từ Seoul")), ("korean-folk-village-tickets-hours-bus", t5("Korean Folk Village: foreigner price, hours and buses from Seoul", "韓国民俗村: 外国人料金・営業時間・ソウルからのバス", "韓國民俗村:外國人票價、營業時間與首爾出發的公車", "韩国民俗村:外国人票价、营业时间与首尔出发的公交", "Làng dân gian Hàn Quốc: giá cho người nước ngoài, giờ mở và xe buýt từ Seoul"))],
+     "cards": [
+         C("지역화폐도 주세요.", "May I have the local-currency voucher too?", "地域通貨ももらえますか?", "也請給我地區貨幣。", "也请给我地区货币。", "Cho tôi cả phiếu tiền địa phương nhé."),
+         C("광명역 가는 77번 버스는 어디서 타요?", "Where do I catch bus 77 to Gwangmyeong Station?", "光明駅行きの77番バスはどこで乗りますか?", "往光明站的77路公車在哪裡搭?", "去光明站的77路公交在哪里坐?", "Bắt xe 77 về ga Gwangmyeong ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3259,7 +3303,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
