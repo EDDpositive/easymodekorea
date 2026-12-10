@@ -1034,6 +1034,21 @@ Korean to show
 - 남이섬 표 한 장 주세요. = One ticket to Nami Island, please.
 - 마지막 배가 몇 시예요? = What time is the last boat?
 
+## Seoul to Everland by bus or EverLine
+URL: https://easymodekorea.com/seoul-to-everland.html
+Last checked: 2026-12-11
+
+1. Take bus 5002 from Gangnam (it also stops at Sinnonhyeon and Yangjae), or bus 4105 from Myeongdong or Seoul Station (via Sungnyemun and Haebangchon). (checked 2026-12-11; source: Everland: public transport, buses from Seoul, EverLine hours and the free shuttle (read 11 Dec 2026) https://www.everland.com/everland/information/traffic?tab=public)
+2. Take bus 5700 from Jamsil or Gangbyeon (via Songpa and Suseo), or bus 1500-2 from Sadang (via Nambu Bus Terminal, Pangyo and Seohyeon). (checked 2026-12-11; source: Everland: public transport, buses from Seoul, EverLine hours and the free shuttle (read 11 Dec 2026) https://www.everland.com/everland/information/traffic?tab=public)
+3. By rail: take the Suin-Bundang Line to Giheung, then the EverLine light rail (05:30 to 23:30) to its last stop, Jeondae·Everland. (checked 2026-12-11; source: Everland: public transport, buses from Seoul, EverLine hours and the free shuttle (read 11 Dec 2026) https://www.everland.com/everland/information/traffic?tab=public)
+4. From the last EverLine stop, a free shuttle bus goes to Everland and Caribbean Bay every 5 to 10 minutes, from 07:30 until one hour after the park closes. (checked 2026-12-11; source: Everland: public transport, buses from Seoul, EverLine hours and the free shuttle (read 11 Dec 2026) https://www.everland.com/everland/information/traffic?tab=public)
+
+Korean to show
+- 이 버스 에버랜드 가요? = Does this bus go to Everland?
+- 에버랜드에서 내려 주세요. = Please let me off at Everland.
+- 에버라인 타는 곳이 어디예요? = Where is the EverLine platform?
+- 에버랜드 셔틀버스 어디서 타요? = Where is the Everland shuttle bus?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

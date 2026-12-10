@@ -72,6 +72,7 @@ SRC = {
     "nami_fee": ("Nami Island: admission fees, round-trip ferry included (read 11 Dec 2026)", "https://www.namisum.com/276"),
     "nami_ferry": ("Nami Island: ferry times and intervals (read 11 Dec 2026)", "https://www.namisum.com/275"),
     "nami_way": ("Nami Island: how to get here, trains to Gapyeong, bus 10-4, Seoul shuttle bus times (read 11 Dec 2026)", "https://www.namisum.com/277"),
+    "everland_way": ("Everland: public transport, buses from Seoul, EverLine hours and the free shuttle (read 11 Dec 2026)", "https://www.everland.com/everland/information/traffic?tab=public"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -1052,6 +1053,44 @@ FLOWS += [
          C("남이섬 표 한 장 주세요.", "One ticket to Nami Island, please.", "南怡島のチケットを1枚ください。", "請給我一張南怡島門票。", "请给我一张南怡岛门票。", "Cho tôi một vé đảo Nami."),
          C("마지막 배가 몇 시예요?", "What time is the last boat?", "最終の船は何時ですか?", "最後一班船幾點?", "最后一班船几点?", "Chuyến phà cuối lúc mấy giờ?"),
      ]},
+    {"id": "everland", "slug": "seoul-to-everland", "icon": "transit",
+     "title": t5("Seoul to Everland by bus or EverLine", "ソウルからエバーランドへ: バスかエバーライン", "從首爾到愛寶樂園:公車或愛寶線", "从首尔到爱宝乐园:公交或爱宝线", "Từ Seoul đến Everland bằng xe buýt hay EverLine"),
+     "seo": t5("Seoul to Everland (2026): bus 5002 from Gangnam, 4105 from Myeongdong, EverLine and free shuttle", "ソウルからエバーランドへ(2026年): 江南から5002番、明洞から4105番、エバーラインと無料シャトル", "首爾到愛寶樂園(2026):江南5002路、明洞4105路、愛寶線與免費接駁車", "首尔到爱宝乐园(2026):江南5002路、明洞4105路、爱宝线与免费接驳车", "Seoul đến Everland (2026): xe buýt 5002 từ Gangnam, 4105 từ Myeongdong, EverLine và xe đưa đón miễn phí"),
+     "lede": t5("Which bus from your area, or the train and free shuttle.", "エリア別のバス、または電車と無料シャトル。", "依所在區域選公車,或搭鐵路加免費接駁車。", "按所在区域选公交,或坐轨道交通加免费接驳车。", "Xe buýt theo khu bạn ở, hoặc tàu và xe đưa đón miễn phí."),
+     "go": [("tmoney-subway-bus", t5("T-money: subway and bus fares", "T-money: 地下鉄とバスの運賃", "T-money:地鐵與公車票價", "T-money:地铁与公交票价", "T-money: giá tàu điện và xe buýt")),
+            ("seoul-subway-last-train", t5("Seoul subway last trains: weekdays and weekends", "ソウル地下鉄の終電: 平日と土日", "首爾地鐵末班車:平日與週末", "首尔地铁末班车:平日与周末", "Chuyến tàu điện cuối ở Seoul: ngày thường và cuối tuần"))],
+     "steps": [
+         S(t5("Take bus 5002 from Gangnam (it also stops at Sinnonhyeon and Yangjae), or bus 4105 from Myeongdong or Seoul Station (via Sungnyemun and Haebangchon).",
+              "江南からは5002番バス(新論峴・良才にも停車)、明洞・ソウル駅からは4105番バス(崇礼門・解放村経由)。",
+              "從江南搭5002路公車(新論峴、良才也停),從明洞或首爾站搭4105路(經崇禮門、解放村)。",
+              "从江南坐5002路公交(新论岘、良才也停),从明洞或首尔站坐4105路(经崇礼门、解放村)。",
+              "Đi xe buýt 5002 từ Gangnam (cũng dừng ở Sinnonhyeon và Yangjae), hoặc xe buýt 4105 từ Myeongdong hay ga Seoul (qua Sungnyemun và Haebangchon)."),
+           ["everland_way"], "2026-12-11"),
+         S(t5("Take bus 5700 from Jamsil or Gangbyeon (via Songpa and Suseo), or bus 1500-2 from Sadang (via Nambu Bus Terminal, Pangyo and Seohyeon).",
+              "蚕室・江辺からは5700番バス(松坡・水西経由)、舎堂からは1500-2番バス(南部ターミナル・板橋・書峴経由)。",
+              "從蠶室或江邊搭5700路(經松坡、水西),從舍堂搭1500-2路(經南部客運站、板橋、書峴)。",
+              "从蚕室或江边坐5700路(经松坡、水西),从舍堂坐1500-2路(经南部客运站、板桥、书岘)。",
+              "Đi xe buýt 5700 từ Jamsil hay Gangbyeon (qua Songpa và Suseo), hoặc xe buýt 1500-2 từ Sadang (qua bến xe Nambu, Pangyo và Seohyeon)."),
+           ["everland_way"], "2026-12-11"),
+         S(t5("By rail: take the Suin-Bundang Line to Giheung, then the EverLine light rail (05:30 to 23:30) to its last stop, Jeondae·Everland.",
+              "電車なら: 水仁・盆唐線で器興へ、そこからエバーライン(軽電鉄、05:30〜23:30)で終点の前垈・エバーランドへ。",
+              "搭鐵路:搭水仁盆唐線到器興,再轉愛寶線輕軌(05:30到23:30)坐到終點前垈・愛寶樂園站。",
+              "坐轨道交通:坐水仁盆唐线到器兴,再换爱宝线轻轨(05:30到23:30)坐到终点前垈・爱宝乐园站。",
+              "Đi tàu: tuyến Suin-Bundang đến Giheung, rồi tàu điện nhẹ EverLine (05:30 đến 23:30) đến ga cuối Jeondae·Everland."),
+           ["everland_way"], "2026-12-11"),
+         S(t5("From the last EverLine stop, a free shuttle bus goes to Everland and Caribbean Bay every 5 to 10 minutes, from 07:30 until one hour after the park closes.",
+              "エバーラインの終点から、エバーランドとカリビアンベイへ無料シャトルバスが5〜10分おき、07:30から閉園の1時間後まで。",
+              "從愛寶線終點站有免費接駁車到愛寶樂園和加勒比海灣,每5到10分鐘一班,07:30開到閉園後1小時。",
+              "从爱宝线终点站有免费接驳车到爱宝乐园和加勒比海湾,每5到10分钟一班,07:30开到闭园后1小时。",
+              "Từ ga cuối EverLine có xe buýt đưa đón miễn phí đến Everland và Caribbean Bay, 5 đến 10 phút một chuyến, từ 07:30 đến một tiếng sau khi công viên đóng cửa."),
+           ["everland_way"], "2026-12-11"),
+     ],
+     "cards": [
+         C("이 버스 에버랜드 가요?", "Does this bus go to Everland?", "このバスはエバーランドに行きますか?", "這班公車有到愛寶樂園嗎?", "这班公交到爱宝乐园吗?", "Xe buýt này có đến Everland không?"),
+         C("에버랜드에서 내려 주세요.", "Please let me off at Everland.", "エバーランドで降ろしてください。", "請在愛寶樂園讓我下車。", "请在爱宝乐园让我下车。", "Cho tôi xuống ở Everland."),
+         C("에버라인 타는 곳이 어디예요?", "Where is the EverLine platform?", "エバーラインの乗り場はどこですか?", "愛寶線在哪裡搭?", "爱宝线在哪里坐?", "Lên EverLine ở đâu?"),
+         C("에버랜드 셔틀버스 어디서 타요?", "Where is the Everland shuttle bus?", "エバーランドのシャトルバスはどこですか?", "愛寶樂園接駁車在哪裡搭?", "爱宝乐园接驳车在哪里坐?", "Xe đưa đón Everland đón ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -1279,7 +1318,7 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "nami", "jejuair")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "nami", "everland", "jejuair")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
