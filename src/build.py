@@ -560,6 +560,10 @@ RELATED = {
     "jeju": ["gimpo", "taxi", "cash"],
     "transitpass": ["transit", "airport", "maps"],
 }
+# Help pages (trouble.py flows) listed first under a guide's related links, so a searcher who lands on the guide finds the step-by-step page.
+GUIDE_FLOWS = {"airport": ["icnbus", "icnnight", "icnearly"], "busan": ["gimhae"], "jeju": ["jejuair"], "entry": ["ketaweb", "ses", "customs"],
+               "transit": ["train"], "luggage": ["citycheckin"], "power": ["powerbank"], "taxi": ["taxi"], "cash": ["card"]}
+assert all(f in {x["id"] for x in TR.FLOWS} for fs in GUIDE_FLOWS.values() for f in fs)
 
 
 def fmt_date(iso, lang):
@@ -613,7 +617,9 @@ def build_topic(lang, t):
     srcs = "".join(f'<li><a href="{e(u)}" rel="noopener" target="_blank">{e(n)}</a></li>' for n, u in t["sources"])
     others = "".join(f'<a href="{o["slug"]}.html">{e(o["short"])}</a>' for o in task_list(lang) if o["id"] != t["id"])
     slug_of = {tid: sl for tid, sl, _ in TASK_META}
-    related = "".join(f'<li><a href="{slug_of[r]}.html">{e(QUESTION[lang][r])}</a></li>' for r in RELATED.get(t["id"], []))
+    flow_of = {f["id"]: f for f in TR.FLOWS}
+    related = "".join(f'<li><a href="{flow_of[i]["slug"]}.html">{e(flow_of[i]["title"][lang])}</a></li>' for i in GUIDE_FLOWS.get(t["id"], []))
+    related += "".join(f'<li><a href="{slug_of[r]}.html">{e(QUESTION[lang][r])}</a></li>' for r in RELATED.get(t["id"], []))
     deep, faq_extra = deep_html(lang, t["id"])
     body = f"""
 <a class="skip" href="#answer">{e(H['skip'])}</a>
