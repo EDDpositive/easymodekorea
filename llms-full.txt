@@ -1261,6 +1261,22 @@ Korean to show
 - 오늘 케이블카 운행해요? = Is the cable car running today?
 - 7번 버스 어디서 타요? = Where do I catch bus 7?
 
+## Bulguksa and Seokguram by bus: free entry, hours and bus 10 or 12
+URL: https://easymodekorea.com/gyeongju-bulguksa-seokguram-bus-hours.html
+Last checked: 2026-12-11
+
+1. Bulguksa and Seokguram are free (since 4 May 2023) and open daily; from November to January, entry is 09:00 to 17:00 (17:30 in February and October, 18:00 from March to September). (checked 2026-12-11; source: Bulguksa Temple: free admission since 4 May 2023, opening hours by month https://www.bulguksa.or.kr/bbs/content.php?co_id=application; Seokguram Grotto: free admission, hours by month, weather closures https://www.seokguram.org/bbs/content.php?co_id=price)
+2. From the Gyeongju bus terminal, bus 10 runs every 20 minutes or so (06:00 to 21:40) past Cheomseongdae and Bomun Lake to Bulguksa in 35 to 45 minutes; bus 11 goes there too. (checked 2026-12-11; source: Gyeongju City tourism: bus 10 route, times, every 20 minutes, city bus fares and transfers https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4726&; Seokguram Grotto: buses 10, 11 and 700 to Bulguksa, bus 12 to Seokguram, return on the hour https://www.seokguram.org/bbs/content.php?co_id=map)
+3. From Gyeongju Station (KTX, once Singyeongju), bus 700 runs to Bulguksa only a few times a day: check the next one or take a taxi. (checked 2026-12-11; source: Seokguram Grotto: buses 10, 11 and 700 to Bulguksa, bus 12 to Seokguram, return on the hour https://www.seokguram.org/bbs/content.php?co_id=map)
+4. For Seokguram, change to bus 12 at Bulguksa; buses back leave Seokguram on the hour, and the grotto is 10 minutes' walk from the car park. (checked 2026-12-11; source: Seokguram Grotto: buses 10, 11 and 700 to Bulguksa, bus 12 to Seokguram, return on the hour https://www.seokguram.org/bbs/content.php?co_id=map)
+5. A city bus is 1,500 won (1,450 by transit card); with a card, children and teens ride free, visitors too, and one transfer a day to another line within 30 minutes is free. (checked 2026-12-11; source: Gyeongju City tourism: bus 10 route, times, every 20 minutes, city bus fares and transfers https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4726&)
+6. Seokguram can close in heavy rain, typhoon or heavy snow warnings: check the weather before taking bus 12 up. (checked 2026-12-11; source: Seokguram Grotto: free admission, hours by month, weather closures https://www.seokguram.org/bbs/content.php?co_id=price)
+
+Korean to show
+- 불국사 가는 10번 버스 여기서 타요? = Does bus 10 to Bulguksa stop here?
+- 석굴암 가는 12번 버스 어디서 타요? = Where do I catch bus 12 to Seokguram?
+- 내려가는 버스는 몇 시에 있어요? = What time is the bus back down?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
