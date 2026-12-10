@@ -116,7 +116,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "745f2ce227875af2",
+"h": "9e2604787656ba85",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -268,7 +268,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "28eb6b13297e1818",
+"h": "ae44a38715d30688",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -614,6 +614,10 @@
 "ja/shellfish-allergy-card-korean.html": {
 "h": "38fd3c07ec9864f7",
 "d": "2026-11-25"
+},
+"ja/shinsegae-christmas-media-facade-myeongdong.html": {
+"h": "827d13845a67a245",
+"d": "2026-12-11"
 },
 "ja/sick-or-hurt-what-to-do.html": {
 "h": "0da69a32277516f5",
@@ -983,6 +987,10 @@
 "h": "0c0ae60875ad03d0",
 "d": "2026-11-25"
 },
+"shinsegae-christmas-media-facade-myeongdong.html": {
+"h": "566e5c153a40ead8",
+"d": "2026-12-11"
+},
 "sick-or-hurt-what-to-do.html": {
 "h": "f536be1d29bc51a0",
 "d": "2026-12-09"
@@ -1144,7 +1152,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "4aec84c484625b0c",
+"h": "0d26ee1418adbffe",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1491,6 +1499,10 @@
 "h": "09d874e074772987",
 "d": "2026-11-25"
 },
+"vi/shinsegae-christmas-media-facade-myeongdong.html": {
+"h": "3b18435ee2d17a2b",
+"d": "2026-12-11"
+},
 "vi/sick-or-hurt-what-to-do.html": {
 "h": "0a69c317275713f7",
 "d": "2026-12-09"
@@ -1680,7 +1692,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "8ceaefe0da71437f",
+"h": "4cd27f546bdace91",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2027,6 +2039,10 @@
 "h": "ccec1a08bc988453",
 "d": "2026-11-25"
 },
+"zh-cn/shinsegae-christmas-media-facade-myeongdong.html": {
+"h": "14bd93e8f25c5837",
+"d": "2026-12-11"
+},
 "zh-cn/sick-or-hurt-what-to-do.html": {
 "h": "9577d1a3cae29b65",
 "d": "2026-12-09"
@@ -2192,7 +2208,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "3551717927d29ff3",
+"h": "3a6ca2d81b3c90fa",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2538,6 +2554,10 @@
 "zh-tw/shellfish-allergy-card-korean.html": {
 "h": "8f8bd771b7affd39",
 "d": "2026-11-25"
+},
+"zh-tw/shinsegae-christmas-media-facade-myeongdong.html": {
+"h": "c4435206814af7bc",
+"d": "2026-12-11"
 },
 "zh-tw/sick-or-hurt-what-to-do.html": {
 "h": "3e3bcbd861c28f13",
