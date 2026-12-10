@@ -1696,6 +1696,20 @@ Korean to show
 - 캐리어 보관함은 어디 있어요? = Where are the suitcase lockers?
 - 4시간 넘으면 얼마 더 내요? = How much extra if I stay over 4 hours?
 
+## Seoul Botanic Park: winter hours, tickets and December night opening
+URL: https://easymodekorea.com/seoul-botanic-park-winter-hours-night-opening.html
+Last checked: 2026-12-11
+
+1. From November to February the greenhouse and theme gardens open 09:30 to 17:00, and ticket sales and entry end at 16:00. (checked 2026-12-11; source: Seoul Botanic Park notice (29 Oct 2026): November to February hours, last entry 16:00, subway stations https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20761)
+2. The paid area is closed on Mondays, but the outdoor lake, wetland and forest parks are free and open every day. (checked 2026-12-11; source: Seoul Botanic Park notice (29 Oct 2026): November to February hours, last entry 16:00, subway stations https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20761; Seoul Botanic Park (official): winter hours, Monday closing, fares, free outdoor parks https://botanicpark.seoul.go.kr/front/main.do)
+3. Tickets are 5,000 won for adults, 3,000 won for teenagers and 2,000 won for children. (checked 2026-12-11; source: Seoul Botanic Park (official): winter hours, Monday closing, fares, free outdoor parks https://botanicpark.seoul.go.kr/front/main.do)
+4. The greenhouse opens at night from 18:30 to 20:30 on 11 to 12 and 24 to 27 December, for 5,000 won, booked online only with no tickets on site. (checked 2026-12-11; source: Seoul Botanic Park notice (27 Nov 2026): December greenhouse night opening, online booking only https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=21121)
+5. Take Line 9 or the Airport Railroad (AREX) to Magongnaru Station, or Line 9 to Yangcheon Hyanggyo Station. (checked 2026-12-11; source: Seoul Botanic Park notice (29 Oct 2026): November to February hours, last entry 16:00, subway stations https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20761)
+
+Korean to show
+- 오늘 입장 마감이 몇 시예요? = What time is the last entry today?
+- 야간개장 예약했어요. 신분증 여기 있어요. = I booked the night opening. Here is my ID.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
