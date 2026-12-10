@@ -928,9 +928,10 @@ def build_flow(lang, flow):
 
 def flow_tiles(lang):
     """The five situations as large rows, used at the top of the help tab."""
-    rows = lambda trip: "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if (f["id"] in TR.TRIP) == trip)
-    fold = f'<details class="more"><summary>{e(TR.TX["trip_h"][lang])} ({len(TR.TRIP)})</summary><div class="in"><ul class="glist flows">{rows(True)}</ul></div></details>'
-    return f'<section class="sec" aria-labelledby="hub-h"><h2 id="hub-h">{e(TR.TX["hub_h"][lang])}</h2><ul class="glist flows">{rows(False)}{KA.help_row(B, lang)}</ul>{fold}</section>'
+    group = lambda f: "trip" if f["id"] in TR.TRIP else "places" if f["id"] in TR.PLACES else ""
+    rows = lambda g: "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if group(f) == g)
+    fold = lambda g, ids: f'<details class="more"><summary>{e(TR.TX[g + "_h"][lang])} ({len(ids)})</summary><div class="in"><ul class="glist flows">{rows(g)}</ul></div></details>'
+    return f'<section class="sec" aria-labelledby="hub-h"><h2 id="hub-h">{e(TR.TX["hub_h"][lang])}</h2><ul class="glist flows">{rows("")}{KA.help_row(B, lang)}</ul>{fold("trip", TR.TRIP)}{fold("places", TR.PLACES)}</section>'
 
 
 def alerts_data(lang):
