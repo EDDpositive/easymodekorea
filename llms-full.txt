@@ -755,11 +755,12 @@ Last checked: 2026-12-11
 
 1. Check there really is no train. On weekdays Seoul subway trains run until about 1 a.m. at their final stop; on weekends and public holidays they finish earlier. Your station's last train is on the platform timetable and in Naver Map. (checked 2026-11-22; source: Seoul city: subway until 1 a.m. on weekdays (30 May 2022) https://mediahub.seoul.go.kr/archives/2004711)
 2. Night bus: Seoul's N buses run from 23:00 to 06:00. Search your destination in Naver Map and look at the bus results. (checked 2026-11-22; source: Seoul city: Chuseok 2026 transport plan (22 Sep 2026) https://mediahub.seoul.go.kr/archives/2019414)
-3. From 17 to 31 December, the last buses on 87 routes through Hongdae, Gangnam, Myeongdong, Seoul Station and seven other hubs run until 01:00, except on Sundays and holidays. Extra night buses also run Tuesday to Saturday, mostly between 01:00 and 02:00. (checked 2026-12-11; source: Seoul City news (10 Dec 2026): year-end last buses to 01:00, extra night buses, temporary taxi stands https://mediahub.seoul.go.kr/archives/2020321)
-4. On 11, 17, 18 and 24 December, staffed temporary taxi stands at Seoul, Yongsan, Gangnam and Suseo stations run from 23:30 to 01:00. (checked 2026-12-11; source: Seoul City news (10 Dec 2026): year-end last buses to 01:00, extra night buses, temporary taxi stands https://mediahub.seoul.go.kr/archives/2020321)
-5. Taxi: call one with k.ride or Uber, or go to a taxi rank. In Seoul the fare starts at 4,800 won, plus 20% from 22:00 to 04:00 and 40% from 23:00 to 02:00. (checked 2026-11-20; source: https://easymodekorea.com/taxi.html)
-6. Have your address ready in Korean before you get in. Save it once in My trip and show it full screen.
-7. Nothing running and no taxi? Wait somewhere lit and staffed, such as a 24-hour convenience store, and take the first train.
+3. The new Firefly night bus (반딧불이01) leaves Gangnam Station daily at 23:20, 23:50, 00:05, 00:30, 00:55, 01:20, 01:45 and 02:10, for 3,000 won. It runs via Seoul Station, Myeongdong, DDP and Gwanghwamun to Hongik University Station and back. (checked 2026-12-11; source: Seoul City news (26 Nov 2026): Firefly late-night bus 01, route, departures and fare https://mediahub.seoul.go.kr/archives/2020178)
+4. From 17 to 31 December, the last buses on 87 routes through Hongdae, Gangnam, Myeongdong, Seoul Station and seven other hubs run until 01:00, except on Sundays and holidays. Extra night buses also run Tuesday to Saturday, mostly between 01:00 and 02:00. (checked 2026-12-11; source: Seoul City news (10 Dec 2026): year-end last buses to 01:00, extra night buses, temporary taxi stands https://mediahub.seoul.go.kr/archives/2020321)
+5. On 11, 17, 18 and 24 December, staffed temporary taxi stands at Seoul, Yongsan, Gangnam and Suseo stations run from 23:30 to 01:00. (checked 2026-12-11; source: Seoul City news (10 Dec 2026): year-end last buses to 01:00, extra night buses, temporary taxi stands https://mediahub.seoul.go.kr/archives/2020321)
+6. Taxi: call one with k.ride or Uber, or go to a taxi rank. In Seoul the fare starts at 4,800 won, plus 20% from 22:00 to 04:00 and 40% from 23:00 to 02:00. (checked 2026-11-20; source: https://easymodekorea.com/taxi.html)
+7. Have your address ready in Korean before you get in. Save it once in My trip and show it full screen.
+8. Nothing running and no taxi? Wait somewhere lit and staffed, such as a 24-hour convenience store, and take the first train.
 
 Korean to show
 - 막차가 끊겼어요. 이 주소까지 어떻게 가요? = I missed the last train. How do I get to this address?
