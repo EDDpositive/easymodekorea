@@ -91,6 +91,10 @@
 "h": "acc73f1420073e5d",
 "d": "2026-11-25"
 },
+"gwangalli-drone-show-times.html": {
+"h": "53bc10d877c077eb",
+"d": "2026-12-11"
+},
 "gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "5d80d52067288ae0",
 "d": "2026-12-11"
@@ -108,7 +112,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "58093f132432cbac",
+"h": "140c072d94d4fcd9",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -231,6 +235,10 @@
 "h": "836d7fb1d87cfbca",
 "d": "2026-11-25"
 },
+"ja/gwangalli-drone-show-times.html": {
+"h": "fdfc8d29f654c022",
+"d": "2026-12-11"
+},
 "ja/gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "b46eac76e172b176",
 "d": "2026-12-11"
@@ -248,7 +256,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "9455b8bdb9c396ea",
+"h": "a9c3563b690248fa",
 "d": "2026-12-11"
 },
 "ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1059,6 +1067,10 @@
 "h": "64bc42dc90c3206e",
 "d": "2026-11-25"
 },
+"vi/gwangalli-drone-show-times.html": {
+"h": "08098471112557bb",
+"d": "2026-12-11"
+},
 "vi/gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "36369f0acd9400d8",
 "d": "2026-12-11"
@@ -1076,7 +1088,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "04828591703bc8e6",
+"h": "b8cad289e4fc8385",
 "d": "2026-12-11"
 },
 "vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1559,6 +1571,10 @@
 "h": "7b1215f0b5b63cb5",
 "d": "2026-11-25"
 },
+"zh-cn/gwangalli-drone-show-times.html": {
+"h": "e9b7e55b398f2831",
+"d": "2026-12-11"
+},
 "zh-cn/gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "70dc6e874bb6ff40",
 "d": "2026-12-11"
@@ -1576,7 +1592,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "049d0e5b152060f7",
+"h": "9698b310fa23623c",
 "d": "2026-12-11"
 },
 "zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -2039,6 +2055,10 @@
 "h": "00230c34053108ac",
 "d": "2026-11-25"
 },
+"zh-tw/gwangalli-drone-show-times.html": {
+"h": "43e0470bf3477720",
+"d": "2026-12-11"
+},
 "zh-tw/gyeongju-bulguksa-seokguram-bus-hours.html": {
 "h": "c92472c85b26ab89",
 "d": "2026-12-11"
@@ -2056,7 +2076,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "0351b54eefbe4fac",
+"h": "1d94e140e654a4d3",
 "d": "2026-12-11"
 },
 "zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
