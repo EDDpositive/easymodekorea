@@ -124,7 +124,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "d78fa7fb571dff3e",
+"h": "1e562fc01cbbf60e",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -284,7 +284,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "a1c3ff3f0bba7a72",
+"h": "ac21f3551bd4ef64",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -490,6 +490,10 @@
 "ja/lost-phone-wallet-passport.html": {
 "h": "14d619f0fb11ce3b",
 "d": "2026-12-09"
+},
+"ja/lotte-world-adventure-busan-tickets-winter.html": {
+"h": "9d8a4b163a8e01d4",
+"d": "2026-12-11"
 },
 "ja/lotte-world-tickets-hours.html": {
 "h": "c301ceb0d26b6fd4",
@@ -871,6 +875,10 @@
 "h": "4fb23edc70a146b5",
 "d": "2026-12-09"
 },
+"lotte-world-adventure-busan-tickets-winter.html": {
+"h": "6aa7e15a32d83a31",
+"d": "2026-12-11"
+},
 "lotte-world-tickets-hours.html": {
 "h": "8d250088cfde2f7b",
 "d": "2026-12-11"
@@ -1192,7 +1200,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "bd20067c8f81512f",
+"h": "0a90170e78af6d22",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1398,6 +1406,10 @@
 "vi/lost-phone-wallet-passport.html": {
 "h": "2a8eb76fb6b41ada",
 "d": "2026-12-09"
+},
+"vi/lotte-world-adventure-busan-tickets-winter.html": {
+"h": "91da93b1173550f8",
+"d": "2026-12-11"
 },
 "vi/lotte-world-tickets-hours.html": {
 "h": "86b59870b0ecfc50",
@@ -1748,7 +1760,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "a228e22829154f38",
+"h": "8da09cd5ab7120b9",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -1954,6 +1966,10 @@
 "zh-cn/lost-phone-wallet-passport.html": {
 "h": "7382ca0c8e966195",
 "d": "2026-12-09"
+},
+"zh-cn/lotte-world-adventure-busan-tickets-winter.html": {
+"h": "774dbf494865631f",
+"d": "2026-12-11"
 },
 "zh-cn/lotte-world-tickets-hours.html": {
 "h": "acc681af109b95e2",
@@ -2280,7 +2296,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "b8e1c7a7a67a7174",
+"h": "e13a22cfe4a22de0",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2486,6 +2502,10 @@
 "zh-tw/lost-phone-wallet-passport.html": {
 "h": "a620c0b35b03a39d",
 "d": "2026-12-09"
+},
+"zh-tw/lotte-world-adventure-busan-tickets-winter.html": {
+"h": "4e773f02990a2993",
+"d": "2026-12-11"
 },
 "zh-tw/lotte-world-tickets-hours.html": {
 "h": "4ca34f8aef412913",
