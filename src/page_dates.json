@@ -15,6 +15,10 @@
 "h": "1f112cd20e12c1da",
 "d": "2026-12-11"
 },
+"bukchon-hanok-village-visiting-hours.html": {
+"h": "a49c4ff2bddc8a11",
+"d": "2026-12-11"
+},
 "busan-station-to-gamcheon-culture-village.html": {
 "h": "b64e8d697ae51d9e",
 "d": "2026-12-11"
@@ -68,7 +72,7 @@
 "d": "2026-11-25"
 },
 "help.html": {
-"h": "8199aefe0ad7ff40",
+"h": "f6fc1fe14d83df6b",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -105,6 +109,10 @@
 },
 "ja/atm-foreign-card-cash.html": {
 "h": "88325df122c36cf5",
+"d": "2026-12-11"
+},
+"ja/bukchon-hanok-village-visiting-hours.html": {
+"h": "c1ff419f1155bb46",
 "d": "2026-12-11"
 },
 "ja/busan-station-to-gamcheon-culture-village.html": {
@@ -160,7 +168,7 @@
 "d": "2026-11-25"
 },
 "ja/help.html": {
-"h": "b237d2c2c55d8b9a",
+"h": "8061c353c9a7fb59",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -783,6 +791,10 @@
 "h": "e89231c7dfc5d036",
 "d": "2026-12-11"
 },
+"vi/bukchon-hanok-village-visiting-hours.html": {
+"h": "8ee3df61f72a03d6",
+"d": "2026-12-11"
+},
 "vi/busan-station-to-gamcheon-culture-village.html": {
 "h": "5d9b650c597ee405",
 "d": "2026-12-11"
@@ -836,7 +848,7 @@
 "d": "2026-11-25"
 },
 "vi/help.html": {
-"h": "49a5dafe5fdd36ad",
+"h": "355f911eb7729589",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1183,6 +1195,10 @@
 "h": "4405527b11d00fba",
 "d": "2026-12-11"
 },
+"zh-cn/bukchon-hanok-village-visiting-hours.html": {
+"h": "c59b2dc89e21bd11",
+"d": "2026-12-11"
+},
 "zh-cn/busan-station-to-gamcheon-culture-village.html": {
 "h": "23e28369d47d3846",
 "d": "2026-12-11"
@@ -1236,7 +1252,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/help.html": {
-"h": "9a7fdd1353b7575b",
+"h": "6c75eb7b7e59482e",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1563,6 +1579,10 @@
 "h": "08fd00212edc75b0",
 "d": "2026-12-11"
 },
+"zh-tw/bukchon-hanok-village-visiting-hours.html": {
+"h": "2f8fd9610e4c4739",
+"d": "2026-12-11"
+},
 "zh-tw/busan-station-to-gamcheon-culture-village.html": {
 "h": "4e838a8fa2c61f1c",
 "d": "2026-12-11"
@@ -1616,7 +1636,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/help.html": {
-"h": "5d8f99508b6e4657",
+"h": "90c5801dc8b2abea",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
