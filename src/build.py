@@ -922,8 +922,9 @@ def build_flow(lang, flow):
 
 def flow_tiles(lang):
     """The five situations as large rows, used at the top of the help tab."""
-    rows = "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS) + KA.help_row(B, lang)
-    return f'<section class="sec" aria-labelledby="hub-h"><h2 id="hub-h">{e(TR.TX["hub_h"][lang])}</h2><ul class="glist flows">{rows}</ul></section>'
+    rows = lambda trip: "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if (f["id"] in TR.TRIP) == trip)
+    fold = f'<details class="more"><summary>{e(TR.TX["trip_h"][lang])} ({len(TR.TRIP)})</summary><div class="in"><ul class="glist flows">{rows(True)}</ul></div></details>'
+    return f'<section class="sec" aria-labelledby="hub-h"><h2 id="hub-h">{e(TR.TX["hub_h"][lang])}</h2><ul class="glist flows">{rows(False)}{KA.help_row(B, lang)}</ul>{fold}</section>'
 
 
 def alerts_data(lang):
