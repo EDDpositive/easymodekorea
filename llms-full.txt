@@ -1666,6 +1666,21 @@ Korean to show
 - 지역화폐도 주세요. = May I have the local-currency voucher too?
 - 광명역 가는 77번 버스는 어디서 타요? = Where do I catch bus 77 to Gwangmyeong Station?
 
+## Mona Yongpyong ski: 2026/27 lift prices, grooming break and KTX shuttle
+URL: https://easymodekorea.com/yongpyong-ski-lift-prices-ktx-shuttle.html
+Last checked: 2026-12-11
+
+1. A 2026/27 lift ticket at Mona Yongpyong is 99,000 won for 8 hours, 89,000 for 6 or 79,000 for 4, and 10,000 won less for children up to elementary school age. (checked 2026-12-11; source: Mona Yongpyong: 2026/27 lift and rental prices, slope hours, grooming break, refund rules https://www.yongpyong.co.kr/kor/skiNboard/utilizationFee/rentCharge.do)
+2. Slopes are open 08:30 to 22:00 but close for grooming from 16:30 to 18:00. (checked 2026-12-11; source: Mona Yongpyong: 2026/27 lift and rental prices, slope hours, grooming break, refund rules https://www.yongpyong.co.kr/kor/skiNboard/utilizationFee/rentCharge.do)
+3. Lift time starts at your first gate, and a ticket that overlaps the grooming break gets 1 hour 30 minutes added automatically. (checked 2026-12-11; source: Mona Yongpyong: 2026/27 lift and rental prices, slope hours, grooming break, refund rules https://www.yongpyong.co.kr/kor/skiNboard/utilizationFee/rentCharge.do)
+4. Renting a ski or snowboard set with boots costs 54,000 won for 8 hours or 44,000 won for 4, and every rental includes one extra hour. (checked 2026-12-11; source: Mona Yongpyong: 2026/27 lift and rental prices, slope hours, grooming break, refund rules https://www.yongpyong.co.kr/kor/skiNboard/utilizationFee/rentCharge.do)
+5. The resort shuttle from KTX Jinbu Station runs only twice a day, at 11:00 and 14:30 (back at 12:00 and 16:30), for guests who show a booking or ticket. (checked 2026-12-11; source: Mona Yongpyong: shuttle between KTX Jinbu Station and the resort, taxi time https://www.yongpyong.co.kr/kor/customer/location/ktx01.do)
+6. Otherwise a taxi from Jinbu Station takes about 20 minutes for the 16 km. (checked 2026-12-11; source: Mona Yongpyong: shuttle between KTX Jinbu Station and the resort, taxi time https://www.yongpyong.co.kr/kor/customer/location/ktx01.do)
+
+Korean to show
+- 정설 시간 끝나면 이용 시간이 연장되나요? = Is my lift time extended after the grooming break?
+- 진부역 가는 셔틀은 어디서 타요? = Where do I catch the shuttle to Jinbu Station?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
