@@ -86,6 +86,10 @@ SRC = {
     "ss_price": ("Seoul Sky (Lotte World): ticket prices, Fast Pass, aquarium package and ticket rules (read 11 Dec 2026)", "https://seoulsky.lotteworld.com/price/info/ticket"),
     "ss_hours": ("Seoul Sky: daily opening hours calendar (read 11 Dec 2026)", "https://seoulsky.lotteworld.com/guide/hours"),
     "ss_way": ("Seoul Sky: directions by subway and bus, entrance (read 11 Dec 2026)", "https://seoulsky.lotteworld.com/guide/location"),
+    "blp_fare": ("Haeundae Blueline Park: fares for the Beach Train, Sky Capsule and package (read 11 Dec 2026)", "https://www.bluelinepark.com/fare.do"),
+    "blp_train": ("Haeundae Blueline Park: Beach Train operating hours by season (read 11 Dec 2026)", "https://www.bluelinepark.com/beachTramTime.do"),
+    "blp_capsule": ("Haeundae Blueline Park: Sky Capsule operating hours by season (read 11 Dec 2026)", "https://www.bluelinepark.com/skyCapsuleTime.do"),
+    "blp_way": ("Haeundae Blueline Park: directions to Mipo, Cheongsapo and Songjeong stations (read 11 Dec 2026)", "https://www.bluelinepark.com/mapList.do"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -1324,6 +1328,43 @@ FLOWS += [
          C("오늘 몇 시까지 해요?", "How late are you open today?", "今日は何時までですか?", "今天開到幾點?", "今天开到几点?", "Hôm nay mở đến mấy giờ?"),
          C("지금 바로 들어갈 수 있어요?", "Can I go in right now?", "今すぐ入れますか?", "現在可以直接進去嗎?", "现在可以直接进去吗?", "Bây giờ vào ngay được không?"),
      ]},
+    {"id": "blueline", "slug": "haeundae-blueline-park-beach-train-sky-capsule", "icon": "transit",
+     "title": t5("Haeundae Blueline Park: Beach Train and Sky Capsule prices and hours", "海雲台ブルーラインパーク: 海辺列車とスカイカプセルの料金・時間", "海雲台藍線公園:海邊列車與天空膠囊的票價和時間", "海云台蓝线公园:海边列车与天空胶囊的票价和时间", "Haeundae Blueline Park: giá vé và giờ chạy tàu ven biển, Sky Capsule"),
+     "seo": t5("Haeundae Blueline Park (2026): Beach Train 10,000 won, Sky Capsule 50,000 won for 2, winter hours 09:00 to 19:00", "海雲台ブルーラインパーク(2026年): 海辺列車10,000ウォン、スカイカプセル2人50,000ウォン、冬は09:00〜19:00", "海雲台藍線公園(2026):海邊列車10,000韓元、天空膠囊2人50,000韓元、冬季09:00到19:00", "海云台蓝线公园(2026):海边列车10,000韩元、天空胶囊2人50,000韩元、冬季09:00到19:00", "Haeundae Blueline Park (2026): tàu ven biển 10.000 won, Sky Capsule 50.000 won cho 2 người, mùa đông 09:00 đến 19:00"),
+     "lede": t5("Which ticket to buy, capsule prices and the way to Mipo.", "買う券、人数ごとのカプセル料金、ミポへの行き方。", "該買哪種票、幾個人搭膠囊多少錢、怎麼到尾浦。", "该买哪种票、几个人坐胶囊多少钱、怎么到尾浦。", "Nên mua vé nào, cabin bao nhiêu tiền theo số người và cách đến Mipo."),
+     "go": [("busan-station-to-haeundae", t5("Busan Station to Haeundae", "釜山駅から海雲台へ", "從釜山站到海雲台", "从釜山站到海云台", "Từ ga Busan đến Haeundae"))],
+     "steps": [
+         S(t5("Beach Train: one ride 10,000 won from Mipo or Songjeong (8,000 won from other stops), two rides 14,000 won, every stop 16,000 won; children 7,000, 11,000 or 13,000 won. Everyone must get off at the end stations, so a round trip needs the two-ride or every-stop ticket.",
+              "海雲台海辺列車は1回券がミポ・ソンジョン発10,000ウォン(チョンサポと小さな駅発8,000ウォン)、2回券14,000ウォン、全駅券16,000ウォン、子どもは7,000・11,000・13,000ウォン。終点では必ず降りるので、往復なら2回券か全駅券を。",
+              "海雲台海邊列車單程票從尾浦或松亭出發10,000韓元(從青沙浦和小站出發8,000韓元),兩次票14,000韓元、全站票16,000韓元,兒童7,000、11,000、13,000韓元。終點站一定要下車,來回要買兩次票或全站票。",
+              "海云台海边列车单程票从尾浦或松亭出发10,000韩元(从青沙浦和小站出发8,000韩元),两次票14,000韩元、全站票16,000韩元,儿童7,000、11,000、13,000韩元。终点站一定要下车,往返要买两次票或全站票。",
+              "Vé tàu ven biển Haeundae: một lượt 10.000 won từ Mipo hoặc Songjeong (8.000 won từ Cheongsapo và các ga nhỏ), hai lượt 14.000 won, mọi ga 16.000 won; trẻ em 7.000, 11.000 hoặc 13.000 won. Ở ga cuối phải xuống tàu, nên đi khứ hồi cần vé hai lượt hoặc vé mọi ga."),
+           ["blp_fare"], "2026-12-11"),
+         S(t5("The Sky Capsule (Mipo to Cheongsapo, about 30 minutes) is priced per capsule: 50,000 won for 2, 55,000 won for 3, 60,000 won for 4; with an every-stop train ticket it is 73,000, 92,000 or 111,000 won.",
+              "ミポ〜チョンサポのスカイカプセルは片道約30分、1台料金で2人50,000ウォン、3人55,000ウォン、4人60,000ウォン。片道カプセルと全駅列車のセットは2人73,000ウォン、3人92,000ウォン、4人111,000ウォン。",
+              "尾浦到青沙浦的天空膠囊列車單程約30分鐘,按車廂收費:2人50,000韓元、3人55,000韓元、4人60,000韓元;單程膠囊加全站列車套票2人73,000韓元、3人92,000韓元、4人111,000韓元。",
+              "尾浦到青沙浦的天空胶囊列车单程约30分钟,按车厢收费:2人50,000韩元、3人55,000韩元、4人60,000韩元;单程胶囊加全站列车套票2人73,000韩元、3人92,000韩元、4人111,000韩元。",
+              "Sky Capsule giữa Mipo và Cheongsapo đi một chiều khoảng 30 phút, tính giá theo cabin: 50.000 won cho 2 người, 55.000 won cho 3 và 60.000 won cho 4; combo capsule một chiều và vé tàu mọi ga 73.000 won cho 2, 92.000 won cho 3 và 111.000 won cho 4."),
+           ["blp_fare", "blp_capsule"], "2026-12-11"),
+         S(t5("From November to February the train runs 09:00 to 19:00 and the Sky Capsule 08:30 to 18:00; both run in rain but stop in storms, and hours get longer from March.",
+              "11〜2月は列車が両端から09:00〜19:00、スカイカプセルが08:30〜18:00。雨でも動きますが嵐では止まり、3月からは時間が延びます(7・8月は列車21:30まで)。",
+              "11月到2月列車兩端09:00到19:00發車,天空膠囊08:30到18:00;下雨照常、暴風雨停駛,3月起時間延長(7、8月列車到21:30)。",
+              "11月到2月列车两端09:00到19:00发车,天空胶囊08:30到18:00;下雨照常、暴风雨停运,3月起时间延长(7、8月列车到21:30)。",
+              "Từ tháng 11 đến tháng 2, tàu chạy 09:00 đến 19:00 từ cả hai đầu và Sky Capsule 08:30 đến 18:00; vẫn chạy khi mưa nhưng dừng khi bão, từ tháng 3 giờ chạy dài hơn (tháng 7, 8 tàu đến 21:30)."),
+           ["blp_train", "blp_capsule"], "2026-12-11"),
+         S(t5("To reach Mipo, walk about 800 m (10 to 15 minutes) from Jung-dong Station exit 7 on Line 2, or take express bus 1003 from Busan Station, Jagalchi or Nampo; Songjeong station is about 800 m from Songjeong Station exit 2 on the Donghae Line.",
+              "ミポへは2号線中洞駅7番出口から約800m(10〜15分)、または釜山駅・チャガルチ・南浦から急行バス1003。ソンジョン駅舎へは東海線松亭駅2番出口から約800m。",
+              "到尾浦:從2號線中洞站7號出口步行約800公尺(10到15分鐘),或從釜山站、札嘎其、南浦搭急行公車1003;松亭站離東海線松亭站2號出口約800公尺。",
+              "到尾浦:从2号线中洞站7号出口步行约800米(10到15分钟),或从釜山站、札嘎其、南浦坐急行公交1003;松亭站离东海线松亭站2号出口约800米。",
+              "Đến ga Mipo: đi bộ khoảng 800 m (10 đến 15 phút) từ ga Jung-dong cửa 7 tuyến 2, hoặc đi xe buýt nhanh 1003 từ ga Busan, Jagalchi hay Nampo; ga Songjeong cách cửa 2 ga Songjeong tuyến Donghae khoảng 800 m."),
+           ["blp_way"], "2026-12-11"),
+     ],
+     "cards": [
+         C("해변열차 모든역 탑승권 두 장 주세요.", "Two every-stop Beach Train tickets, please.", "海辺列車の全駅券を2枚ください。", "請給我兩張海邊列車全站票。", "请给我两张海边列车全站票。", "Cho tôi hai vé tàu ven biển mọi ga."),
+         C("스카이캡슐 2인승 몇 시 표 있어요?", "What times are left for a 2-person Sky Capsule?", "スカイカプセル2人乗りは何時の券がありますか?", "天空膠囊2人座還有幾點的票?", "天空胶囊2人座还有几点的票?", "Sky Capsule 2 người còn vé giờ nào?"),
+         C("미포 정거장은 어느 쪽이에요?", "Which way is Mipo station?", "ミポ駅はどちらですか?", "尾浦站在哪個方向?", "尾浦站在哪个方向?", "Ga Mipo ở hướng nào?"),
+         C("1003번 버스 어디서 타요?", "Where do I catch bus 1003?", "1003番バスはどこで乗りますか?", "1003號公車在哪裡搭?", "1003路公交在哪里坐?", "Bắt xe buýt 1003 ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -1551,7 +1592,7 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "nami", "everland", "namsan", "jejuair")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "blueline", "nami", "everland", "namsan", "jejuair")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
