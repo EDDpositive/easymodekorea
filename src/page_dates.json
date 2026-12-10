@@ -80,7 +80,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "92d0ea24d8c61f74",
+"h": "d599dc880b7177a4",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -184,7 +184,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "dad3ed5415f067e5",
+"h": "b344ce6fbcbe5800",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -470,6 +470,10 @@
 "ja/seoul-tourist-transit-pass.html": {
 "h": "9cd0f9f74dd16c71",
 "d": "2026-12-01"
+},
+"ja/seoul-winter-festival-lanterns-ice-rink.html": {
+"h": "27c6035370264583",
+"d": "2026-12-11"
 },
 "ja/sesame-allergy-card-korean.html": {
 "h": "e42d58f6e0f07831",
@@ -787,6 +791,10 @@
 "h": "9ab69cc0ad035541",
 "d": "2026-12-01"
 },
+"seoul-winter-festival-lanterns-ice-rink.html": {
+"h": "b4c0d72fecc14cc0",
+"d": "2026-12-11"
+},
 "sesame-allergy-card-korean.html": {
 "h": "631ab13b47c11da0",
 "d": "2026-11-25"
@@ -912,7 +920,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "538e0457c6016891",
+"h": "5bb90fa6f42b2e95",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1199,6 +1207,10 @@
 "h": "c4f305692f876e26",
 "d": "2026-12-01"
 },
+"vi/seoul-winter-festival-lanterns-ice-rink.html": {
+"h": "293f910986c0ef22",
+"d": "2026-12-11"
+},
 "vi/sesame-allergy-card-korean.html": {
 "h": "fe7696968346f3c4",
 "d": "2026-11-25"
@@ -1344,7 +1356,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "57a99014f632df45",
+"h": "c4691db9a144e6a5",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1631,6 +1643,10 @@
 "h": "344d4cb0f350d4b3",
 "d": "2026-12-01"
 },
+"zh-cn/seoul-winter-festival-lanterns-ice-rink.html": {
+"h": "0ad34c366b28f686",
+"d": "2026-12-11"
+},
 "zh-cn/sesame-allergy-card-korean.html": {
 "h": "963d195e78412d46",
 "d": "2026-11-25"
@@ -1756,7 +1772,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "3534167782e6dc8e",
+"h": "a61da4c3844e31ea",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
@@ -2042,6 +2058,10 @@
 "zh-tw/seoul-tourist-transit-pass.html": {
 "h": "e60f722ba84f3900",
 "d": "2026-12-01"
+},
+"zh-tw/seoul-winter-festival-lanterns-ice-rink.html": {
+"h": "11bd4a35ff99c2b0",
+"d": "2026-12-11"
 },
 "zh-tw/sesame-allergy-card-korean.html": {
 "h": "f7795c34adc360ba",
