@@ -1637,6 +1637,21 @@ Korean to show
 - 지금 바로 입장할 수 있는 표 있어요? = Do you have tickets for entry right now?
 - 어른 두 명, 어린이 한 명이요. = Two adults and one child, please.
 
+## Lotte World Adventure Busan: winter prices, hours and closures
+URL: https://easymodekorea.com/lotte-world-adventure-busan-tickets-winter.html
+Last checked: 2026-12-11
+
+1. A 1 Day ticket is 49,000 won for adults (19+), 41,000 won for ages 13 to 18 and 35,000 won for ages 3 to 12, and people 65 and over pay the child price. (checked 2026-12-11; source: Lotte World Adventure Busan: ticket prices (1 Day, After3, baby pass) https://adventurebusan.lotteworld.com/price/price)
+2. The After3 ticket, for entry from 15:00, is 38,000, 34,000 or 32,000 won for the same ages. (checked 2026-12-11; source: Lotte World Adventure Busan: ticket prices (1 Day, After3, baby pass) https://adventurebusan.lotteworld.com/price/price)
+3. Under-3s enter free, but children from 12 to 36 months need a 13,000 won baby pass for the kids' rides. (checked 2026-12-11; source: Lotte World Adventure Busan: ticket prices (1 Day, After3, baby pass) https://adventurebusan.lotteworld.com/price/price)
+4. It is an outdoor park: shows are cancelled at 5°C or below and rides can stop in cold, wind or rain, so check the official closure page on the morning you go. (checked 2026-12-11; source: Lotte World Adventure Busan: daily hours, ride closures and weather rules https://adventurebusan.lotteworld.com/usage-guide/service/closed)
+5. Hours change by date (10:00 to 20:00 on 11 December), and the fireworks with Glorry Lights run until 26 December. (checked 2026-12-11; source: Lotte World Adventure Busan: daily hours, ride closures and weather rules https://adventurebusan.lotteworld.com/usage-guide/service/closed; Lotte World Adventure Busan: season contents (fireworks with Glorry Lights to 26 Dec 2026) https://adventurebusan.lotteworld.com/enjoy/season-contents/list)
+6. Buses 100, 139, 181, 185 and 1001 stop at Gijang-daero opposite Osiria Station, about a 15-minute walk from the park. (checked 2026-12-11; source: Lotte World Adventure Busan: directions by bus https://adventurebusan.lotteworld.com/usage-guide/service/location)
+
+Korean to show
+- 오늘 운휴하는 놀이기구가 있어요? = Are any rides closed today?
+- 애프터3 표 두 장 주세요. = Two After3 tickets, please.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
