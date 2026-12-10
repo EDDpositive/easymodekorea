@@ -10,6 +10,7 @@ SHOTS.update({
 DEEP["gimpo"] = {
     "cites": [["Korea Airports Corporation: Gimpo International Airport", "https://www.airport.co.kr/gimpoeng/main.do"],
               ["AREX (Airport Railroad) official site", "https://www.arex.or.kr/"],
+              ["AREX: all-stop fares by station (read 11 Dec 2026)", "https://www.airportrailroad.com/train/normal/fare"],
               ["Seoul Metropolitan Government: getting around Gimpo Airport (Korean)", "https://mediahub.seoul.go.kr/archives/1108547"]],
     "en": {
         "steps": [["After arrivals, follow the Subway / Railroad signs. Gimpo Airport station is a short walk from both the domestic and international terminals.", "gimpo-signs"],
