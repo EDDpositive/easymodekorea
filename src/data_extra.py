@@ -31,6 +31,7 @@ X = {
         "changes": [
             ["2026-11-24", "Chinese tour groups of 3 or more can keep entering visa-free for up to 15 days until 31 Dec 2027."],
             ["2026-11-23", "The temporary K-ETA exemption was extended to 31 Dec 2027 for the countries exempt now."],
+            ["2026-11-23", "AREX: the T-money machines at the Incheon Airport stations sell a card with 10,000 won loaded for 15,000 won, and take foreign credit cards."],
             ["2026-10-01", "KTX tickets now open two months ahead."],
             ["2026-10-01", "Climate Card short passes now cover Seoul only. Stations in Gimpo city, Goyang, Gwacheon, Guri, Seongnam, Hanam and Namyangju were dropped."],
             ["2026-09-01", "SRT was folded into KORAIL. All high-speed trains are now sold as KTX."],
@@ -75,6 +76,7 @@ X = {
         "changes": [
             ["2026-11-24", "中国人の3人以上の団体ツアーは、2027年12月31日までビザなしで最長15日入国できることに。"],
             ["2026-11-23", "K-ETAの一時免除が、今免除されている国について2027年12月31日まで延長。"],
+            ["2026-11-23", "AREX: 仁川空港の駅のT-money販売機で、1万ウォン入りのカードを1万5千ウォンで販売。海外のクレジットカードも使える。"],
             ["2026-10-01", "KTXの予約が2か月前から可能に。"],
             ["2026-10-01", "クライメートカード短期券はソウルだけで使えるように。金浦市、高陽、果川、九里、城南、河南、南楊州の駅は対象外に。"],
             ["2026-09-01", "SRTがKORAILに統合され、高速列車はすべてKTXとして販売。"],
@@ -119,6 +121,7 @@ X = {
         "changes": [
             ["2026-11-24", "中國大陸3人以上團體免簽入境(最長15天)延長到2027年12月31日。"],
             ["2026-11-23", "K-ETA暫時免除延長到2027年12月31日,適用目前免申請的國家。"],
+            ["2026-11-23", "AREX:仁川機場車站的T-money售卡機賣內含1萬韓元的卡,一張1萬5千韓元,可以刷國外信用卡。"],
             ["2026-10-01", "KTX改為提前兩個月開放訂票。"],
             ["2026-10-01", "氣候同行卡短期券改為只限首爾使用,金浦市、高陽、果川、九里、城南、河南、南楊州的車站已排除。"],
             ["2026-09-01", "SRT併入KORAIL,所有高鐵列車都以KTX名義販售。"],

@@ -176,6 +176,7 @@ Key facts
 - Refunding a small balance at a store costs 500 won (checked 2026-11-20)
 
 Changed in 2026
+- 2026-11-23: AREX: the T-money machines at the Incheon Airport stations sell a card with 10,000 won loaded for 15,000 won, and take foreign credit cards.
 - 2026-10-01: Climate Card short passes now cover Seoul only. Stations in Gimpo city, Goyang, Gwacheon, Guri, Seongnam, Hanam and Namyangju were dropped.
 - 2026-09-01: The 30-day Climate Card was replaced by K-Pass. The 1 to 7-day tourist passes are still sold.
 - 2026-03: Mobile T-money on iPhone started accepting some foreign cards for top-up.
