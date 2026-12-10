@@ -1145,6 +1145,22 @@ Korean to show
 - 미포 정거장은 어느 쪽이에요? = Which way is Mipo station?
 - 1003번 버스 어디서 타요? = Where do I catch bus 1003?
 
+## Suwon Hwaseong: free walls, palace tickets and buses from Seoul
+URL: https://easymodekorea.com/suwon-hwaseong-fortress-tickets-bus.html
+Last checked: 2026-12-11
+
+1. The Hwaseong Fortress walls are free to walk day and night; Hwaseong Haenggung palace costs 2,000 won for adults, 1,500 won for teens and 1,000 won for children, 09:00 to 18:00 daily. (checked 2026-12-11; source: Suwon City tourism: Suwon Hwaseong Fortress, hours and admission (read 11 Dec 2026) https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-01/sw-visitsuwon-01-01-01.jsp; Suwon City tourism: Hwaseong Haenggung hours, fees and free admission (read 11 Dec 2026) https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-02/sw-visitsuwon-01-02-01.jsp)
+2. Haenggung is free in hanbok, for 65 and over with ID, for 6 and under and on the last Wednesday of each month; a 4,000 won adult ticket adds the Suwon Hwaseong Museum and Suwon Museum. (checked 2026-12-11; source: Suwon City tourism: Hwaseong Haenggung hours, fees and free admission (read 11 Dec 2026) https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-02/sw-visitsuwon-01-02-01.jsp)
+3. From Seoul, take red bus 1007 from Jamsil Station exit 6 or bus 7770 from Sadang Station exit 4 to the Jangan Park stop at Janganmun gate; bus 3000 from Gangnam Station exit 7 stops 5 minutes' walk away. (checked 2026-12-11; source: Suwon City tourism: how to get to Yeonmudae and Janganmun by bus and subway (read 11 Dec 2026) https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-01/sw-visitsuwon-01-01-02.jsp)
+4. From Suwon Station (Line 1, Suin-Bundang Line), cross by the underpass for bus 60, 660, 700-2, 7 or 7-2 to Jangan Park, or take bus 400 or 999 from exit 9 to Paldalmun. (checked 2026-12-11; source: Suwon City tourism: how to get to Yeonmudae and Janganmun by bus and subway (read 11 Dec 2026) https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-01/sw-visitsuwon-01-01-02.jsp)
+5. The Hwaseong Eocha trolley (6,000 won adults, 3,500 won teens, 2,000 won children) leaves from the Yeonmudae ticket office, drops off at Hwahongmun, Hwaseomun or Maehyanggyo without reboarding, has English audio and may stop in snow or rain. (checked 2026-12-11; source: Suwon City tourism: Hwaseong Eocha tour trolley fares and stops (read 11 Dec 2026) https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-02/sw-visitsuwon-02-04/sw-visitsuwon-02-04-01.jsp)
+
+Korean to show
+- 행궁 입장권 두 장 주세요. = Two tickets for Haenggung, please.
+- 한복 입으면 무료예요? = Is it free if I wear hanbok?
+- 이 버스 장안문 가요? = Does this bus go to Janganmun?
+- 화성어차 타는 곳이 어디예요? = Where do I board the Hwaseong Eocha trolley?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

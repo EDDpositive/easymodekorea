@@ -90,6 +90,10 @@ SRC = {
     "blp_train": ("Haeundae Blueline Park: Beach Train operating hours by season (read 11 Dec 2026)", "https://www.bluelinepark.com/beachTramTime.do"),
     "blp_capsule": ("Haeundae Blueline Park: Sky Capsule operating hours by season (read 11 Dec 2026)", "https://www.bluelinepark.com/skyCapsuleTime.do"),
     "blp_way": ("Haeundae Blueline Park: directions to Mipo, Cheongsapo and Songjeong stations (read 11 Dec 2026)", "https://www.bluelinepark.com/mapList.do"),
+    "suwon_wall": ("Suwon City tourism: Suwon Hwaseong Fortress, hours and admission (read 11 Dec 2026)", "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-01/sw-visitsuwon-01-01-01.jsp"),
+    "suwon_hg": ("Suwon City tourism: Hwaseong Haenggung hours, fees and free admission (read 11 Dec 2026)", "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-02/sw-visitsuwon-01-02-01.jsp"),
+    "suwon_way": ("Suwon City tourism: how to get to Yeonmudae and Janganmun by bus and subway (read 11 Dec 2026)", "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-01/sw-visitsuwon-01-01-02.jsp"),
+    "suwon_eocha": ("Suwon City tourism: Hwaseong Eocha tour trolley fares and stops (read 11 Dec 2026)", "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-02/sw-visitsuwon-02-04/sw-visitsuwon-02-04-01.jsp"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -1365,6 +1369,48 @@ FLOWS += [
          C("미포 정거장은 어느 쪽이에요?", "Which way is Mipo station?", "ミポ駅はどちらですか?", "尾浦站在哪個方向?", "尾浦站在哪个方向?", "Ga Mipo ở hướng nào?"),
          C("1003번 버스 어디서 타요?", "Where do I catch bus 1003?", "1003番バスはどこで乗りますか?", "1003號公車在哪裡搭?", "1003路公交在哪里坐?", "Bắt xe buýt 1003 ở đâu?"),
      ]},
+    {"id": "suwon", "slug": "suwon-hwaseong-fortress-tickets-bus", "icon": "transit",
+     "title": t5("Suwon Hwaseong: free walls, palace tickets and buses from Seoul", "水原華城: 無料の城壁、行宮の料金、ソウルからのバス", "水原華城:免費城牆、行宮門票與首爾出發的公車", "水原华城:免费城墙、行宫门票与首尔出发的公交", "Pháo đài Hwaseong Suwon: tường thành miễn phí, vé cung và xe buýt từ Seoul"),
+     "seo": t5("Suwon Hwaseong Fortress (2026): walls free, Haenggung 2,000 won, bus 1007 from Jamsil or 7770 from Sadang", "水原華城(2026年): 城壁は無料、行宮2,000ウォン、蚕室からバス1007・舎堂から7770", "水原華城(2026):城牆免費、行宮2,000韓元、蠶室搭1007或舍堂搭7770", "水原华城(2026):城墙免费、行宫2,000韩元、蚕室坐1007或舍堂坐7770", "Pháo đài Hwaseong Suwon (2026): tường thành miễn phí, Haenggung 2.000 won, xe 1007 từ Jamsil hoặc 7770 từ Sadang"),
+     "lede": t5("What is free, what costs money, and the bus.", "無料のもの、有料のもの、ソウルからのバス。", "哪些免費、哪些要錢、從首爾搭哪班車。", "哪些免费、哪些要钱、从首尔坐哪班车。", "Cái gì miễn phí, cái gì mất tiền và xe buýt từ Seoul."),
+     "steps": [
+         S(t5("The Hwaseong Fortress walls are free to walk day and night; Hwaseong Haenggung palace costs 2,000 won for adults, 1,500 won for teens and 1,000 won for children, 09:00 to 18:00 daily.",
+              "華城の城壁歩きは一年中・昼夜いつでも無料で、有料なのは華城行宮だけ(大人2,000ウォン、青少年1,500ウォン、子ども1,000ウォン、毎日09:00〜18:00)です。",
+              "華城城牆免費,全年日夜都能走;只有華城行宮收費:成人2,000韓元、青少年1,500韓元、兒童1,000韓元,每天09:00到18:00。",
+              "华城城墙免费,全年日夜都能走;只有华城行宫收费:成人2,000韩元、青少年1,500韩元、儿童1,000韩元,每天09:00到18:00。",
+              "Đi bộ trên tường thành Hwaseong miễn phí, mở cả năm, cả ngày lẫn đêm; chỉ cung Hwaseong Haenggung thu phí: 2.000 won người lớn, 1.500 won thanh thiếu niên và 1.000 won trẻ em, mở 09:00 đến 18:00 mỗi ngày."),
+           ["suwon_wall", "suwon_hg"], "2026-12-11"),
+         S(t5("Haenggung is free in hanbok, for 65 and over with ID, for 6 and under and on the last Wednesday of each month; a 4,000 won adult ticket adds the Suwon Hwaseong Museum and Suwon Museum.",
+              "行宮は韓服を着た人、身分証のある65歳以上、6歳以下、毎月最終水曜日は無料。大人4,000ウォンの共通券で水原華城博物館と水原博物館にも入れます。",
+              "行宮穿韓服、帶證件的65歲以上、6歲以下,以及每月最後一個週三免費;成人4,000韓元的聯票也能進水原華城博物館和水原博物館。",
+              "行宫穿韩服、带证件的65岁以上、6岁以下,以及每月最后一个周三免费;成人4,000韩元的联票也能进水原华城博物馆和水原博物馆。",
+              "Haenggung miễn phí khi mặc hanbok, cho người từ 65 tuổi có giấy tờ, trẻ từ 6 tuổi trở xuống và vào thứ Tư cuối mỗi tháng; vé người lớn 4.000 won vào cả Bảo tàng Hwaseong Suwon và Bảo tàng Suwon."),
+           ["suwon_hg"], "2026-12-11"),
+         S(t5("From Seoul, take red bus 1007 from Jamsil Station exit 6 or bus 7770 from Sadang Station exit 4 to the Jangan Park stop at Janganmun gate; bus 3000 from Gangnam Station exit 7 stops 5 minutes' walk away.",
+              "ソウルからは蚕室駅6番出口(2号線)の広域バス1007か、舎堂駅4番出口(4号線)のバス7770で長安門前の「長安公園」へ。江南駅7番出口からはバス3000で「東城アウトレット」へ行き、長安門まで徒歩5分。",
+              "從首爾:蠶室站6號出口(2號線)搭紅色巴士1007,或舍堂站4號出口(4號線)搭7770,到長安門前的「長安公園」站;江南站7號出口搭3000到「東城Outlet」,走5分鐘到長安門。",
+              "从首尔:蚕室站6号出口(2号线)坐红色巴士1007,或舍堂站4号出口(4号线)坐7770,到长安门前的“长安公园”站;江南站7号出口坐3000到“东城Outlet”,走5分钟到长安门。",
+              "Từ Seoul: đi xe buýt đỏ 1007 ở ga Jamsil cửa 6 (tuyến 2) hoặc xe 7770 ở ga Sadang cửa 4 (tuyến 4) đến trạm Jangan Park cạnh cổng Janganmun; từ ga Gangnam cửa 7, xe 3000 đến Dongseong Outlet, đi bộ 5 phút tới Janganmun."),
+           ["suwon_way"], "2026-12-11"),
+         S(t5("From Suwon Station (Line 1, Suin-Bundang Line), cross by the underpass for bus 60, 660, 700-2, 7 or 7-2 to Jangan Park, or take bus 400 or 999 from exit 9 to Paldalmun.",
+              "水原駅(1号線・水仁盆唐線)からは地下道で向かい側へ渡り、市内バス60・660・700-2・7・7-2で「長安公園」へ。9番出口からバス400・999で八達門へも行けます。",
+              "從水原站(1號線、水仁盆唐線)走地下道到對面,搭市區公車60、660、700-2、7或7-2到「長安公園」;或從9號出口搭400、999到八達門。",
+              "从水原站(1号线、水仁盆唐线)走地下通道到对面,坐市区公交60、660、700-2、7或7-2到“长安公园”;或从9号出口坐400、999到八达门。",
+              "Từ ga Suwon (tuyến 1 và tuyến Suin-Bundang), đi hầm sang bên kia đường và đi xe buýt 60, 660, 700-2, 7 hoặc 7-2 đến Jangan Park, hoặc xe 400, 999 từ cửa 9 đến Paldalmun."),
+           ["suwon_way"], "2026-12-11"),
+         S(t5("The Hwaseong Eocha trolley (6,000 won adults, 3,500 won teens, 2,000 won children) leaves from the Yeonmudae ticket office, drops off at Hwahongmun, Hwaseomun or Maehyanggyo without reboarding, has English audio and may stop in snow or rain.",
+              "華城御車は大人6,000ウォン、青少年3,500ウォン、子ども2,000ウォンで、練武台の切符売り場から出発。華虹門・華西門・梅香橋で降りられ(再乗車不可)、日本語の音声案内あり。雪や雨の日は止まることがあります。",
+              "華城御車成人6,000韓元、青少年3,500韓元、兒童2,000韓元,從練武臺售票處出發,可在華虹門、華西門、梅香橋下車(不能再上車),有中文語音導覽,下雪或下雨可能停駛。",
+              "华城御车成人6,000韩元、青少年3,500韩元、儿童2,000韩元,从练武台售票处出发,可在华虹门、华西门、梅香桥下车(不能再上车),有中文语音导览,下雪或下雨可能停运。",
+              "Xe điện tham quan Hwaseong Eocha giá 6.000 won người lớn, 3.500 won thanh thiếu niên và 2.000 won trẻ em, khởi hành từ quầy vé Yeonmudae, xuống được ở Hwahongmun, Hwaseomun hoặc Maehyanggyo (không lên lại), có thuyết minh tiếng Anh, Trung, Nhật và có thể dừng khi tuyết hoặc mưa."),
+           ["suwon_eocha"], "2026-12-11"),
+     ],
+     "cards": [
+         C("행궁 입장권 두 장 주세요.", "Two tickets for Haenggung, please.", "行宮の入場券を2枚ください。", "請給我兩張行宮門票。", "请给我两张行宫门票。", "Cho tôi hai vé Haenggung."),
+         C("한복 입으면 무료예요?", "Is it free if I wear hanbok?", "韓服を着ていたら無料ですか?", "穿韓服免費嗎?", "穿韩服免费吗?", "Mặc hanbok có miễn phí không?"),
+         C("이 버스 장안문 가요?", "Does this bus go to Janganmun?", "このバスは長安門に行きますか?", "這班公車到長安門嗎?", "这趟公交到长安门吗?", "Xe này có đến Janganmun không?"),
+         C("화성어차 타는 곳이 어디예요?", "Where do I board the Hwaseong Eocha trolley?", "華城御車の乗り場はどこですか?", "華城御車在哪裡搭?", "华城御车在哪里坐?", "Lên xe Hwaseong Eocha ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -1592,7 +1638,7 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "blueline", "nami", "everland", "namsan", "jejuair")
+TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "seoullast", "gimhae", "busangmh", "busanhae", "gamcheon", "blueline", "nami", "everland", "suwon", "namsan", "jejuair")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
