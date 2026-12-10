@@ -116,7 +116,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "5c87d9b85a0b0526",
+"h": "0eb8db7f226827da",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -264,7 +264,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "ffbfc7e8b1aa5576",
+"h": "007f8536e3a05f3c",
 "d": "2026-12-11"
 },
 "ja/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -638,6 +638,10 @@
 "ja/vegetarian-vegan-card-korean.html": {
 "h": "b8f18b47c6af8214",
 "d": "2026-11-25"
+},
+"ja/vivaldi-park-ski-shuttle-bus-seoul.html": {
+"h": "6cc90a5bace7a15f",
+"d": "2026-12-11"
 },
 "jeju-airport-to-seogwipo.html": {
 "h": "dc70070e5ae491c7",
@@ -1108,7 +1112,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "1e4505d9f55a8fe0",
+"h": "aa873ba7dfea7efa",
 "d": "2026-12-11"
 },
 "vi/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1483,6 +1487,14 @@
 "h": "e916f2a105f7a979",
 "d": "2026-11-25"
 },
+"vi/vivaldi-park-ski-shuttle-bus-seoul.html": {
+"h": "509f56dffe460cfa",
+"d": "2026-12-11"
+},
+"vivaldi-park-ski-shuttle-bus-seoul.html": {
+"h": "a3d0f2ea4952933b",
+"d": "2026-12-11"
+},
 "won/": {
 "h": "0cda2f7d3f39a9ba",
 "d": "2026-12-05"
@@ -1620,7 +1632,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "3b71ad6d005725b1",
+"h": "98c3ed18a587b499",
 "d": "2026-12-11"
 },
 "zh-cn/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -1995,6 +2007,10 @@
 "h": "623deda7ec2b4097",
 "d": "2026-11-25"
 },
+"zh-cn/vivaldi-park-ski-shuttle-bus-seoul.html": {
+"h": "3b3718b498320cf4",
+"d": "2026-12-11"
+},
 "zh-tw/": {
 "h": "592cd470147c0026",
 "d": "2026-12-11"
@@ -2112,7 +2128,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "0e61d763b28cdf3d",
+"h": "f0624a0aade7911d",
 "d": "2026-12-11"
 },
 "zh-tw/hwacheon-sancheoneo-ice-fishing-festival-2027.html": {
@@ -2486,5 +2502,9 @@
 "zh-tw/vegetarian-vegan-card-korean.html": {
 "h": "0ffdcd3cf1138921",
 "d": "2026-11-25"
+},
+"zh-tw/vivaldi-park-ski-shuttle-bus-seoul.html": {
+"h": "95a1040429945cf8",
+"d": "2026-12-11"
 }
 }
