@@ -1581,6 +1581,20 @@ Korean to show
 - 신세계 미디어 파사드 잘 보이는 곳이 어디예요? = Where is the best place to watch the Shinsegae screen?
 - 서울중앙우체국이 어디예요? = Where is Seoul Central Post Office?
 
+## Haedong Yonggungsa by bus: free entry, hours and the Osiria buses
+URL: https://easymodekorea.com/haedong-yonggungsa-temple-bus-hours.html
+Last checked: 2026-12-11
+
+1. Haedong Yonggungsa is free and open every day 04:30 to 19:20 (last entry 18:50), early enough to watch the sunrise over the sea. (checked 2026-12-11; source: Visit Busan (Busan Tourism Organization): Haedong Yonggungsa hours, free entry, buses from Osiria and Haeundae, city tour bus https://www.visitbusan.net/en/index.do?menuCd=DOM_000000301001001000&uc_seq=261&lang_cd=en)
+2. From Osiria Station (Donghae Line) exit 1, take bus 139 to the Haedong Yonggungsa Temple stop; from Haeundae Station (Line 2) exit 7, take bus 181, 100 or Haeundae 9. (checked 2026-12-11; source: Visit Busan (Busan Tourism Organization): Haedong Yonggungsa hours, free entry, buses from Osiria and Haeundae, city tour bus https://www.visitbusan.net/en/index.do?menuCd=DOM_000000301001001000&uc_seq=261&lang_cd=en)
+3. On weekdays the self-driving bus A02 also runs from Osiria Station to the Yonggungsa stop, 09:17 to 17:25, for 1,550 won by transit card, but not at weekends, on public holidays or the first Friday of the month. Children under 6 cannot ride. (checked 2026-12-11; source: Busan Metropolitan City: Osiria self-driving bus A01 and A02, fare 1,550 won from 9 March 2026, weekday hours and times https://www.busan.go.kr/eng/bsnews01/1722261)
+4. Past the 12 zodiac statues at the entrance, 108 steps lead through pine trees to the temple; for the best sea view, climb the stairs beside the main hall (Daeungjeon). (checked 2026-12-11; source: Visit Busan (Busan Tourism Organization): Haedong Yonggungsa hours, free entry, buses from Osiria and Haeundae, city tour bus https://www.visitbusan.net/en/index.do?menuCd=DOM_000000301001001000&uc_seq=261&lang_cd=en)
+5. The Busan City Tour Bus blue line (Haeundae) also stops at the temple. (checked 2026-12-11; source: Visit Busan (Busan Tourism Organization): Haedong Yonggungsa hours, free entry, buses from Osiria and Haeundae, city tour bus https://www.visitbusan.net/en/index.do?menuCd=DOM_000000301001001000&uc_seq=261&lang_cd=en)
+
+Korean to show
+- 용궁사 가는 139번 버스 어디서 타요? = Where do I catch bus 139 to Yonggungsa?
+- 자율주행버스는 어디서 타요? = Where does the self-driving bus leave from?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
