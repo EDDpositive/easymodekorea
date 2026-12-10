@@ -205,6 +205,8 @@ SRC = {
     "sg_tour": ("Shinsegae Group newsroom (1 Dec 2026): Shinsegae Square address and show times, best viewing spot, Gangnam holiday market dates", "https://www.shinsegaegroupnewsroom.com/2026-shinsegae-group-christmas-photo-spot-tour/"),
     "yg_info": ("Visit Busan (Busan Tourism Organization): Haedong Yonggungsa hours, free entry, buses from Osiria and Haeundae, city tour bus", "https://www.visitbusan.net/en/index.do?menuCd=DOM_000000301001001000&uc_seq=261&lang_cd=en"),
     "yg_av": ("Busan Metropolitan City: Osiria self-driving bus A01 and A02, fare 1,550 won from 9 March 2026, weekday hours and times", "https://www.busan.go.kr/eng/bsnews01/1722261"),
+    "tj_park": ("Visit Busan (Busan Tourism Organization): Taejongdae Park, free entry, Danubi train closed every Monday, Oct to Apr 09:20 to 18:00, buses from Busan Station", "https://www.visitbusan.net/en/index.do?menuCd=DOM_000000301001001000&uc_seq=258&lang_cd=en"),
+    "tj_danubi": ("Visit Busan: Danubi train 3,000 won, every 20 minutes on weekdays, 20 to 25 minute loop, three stops, ticket counter 09:00 to 17:30", "https://visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000302008001000&uc_seq=802"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -2849,6 +2851,47 @@ FLOWS += [
          C("용궁사 가는 139번 버스 어디서 타요?", "Where do I catch bus 139 to Yonggungsa?", "龍宮寺行きの139番バスはどこで乗りますか?", "去龍宮寺的139路在哪裡搭?", "去龙宫寺的139路在哪里坐?", "Bắt xe 139 đi chùa Yonggungsa ở đâu?"),
          C("자율주행버스는 어디서 타요?", "Where does the self-driving bus leave from?", "自動運転バスはどこから乗りますか?", "自動駕駛巴士在哪裡搭?", "自动驾驶巴士在哪里坐?", "Xe buýt tự lái đón ở đâu?"),
      ]},
+    {"id": "taejongdae", "slug": "taejongdae-danubi-train-busan", "icon": "transit",
+     "title": t5("Taejongdae Danubi train in Busan: closed Mondays, fare and the bus there", "釜山・太宗台のダヌビ列車: 月曜運休・料金・行き方", "釜山太宗台Danubi小火車:週一停駛、票價與公車", "釜山太宗台Danubi小火车:周一停运、票价与公交", "Tàu Danubi ở Taejongdae, Busan: nghỉ thứ Hai, giá vé và xe buýt"),
+     "seo": t5("Taejongdae Danubi train Busan: closed every Monday, 3,000 won, from 09:20, last run 17:30 to 18:00, bus 17, 88 or 101 from Busan Station exit 7", "太宗台ダヌビ列車(釜山): 毎週月曜運休、3,000ウォン、9:20から、最終17:30〜18:00、釜山駅7番出口から17・88・101番", "太宗台Danubi小火車(釜山):每週一停駛、3,000韓元、9:20起、末班17:30到18:00、釜山站7號出口搭17、88、101路", "太宗台Danubi小火车(釜山):每周一停运、3,000韩元、9:20起、末班17:30到18:00、釜山站7号出口坐17、88、101路", "Tàu Danubi Taejongdae (Busan): nghỉ thứ Hai, 3.000 won, từ 09:20, chuyến cuối 17:30 đến 18:00, xe 17, 88, 101 từ ga Busan lối ra 7"),
+     "lede": t5("Cliff park in Yeongdo with a road train.", "影島の断崖の公園と園内列車。", "影島的海崖公園與園內小火車。", "影岛的海崖公园与园内小火车。", "Công viên vách đá ở Yeongdo với tàu chạy quanh."),
+     "steps": [
+         S(t5("Taejongdae Park is free, but its Danubi road train does not run on Mondays, so on a Monday you walk the whole loop.",
+              "太宗台公園は無料ですが、ダヌビ列車は毎週月曜運休で、月曜は全部歩くことになります。",
+              "太宗台公園免費,但園內的Danubi小火車每週一停駛,週一去只能全程步行。",
+              "太宗台公园免费,但园内的Danubi小火车每周一停运,周一去只能全程步行。",
+              "Công viên Taejongdae miễn phí, nhưng tàu Danubi chạy quanh công viên nghỉ thứ Hai, nên thứ Hai phải đi bộ cả vòng."),
+           ["tj_park"], "2026-12-11"),
+         S(t5("The Danubi costs 3,000 won for adults, comes about every 20 minutes on weekdays and takes 20 to 25 minutes for the loop.",
+              "ダヌビ列車は大人3,000ウォン、平日は約20分おきで、1周20〜25分。",
+              "Danubi小火車成人3,000韓元,平日約20分鐘一班,繞一圈20到25分鐘。",
+              "Danubi小火车成人3,000韩元,工作日约20分钟一班,绕一圈20到25分钟。",
+              "Tàu Danubi giá 3.000 won người lớn, ngày thường khoảng 20 phút một chuyến, đi hết vòng mất 20 đến 25 phút."),
+           ["tj_danubi"], "2026-12-11"),
+         S(t5("It starts at 09:20, and Visit Busan gives the last run as 17:30 on one page and 18:00 on another, so get to the ticket counter before 17:30.",
+              "運行は9:20から、最終は案内により17:30か18:00なので、17:30までに切符売り場へ。",
+              "首班9:20,末班在Visit Busan的兩個頁面分別寫17:30和18:00,所以請在17:30前到售票處。",
+              "首班9:20,末班在Visit Busan的两个页面分别写17:30和18:00,所以请在17:30前到售票处。",
+              "Tàu chạy từ 09:20; hai trang của Visit Busan ghi chuyến cuối là 17:30 và 18:00, nên hãy đến quầy vé trước 17:30."),
+           ["tj_park", "tj_danubi"], "2026-12-11"),
+         S(t5("You can get on and off at its three stops: the Observatory, Yeongdo Lighthouse and Taejongsa Temple.",
+              "展望台・影島灯台・太宗寺の3か所で乗り降り自由です。",
+              "可在觀景台、影島燈塔、太宗寺三站自由上下車。",
+              "可在观景台、影岛灯塔、太宗寺三站自由上下车。",
+              "Có thể lên xuống tự do ở 3 điểm: Đài quan sát, Hải đăng Yeongdo và chùa Taejongsa."),
+           ["tj_danubi"], "2026-12-11"),
+         S(t5("From Busan Station exit 7 (Line 1), take bus 17, 88 or 101 to the Taejongdae stop.",
+              "地下鉄1号線釜山駅7番出口から17・88・101番バスで「太宗台」下車。",
+              "從1號線釜山站7號出口搭17、88或101路公車到「太宗台」站。",
+              "从1号线釜山站7号出口坐17、88或101路公交到“太宗台”站。",
+              "Từ ga Busan (tuyến 1) lối ra 7, đi xe buýt 17, 88 hoặc 101 đến trạm Taejongdae."),
+           ["tj_park"], "2026-12-11"),
+     ],
+     "go": [("busan-station-to-gamcheon-culture-village", t5("Busan Station or Haeundae to Gamcheon Culture Village", "釜山駅・海雲台から甘川文化村へ", "從釜山站、海雲台到甘川文化村", "从釜山站、海云台到甘川文化村", "Từ ga Busan hay Haeundae đến làng văn hóa Gamcheon")), ("busan-city-tour-bus-tickets-timetable", t5("Busan City Tour bus: day ticket, days it runs and the Red and Green lines", "釜山シティツアーバス: 1日券・運行日・レッドとグリーンライン", "釜山城市觀光巴士:一日票、行駛日與紅線、綠線", "釜山城市观光巴士:一日票、运行日与红线、绿线", "Xe buýt City Tour Busan: vé ngày, ngày chạy và tuyến Đỏ, Xanh lá"))],
+     "cards": [
+         C("다누비열차 표는 어디서 사요?", "Where do I buy a Danubi train ticket?", "ダヌビ列車の切符はどこで買いますか?", "Danubi小火車的票在哪裡買?", "Danubi小火车的票在哪里买?", "Mua vé tàu Danubi ở đâu?"),
+         C("태종대 가는 버스 어디서 타요?", "Where do I catch the bus to Taejongdae?", "太宗台行きのバスはどこで乗りますか?", "去太宗台的公車在哪裡搭?", "去太宗台的公交在哪里坐?", "Bắt xe buýt đi Taejongdae ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3078,7 +3121,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "blueline", "busanluge", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "blueline", "busanluge", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
