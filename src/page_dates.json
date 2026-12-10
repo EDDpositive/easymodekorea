@@ -79,6 +79,10 @@
 "h": "acc73f1420073e5d",
 "d": "2026-11-25"
 },
+"gyeongju-bulguksa-seokguram-bus-hours.html": {
+"h": "5d80d52067288ae0",
+"d": "2026-12-11"
+},
 "haeundae-blueline-park-beach-train-sky-capsule.html": {
 "h": "05dc3331d8082f18",
 "d": "2026-12-11"
@@ -92,7 +96,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "d6cc12299040ece1",
+"h": "f897ae53390190a7",
 "d": "2026-12-11"
 },
 "hosts.html": {
@@ -195,6 +199,10 @@
 "h": "836d7fb1d87cfbca",
 "d": "2026-11-25"
 },
+"ja/gyeongju-bulguksa-seokguram-bus-hours.html": {
+"h": "b46eac76e172b176",
+"d": "2026-12-11"
+},
 "ja/haeundae-blueline-park-beach-train-sky-capsule.html": {
 "h": "e9c391686f8bc8b4",
 "d": "2026-12-11"
@@ -208,7 +216,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "a82c32caf0ba44d6",
+"h": "e63fd1f2a35f6f63",
 "d": "2026-12-11"
 },
 "ja/incheon-airport-bus-to-seoul.html": {
@@ -951,6 +959,10 @@
 "h": "64bc42dc90c3206e",
 "d": "2026-11-25"
 },
+"vi/gyeongju-bulguksa-seokguram-bus-hours.html": {
+"h": "36369f0acd9400d8",
+"d": "2026-12-11"
+},
 "vi/haeundae-blueline-park-beach-train-sky-capsule.html": {
 "h": "fd6ba621f5b65a33",
 "d": "2026-12-11"
@@ -964,7 +976,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "b7da7c5fe64d449a",
+"h": "669053fd2ed3392b",
 "d": "2026-12-11"
 },
 "vi/incheon-airport-bus-to-seoul.html": {
@@ -1403,6 +1415,10 @@
 "h": "7b1215f0b5b63cb5",
 "d": "2026-11-25"
 },
+"zh-cn/gyeongju-bulguksa-seokguram-bus-hours.html": {
+"h": "70dc6e874bb6ff40",
+"d": "2026-12-11"
+},
 "zh-cn/haeundae-blueline-park-beach-train-sky-capsule.html": {
 "h": "d7e944461830462e",
 "d": "2026-12-11"
@@ -1416,7 +1432,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "62c5fd8663b47827",
+"h": "5941c332111bc7d6",
 "d": "2026-12-11"
 },
 "zh-cn/incheon-airport-bus-to-seoul.html": {
@@ -1835,6 +1851,10 @@
 "h": "00230c34053108ac",
 "d": "2026-11-25"
 },
+"zh-tw/gyeongju-bulguksa-seokguram-bus-hours.html": {
+"h": "c92472c85b26ab89",
+"d": "2026-12-11"
+},
 "zh-tw/haeundae-blueline-park-beach-train-sky-capsule.html": {
 "h": "b4af662e5627e38d",
 "d": "2026-12-11"
@@ -1848,7 +1868,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "41d6d5dc71ae05e8",
+"h": "1999c4899870097a",
 "d": "2026-12-11"
 },
 "zh-tw/incheon-airport-bus-to-seoul.html": {
