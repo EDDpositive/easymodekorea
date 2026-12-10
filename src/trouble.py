@@ -222,7 +222,7 @@ FLOWS = [
      ]},
     {"id": "train", "slug": "missed-last-train-seoul", "icon": "transit",
      "title": t5("Missed the last train", "終電を逃したら", "錯過末班車", "错过末班车", "Lỡ chuyến tàu cuối"),
-     "seo": t5("Missed the last train in Seoul: night bus, taxi or first train", "ソウルで終電を逃したら: 深夜バス、タクシー、始発", "在首爾錯過末班車:深夜公車、計程車或首班車", "在首尔错过末班车:夜间公交、出租车或首班车", "Lỡ chuyến tàu cuối ở Seoul: xe buýt đêm, taxi hay chuyến đầu"),  # the browser tab and search result; the page heading keeps "title"
+     "seo": t5("Seoul subway last train time: missed it? Night bus, taxi or first train", "ソウル地下鉄の終電時間: 逃したら深夜バス、タクシー、始発", "首爾地鐵末班車時間:錯過了就搭深夜公車、計程車或首班車", "首尔地铁末班车时间:错过了就坐夜间公交、出租车或首班车", "Giờ tàu cuối tàu điện ngầm Seoul: lỡ rồi thì xe buýt đêm, taxi hay chuyến đầu"),  # the browser tab and search result; the page heading keeps "title"
      "lede": t5("Three ways home in Seoul after the subway stops, cheapest first.", "ソウルで地下鉄が終わった後の帰り方3つ。安い順です。", "首爾地鐵收班後回去的三個方法,從便宜的開始。", "首尔地铁收班后回去的三个方法,从便宜的开始。", "Ba cách về sau khi tàu điện ngầm Seoul ngừng chạy, rẻ nhất trước."),
      "steps": [
          S(t5("Check there really is no train. On weekdays Seoul subway trains run until about 1 a.m. at their final stop; on weekends and public holidays they finish earlier. Your station's last train is on the platform timetable and in Naver Map.",
