@@ -52,9 +52,9 @@ Every option works for visitors. The AREX train is the simplest.
 If that fails: Trains don't run all night. After the last train, take a taxi or a late-night airport bus.
 
 Key facts
-- AREX train from the arrivals floor; follow the Train signs (checked 2026-11-17)
-- AREX Express: about 43 min (T1) or 51 min (T2) to Seoul Station (checked 2026-11-17)
-- AREX Express 13,000 won; all-stop train 4,750 won (T1) or 5,350 won (T2) to Seoul Station (checked 2026-12-11)
+- AREX train: follow the Train signs from arrivals (checked 2026-11-17)
+- Express to Seoul Station: about 43 min (T1), 51 min (T2) (checked 2026-11-17)
+- Express 13,000 won; all-stop 4,750 (T1), 5,350 won (T2) (checked 2026-12-11)
 
 Questions
 - Express or all-stop train? Express if you are going to Seoul Station and want a seat with no stops. All-stop if your hotel is near Hongik Univ. or Gongdeok, or to save money.
