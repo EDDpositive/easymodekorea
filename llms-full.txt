@@ -1193,6 +1193,23 @@ Korean to show
 - 광화문 마켓은 몇 시에 닫아요? = What time does the Gwanghwamun Market close?
 - 보신각은 어느 쪽이에요? = Which way is Bosingak?
 
+## Hallasan summit hike: booking, winter cut-off times and the bus
+URL: https://easymodekorea.com/hallasan-hiking-reservation-winter.html
+Last checked: 2026-12-11
+
+1. Only the two summit trails, Seongpanak and Gwaneumsa, need a booking; it is free, and each month opens at 09:00 on the first working day of the month before (January 2027 opened on 1 December). (checked 2026-12-11; source: Hallasan National Park booking system: reservation guide, opening day, penalties and winter cut-off times (read 11 Dec 2026) https://visithalla.jeju.go.kr/contents/contents.do?id=49; Hallasan National Park notice: January 2027 bookings open 1 December 2026 at 09:00 (30 Nov 2026) https://visithalla.jeju.go.kr/board/boardView.do?bbsId=notice&seq=1303)
+2. Without a Korean phone, book on the official English page with e-mail verification, up to 4 people; you get an entry QR code, so bring your passport. (checked 2026-12-11; source: Hallasan National Park booking system (English): e-mail verification for foreigners (read 11 Dec 2026) https://visithalla.jeju.go.kr/login/login.do?language=en_US; Hallasan National Park booking system: reservation guide, opening day, penalties and winter cut-off times (read 11 Dec 2026) https://visithalla.jeju.go.kr/contents/contents.do?id=49)
+3. From October to March you must pass the Seongpanak gate and the Jindallaebat shelter (or the Gwaneumsa gate and Samgakbong shelter) by 11:30, and leave the summit by 13:30. (checked 2026-12-11; source: Hallasan National Park booking system: reservation guide, opening day, penalties and winter cut-off times (read 11 Dec 2026) https://visithalla.jeju.go.kr/contents/contents.do?id=49; Hallasan National Park booking system: Seongpanak trail, length, cut-offs, buses 281 and 181 (read 11 Dec 2026) https://visithalla.jeju.go.kr/contents/contents.do?id=61)
+4. Seongpanak is 9.6 km, about 4 hours 30 minutes each way; bus 281 from Jeju Bus Terminal (about 45 minutes) or 181 from Jeju Airport (about 35 minutes) stops at the trailhead. (checked 2026-12-11; source: Hallasan National Park booking system: Seongpanak trail, length, cut-offs, buses 281 and 181 (read 11 Dec 2026) https://visithalla.jeju.go.kr/contents/contents.do?id=61)
+5. No booking? Eorimok and Yeongsil, which reach about 1,700 m, are not in the booking system; in winter they stop entry at 12:00. (checked 2026-12-11; source: Hallasan National Park booking system: reservation guide, opening day, penalties and winter cut-off times (read 11 Dec 2026) https://visithalla.jeju.go.kr/contents/contents.do?id=49; Hallasan National Park booking system: Seongpanak trail, length, cut-offs, buses 281 and 181 (read 11 Dec 2026) https://visithalla.jeju.go.kr/contents/contents.do?id=61)
+6. If you cannot go, cancel before your booked time ends: one no-show bars you from booking for 3 months, a second for a year. (checked 2026-12-11; source: Hallasan National Park booking system: reservation guide, opening day, penalties and winter cut-off times (read 11 Dec 2026) https://visithalla.jeju.go.kr/contents/contents.do?id=49)
+
+Korean to show
+- 예약 QR 코드 여기 있어요. = Here is my booking QR code.
+- 성판악 가는 버스 어디서 타요? = Where do I catch the bus to Seongpanak?
+- 지금 정상까지 올라갈 수 있어요? = Can I still go up to the summit now?
+- 아이젠은 어디서 살 수 있어요? = Where can I buy crampons?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
