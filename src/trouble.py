@@ -246,6 +246,10 @@ SRC = {
     "hgw_sauna": ("Seoul Winter Festival notice (10 Dec 2026): Hangang Night Sauna, dates, booking and what to bring", "https://www.winta.co.kr/event-news-view?idx=20"),
     "hgw_sauna2": ("Hangang Park (Seoul): Hangang Night Sauna, leftover sessions open on site", "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=497&mid=538"),
     "hgw_ice": ("Seoul, Hangang River Festival Winter 2026: Seoul Battleship Park 'Ice Kingdom' exhibition", "https://www.seoul.go.kr/festa/hangang/y2026/programs?article=47346"),
+    "ptf_ice": ("Pyeongchang Trout Festival 2027: ice fishing (dates, hours, prices, rules)", "https://festival700.or.kr/user/pg_ice_fishing"),
+    "ptf_tent": ("Pyeongchang Trout Festival 2027: tent fishing (online booking, prices)", "https://festival700.or.kr/user/pg_tent_fishing"),
+    "ptf_res": ("Pyeongchang Trout Festival: online booking rules (tent fishing only, 2 days ahead) and phone for foreign visitors", "https://festival700.or.kr/user/reservation"),
+    "ptf_hand": ("Pyeongchang Trout Festival 2027: bare-hand trout catching (times, price)", "https://festival700.or.kr/user/pg_hand_fishing"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3476,6 +3480,47 @@ FLOWS += [
          C("크리스마스 마켓은 어느 쪽이에요?", "Which way is the Christmas market?", "クリスマスマーケットはどちらですか?", "聖誕市集往哪邊走?", "圣诞市集往哪边走?", "Chợ Giáng sinh đi hướng nào?"),
          C("사우나 빈자리가 있어요?", "Are there free places for the sauna?", "サウナに空きはありますか?", "桑拿還有空位嗎?", "桑拿还有空位吗?", "Sauna còn chỗ trống không?"),
      ]},
+    {"id": "trout", "slug": "pyeongchang-trout-festival-2027-tickets-prices", "icon": "maps",
+     "title": t5("Pyeongchang Trout Festival 2027: dates, ticket prices, tent booking", "平昌マス祭り2027: 日程・料金・テント予約", "2027平昌鱒魚節:日期、票價、帳篷預約", "2027平昌鳟鱼节:日期、票价、帐篷预约", "Lễ hội cá hồi Pyeongchang 2027: ngày, giá vé, đặt lều"),
+     "seo": t5("Pyeongchang Trout Festival 2027: 1 to 31 Jan, 09:00 to 17:00, ice fishing 25,000 won on site (43,000 with rides), tent fishing 39,000 booked online 2 days ahead, bare-hand catching 20,000, 2 trout per person", "平昌マス祭り2027: 1/1〜31、9:00〜17:00、氷上釣り現地25,000ウォン(遊具込み43,000)、テント釣り39,000ウォン2日前までオンライン予約、素手つかみ20,000、持ち帰り2匹", "2027平昌鱒魚節:1/1到31、9:00到17:00、冰釣現場25,000韓元(含遊樂43,000)、帳篷釣魚39,000須2天前網路預約、徒手抓魚20,000、每人帶走2條", "2027平昌鳟鱼节:1/1到31、9:00到17:00、冰钓现场25,000韩元(含游乐43,000)、帐篷钓鱼39,000须2天前网上预约、徒手抓鱼20,000、每人带走2条", "Lễ hội cá hồi Pyeongchang 2027: 1 đến 31/1, 09:00 đến 17:00, câu băng tại chỗ 25.000 won (43.000 kèm trò chơi), câu trong lều 39.000 đặt online trước 2 ngày, bắt cá tay 20.000, mang về 2 con"),
+     "lede": t5("Ice fishing for trout in Pyeongchang, Gangwon, every January.", "毎年1月、江原道平昌で開かれるマスの氷上釣り祭り。", "每年1月在江原道平昌舉行的鱒魚冰釣節。", "每年1月在江原道平昌举行的鳟鱼冰钓节。", "Lễ hội câu cá hồi trên băng ở Pyeongchang, Gangwon, mỗi tháng 1."),
+     "steps": [
+         S(t5("The 2027 Pyeongchang Trout Festival runs 1 to 31 January on the Odaecheon stream in Jinbu, 09:00 to 17:00 daily and to 14:00 on 31 January.",
+              "2027平昌マス祭りは1月1〜31日、珍富の五台川で毎日9:00〜17:00(1/31は14:00まで)。",
+              "2027平昌鱒魚節1月1日到31日在珍富五台川舉行,每天9:00到17:00(1/31到14:00)。",
+              "2027平昌鳟鱼节1月1日到31日在珍富五台川举行,每天9:00到17:00(1/31到14:00)。",
+              "Lễ hội cá hồi Pyeongchang 2027 diễn ra 1 đến 31/1 trên suối Odaecheon ở Jinbu, 09:00 đến 17:00 mỗi ngày, ngày 31/1 đến 14:00."),
+           ["ptf_ice"], "2026-12-11"),
+         S(t5("Ice fishing tickets are sold only at the site: 25,000 won, or 43,000 won with the snow rides, and 20,000 or 35,000 won for primary pupils.",
+              "氷上釣りは現地販売のみ:25,000ウォン、遊具込み43,000ウォン(小学生20,000/35,000ウォン)。",
+              "冰釣票只在現場賣:25,000韓元,含遊樂設施43,000韓元(小學生20,000/35,000韓元)。",
+              "冰钓票只在现场卖:25,000韩元,含游乐设施43,000韩元(小学生20,000/35,000韩元)。",
+              "Vé câu băng chỉ bán tại chỗ: 25.000 won, hoặc 43.000 won kèm trò chơi tuyết (học sinh tiểu học 20.000 / 35.000 won)."),
+           ["ptf_ice"], "2026-12-11"),
+         S(t5("Bring a rod or buy one at the site; you may take home 2 trout per person per day, and preschool children enter free with an adult.",
+              "釣り竿は持参か現地で購入。持ち帰りは1人1日2匹まで、未就学児は保護者同伴で無料。",
+              "釣竿請自帶或現場購買;每人每天可帶走2條,學齡前兒童由大人陪同免費。",
+              "钓竿请自带或现场购买;每人每天可带走2条,学龄前儿童由大人陪同免费。",
+              "Mang cần câu hoặc mua tại chỗ; mỗi người được mang về 2 con mỗi ngày, trẻ chưa đi học vào miễn phí khi có người lớn."),
+           ["ptf_ice"], "2026-12-11"),
+         S(t5("Tent fishing (39,000 won, 49,000 with rides) is booked online until 2 days before; foreign visitors are asked to call +82-33-336-4000.",
+              "テント釣り(39,000ウォン、遊具込み49,000)は2日前までのオンライン予約制。外国人は+82-33-336-4000へ電話。",
+              "帳篷釣魚(39,000韓元,含遊樂設施49,000)須在2天前網路預約;外國旅客請打+82-33-336-4000。",
+              "帐篷钓鱼(39,000韩元,含游乐设施49,000)须在2天前网上预约;外国游客请打+82-33-336-4000。",
+              "Câu trong lều (39.000 won, 49.000 kèm trò chơi) phải đặt online trước ít nhất 2 ngày; khách nước ngoài được đề nghị gọi +82-33-336-4000."),
+           ["ptf_tent", "ptf_res"], "2026-12-11"),
+         S(t5("Bare-hand trout catching costs 20,000 won including clothes and a locker, at 11:00 and 14:00 on weekdays and 11:00, 13:00 and 15:00 at weekends.",
+              "素手つかみは20,000ウォン(服・ロッカー込み)、平日11:00・14:00、週末11:00・13:00・15:00。",
+              "徒手抓鱒魚20,000韓元(含衣服和置物櫃),平日11:00、14:00,週末11:00、13:00、15:00。",
+              "徒手抓鳟鱼20,000韩元(含衣服和储物柜),工作日11:00、14:00,周末11:00、13:00、15:00。",
+              "Bắt cá bằng tay 20.000 won gồm quần áo và tủ đồ, lúc 11:00 và 14:00 ngày thường, 11:00, 13:00 và 15:00 cuối tuần."),
+           ["ptf_hand"], "2026-12-11"),
+     ],
+     "go": [("hwacheon-sancheoneo-ice-fishing-festival-2027", t5("Hwacheon ice fishing festival 2027: dates, foreigner price and the bus", "華川ヤマメ氷上釣り祭り2027: 日程・外国人料金・バス", "2027華川山鱒魚冰釣節:日期、外國人價格與巴士", "2027华川山鳟鱼冰钓节:日期、外国人价格与大巴", "Lễ hội câu cá trên băng Hwacheon 2027: ngày, giá cho người nước ngoài và xe buýt")), ("yongpyong-ski-lift-prices-ktx-shuttle", t5("Mona Yongpyong ski: 2026/27 lift prices, grooming break and KTX shuttle", "龍平スキー場: リフト料金・整備時間・KTXシャトル", "龍平滑雪場:26/27纜車票價、整雪時間與KTX接駁", "龙平滑雪场:26/27缆车票价、压雪时间与KTX接驳", "Trượt tuyết Mona Yongpyong: giá vé cáp 2026/27, giờ làm tuyết và xe KTX"))],
+     "cards": [
+         C("얼음낚시 표 어디서 사요?", "Where do I buy ice fishing tickets?", "氷上釣りのチケットはどこで買えますか?", "冰釣票在哪裡買?", "冰钓票在哪里买?", "Mua vé câu băng ở đâu?"),
+         C("낚싯대는 어디서 사요?", "Where can I buy a fishing rod?", "釣り竿はどこで買えますか?", "釣竿在哪裡買?", "钓竿在哪里买?", "Mua cần câu ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3705,7 +3750,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "hangangwinter", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "hangangwinter", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "trout", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {

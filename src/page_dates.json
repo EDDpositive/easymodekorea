@@ -132,7 +132,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "0bf2de9f87e26df1",
+"h": "034d6194a954dbe1",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -300,7 +300,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "66546782983db74a",
+"h": "1eeb8ddbc269bcf2",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -574,6 +574,10 @@
 "ja/privacy.html": {
 "h": "88ba96bb5d25164c",
 "d": "2026-11-25"
+},
+"ja/pyeongchang-trout-festival-2027-tickets-prices.html": {
+"h": "13abeac5a8eca4e6",
+"d": "2026-12-11"
 },
 "ja/ready.html": {
 "h": "d137d77ec0c88ede",
@@ -991,6 +995,10 @@
 "h": "3353edf7022ec402",
 "d": "2026-11-25"
 },
+"pyeongchang-trout-festival-2027-tickets-prices.html": {
+"h": "8c7bf837b6c58cec",
+"d": "2026-12-11"
+},
 "ready.html": {
 "h": "f6ab043a99088d2a",
 "d": "2026-12-09"
@@ -1280,7 +1288,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "7141955604ee3dbc",
+"h": "a462ebf6859ec675",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1554,6 +1562,10 @@
 "vi/privacy.html": {
 "h": "69e9e1d72f720309",
 "d": "2026-11-25"
+},
+"vi/pyeongchang-trout-festival-2027-tickets-prices.html": {
+"h": "a16274da7fa71b81",
+"d": "2026-12-11"
 },
 "vi/ready.html": {
 "h": "9bb82c869bd015e6",
@@ -1888,7 +1900,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "4f7eda850f703ecc",
+"h": "4ecc84fc79431a20",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2162,6 +2174,10 @@
 "zh-cn/privacy.html": {
 "h": "88437b7cf619f3dc",
 "d": "2026-11-25"
+},
+"zh-cn/pyeongchang-trout-festival-2027-tickets-prices.html": {
+"h": "f419402bf9efc7ef",
+"d": "2026-12-11"
 },
 "zh-cn/ready.html": {
 "h": "37509373dc4f01d9",
@@ -2464,7 +2480,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "9a98316a9df5b3fa",
+"h": "3327a6a5f59e6948",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2738,6 +2754,10 @@
 "zh-tw/privacy.html": {
 "h": "7e0b172812ca7067",
 "d": "2026-11-25"
+},
+"zh-tw/pyeongchang-trout-festival-2027-tickets-prices.html": {
+"h": "09212bd42425ec43",
+"d": "2026-12-11"
 },
 "zh-tw/ready.html": {
 "h": "a049fc1576bf1734",
