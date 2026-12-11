@@ -223,6 +223,9 @@ SRC = {
     "yp_ktx": ("Mona Yongpyong: shuttle between KTX Jinbu Station and the resort, taxi time", "https://www.yongpyong.co.kr/kor/customer/location/ktx01.do"),
     "spl_info": ("Shinsegae Centum City: Spa Land hours, fares, age rule, 4-hour limit, suitcase lockers", "https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008"),
     "spl_way": ("Shinsegae Centum City: directions, connected to Centum City Station (Line 2)", "https://www.shinsegae.com/store/main.do?storeCd=SC00008"),
+    "sbp_main": ("Seoul Botanic Park (official): winter hours, Monday closing, fares, free outdoor parks", "https://botanicpark.seoul.go.kr/front/main.do"),
+    "sbp_winter": ("Seoul Botanic Park notice (29 Oct 2026): November to February hours, last entry 16:00, subway stations", "https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20761"),
+    "sbp_night": ("Seoul Botanic Park notice (27 Nov 2026): December greenhouse night opening, online booking only", "https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=21121"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3172,6 +3175,47 @@ FLOWS += [
          C("캐리어 보관함은 어디 있어요?", "Where are the suitcase lockers?", "スーツケース用のロッカーはどこですか?", "行李箱寄物櫃在哪裡?", "行李箱寄存柜在哪里?", "Tủ gửi vali ở đâu?"),
          C("4시간 넘으면 얼마 더 내요?", "How much extra if I stay over 4 hours?", "4時間を超えたらいくら追加ですか?", "超過4小時要加多少錢?", "超过4小时要加多少钱?", "Quá 4 tiếng thì trả thêm bao nhiêu?"),
      ]},
+    {"id": "botanic", "slug": "seoul-botanic-park-winter-hours-night-opening", "icon": "maps",
+     "title": t5("Seoul Botanic Park: winter hours, tickets and December night opening", "ソウル植物園: 冬の時間・料金・12月の夜間開放", "首爾植物園:冬季時間、門票與12月夜間開放", "首尔植物园:冬季时间、门票与12月夜间开放", "Vườn thực vật Seoul: giờ mùa đông, vé và mở cửa đêm tháng 12"),
+     "seo": t5("Seoul Botanic Park winter 2026: greenhouse 09:30 to 17:00 (last entry 16:00), closed Mondays, 5,000 won, night opening 11 to 12 and 24 to 27 Dec booked online, Magongnaru Station", "ソウル植物園 冬2026: 温室9:30〜17:00(入場16:00まで)、月曜休み、5,000ウォン、夜間開放12/11〜12・24〜27は要予約、麻谷ナル駅", "首爾植物園2026冬:溫室9:30到17:00(16:00截止入場)、週一休、5,000韓元、12/11到12、24到27夜間開放需預約、麻谷渡口站", "首尔植物园2026冬:温室9:30到17:00(16:00截止入场)、周一休、5,000韩元、12/11到12、24到27夜间开放需预约、麻谷渡口站", "Vườn thực vật Seoul mùa đông 2026: nhà kính 09:30 đến 17:00 (vào trước 16:00), nghỉ thứ Hai, 5.000 won, mở đêm 11 đến 12 và 24 đến 27/12 cần đặt trước, ga Magongnaru"),
+     "lede": t5("Big warm greenhouse in west Seoul, near Gimpo Airport.", "金浦空港近く、ソウル西部の大きな温室。", "首爾西部、靠近金浦機場的大型溫室。", "首尔西部、靠近金浦机场的大型温室。", "Nhà kính lớn ấm áp ở tây Seoul, gần sân bay Gimpo."),
+     "steps": [
+         S(t5("From November to February the greenhouse and theme gardens open 09:30 to 17:00, and ticket sales and entry end at 16:00.",
+              "11〜2月の温室と主題庭園は9:30〜17:00、チケット販売と入場は16:00まで。",
+              "11月到2月溫室和主題庭園開放9:30到17:00,售票和入場到16:00。",
+              "11月到2月温室和主题庭园开放9:30到17:00,售票和入场到16:00。",
+              "Từ tháng 11 đến tháng 2, nhà kính và vườn chủ đề mở 09:30 đến 17:00, bán vé và vào cửa đến 16:00."),
+           ["sbp_winter"], "2026-12-11"),
+         S(t5("The paid area is closed on Mondays, but the outdoor lake, wetland and forest parks are free and open every day.",
+              "有料エリアは月曜休み、屋外の湖・湿地・森の公園は無料で毎日開いています。",
+              "收費區每週一休息,戶外的湖泊、濕地和森林公園免費且天天開放。",
+              "收费区每周一休息,户外的湖泊、湿地和森林公园免费且天天开放。",
+              "Khu thu phí nghỉ thứ Hai, còn công viên hồ, đất ngập nước và rừng ngoài trời miễn phí, mở mỗi ngày."),
+           ["sbp_winter", "sbp_main"], "2026-12-11"),
+         S(t5("Tickets are 5,000 won for adults, 3,000 won for teenagers and 2,000 won for children.",
+              "料金は大人5,000ウォン、青少年3,000ウォン、子ども2,000ウォン。",
+              "門票成人5,000韓元,青少年3,000韓元,兒童2,000韓元。",
+              "门票成人5,000韩元,青少年3,000韩元,儿童2,000韩元。",
+              "Vé 5.000 won người lớn, 3.000 won thiếu niên, 2.000 won trẻ em."),
+           ["sbp_main"], "2026-12-11"),
+         S(t5("The greenhouse opens at night from 18:30 to 20:30 on 11 to 12 and 24 to 27 December, for 5,000 won, booked online only with no tickets on site.",
+              "温室の夜間開放は12月11〜12日と24〜27日の18:30〜20:30、5,000ウォン、オンライン予約のみで当日券なし。",
+              "溫室夜間開放在12月11到12日和24到27日18:30到20:30,5,000韓元,只能網上預約,現場不售票。",
+              "温室夜间开放在12月11到12日和24到27日18:30到20:30,5,000韩元,只能网上预约,现场不售票。",
+              "Nhà kính mở ban đêm 18:30 đến 20:30 ngày 11 đến 12 và 24 đến 27/12, giá 5.000 won, chỉ đặt trước trực tuyến, không bán vé tại chỗ."),
+           ["sbp_night"], "2026-12-11"),
+         S(t5("Take Line 9 or the Airport Railroad (AREX) to Magongnaru Station, or Line 9 to Yangcheon Hyanggyo Station.",
+              "地下鉄9号線・空港鉄道の麻谷ナル駅、または9号線の陽川郷校駅へ。",
+              "搭9號線或機場快線到麻谷渡口站,或搭9號線到陽川鄉校站。",
+              "坐9号线或机场快线到麻谷渡口站,或坐9号线到阳川乡校站。",
+              "Đi tuyến 9 hoặc tàu sân bay AREX đến ga Magongnaru, hoặc tuyến 9 đến ga Yangcheon Hyanggyo."),
+           ["sbp_winter"], "2026-12-11"),
+     ],
+     "go": [("seoul-plaza-ice-skating-rink-2026", t5("Seoul Plaza ice rink 2026-27: 1,000 won, hours and how to book", "ソウル広場スケートリンク2026〜27: 1,000ウォン、時間と予約", "2026-27首爾廣場溜冰場:1,000韓元、時間與預約", "2026-27首尔广场滑冰场:1,000韩元、时间与预约", "Sân trượt băng Quảng trường Seoul 2026-27: 1.000 won, giờ mở và cách đặt")), ("the-hyundai-seoul-christmas-village-booking", t5("The Hyundai Seoul Christmas village 2026: booking, walk-in queue and hours", "ザ・現代ソウルのクリスマス村: 予約・当日待ち・時間", "The Hyundai首爾聖誕村2026:預約、現場候位與開放時間", "The Hyundai首尔圣诞村2026:预约、现场排队与开放时间", "Làng Giáng sinh The Hyundai Seoul 2026: đặt chỗ, xếp hàng tại chỗ và giờ mở"))],
+     "cards": [
+         C("오늘 입장 마감이 몇 시예요?", "What time is the last entry today?", "今日の入場締め切りは何時ですか?", "今天最後入場是幾點?", "今天最后入场是几点?", "Hôm nay mấy giờ ngừng cho vào?"),
+         C("야간개장 예약했어요. 신분증 여기 있어요.", "I booked the night opening. Here is my ID.", "夜間開放を予約しました。身分証はこちらです。", "我預約了夜間開放,這是我的證件。", "我预约了夜间开放,这是我的证件。", "Tôi đã đặt vé mở cửa đêm. Đây là giấy tờ của tôi."),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3401,7 +3445,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {

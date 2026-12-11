@@ -128,7 +128,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "fb5bcb8081a64873",
+"h": "cd148e65c0c2238b",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -292,7 +292,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "d279daa2da17d322",
+"h": "d518ee8346602109",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -577,6 +577,10 @@
 },
 "ja/seoraksan-cable-car-tickets-bus.html": {
 "h": "ba9ad976fccce1ba",
+"d": "2026-12-11"
+},
+"ja/seoul-botanic-park-winter-hours-night-opening.html": {
+"h": "b1abf600759a306b",
 "d": "2026-12-11"
 },
 "ja/seoul-city-tour-bus-tickets-timetable.html": {
@@ -971,6 +975,10 @@
 "h": "cf4de48bfebe5155",
 "d": "2026-12-11"
 },
+"seoul-botanic-park-winter-hours-night-opening.html": {
+"h": "48e0bd522bc98b13",
+"d": "2026-12-11"
+},
 "seoul-city-tour-bus-tickets-timetable.html": {
 "h": "cff4f615be1b667f",
 "d": "2026-12-11"
@@ -1224,7 +1232,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "33eefaa111593fec",
+"h": "212cc8b18de52ea0",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1509,6 +1517,10 @@
 },
 "vi/seoraksan-cable-car-tickets-bus.html": {
 "h": "6379288bb5d3af35",
+"d": "2026-12-11"
+},
+"vi/seoul-botanic-park-winter-hours-night-opening.html": {
+"h": "f5d83f181cf69ed2",
 "d": "2026-12-11"
 },
 "vi/seoul-city-tour-bus-tickets-timetable.html": {
@@ -1800,7 +1812,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "2da44082dd5c9ee7",
+"h": "89b92c7fb71e2ada",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2087,6 +2099,10 @@
 "h": "abdcf7224a8c4926",
 "d": "2026-12-11"
 },
+"zh-cn/seoul-botanic-park-winter-hours-night-opening.html": {
+"h": "b7b2d1db1a59303b",
+"d": "2026-12-11"
+},
 "zh-cn/seoul-city-tour-bus-tickets-timetable.html": {
 "h": "55c61f154ed52750",
 "d": "2026-12-11"
@@ -2348,7 +2364,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "cb6a6383169021d7",
+"h": "25a93c9f759bc077",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2633,6 +2649,10 @@
 },
 "zh-tw/seoraksan-cable-car-tickets-bus.html": {
 "h": "9fb5f616efbd373b",
+"d": "2026-12-11"
+},
+"zh-tw/seoul-botanic-park-winter-hours-night-opening.html": {
+"h": "931f92a6e2124758",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-city-tour-bus-tickets-timetable.html": {
