@@ -132,7 +132,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "4c8ada823a0bb13b",
+"h": "d49ec3d9d48d94ad",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -304,7 +304,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "b6316c460e30f941",
+"h": "f628fababba7443a",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -746,6 +746,10 @@
 "ja/vegetarian-vegan-card-korean.html": {
 "h": "b8f18b47c6af8214",
 "d": "2026-11-25"
+},
+"ja/visit-busan-pass-price-where-to-buy-2027.html": {
+"h": "c0bc9230a53b10a3",
+"d": "2026-12-11"
 },
 "ja/vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "6cc90a5bace7a15f",
@@ -1304,7 +1308,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "49bb5f0fcbbaacdf",
+"h": "162a0d0609195aca",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1747,6 +1751,10 @@
 "h": "e916f2a105f7a979",
 "d": "2026-11-25"
 },
+"vi/visit-busan-pass-price-where-to-buy-2027.html": {
+"h": "87a9812e3ef3764e",
+"d": "2026-12-11"
+},
 "vi/vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "509f56dffe460cfa",
 "d": "2026-12-11"
@@ -1757,6 +1765,10 @@
 },
 "vi/yongpyong-ski-lift-prices-ktx-shuttle.html": {
 "h": "90d6ea810375fce0",
+"d": "2026-12-11"
+},
+"visit-busan-pass-price-where-to-buy-2027.html": {
+"h": "a5ec4b0289c1aba4",
 "d": "2026-12-11"
 },
 "vivaldi-park-ski-shuttle-bus-seoul.html": {
@@ -1924,7 +1936,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "1717638e0ea77aeb",
+"h": "dcf0da938c684994",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2367,6 +2379,10 @@
 "h": "623deda7ec2b4097",
 "d": "2026-11-25"
 },
+"zh-cn/visit-busan-pass-price-where-to-buy-2027.html": {
+"h": "21e5e003f7a76200",
+"d": "2026-12-11"
+},
 "zh-cn/vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "3b3718b498320cf4",
 "d": "2026-12-11"
@@ -2512,7 +2528,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "bbc16eef09cbcddd",
+"h": "057cec1aa0de12ac",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2954,6 +2970,10 @@
 "zh-tw/vegetarian-vegan-card-korean.html": {
 "h": "0ffdcd3cf1138921",
 "d": "2026-11-25"
+},
+"zh-tw/visit-busan-pass-price-where-to-buy-2027.html": {
+"h": "ee74e3a0bdc8da71",
+"d": "2026-12-11"
 },
 "zh-tw/vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "95a1040429945cf8",

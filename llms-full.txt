@@ -1836,6 +1836,21 @@ Korean to show
 - 쿠폰 패키지는 어디서 받아요? = Where do I get the coupon package?
 - 영수증 이벤트에 참여하고 싶어요. = I'd like to join the receipt event.
 
+## Visit Busan Pass: prices, where to buy, and what stops being free in 2027
+URL: https://easymodekorea.com/visit-busan-pass-price-where-to-buy-2027.html
+Last checked: 2026-12-11
+
+1. The pass, for foreign visitors only, costs 55,000 won for 24 hours, 85,000 for 48, 45,000 for Big 3 or 65,000 for Big 5. (checked 2026-12-11; source: Visit Busan Pass official site: card pass prices, foreign visitors only, maintenance notice https://www.visitbusanpass.com/)
+2. Time passes start at your first attraction ticket; Big 3 covers 1 Group A and 2 Group B sights, Big 5 covers 2 and 3. (checked 2026-12-11; source: Visit Busan Pass: how the 24/48-hour and Big 3/5 passes work, transport card https://www.visitbusanpass.com/visitBusanPass/use)
+3. Buy or collect the card at the counter on Busan KTX Station's 2nd floor (09:00 to 18:00) or Gimhae Airport's tourist information center (10:00 to 17:00); collecting needs your passport. (checked 2026-12-11; source: Visit Busan Pass: where to buy and pick up the card (hours) https://www.visitbusanpass.com/visitBusanPass/purchase)
+4. Only the card, once topped up, works on buses and the metro; the app's mobile pass does not. (checked 2026-12-11; source: Visit Busan Pass: how the 24/48-hour and Big 3/5 passes work, transport card https://www.visitbusanpass.com/visitBusanPass/use)
+5. From 1 January 2027 the Taejongdae Danubi train, Busan Diamond Bay Yacht, Surf Holic Dadaepo and the Nakdong River eco cruise are no longer free with the pass. (checked 2026-12-11; source: Visit Busan Pass notice: free attractions ending 31 Dec 2026 (7 Dec 2026) https://www.visitbusanpass.com/service/notice_detail?id=PS0000001109)
+6. On 11 December the official site said online purchases were paused for system maintenance. (checked 2026-12-11; source: Visit Busan Pass official site: card pass prices, foreign visitors only, maintenance notice https://www.visitbusanpass.com/)
+
+Korean to show
+- 비짓부산패스 있어요. 무료 입장 되나요? = I have a Visit Busan Pass. Is entry free with it?
+- 패스 카드 충전하고 싶어요. = I'd like to top up my pass card.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
