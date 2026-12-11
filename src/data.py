@@ -3,8 +3,8 @@ Every fact here was checked against the listed sources on CHECKED. When a fact c
 edit all three languages and the CHECKED date, then run: python src/build.py
 """
 
-CHECKED_ISO = "2026-11-17"
-CHECKED = {"en": "17 Nov 2026", "ja": "2026年11月17日", "zh-tw": "2026年11月17日"}
+CHECKED_ISO = "2026-12-11"
+CHECKED = {"en": "11 Dec 2026", "ja": "2026年12月11日", "zh-tw": "2026年12月11日"}
 
 SOURCES = {
     "keys": ["Seoulstart: the four keys", "https://seoulstart.com/guides/digital-korea-guide"],
@@ -57,6 +57,7 @@ SOURCES = {
     "soulcar": ["The Soul of Seoul: renting a car in Jeju", "https://thesoulofseoul.net/how-to-rent-a-car-in-jeju-island/"],
     "seoulpass": ["Seoul Metropolitan Government: Climate Card short-term pass (Korean)", "https://news.seoul.go.kr/traffic/archives/510651"],
     "seoulpassfaq": ["Seoul Metropolitan Government: Climate Card short-term pass FAQ (Korean)", "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short"],
+    "gmaps": ["NewDaily: Google map-data export gets final approval (13 Nov 2026)", "https://biz.newdaily.co.kr/site/data/html/2026/11/13/2026111300215.html"],
     "baemin": ["Bizwatch: Baemin adds English, Japanese, Chinese (Feb 2026)", "https://news.bizwatch.co.kr/article/consumer/2026/02/04/0013"],
 }
 
@@ -64,7 +65,7 @@ SOURCES = {
 TASK_META = [
     ("data", "mobile-data-sim", ["keys", "sim"]),
     ("airport", "incheon-airport-to-seoul", ["arex", "icn"]),
-    ("maps", "maps", ["lgu", "keys"]),
+    ("maps", "maps", ["lgu", "keys", "gmaps"]),
     ("taxi", "taxi", ["kride", "taxi"]),
     ("transit", "tmoney-subway-bus", ["tmoney", "seoul"]),
     ("transitpass", "seoul-tourist-transit-pass", ["seoulpass", "seoulpassfaq"]),
@@ -136,7 +137,7 @@ LANGS["en"] = {
             "seo": "Does Google Maps work in Korea? Use Naver Map in English (2026)",
             "intro": "Google Maps shows places in Korea, but its directions are limited. Korean map apps give full transit and walking directions in English.",
             "all": {"s": "ok", "verdict": "Naver Map works for everyone, in English, Japanese and Chinese.", "route": ["Install Naver Map and switch the language in settings.", "Use it for walking, subway and bus directions."], "fallback": "Kakao Map is a good second map. Google Maps shows places, but its walking and driving directions are limited in Korea."},
-            "notes": ["The government conditionally approved Google's map-data export request in February 2026. Better Google routing has not been confirmed yet."]},
+            "notes": ["The government gave final approval for Google's map-data export on 13 Nov 2026. Google driving and walking directions in Korea are expected from 2027 at the earliest, with no launch date yet."]},
         "taxi": {"title": "Calling a taxi",
             "seo": "Korea taxi for foreigners: Seoul fares from 4,800 won, apps without a Korean number (2026)",
             "intro": "Kakao T is the app most Koreans use, but visitors often get stuck on card setup. Apps built for visitors take a foreign number and card.",
@@ -288,7 +289,7 @@ LANGS["ja"] = {
             "seo": "韓国でGoogleマップは使える? 日本語で使える地図アプリはNaver Map(2026)",
             "intro": "Googleマップは韓国でも場所は表示できますが、経路案内は限られます。韓国の地図アプリなら英語で乗り換えや徒歩の案内が使えます。",
             "all": {"s": "ok", "verdict": "Naver Mapは誰でも使えます。英語・日本語・中国語に対応しています。", "route": ["Naver Mapを入れ、設定で言語を切り替える。", "徒歩・地下鉄・バスの案内に使う。"], "fallback": "Kakao Mapも良い予備です。Googleマップは場所の表示はできますが、韓国では徒歩・車の経路案内が限られます。"},
-            "notes": ["政府は2026年2月にGoogleの地図データ持ち出し申請を条件付きで承認しました。Googleの経路案内が改善されたかはまだ確認できていません。"]},
+            "notes": ["政府は2026年11月13日、Googleの地図データ持ち出しを最終承認しました。Googleの車・徒歩の経路案内は早くて2027年からの見込みで、開始日は未定です。"]},
         "taxi": {"title": "タクシーを呼ぶ",
             "seo": "韓国のタクシー: ソウルの料金は4,800ウォンから、韓国の電話番号なしで呼ぶ方法(2026)",
             "intro": "韓国人の多くはKakao Tを使いますが、旅行者はカード登録でつまずきがちです。旅行者向けのアプリなら海外の番号とカードが使えます。",
@@ -440,7 +441,7 @@ LANGS["zh-tw"] = {
             "seo": "Google地圖在韓國能用嗎?有中文的地圖App:Naver Map(2026)",
             "intro": "Google地圖在韓國能顯示地點,但路線導航有限。韓國的地圖App能用英文提供完整的轉乘與步行導航。",
             "all": {"s": "ok", "verdict": "Naver Map人人都能用,支援英文、日文和中文。", "route": ["安裝Naver Map,在設定中切換語言。", "用來查步行、地鐵和公車路線。"], "fallback": "Kakao Map是不錯的備用地圖。Google地圖能顯示地點,但在韓國的步行與開車導航有限。"},
-            "notes": ["政府在2026年2月有條件批准了Google的地圖資料出口申請。Google導航是否已改善,目前還無法確認。"]},
+            "notes": ["政府在2026年11月13日最終批准Google的地圖資料出口。Google在韓國的開車和步行路線最快2027年才會推出,上線日期未定。"]},
         "taxi": {"title": "叫計程車",
             "seo": "韓國計程車:首爾起跳4,800韓元,沒有韓國電話號碼怎麼叫車(2026)",
             "intro": "多數韓國人用Kakao T,但旅客常卡在綁卡這一步。專為旅客設計的App可以用國外號碼和信用卡。",

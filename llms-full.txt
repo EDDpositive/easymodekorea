@@ -88,6 +88,7 @@ Key facts
 - Free (checked 2026-11-17)
 
 Changed in 2026
+- 2026-11-13: Google's map-data export got final approval. Google driving and walking directions are expected from 2027 at the earliest.
 - 2026-06-04: Naver added passport verification, so visitors can book and pay on Naver Map.
 - 2026-02: The government conditionally approved Google's map-data export. Better Google routing is not confirmed yet.
 

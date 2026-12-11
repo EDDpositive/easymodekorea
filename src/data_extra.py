@@ -29,6 +29,7 @@ X = {
         "changes_title": "What changed in 2026",
         "changes_lead": "Korean apps change often, and old guides don't update. This is our public log of changes we've applied.",
         "changes": [
+            ["2026-11-13", "Google's map-data export got final approval. Google driving and walking directions are expected from 2027 at the earliest."],
             ["2026-11-24", "Chinese tour groups of 3 or more can keep entering visa-free for up to 15 days until 31 Dec 2027."],
             ["2026-11-23", "The temporary K-ETA exemption was extended to 31 Dec 2027 for the countries exempt now."],
             ["2026-11-23", "AREX: the T-money machines at the Incheon Airport stations sell a card with 10,000 won loaded for 15,000 won, and take foreign credit cards."],
@@ -74,6 +75,7 @@ X = {
         "changes_title": "2026年の変更点",
         "changes_lead": "韓国のアプリはよく変わり、古いガイドは更新されません。私たちが反映した変更を公開しています。",
         "changes": [
+            ["2026-11-13", "Googleの地図データ持ち出しが最終承認。車・徒歩の経路案内は早くて2027年から。"],
             ["2026-11-24", "中国人の3人以上の団体ツアーは、2027年12月31日までビザなしで最長15日入国できることに。"],
             ["2026-11-23", "K-ETAの一時免除が、今免除されている国について2027年12月31日まで延長。"],
             ["2026-11-23", "AREX: 仁川空港の駅のT-money販売機で、1万ウォン入りのカードを1万5千ウォンで販売。海外のクレジットカードも使える。"],
@@ -119,6 +121,7 @@ X = {
         "changes_title": "2026年的變動",
         "changes_lead": "韓國App常常變,舊指南卻不會更新。這是我們已反映的變動公開紀錄。",
         "changes": [
+            ["2026-11-13", "Google地圖資料出口獲最終批准,開車和步行路線最快2027年推出。"],
             ["2026-11-24", "中國大陸3人以上團體免簽入境(最長15天)延長到2027年12月31日。"],
             ["2026-11-23", "K-ETA暫時免除延長到2027年12月31日,適用目前免申請的國家。"],
             ["2026-11-23", "AREX:仁川機場車站的T-money售卡機賣內含1萬韓元的卡,一張1萬5千韓元,可以刷國外信用卡。"],

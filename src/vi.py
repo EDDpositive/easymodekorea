@@ -76,7 +76,7 @@ VI = {
 "Install Naver Map and switch the language in settings.": "Cài Naver Map và đổi ngôn ngữ trong phần cài đặt.",
 "Use it for walking, subway and bus directions.": "Dùng để chỉ đường đi bộ, tàu điện ngầm và xe buýt.",
 "Kakao Map is a good second map. Google Maps shows places, but its walking and driving directions are limited in Korea.": "Kakao Map là lựa chọn thứ hai tốt. Google Maps hiện địa điểm nhưng chỉ đường đi bộ và lái xe ở Hàn Quốc bị hạn chế.",
-"The government conditionally approved Google's map-data export request in February 2026. Better Google routing has not been confirmed yet.": "Tháng 2/2026, chính phủ đã phê duyệt có điều kiện yêu cầu xuất dữ liệu bản đồ của Google. Việc Google chỉ đường tốt hơn vẫn chưa được xác nhận.",
+"The government gave final approval for Google's map-data export on 13 Nov 2026. Google driving and walking directions in Korea are expected from 2027 at the earliest, with no launch date yet.": "Ngày 13/11/2026, chính phủ đã phê duyệt chính thức việc xuất dữ liệu bản đồ của Google. Google chỉ đường lái xe và đi bộ ở Hàn Quốc sớm nhất từ năm 2027, chưa có ngày ra mắt.",
 "Calling a taxi": "Gọi taxi",
 "Korea taxi for foreigners: Seoul fares from 4,800 won, apps without a Korean number (2026)": "Taxi Hàn Quốc: giá mở cửa ở Seoul 4.800 won, cách gọi khi không có số Hàn Quốc (2026)",
 "Kakao T is the app most Koreans use, but visitors often get stuck on card setup. Apps built for visitors take a foreign number and card.": "Người Hàn chủ yếu dùng Kakao T, nhưng du khách thường bị kẹt ở bước thêm thẻ. Các ứng dụng dành cho du khách nhận số và thẻ nước ngoài.",
@@ -478,6 +478,7 @@ VI = {
 "Korea Airports Corporation: Gimpo International Airport": "Tổng công ty Sân bay Hàn Quốc: Sân bay quốc tế Gimpo",
 "AREX (Airport Railroad) official site": "Trang chính thức của AREX (đường sắt sân bay)",
 "Seoul Metropolitan Government: getting around Gimpo Airport (Korean)": "Chính quyền thành phố Seoul: đi lại ở sân bay Gimpo (tiếng Hàn)",
+"Google's map-data export got final approval. Google driving and walking directions are expected from 2027 at the earliest.": "Việc xuất dữ liệu bản đồ cho Google đã được phê duyệt chính thức. Google chỉ đường lái xe và đi bộ sớm nhất từ năm 2027.",
 }
 
 
