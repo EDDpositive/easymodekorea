@@ -140,7 +140,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "27fc279a58f71c79",
+"h": "b9efa04079531b55",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -320,7 +320,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "275eb943451d0aee",
+"h": "8ffbf4d385ce31fc",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -538,6 +538,10 @@
 "ja/lost-phone-wallet-passport.html": {
 "h": "14d619f0fb11ce3b",
 "d": "2026-12-09"
+},
+"ja/lotte-town-christmas-market-jamsil-2026.html": {
+"h": "89276da49e7d6a9f",
+"d": "2026-12-11"
 },
 "ja/lotte-world-adventure-busan-tickets-winter.html": {
 "h": "9d8a4b163a8e01d4",
@@ -967,6 +971,10 @@
 "h": "4fb23edc70a146b5",
 "d": "2026-12-09"
 },
+"lotte-town-christmas-market-jamsil-2026.html": {
+"h": "ed989aba4bbc20ae",
+"d": "2026-12-11"
+},
 "lotte-world-adventure-busan-tickets-winter.html": {
 "h": "6aa7e15a32d83a31",
 "d": "2026-12-11"
@@ -1332,7 +1340,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "d130b0a24dcf6943",
+"h": "f553c5cda4d23110",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1550,6 +1558,10 @@
 "vi/lost-phone-wallet-passport.html": {
 "h": "2a8eb76fb6b41ada",
 "d": "2026-12-09"
+},
+"vi/lotte-town-christmas-market-jamsil-2026.html": {
+"h": "3f400745823d6f0e",
+"d": "2026-12-11"
 },
 "vi/lotte-world-adventure-busan-tickets-winter.html": {
 "h": "91da93b1173550f8",
@@ -1968,7 +1980,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "ef00c25b23ac3b38",
+"h": "72ce1fa4ca1d4185",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2186,6 +2198,10 @@
 "zh-cn/lost-phone-wallet-passport.html": {
 "h": "7382ca0c8e966195",
 "d": "2026-12-09"
+},
+"zh-cn/lotte-town-christmas-market-jamsil-2026.html": {
+"h": "b92dbf3b00ddd95a",
+"d": "2026-12-11"
 },
 "zh-cn/lotte-world-adventure-busan-tickets-winter.html": {
 "h": "774dbf494865631f",
@@ -2568,7 +2584,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "174de6e6d393a083",
+"h": "871044c5378b05c6",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2786,6 +2802,10 @@
 "zh-tw/lost-phone-wallet-passport.html": {
 "h": "a620c0b35b03a39d",
 "d": "2026-12-09"
+},
+"zh-tw/lotte-town-christmas-market-jamsil-2026.html": {
+"h": "f537a00d60cd9c99",
+"d": "2026-12-11"
 },
 "zh-tw/lotte-world-adventure-busan-tickets-winter.html": {
 "h": "4e773f02990a2993",
