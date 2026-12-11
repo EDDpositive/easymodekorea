@@ -140,7 +140,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "b9efa04079531b55",
+"h": "5a9236c44ee12299",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -320,7 +320,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "8ffbf4d385ce31fc",
+"h": "594122da3bdb1ae4",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -549,6 +549,10 @@
 },
 "ja/lotte-world-tickets-hours.html": {
 "h": "c5e144475c67fd28",
+"d": "2026-12-11"
+},
+"ja/lotte-world-tower-new-year-countdown-2027-fireworks.html": {
+"h": "fd7ff4e2ffdbd5f8",
 "d": "2026-12-11"
 },
 "ja/luggage-storage.html": {
@@ -983,6 +987,10 @@
 "h": "b5392942483238d1",
 "d": "2026-12-11"
 },
+"lotte-world-tower-new-year-countdown-2027-fireworks.html": {
+"h": "f6f6482b13528bdd",
+"d": "2026-12-11"
+},
 "luggage-storage.html": {
 "h": "28bd268e17f5c938",
 "d": "2026-12-11"
@@ -1340,7 +1348,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "f553c5cda4d23110",
+"h": "16cc0a9a8722c6e6",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1569,6 +1577,10 @@
 },
 "vi/lotte-world-tickets-hours.html": {
 "h": "6c1275c1cfd28f54",
+"d": "2026-12-11"
+},
+"vi/lotte-world-tower-new-year-countdown-2027-fireworks.html": {
+"h": "0d182c553c07128f",
 "d": "2026-12-11"
 },
 "vi/luggage-storage.html": {
@@ -1980,7 +1992,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "72ce1fa4ca1d4185",
+"h": "25a48ba54b55db14",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2209,6 +2221,10 @@
 },
 "zh-cn/lotte-world-tickets-hours.html": {
 "h": "06d77f50eefa71de",
+"d": "2026-12-11"
+},
+"zh-cn/lotte-world-tower-new-year-countdown-2027-fireworks.html": {
+"h": "f509b038da049f37",
 "d": "2026-12-11"
 },
 "zh-cn/luggage-storage.html": {
@@ -2584,7 +2600,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "871044c5378b05c6",
+"h": "69bc872a59f039d7",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2813,6 +2829,10 @@
 },
 "zh-tw/lotte-world-tickets-hours.html": {
 "h": "b6316fe890477a3a",
+"d": "2026-12-11"
+},
+"zh-tw/lotte-world-tower-new-year-countdown-2027-fireworks.html": {
+"h": "dabc42a6b4b0b010",
 "d": "2026-12-11"
 },
 "zh-tw/luggage-storage.html": {
