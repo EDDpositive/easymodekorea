@@ -1724,6 +1724,19 @@ Korean to show
 - 외투 보관소가 어디예요? = Where is the coat storage?
 - 사유의 방은 어디예요? = Where is the Room of Quiet Contemplation?
 
+## War Memorial of Korea: free entry, hours and closed days
+URL: https://easymodekorea.com/war-memorial-of-korea-hours-closed-days.html
+Last checked: 2026-12-11
+
+1. The War Memorial of Korea is free and open 09:30 to 17:40, with last entry at 17:00. (checked 2026-12-11; source: War Memorial of Korea: hours, free admission, Monday and holiday closures, visitor rules https://www.warmemo.or.kr:8443/Home/H10000/H10100/html)
+2. It is closed every Monday, and on the day after a holiday weekend that includes a Monday. (checked 2026-12-11; source: War Memorial of Korea: hours, free admission, Monday and holiday closures, visitor rules https://www.warmemo.or.kr:8443/Home/H10000/H10100/html)
+3. It is also closed on 1 January, Seollal day (7 February 2027) and Chuseok day, but open on 25 December. (checked 2026-12-11; source: War Memorial of Korea: hours, free admission, Monday and holiday closures, visitor rules https://www.warmemo.or.kr:8443/Home/H10000/H10100/html; War Memorial of Korea notice (21 Nov 2026): open on 25 December, closed Mondays, 09:30 to 17:40 https://www.warmemo.or.kr:8443/Home/H40000/H40200/H40201/boardView?board_key=5601; Korea AeroSpace Administration: 2027 official calendar (29 Jun 2026) https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474)
+4. Take the subway to Samgakji Station (Lines 4 and 6), where exit 12 is a 3-minute walk. (checked 2026-12-11; source: War Memorial of Korea: directions (Samgakji Station exits 12 and 1, buses) https://www.warmemo.or.kr:8443/Home/H10000/H10500/H10501/html)
+
+Korean to show
+- 영어 해설 시간이 있어요? = Is there an English guided tour today?
+- 삼각지역은 어느 쪽이에요? = Which way is Samgakji Station?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

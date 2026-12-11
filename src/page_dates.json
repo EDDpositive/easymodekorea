@@ -128,7 +128,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "b057c2fd299fa167",
+"h": "76bb64c4c9f87b38",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -292,7 +292,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "5be95357d97925ce",
+"h": "4e5962b7ca6ecb5a",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -713,6 +713,10 @@
 },
 "ja/vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "6cc90a5bace7a15f",
+"d": "2026-12-11"
+},
+"ja/war-memorial-of-korea-hours-closed-days.html": {
+"h": "14ad7f5f243c3e1f",
 "d": "2026-12-11"
 },
 "ja/yongpyong-ski-lift-prices-ktx-shuttle.html": {
@@ -1240,7 +1244,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "2598a3ebf2daff12",
+"h": "4ba221695b2ca4b4",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1663,12 +1667,20 @@
 "h": "509f56dffe460cfa",
 "d": "2026-12-11"
 },
+"vi/war-memorial-of-korea-hours-closed-days.html": {
+"h": "e400f8033ba97348",
+"d": "2026-12-11"
+},
 "vi/yongpyong-ski-lift-prices-ktx-shuttle.html": {
 "h": "90d6ea810375fce0",
 "d": "2026-12-11"
 },
 "vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "a3d0f2ea4952933b",
+"d": "2026-12-11"
+},
+"war-memorial-of-korea-hours-closed-days.html": {
+"h": "85bd76d4c74dfab5",
 "d": "2026-12-11"
 },
 "won/": {
@@ -1824,7 +1836,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "e50f2bb1add32892",
+"h": "86ba3bd8581330a7",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2247,6 +2259,10 @@
 "h": "3b3718b498320cf4",
 "d": "2026-12-11"
 },
+"zh-cn/war-memorial-of-korea-hours-closed-days.html": {
+"h": "42e4562402bd6b76",
+"d": "2026-12-11"
+},
 "zh-cn/yongpyong-ski-lift-prices-ktx-shuttle.html": {
 "h": "7e0abfe9ab66284d",
 "d": "2026-12-11"
@@ -2380,7 +2396,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "7f5e7ab9f90cf819",
+"h": "b973e3cc7d2ae895",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2801,6 +2817,10 @@
 },
 "zh-tw/vivaldi-park-ski-shuttle-bus-seoul.html": {
 "h": "95a1040429945cf8",
+"d": "2026-12-11"
+},
+"zh-tw/war-memorial-of-korea-hours-closed-days.html": {
+"h": "13dead105d865a2d",
 "d": "2026-12-11"
 },
 "zh-tw/yongpyong-ski-lift-prices-ktx-shuttle.html": {
