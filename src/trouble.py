@@ -916,7 +916,8 @@ FLOWS += [
      "seo": t5("Myeongdong, Hongdae, Seoul Station to Incheon Airport bus (2026): 6015, 6001, 6002 stops, first and last bus, 17,000 won", "明洞・弘大・ソウル駅から仁川空港へのバス(2026年): 6015・6001・6002の乗り場、始発と最終、17,000ウォン", "明洞、弘大、首爾站到仁川機場巴士(2026):6015、6001、6002站牌、首末班車、17,000韓元", "明洞、弘大、首尔站到仁川机场巴士(2026):6015、6001、6002站牌、首末班车、17,000韩元", "Xe buýt từ Myeongdong, Hongdae, ga Seoul ra sân bay Incheon (2026): trạm 6015, 6001, 6002, chuyến đầu và cuối, 17.000 won"),
      "lede": t5("Where to catch the airport bus in central Seoul, the first and last times, and how to pay, from the bus company's own pages.", "市内で空港バスに乗る場所、始発と最終、払い方。バス会社の公式ページから。", "在首爾市區哪裡搭機場巴士、首末班時間和付款方式,資料來自巴士公司官網。", "在首尔市区哪里坐机场巴士、首末班时间和付款方式,资料来自巴士公司官网。", "Chỗ bắt xe buýt sân bay ở trung tâm Seoul, giờ chuyến đầu và cuối, cách trả tiền, theo trang chính thức của hãng xe."),
      "go": [("seoul-to-incheon-airport-early-morning", t5("Early flight from Incheon: first trains and night buses to the airport", "仁川空港から早朝便: 空港への始発と深夜バス", "仁川機場一早的班機:往機場的首班車與深夜巴士", "仁川机场一早的航班:往机场的首班车与夜间巴士", "Bay sớm từ Incheon: tàu đầu và xe buýt đêm ra sân bay")),
-            ("seoul-station-city-airport-check-in", t5("Seoul Station check-in: drop your bags before the airport", "ソウル駅で搭乗手続き: 空港の前に荷物を預ける", "首爾站預辦登機:到機場前先托運行李", "首尔站预办登机:到机场前先托运行李", "Làm thủ tục ở ga Seoul: gửi hành lý trước khi ra sân bay"))],
+            ("seoul-station-city-airport-check-in", t5("Seoul Station check-in: drop your bags before the airport", "ソウル駅で搭乗手続き: 空港の前に荷物を預ける", "首爾站預辦登機:到機場前先托運行李", "首尔站预办登机:到机场前先托运行李", "Làm thủ tục ở ga Seoul: gửi hành lý trước khi ra sân bay")),
+            ("seoul-station-to-incheon-airport", t5("Seoul Station to Incheon Airport by train", "ソウル駅から仁川空港へ電車で", "從首爾站搭火車到仁川機場", "从首尔站坐火车到仁川机场", "Từ ga Seoul đến sân bay Incheon bằng tàu"))],
      "steps": [
          S(t5("Pay on board with a transport card (T-money) or cash: 17,000 won for adults, 12,000 for children. Seats are first come, first served; there is no online booking. The bus stops at Terminal 1 first, then Terminal 2.",
               "乗車時に交通カード(T-money)か現金で払います。大人17,000ウォン、子ども12,000ウォン。座席は先着順で、オンライン予約はありません。第1ターミナル、第2ターミナルの順に止まります。",
@@ -1049,7 +1050,8 @@ FLOWS += [
      "lede": t5("Express or all-stop, what each costs, and the first and last trains from Seoul Station, from AREX's own timetable.", "直通か一般か、それぞれの運賃、ソウル駅の始発と最終。AREXの公式時刻表から。", "直達車還是普通車、各自票價,以及首爾站的首末班車,資料來自AREX官方時刻表。", "直达车还是普通车、各自票价,以及首尔站的首末班车,资料来自AREX官方时刻表。", "Tàu Express hay tàu thường, giá mỗi loại, chuyến đầu và cuối từ ga Seoul, theo lịch chính thức của AREX."),
      "go": [("seoul-station-city-airport-check-in", t5("Seoul Station check-in: drop your bags before the airport", "ソウル駅で搭乗手続き: 空港の前に荷物を預ける", "首爾站預辦登機:到機場前先托運行李", "首尔站预办登机:到机场前先托运行李", "Làm thủ tục ở ga Seoul: gửi hành lý trước khi ra sân bay")),
             ("incheon-airport-terminal-1-or-2", t5("Terminal 1 or 2? Find your airline", "第1か第2か: 航空会社で確認", "第一還是第二航廈?查你的航空公司", "第一还是第二航站楼?查你的航空公司", "Nhà ga 1 hay 2? Tra theo hãng bay")),
-            ("seoul-to-incheon-airport-early-morning", t5("Early flight from Incheon: first trains and night buses to the airport", "仁川空港から早朝便: 空港への始発と深夜バス", "仁川機場一早的班機:往機場的首班車與深夜巴士", "仁川机场一早的航班:往机场的首班车与夜间巴士", "Bay sớm từ Incheon: tàu đầu và xe buýt đêm ra sân bay"))],
+            ("seoul-to-incheon-airport-early-morning", t5("Early flight from Incheon: first trains and night buses to the airport", "仁川空港から早朝便: 空港への始発と深夜バス", "仁川機場一早的班機:往機場的首班車與深夜巴士", "仁川机场一早的航班:往机场的首班车与夜间巴士", "Bay sớm từ Incheon: tàu đầu và xe buýt đêm ra sân bay")),
+            ("airport-bus-myeongdong-hongdae-to-incheon", t5("Airport bus to Incheon from Myeongdong, Hongdae or Seoul Station", "明洞・弘大・ソウル駅から仁川空港へのバス", "從明洞、弘大、首爾站搭巴士到仁川機場", "从明洞、弘大、首尔站坐巴士到仁川机场", "Xe buýt ra sân bay Incheon từ Myeongdong, Hongdae hay ga Seoul"))],
      "steps": [
          S(t5("Fastest: the AREX Express, 13,000 won, non-stop: 43 minutes to Terminal 1 and 51 to Terminal 2. On weekdays it leaves Seoul Station from 06:00 to 23:00, about every 30 to 45 minutes. Buy the Express ticket before you board.",
               "最速はAREX直通列車: 13,000ウォン、ノンストップで第1ターミナルまで43分、第2ターミナルまで51分。平日はソウル駅を06:00〜23:00、約30〜45分おきに出ます。乗る前に直通列車の乗車券を買います。",
@@ -1349,6 +1351,7 @@ FLOWS += [
               "Nhân viên sẽ giải thích quy định và cảnh báo trước; chỉ phạt nếu bạn tiếp tục tham quan."),
            ["jongno_bukchon"], "2026-12-11"),
      ],
+     "go": [("seoul-palace-hours-tickets", t5("Seoul palaces: hours, closing days and tickets", "ソウルの宮殿: 開館時間・休み・入場料", "首爾古宮:開放時間、休館日與門票", "首尔古宫:开放时间、闭馆日与门票", "Các cung điện Seoul: giờ mở, ngày nghỉ và vé"))],
      "cards": [
          C("관광이 아니라 숙소에 가는 길이에요.", "I'm not sightseeing. I'm going to my accommodation.", "観光ではなく、宿に向かっています。", "我不是來觀光,是要回住處。", "我不是来观光,是要回住处。", "Tôi không tham quan, tôi đang về chỗ ở."),
          C("이 가게에 가는 중이에요.", "I'm going to this shop.", "このお店に行くところです。", "我要去這家店。", "我要去这家店。", "Tôi đang đến cửa hàng này."),
@@ -1359,7 +1362,8 @@ FLOWS += [
      "title": t5("Seoul palaces: hours, closing days and tickets", "ソウルの宮殿: 開館時間・休み・入場料", "首爾古宮:開放時間、休館日與門票", "首尔古宫:开放时间、闭馆日与门票", "Các cung điện Seoul: giờ mở, ngày nghỉ và vé"),
      "seo": t5("Gyeongbokgung hours and tickets (2026): closed Tuesdays, 3,000 won, free in hanbok, guard ceremony 10:00 and 14:00", "景福宮の開館時間と入場料(2026年): 火曜休み、3,000ウォン、韓服で無料、守門将交代10:00と14:00", "景福宮開放時間與門票(2026):週二休館、3,000韓元、穿韓服免費、換崗儀式10:00和14:00", "景福宫开放时间与门票(2026):周二闭馆、3,000韩元、穿韩服免费、换岗仪式10:00和14:00", "Giờ mở cửa và vé Gyeongbokgung (2026): đóng thứ Ba, 3.000 won, mặc hanbok miễn phí, đổi gác 10:00 và 14:00"),
      "lede": t5("Which palace is closed today, what it costs, and when to see the guards.", "今日休みの宮殿、料金、衛兵の時間。", "今天哪個宮休館、門票多少、換崗幾點。", "今天哪个宫闭馆、门票多少、换岗几点。", "Hôm nay cung nào đóng, giá vé, và giờ đổi gác."),
-     "go": [("n-seoul-tower-hours-tickets-bus", t5("N Seoul Tower: hours, tickets and the bus up Namsan", "Nソウルタワー: 営業時間・料金・南山へのバス", "N首爾塔:開放時間、門票與上南山的公車", "N首尔塔:开放时间、门票与上南山的公交", "Tháp N Seoul: giờ mở cửa, vé và xe buýt lên Namsan"))],
+     "go": [("n-seoul-tower-hours-tickets-bus", t5("N Seoul Tower: hours, tickets and the bus up Namsan", "Nソウルタワー: 営業時間・料金・南山へのバス", "N首爾塔:開放時間、門票與上南山的公車", "N首尔塔:开放时间、门票与上南山的公交", "Tháp N Seoul: giờ mở cửa, vé và xe buýt lên Namsan")),
+            ("bukchon-hanok-village-visiting-hours", t5("Bukchon Hanok Village", "北村韓屋村", "北村韓屋村", "北村韩屋村", "Làng Hanok Bukchon"))],
      "steps": [
          S(t5("Gyeongbokgung and Jongmyo are closed on Tuesdays; Changdeokgung, Deoksugung and Changgyeonggung are closed on Mondays. When that day is a public holiday they open, and close on the next working day instead.",
               "景福宮と宗廟は火曜休み、昌徳宮・徳寿宮・昌慶宮は月曜休み。休みの日が祝日なら開き、次の平日が休みになります。",
