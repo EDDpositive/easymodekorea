@@ -948,8 +948,10 @@ def flow_tiles(lang):
 
 def alerts_data(lang):
     """The yearly holiday table for one language, as plain data for the page script."""
+    by_id = {f["id"]: f for f in TR.FLOWS}
     return [{"id": a["id"], "from": a["from"], "to": a["to"], "title": a["title"][lang],
-             "points": [{"t": p["t"][lang], "src": [[TR.SRC[k][0], TR.SRC[k][1]] for k in p["src"]]} for p in a["points"]]} for a in TR.ALERTS]
+             "points": [{"t": p["t"][lang], "src": [[TR.SRC[k][0], TR.SRC[k][1]] for k in p["src"]]} for p in a["points"]],
+             "go": [[by_id[i]["slug"] + ".html", by_id[i]["title"][lang]] for i in a.get("go", ())]} for a in TR.ALERTS]
 
 
 ALERTS_JS = r"""
@@ -970,6 +972,7 @@ ALERTS_JS = r"""
     const d = el("details", { class: "alert" }), ul = el("ul");
     d.append(el("summary", {}, [el("b", { text: a.title }), el("span", { text: fmt(a.from) + " – " + fmt(a.to) })]));
     for (const p of a.points) { const li = el("li", { text: p.t + " " }); p.src.forEach(([n, u]) => li.append(el("a", { href: u, rel: "noopener", target: "_blank", class: "src", text: n }))); ul.append(li); }
+    for (const [h, t] of a.go) ul.append(el("li", {}, [el("a", { href: h, text: t })]));
     d.append(ul); box.append(d);
   }
   /* Trip dates (My trip only). */
