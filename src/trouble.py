@@ -4162,7 +4162,7 @@ TX = {
 # Yearly holiday table. Update each December: dates from the official calendar, examples from the year just ended.
 A = lambda text, src: {"t": text, "src": src}
 ALERTS = [
-    {"id": "yearend-2026", "from": "2026-12-24", "to": "2027-01-01",
+    {"id": "yearend-2026", "from": "2026-12-24", "to": "2027-01-01", "go": ("xmas", "nye"),
      "title": t5("Christmas and New Year holidays", "クリスマスと年末年始", "聖誕節與新年假期", "圣诞节与新年假期", "Giáng sinh và Năm mới"),
      "points": [
          A(t5("Christmas Day (Friday 25 December 2026) and New Year's Day (Friday 1 January 2027) are public holidays. Government offices and banks are closed.", "クリスマス(2026年12月25日金)と元日(2027年1月1日金)は祝日です。官公庁と銀行は休みです。", "聖誕節(2026年12月25日週五)和元旦(2027年1月1日週五)是國定假日,公家機關和銀行休息。", "圣诞节(2026年12月25日周五)和元旦(2027年1月1日周五)是法定假日,政府机关和银行休息。", "Giáng sinh (thứ Sáu 25/12/2026) và Tết Dương lịch (thứ Sáu 1/1/2027) là ngày nghỉ lễ. Cơ quan nhà nước và ngân hàng đóng cửa."), ["kasa26", "kasa27"]),
