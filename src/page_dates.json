@@ -128,7 +128,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "a1de92954c581b1d",
+"h": "dc7a84c8488266ff",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -292,7 +292,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "7b5020c52e75831e",
+"h": "38b558ff211239b6",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -593,6 +593,10 @@
 },
 "ja/seoul-city-tour-bus-tickets-timetable.html": {
 "h": "3433b4ff081152a9",
+"d": "2026-12-11"
+},
+"ja/seoul-museum-of-history-hours-free.html": {
+"h": "943e64036d101d74",
 "d": "2026-12-11"
 },
 "ja/seoul-new-year-countdown-2027.html": {
@@ -1003,6 +1007,10 @@
 "h": "cff4f615be1b667f",
 "d": "2026-12-11"
 },
+"seoul-museum-of-history-hours-free.html": {
+"h": "8f7f1cfa69d31086",
+"d": "2026-12-11"
+},
 "seoul-new-year-countdown-2027.html": {
 "h": "5736416ac28eec76",
 "d": "2026-12-11"
@@ -1252,7 +1260,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "46170552a1d20671",
+"h": "77a936ae1b1df32b",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1555,6 +1563,10 @@
 "h": "d5dd236650513c7b",
 "d": "2026-12-11"
 },
+"vi/seoul-museum-of-history-hours-free.html": {
+"h": "a62f4cb58f9a09f8",
+"d": "2026-12-11"
+},
 "vi/seoul-new-year-countdown-2027.html": {
 "h": "caabc1786c3ffdb9",
 "d": "2026-12-11"
@@ -1848,7 +1860,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "6314aa10d94fe91d",
+"h": "026e65271a2b238f",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2151,6 +2163,10 @@
 "h": "55c61f154ed52750",
 "d": "2026-12-11"
 },
+"zh-cn/seoul-museum-of-history-hours-free.html": {
+"h": "7c065cbadbed69f7",
+"d": "2026-12-11"
+},
 "zh-cn/seoul-new-year-countdown-2027.html": {
 "h": "f5365f980a1c5903",
 "d": "2026-12-11"
@@ -2412,7 +2428,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "29232b9a0b578f66",
+"h": "06920f946eb9d9bb",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2713,6 +2729,10 @@
 },
 "zh-tw/seoul-city-tour-bus-tickets-timetable.html": {
 "h": "388aed33159ab8ba",
+"d": "2026-12-11"
+},
+"zh-tw/seoul-museum-of-history-hours-free.html": {
+"h": "c60c2c973933325e",
 "d": "2026-12-11"
 },
 "zh-tw/seoul-new-year-countdown-2027.html": {

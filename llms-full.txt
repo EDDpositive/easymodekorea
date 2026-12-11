@@ -1751,6 +1751,20 @@ Korean to show
 - 무료 전시는 어디예요? = Which galleries are free?
 - 디지털 가이드를 빌릴 수 있어요? = Can I borrow the digital guide?
 
+## Seoul Museum of History: free entry, new December hours, closed days
+URL: https://easymodekorea.com/seoul-museum-of-history-hours-free.html
+Last checked: 2026-12-11
+
+1. Seoul Museum of History is free and, from December 2026, open Tuesday to Sunday 09:00 to 18:00 with last entry at 17:30. (checked 2026-12-11; source: Seoul Museum of History (Korean): visitor info, hours from December 2026, closed days, free admission, audio guide https://museum.seoul.go.kr/www/guide/vis/infomation.jsp)
+2. Its English page still lists Friday evenings to 22:00, but the Korean page shows 18:00 on every open day. (checked 2026-12-11; source: Seoul Museum of History (English): visitor's information, still listing Friday evenings to 22:00 https://museum.seoul.go.kr/eng/visit/visInfo.jsp; Seoul Museum of History (Korean): visitor info, hours from December 2026, closed days, free admission, audio guide https://museum.seoul.go.kr/www/guide/vis/infomation.jsp)
+3. It is closed on 1 January and on Mondays, except when a Monday is a public holiday. (checked 2026-12-11; source: Seoul Museum of History (Korean): visitor info, hours from December 2026, closed days, free admission, audio guide https://museum.seoul.go.kr/www/guide/vis/infomation.jsp)
+4. Borrow a free audio guide in English, Chinese or Japanese at the 1st-floor desk by leaving an ID. (checked 2026-12-11; source: Seoul Museum of History (Korean): visitor info, hours from December 2026, closed days, free admission, audio guide https://museum.seoul.go.kr/www/guide/vis/infomation.jsp)
+5. Walk 7 minutes (470 m) from exits 6, 7 or 8 of Gwanghwamun Station on Line 5. (checked 2026-12-11; source: Seoul Museum of History (English): directions by subway https://museum.seoul.go.kr/eng/visit/location/locSubway.jsp)
+
+Korean to show
+- 음성안내기를 빌릴 수 있어요? = Can I borrow an audio guide?
+- 짐을 맡길 수 있어요? = Can I leave my bag here?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
