@@ -36,6 +36,10 @@
 - **지금 되는 것:** GoatCounter 공개 숫자는 이미 켜져 있습니다(12-01). 쪽별로 읽힙니다.
   - 읽는 주소: `https://eddpositive.goatcounter.com/counter//<쪽 주소>.json?start=YYYY-MM-DD&end=YYYY-MM-DD`
   - 예: `/hosts.html` 4, `/k-eta-entry-requirements.html` 3. 12-04에 다시 읽음.
+- **12-11 Bing 확인:** Bing에서 `"easymodekorea"`와 주제어 13개로 찾으면 우리 쪽은 7개가 보입니다(11-27에는 2개).
+  - 보이는 쪽: 첫 화면(en, ja, zh-tw, vi), ja 소개, zh-tw 연락처, ja DMZ. 도움 쪽(흐름 쪽)은 아직 하나도 안 보입니다.
+  - 기술 점검은 이상 없음: robots 전체 허용, 사이트맵 767개(lastmod 있음), 쪽마다 canonical과 hreflang 5개 언어, IndexNow는 머지마다 200.
+  - 판단: 막힌 곳은 쪽 수가 아니라 색인 속도입니다. 새 쪽은 철 지난 뒤 쓸모없어지는 것(12월 행사)과 수요가 큰 것만 만들고, 나머지 힘은 있는 쪽의 질(길이 기준, 날짜 확인)에 씁니다. 01-20 서치 콘솔 판정은 그대로.
 - **안 되는 것:** 손님이 **어디서 왔는지**(검색, Reddit, Play, ChatGPT)는 공개 숫자로 볼 수 없습니다. 통로별 판정에는 이것이 필요합니다.
 - **고른 것:** GoatCounter API 토큰을 GitHub Secrets에 둡니다. 매주 월요일 Action이 쪽별 방문과 들어온 곳을 표로 만듭니다(`tools/goatcounter_report.py`).
   - 토큰이 없을 때는 같은 도구가 공개 숫자로 쪽별 방문만 셉니다.
