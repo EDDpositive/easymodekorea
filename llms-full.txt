@@ -1807,6 +1807,21 @@ Korean to show
 - 얼음낚시 표 어디서 사요? = Where do I buy ice fishing tickets?
 - 낚싯대는 어디서 사요? = Where can I buy a fishing rod?
 
+## High1 ski: 2026/27 lift prices, grooming break, train and shuttle
+URL: https://easymodekorea.com/high1-ski-lift-prices-train-shuttle.html
+Last checked: 2026-12-11
+
+1. A 2026/27 lift ticket costs 111,000 won for the day, 88,000 for 7 hours, 73,000 for 4 or 66,000 for 3; children under 5 cannot buy one. (checked 2026-12-11; source: High1 Resort: 2026/27 lift, rental and Snow World prices, grooming break https://www.high1.com/ski/contents.do?key=750)
+2. Slopes close for grooming from 16:00 to 18:00, and a time ticket that overlaps the break gets 2 hours added. (checked 2026-12-11; source: High1 Resort: 2026/27 lift, rental and Snow World prices, grooming break https://www.high1.com/ski/contents.do?key=750)
+3. Ski or snowboard rental is 54,000 won a day, 38,000 for 7 hours or 28,000 for 4; helmets are free. (checked 2026-12-11; source: High1 Resort: 2026/27 lift, rental and Snow World prices, grooming break https://www.high1.com/ski/contents.do?key=750)
+4. Snow World, the snow play area, costs 40,000 won (10:00 to 16:00) and is due to open in the fourth week of December; the sledding hill is closed this season. (checked 2026-12-11; source: High1 Resort: 2026/27 lift, rental and Snow World prices, grooming break https://www.high1.com/ski/contents.do?key=750)
+5. From Seoul, buses take about 2 hours 40 minutes to Gohan-Sabuk terminal, and trains from Cheongnyangni about 3 hours 30 minutes to Gohan Station. (checked 2026-12-11; source: High1 Resort: getting there by bus and train https://www.high1.com/www/contents.do?key=948)
+6. The resort's loop shuttle runs from Gohan Station to the Mountain Ski House 17 times a day, 06:39 to 00:29. (checked 2026-12-11; source: High1 Resort: resort loop shuttle times by stop (Gohan Station) https://www.high1.com/www/busSchedule.do?key=2075)
+
+Korean to show
+- 리프트권 어디서 사요? = Where do I buy a lift ticket?
+- 고한역 가는 셔틀은 어디서 타요? = Where do I catch the shuttle to Gohan Station?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
