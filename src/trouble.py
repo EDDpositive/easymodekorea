@@ -229,6 +229,9 @@ SRC = {
     "nmk_hours": ("National Museum of Korea: viewing hours, free admission, closed days, free coat storage", "https://www.museum.go.kr/ENG/contents/E0101010000.do"),
     "nmk_reno": ("National Museum of Korea notice (15 Jun 2026): galleries closed for renovation until 28 Jan 2027", "https://www.museum.go.kr/ENG/contents/E0606010000.do?schM=view&catCustomType=united&arcId=23711"),
     "nmk_way": ("National Museum of Korea: directions by subway (Ichon Station exit 2)", "https://www.museum.go.kr/ENG/contents/E0105010000.do"),
+    "wm_info": ("War Memorial of Korea: hours, free admission, Monday and holiday closures, visitor rules", "https://www.warmemo.or.kr:8443/Home/H10000/H10100/html"),
+    "wm_dec": ("War Memorial of Korea notice (21 Nov 2026): open on 25 December, closed Mondays, 09:30 to 17:40", "https://www.warmemo.or.kr:8443/Home/H40000/H40200/H40201/boardView?board_key=5601"),
+    "wm_way": ("War Memorial of Korea: directions (Samgakji Station exits 12 and 1, buses)", "https://www.warmemo.or.kr:8443/Home/H10000/H10500/H10501/html"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3260,6 +3263,41 @@ FLOWS += [
          C("외투 보관소가 어디예요?", "Where is the coat storage?", "コート預かり所はどこですか?", "寄衣處在哪裡?", "寄衣处在哪里?", "Chỗ gửi áo khoác ở đâu?"),
          C("사유의 방은 어디예요?", "Where is the Room of Quiet Contemplation?", "「思惟の部屋」はどこですか?", "「思惟之室」在哪裡?", "“思惟之室”在哪里?", "Phòng Suy tưởng ở đâu?"),
      ]},
+    {"id": "warmemo", "slug": "war-memorial-of-korea-hours-closed-days", "icon": "maps",
+     "title": t5("War Memorial of Korea: free entry, hours and closed days", "戦争記念館: 無料・開館時間・休館日", "戰爭紀念館:免費、開放時間與休館日", "战争纪念馆:免费、开放时间与闭馆日", "Nhà tưởng niệm Chiến tranh Hàn Quốc: miễn phí, giờ mở và ngày nghỉ"),
+     "seo": t5("War Memorial of Korea 2026: free, 09:30 to 17:40 (last entry 17:00), closed Mondays, 1 Jan and 7 Feb 2027, open 25 Dec, Samgakji exit 12", "戦争記念館2026: 無料、9:30〜17:40(入場17:00まで)、月曜・1/1・2027/2/7休館、12/25開館、三角地駅12番出口", "戰爭紀念館2026:免費、9:30到17:40(17:00截止入場)、週一、1/1、2027/2/7休館、12/25開放、三角地站12號出口", "战争纪念馆2026:免费、9:30到17:40(17:00截止入场)、周一、1/1、2027/2/7闭馆、12/25开放、三角地站12号出口", "Nhà tưởng niệm Chiến tranh 2026: miễn phí, 09:30 đến 17:40 (vào trước 17:00), nghỉ thứ Hai, 1/1 và 7/2/2027, mở 25/12, ga Samgakji lối 12"),
+     "lede": t5("Free museum of Korea's wars in Yongsan, Seoul.", "ソウル・龍山にある無料の戦争博物館。", "位於首爾龍山的免費戰爭博物館。", "位于首尔龙山的免费战争博物馆。", "Bảo tàng chiến tranh miễn phí ở Yongsan, Seoul."),
+     "steps": [
+         S(t5("The War Memorial of Korea is free and open 09:30 to 17:40, with last entry at 17:00.",
+              "戦争記念館は無料、9:30〜17:40、入場は17:00まで。",
+              "戰爭紀念館免費,開放9:30到17:40,17:00停止入場。",
+              "战争纪念馆免费,开放9:30到17:40,17:00停止入场。",
+              "Nhà tưởng niệm Chiến tranh Hàn Quốc miễn phí, mở 09:30 đến 17:40, vào cửa trước 17:00."),
+           ["wm_info"], "2026-12-11"),
+         S(t5("It is closed every Monday, and on the day after a holiday weekend that includes a Monday.",
+              "毎週月曜休館、月曜を含む連休のときは連休明けの翌日が休館。",
+              "每週一休館,連假包含週一時改為連假後一天休館。",
+              "每周一闭馆,连假包含周一时改为连假后一天闭馆。",
+              "Đóng cửa mỗi thứ Hai, và ngày sau kỳ nghỉ dài có thứ Hai."),
+           ["wm_info"], "2026-12-11"),
+         S(t5("It is also closed on 1 January, Seollal day (7 February 2027) and Chuseok day, but open on 25 December.",
+              "1月1日、ソルラル当日(2027年2月7日)、秋夕当日も休館、12月25日は開館。",
+              "1月1日、春節當天(2027年2月7日)和中秋當天也休館,12月25日照常開放。",
+              "1月1日、春节当天(2027年2月7日)和中秋当天也闭馆,12月25日照常开放。",
+              "Cũng đóng cửa ngày 1/1, ngày Tết Seollal (7/2/2027) và ngày Chuseok, nhưng mở cửa ngày 25/12."),
+           ["wm_info", "wm_dec", "kasa27"], "2026-12-11"),
+         S(t5("Take the subway to Samgakji Station (Lines 4 and 6), where exit 12 is a 3-minute walk.",
+              "地下鉄4・6号線の三角地駅12番出口から徒歩3分。",
+              "搭4號線或6號線到三角地站,12號出口步行3分鐘。",
+              "坐4号线或6号线到三角地站,12号出口步行3分钟。",
+              "Đi tàu điện đến ga Samgakji (tuyến 4 và 6), từ lối ra 12 đi bộ 3 phút."),
+           ["wm_way"], "2026-12-11"),
+     ],
+     "go": [("national-museum-of-korea-hours-closed-galleries", t5("National Museum of Korea: free entry, hours, closed galleries and coat check", "国立中央博物館: 無料・開館時間・休室中の展示室・コート預かり", "國立中央博物館:免費、開放時間、休館展廳與寄衣", "国立中央博物馆:免费、开放时间、闭馆展厅与寄衣", "Bảo tàng Quốc gia Hàn Quốc: miễn phí, giờ mở, phòng đóng cửa và gửi áo")), ("n-seoul-tower-hours-tickets-bus", t5("N Seoul Tower: hours, tickets and the bus up Namsan", "Nソウルタワー: 営業時間・料金・南山へのバス", "N首爾塔:開放時間、門票與上南山的公車", "N首尔塔:开放时间、门票与上南山的公交", "Tháp N Seoul: giờ mở cửa, vé và xe buýt lên Namsan"))],
+     "cards": [
+         C("영어 해설 시간이 있어요?", "Is there an English guided tour today?", "英語の解説ツアーはありますか?", "今天有英文導覽嗎?", "今天有英文导览吗?", "Hôm nay có tour hướng dẫn tiếng Anh không?"),
+         C("삼각지역은 어느 쪽이에요?", "Which way is Samgakji Station?", "三角地駅はどちらですか?", "三角地站往哪邊走?", "三角地站往哪边走?", "Ga Samgakji đi hướng nào?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3489,7 +3527,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
