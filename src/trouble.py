@@ -1444,7 +1444,7 @@ FLOWS += [
      "title": t5("Lotte World Adventure: tickets, hours and getting there", "ロッテワールド: 料金・時間・行き方", "樂天世界探險公園:門票、開放時間與交通", "乐天世界探险公园:门票、开放时间与交通", "Lotte World Adventure: vé, giờ mở cửa và cách đi"),
      "seo": t5("Lotte World ticket price (2026): 64,000 won, After4 52,000 won, closes 21:00 or 22:00, Jamsil Station exit 4", "ロッテワールドの料金(2026年): 64,000ウォン、After4は52,000ウォン、21:00か22:00閉園、蚕室駅4番出口", "樂天世界門票(2026):64,000韓元、After4 52,000韓元、21:00或22:00關門、蠶室站4號出口", "乐天世界门票(2026):64,000韩元、After4 52,000韩元、21:00或22:00关门、蚕室站4号出口", "Giá vé Lotte World (2026): 64.000 won, After4 52.000 won, đóng 21:00 hoặc 22:00, ga Jamsil cửa 4"),
      "lede": t5("Gate prices, the cheaper After4 ticket, closing time and the exit.", "窓口の料金、安いAfter4券、閉園時間、駅の出口。", "現場票價、較便宜的After4票、關門時間和車站出口。", "现场票价、较便宜的After4票、关门时间和车站出口。", "Giá vé tại cổng, vé After4 rẻ hơn, giờ đóng cửa và cửa ra ga."),
-     "go": [("seoul-sky-lotte-world-tower-tickets", t5("Seoul Sky (Lotte World Tower): tickets and hours", "ソウルスカイ: 料金と営業時間", "首爾天空(樂天世界塔):門票與開放時間", "首尔天空(乐天世界塔):门票与开放时间", "Seoul Sky (tháp Lotte World): vé và giờ mở cửa"))],
+     "go": [("seoul-sky-lotte-world-tower-tickets", t5("Seoul Sky (Lotte World Tower): tickets and hours", "ソウルスカイ: 料金と営業時間", "首爾天空(樂天世界塔):門票與開放時間", "首尔天空(乐天世界塔):门票与开放时间", "Seoul Sky (tháp Lotte World): vé và giờ mở cửa")), ("lotte-town-christmas-market-jamsil-2026", t5("Lotte Town Christmas Market 2026 in Jamsil", "ロッテタウン・クリスマスマーケット2026(蚕室)", "樂天城聖誕市集2026(蠶室):免費入場、快速通關與表演時間", "乐天城圣诞市集2026(蚕室):免费入场、快速通道与表演时间", "Chợ Giáng sinh Lotte Town 2026 ở Jamsil: vào miễn phí, Fast Pass và giờ diễn"))],
      "steps": [
          S(t5("One-day park pass: 64,000 won for adults (19 and over), 56,000 won for ages 13 to 18, 49,000 won for children (36 months to 12) and for 65 and over.",
               "1日パーク券は大人(19歳以上)64,000ウォン、13〜18歳56,000ウォン、36か月〜12歳49,000ウォンで、65歳以上は子ども料金です。",
@@ -1486,11 +1486,11 @@ FLOWS += [
     {"id": "seoulsky", "slug": "seoul-sky-lotte-world-tower-tickets", "icon": "cal",
      "title": t5("Seoul Sky (Lotte World Tower): tickets and hours", "ソウルスカイ: 料金と営業時間", "首爾天空(樂天世界塔):門票與開放時間", "首尔天空(乐天世界塔):门票与开放时间", "Seoul Sky (tháp Lotte World): vé và giờ mở cửa"),
      "seo": t5("Seoul Sky tickets (2026): 33,000 won, open to 22:00 (Fri and Sat 23:00), Jamsil Station exit 1 or 2", "ソウルスカイの料金(2026年): 33,000ウォン、22:00まで(金・土23:00)、蚕室駅1・2番出口", "首爾天空門票(2026):33,000韓元、開到22:00(週五、六23:00)、蠶室站1、2號出口", "首尔天空门票(2026):33,000韩元、开到22:00(周五、六23:00)、蚕室站1、2号出口", "Vé Seoul Sky (2026): 33.000 won, mở đến 22:00 (thứ Sáu, thứ Bảy 23:00), ga Jamsil cửa 1 hoặc 2"),
-     "lede": t5("Ticket prices, how late it stays open, and which exit to use.", "料金、何時まで開いているか、使う出口。", "門票價格、開到幾點、走哪個出口。", "门票价格、开到几点、走哪个出口。", "Giá vé, mở đến mấy giờ và đi cửa ra nào."),
-     "go": [("lotte-world-tickets-hours", t5("Lotte World Adventure: tickets, hours and getting there", "ロッテワールド: 料金・時間・行き方", "樂天世界探險公園:門票、開放時間與交通", "乐天世界探险公园:门票、开放时间与交通", "Lotte World Adventure: vé, giờ mở cửa và cách đi"))],
+     "lede": t5("Ticket prices, how late it stays open, and which exit to use.", "料金・営業時間・出口。", "門票價格、開到幾點、走哪個出口。", "门票价格、开到几点、走哪个出口。", "Giá vé, mở đến mấy giờ và đi cửa ra nào."),
+     "go": [("lotte-world-tickets-hours", t5("Lotte World Adventure: tickets, hours and getting there", "ロッテワールド: 料金・時間・行き方", "樂天世界探險公園:門票、開放時間與交通", "乐天世界探险公园:门票、开放时间与交通", "Lotte World Adventure: vé, giờ mở cửa và cách đi")), ("lotte-town-christmas-market-jamsil-2026", t5("Lotte Town Christmas Market 2026 in Jamsil", "ロッテタウン・クリスマスマーケット2026(蚕室)", "樂天城聖誕市集2026(蠶室):免費入場、快速通關與表演時間", "乐天城圣诞市集2026(蚕室):免费入场、快速通道与表演时间", "Chợ Giáng sinh Lotte Town 2026 ở Jamsil: vào miễn phí, Fast Pass và giờ diễn"))],
      "steps": [
          S(t5("Seoul Sky tickets are 33,000 won from age 13 and 29,000 won for children from 36 months to 12; under 36 months enter free with an adult (bring proof of age).",
-              "ソウルスカイは13歳以上33,000ウォン、36か月〜12歳29,000ウォンで、36か月未満は保護者同伴で無料(年齢がわかる書類が必要)。",
+              "13歳以上33,000ウォン、36か月〜12歳29,000ウォン、36か月未満は同伴で無料(年齢の書類が必要)。",
               "首爾天空門票13歲以上33,000韓元、36個月到12歲29,000韓元;未滿36個月由大人陪同免費(需帶年齡證明)。",
               "首尔天空门票13岁以上33,000韩元、36个月到12岁29,000韩元;未满36个月由大人陪同免费(需带年龄证明)。",
               "Vé Seoul Sky 33.000 won từ 13 tuổi và 29.000 won cho trẻ từ 36 tháng đến 12 tuổi; bé dưới 36 tháng đi cùng người lớn được miễn phí (mang giấy tờ chứng minh tuổi)."),
