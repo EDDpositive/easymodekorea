@@ -222,8 +222,7 @@ DEEP["krpass"] = {
 
 DEEP["dmz"] = {
     "cites": [["Paju DMZ Peace Tourism: visitor guide", "https://dmz.paju.go.kr:8443/Eng/E20000/E20100/html"],
-              ["Klook: DMZ tour tickets and guide", "https://www.klook.com/en-AU/blog/guide-tickets-dmz-tour-korea/"],
-              ["Voye Global: DMZ and Panmunjom visit guide", "https://voyeglobal.com/dmz-panmunjom-visit-guide/"]],
+              ["Klook: DMZ tour tickets and guide", "https://www.klook.com/en-AU/blog/guide-tickets-dmz-tour-korea/"]],
     "en": {
         "steps": ["Decide what you want to see. DMZ tours usually cover Imjingak, a tunnel and an observatory. The Joint Security Area (JSA) is a separate, stricter tour.",
                   "Book with a tour operator or travel site well ahead. JSA lists are registered in advance, so same-day booking is generally not possible.",
