@@ -4129,6 +4129,13 @@ AREAS = (("namsan", "rink", "hangangwinter", "seoulcitytour", "dspass", "xmas", 
          ("gyeongju", "busancitytour", "busanpass", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli"),
          ("hallasan", "seongsan"))
 PLACES = sum(AREAS, ())
+AREA_NAMES = (t5("Seoul", "ソウル", "首爾", "首尔", "Seoul"),
+              t5("Day trips from Seoul", "ソウルから日帰り", "首爾近郊一日遊", "首尔近郊一日游", "Đi trong ngày từ Seoul"),
+              t5("Gangwon mountains and ski", "江原道の山・スキー", "江原道山區與滑雪", "江原道山区与滑雪", "Núi và trượt tuyết Gangwon"),
+              t5("Jeonju and Muju", "全州・茂朱", "全州與茂朱", "全州与茂朱", "Jeonju và Muju"),
+              t5("Busan and Gyeongju", "釜山・慶州", "釜山與慶州", "釜山与庆州", "Busan và Gyeongju"),
+              t5("Jeju", "済州", "濟州", "济州", "Jeju"))
+assert len(AREA_NAMES) == len(AREAS)
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
