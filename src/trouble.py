@@ -234,6 +234,9 @@ SRC = {
     "wm_way": ("War Memorial of Korea: directions (Samgakji Station exits 12 and 1, buses)", "https://www.warmemo.or.kr:8443/Home/H10000/H10500/H10501/html"),
     "lm_visit": ("Leeum Museum of Art: visitor info (hours, closed days, free and paid exhibitions, prices, directions)", "https://www.leeumhoam.org/leeum/info/visit"),
     "lm_exh": ("Leeum Museum of Art: current and upcoming exhibitions", "https://www.leeumhoam.org/leeum/exhibition?state=2"),
+    "smh_info": ("Seoul Museum of History (Korean): visitor info, hours from December 2026, closed days, free admission, audio guide", "https://museum.seoul.go.kr/www/guide/vis/infomation.jsp"),
+    "smh_eng": ("Seoul Museum of History (English): visitor's information, still listing Friday evenings to 22:00", "https://museum.seoul.go.kr/eng/visit/visInfo.jsp"),
+    "smh_way": ("Seoul Museum of History (English): directions by subway", "https://museum.seoul.go.kr/eng/visit/location/locSubway.jsp"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3341,6 +3344,47 @@ FLOWS += [
          C("무료 전시는 어디예요?", "Which galleries are free?", "無料の展示はどこですか?", "免費展區在哪裡?", "免费展区在哪里?", "Phòng nào miễn phí?"),
          C("디지털 가이드를 빌릴 수 있어요?", "Can I borrow the digital guide?", "デジタルガイドを借りられますか?", "可以借數位導覽嗎?", "可以借数字导览吗?", "Tôi mượn máy hướng dẫn được không?"),
      ]},
+    {"id": "seoulhistory", "slug": "seoul-museum-of-history-hours-free", "icon": "maps",
+     "title": t5("Seoul Museum of History: free entry, new December hours, closed days", "ソウル歴史博物館: 無料・12月からの開館時間・休館日", "首爾歷史博物館:免費、12月起新開放時間與休館日", "首尔历史博物馆:免费、12月起新开放时间与闭馆日", "Bảo tàng Lịch sử Seoul: miễn phí, giờ mới từ tháng 12, ngày nghỉ"),
+     "seo": t5("Seoul Museum of History 2026: free, from December Tue to Sun 09:00 to 18:00 (last entry 17:30), no Friday late opening, closed 1 Jan and Mondays, free audio guide, Gwanghwamun exits 6 to 8", "ソウル歴史博物館2026: 無料、12月から火〜日9:00〜18:00(入場17:30まで)、金曜夜間なし、1/1と月曜休館、無料音声ガイド、光化門駅6〜8番出口", "首爾歷史博物館2026:免費、12月起週二到週日9:00到18:00(17:30截止)、週五無夜間開放、1/1和週一休館、免費語音導覽、光化門站6到8號出口", "首尔历史博物馆2026:免费、12月起周二到周日9:00到18:00(17:30截止)、周五无夜间开放、1/1和周一闭馆、免费语音导览、光化门站6到8号出口", "Bảo tàng Lịch sử Seoul 2026: miễn phí, từ tháng 12 thứ Ba đến Chủ nhật 09:00 đến 18:00 (vào trước 17:30), không mở tối thứ Sáu, nghỉ 1/1 và thứ Hai, máy thuyết minh miễn phí, ga Gwanghwamun lối 6 đến 8"),
+     "lede": t5("Free city history museum next to Gyeonghuigung Palace.", "慶熙宮の隣にある無料の都市歴史博物館。", "慶熙宮旁的免費城市歷史博物館。", "庆熙宫旁的免费城市历史博物馆。", "Bảo tàng lịch sử thành phố miễn phí cạnh cung Gyeonghuigung."),
+     "steps": [
+         S(t5("Seoul Museum of History is free and, from December 2026, open Tuesday to Sunday 09:00 to 18:00 with last entry at 17:30.",
+              "ソウル歴史博物館は無料、2026年12月からは火〜日曜9:00〜18:00(入場17:30まで)。",
+              "首爾歷史博物館免費,2026年12月起週二到週日9:00到18:00開放(17:30截止入場)。",
+              "首尔历史博物馆免费,2026年12月起周二到周日9:00到18:00开放(17:30截止入场)。",
+              "Bảo tàng Lịch sử Seoul miễn phí, từ tháng 12/2026 mở thứ Ba đến Chủ nhật 09:00 đến 18:00, vào cửa trước 17:30."),
+           ["smh_info"], "2026-12-11"),
+         S(t5("Its English page still lists Friday evenings to 22:00, but the Korean page shows 18:00 on every open day.",
+              "英語ページには金曜22:00までとまだ書かれているが、韓国語ページは毎日18:00まで。",
+              "英文頁面仍寫週五開到22:00,但韓文頁面寫的是每天18:00。",
+              "英文页面仍写周五开到22:00,但韩文页面写的是每天18:00。",
+              "Trang tiếng Anh vẫn ghi thứ Sáu mở đến 22:00, nhưng trang tiếng Hàn ghi 18:00 mọi ngày mở cửa."),
+           ["smh_eng", "smh_info"], "2026-12-11"),
+         S(t5("It is closed on 1 January and on Mondays, except when a Monday is a public holiday.",
+              "1月1日と月曜休館、ただし月曜が祝日なら開館。",
+              "1月1日和週一休館,但週一遇國定假日照常開放。",
+              "1月1日和周一闭馆,但周一遇法定假日照常开放。",
+              "Đóng cửa ngày 1/1 và thứ Hai, trừ khi thứ Hai là ngày lễ."),
+           ["smh_info"], "2026-12-11"),
+         S(t5("Borrow a free audio guide in English, Chinese or Japanese at the 1st-floor desk by leaving an ID.",
+              "1階案内デスクで身分証を預けると日本語などの音声ガイドを無料で借りられる。",
+              "在1樓服務台押證件可免費借中文等語音導覽機。",
+              "在1楼服务台押证件可免费借中文等语音导览机。",
+              "Mượn máy thuyết minh miễn phí (tiếng Anh, Trung, Nhật) ở quầy tầng 1, để lại giấy tờ tùy thân."),
+           ["smh_info"], "2026-12-11"),
+         S(t5("Walk 7 minutes (470 m) from exits 6, 7 or 8 of Gwanghwamun Station on Line 5.",
+              "5号線光化門駅6・7・8番出口から徒歩7分(470m)。",
+              "從5號線光化門站6、7、8號出口步行7分鐘(470公尺)。",
+              "从5号线光化门站6、7、8号出口步行7分钟(470米)。",
+              "Đi bộ 7 phút (470 m) từ lối 6, 7 hoặc 8 ga Gwanghwamun tuyến 5."),
+           ["smh_way"], "2026-12-11"),
+     ],
+     "go": [("seoul-palace-hours-tickets", t5("Seoul palaces: hours, closing days and tickets", "ソウルの宮殿: 開館時間・休み・入場料", "首爾古宮:開放時間、休館日與門票", "首尔古宫:开放时间、闭馆日与门票", "Các cung điện Seoul: giờ mở, ngày nghỉ và vé")), ("national-museum-of-korea-hours-closed-galleries", t5("National Museum of Korea: free entry, hours, closed galleries and coat check", "国立中央博物館: 無料・開館時間・休室中の展示室・コート預かり", "國立中央博物館:免費、開放時間、休館展廳與寄衣", "国立中央博物馆:免费、开放时间、闭馆展厅与寄衣", "Bảo tàng Quốc gia Hàn Quốc: miễn phí, giờ mở, phòng đóng cửa và gửi áo"))],
+     "cards": [
+         C("음성안내기를 빌릴 수 있어요?", "Can I borrow an audio guide?", "音声ガイドを借りられますか?", "可以借語音導覽機嗎?", "可以借语音导览机吗?", "Tôi mượn máy thuyết minh được không?"),
+         C("짐을 맡길 수 있어요?", "Can I leave my bag here?", "荷物を預けられますか?", "可以寄放行李嗎?", "可以寄存行李吗?", "Tôi gửi túi ở đây được không?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3570,7 +3614,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "seoulhistory", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
