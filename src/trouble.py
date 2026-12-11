@@ -4119,7 +4119,14 @@ FLOWS += [
 OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
-TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
+TRIP_GROUPS = (("keta", "ketaweb", "ses", "customs", "transittour", "icnbus", "icnnight", "gimhae", "jejuair"),
+               ("terminal", "citycheckin", "powerbank", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "busangmh"),
+               ("seoullast", "hgbus", "busanhae"))
+TRIP_NAMES = (t5("Arriving in Korea", "韓国に着いたら", "抵達韓國", "抵达韩国", "Khi đến Hàn Quốc"),
+              t5("Going to the airport", "空港へ行く", "前往機場", "前往机场", "Ra sân bay"),
+              t5("Getting around", "街での移動", "市內交通", "市内交通", "Đi lại trong thành phố"))
+TRIP = sum(TRIP_GROUPS, ())
+assert len(TRIP_NAMES) == len(TRIP_GROUPS) and len(set(TRIP)) == len(TRIP) == 20
 # Places fold, by area: Seoul, near Seoul, Gangwon, Jeonbuk, Gyeongju and Busan, Jeju.
 # Each place page links the next two places in its area ("Nearby"), so no place page hangs off the hub alone.
 AREAS = (("namsan", "rink", "hangangwinter", "seoulcitytour", "dspass", "xmas", "ltcm", "lwtnye", "hvillage", "shinsegae", "grandsale", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic"),
