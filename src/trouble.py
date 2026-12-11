@@ -270,6 +270,7 @@ SRC = {
     "ltcm_info": ("Lotte World Tower & Mall: 2026 Lotte Town Christmas Market (dates, hours, shows, tickets)", "https://www.lwt.co.kr/ko/christmas.do"),
     "ltcm_fp": ("Lotte ON: 2026 Lotte Town Christmas Market Fast Pass", "https://www.lotteon.com/p/display/planV2/planDetail/124365?mall_no=1"),
     "ltcm_dsp": ("Discover Seoul Pass notice: free Christmas Market Fast Pass for foreign visitors (23 Nov to 20 Dec 2026)", "https://www.discoverseoulpass.com/app/cs/index/notice/view/207"),
+    "lwt_cd": ("Lotte World Tower & Mall: 2027 THE COUNTDOWN (programme, restricted areas, FAQ)", "https://www.lwt.co.kr/en/thecountdown.do"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3817,6 +3818,47 @@ FLOWS += [
          C("패스트패스 있어요. 어디로 들어가요?", "I have a Fast Pass. Where do I go in?", "ファストパスがあります。どこから入りますか?", "我有快速通關券,從哪裡進去?", "我有快速通道券,从哪里进去?", "Tôi có Fast Pass. Tôi vào ở đâu?"),
          C("회전목마 예약하고 싶어요.", "I'd like to book a carousel ride.", "回転木馬を予約したいです。", "我想預約旋轉木馬。", "我想预约旋转木马。", "Tôi muốn đặt lượt đi vòng quay ngựa gỗ."),
      ]},
+    {"id": "lwtnye", "slug": "lotte-world-tower-new-year-countdown-2027-fireworks", "icon": "cal",
+     "title": t5("Lotte World Tower New Year countdown 2027: fireworks times and closed areas", "ロッテワールドタワー年越しカウントダウン2027", "樂天世界塔跨年倒數2027:煙火時間與管制區域", "乐天世界塔跨年倒数2027:烟花时间与管制区域", "Đếm ngược năm mới 2027 ở Lotte World Tower: giờ pháo hoa và khu cấm"),
+     "seo": t5("Lotte World Tower THE COUNTDOWN 2027 in Jamsil: fireworks over Seokchon Lake at 23:54 on 31 December, main show 00:00 to about 00:10, mall closes 22:00, tower area closed 23:00 to 00:10, lake paths one way from 22:00, no viewing areas, live stream from 23:00", "ロッテワールドタワー年越しカウントダウン2027(蚕室): 12/31の23:54石村湖で花火、0:00〜約10分メインショー、モール22:00閉鎖、23:00〜0:10立入禁止、ライブ配信23:00〜", "樂天世界塔跨年倒數2027(蠶室):12月31日23:54石村湖煙火,00:00起約10分鐘主秀,商場22:00關閉,23:00到00:10管制,23:00起直播", "乐天世界塔跨年倒数2027(蚕室):12月31日23:54石村湖烟花,00:00起约10分钟主秀,商场22:00关闭,23:00到00:10管制,23:00起直播", "Đếm ngược năm mới 2027 ở Lotte World Tower (Jamsil): pháo hoa trên hồ Seokchon lúc 23:54 ngày 31/12, màn chính từ 00:00 khoảng 10 phút, trung tâm thương mại đóng 22:00, cấm vào 23:00 đến 00:10, phát trực tiếp từ 23:00"),
+     "lede": t5("Seoul's tallest tower lights up at midnight on 31 December.", "12/31の0時、ソウル一高いタワーが光る。", "12月31日午夜,首爾最高的大樓點亮夜空。", "12月31日午夜,首尔最高的大楼点亮夜空。", "Tòa tháp cao nhất Seoul rực sáng lúc nửa đêm 31/12."),
+     "steps": [
+         S(t5("It starts with a musical fireworks show over Seokchon Lake's east lake at 23:54 on 31 December; the main show of fireworks, lasers and media art runs from 00:00 for about 10 minutes.",
+              "12/31の23:54に石村湖で音楽花火、0:00から約10分、花火とレーザーのメインショー。",
+              "12月31日23:54在石村湖東湖先有音樂煙火,00:00起約10分鐘是煙火、雷射與媒體秀的主秀。",
+              "12月31日23:54在石村湖东湖先有音乐烟花,00:00起约10分钟是烟花、激光与媒体秀的主秀。",
+              "Bắt đầu bằng màn pháo hoa theo nhạc trên hồ Đông Seokchon lúc 23:54 ngày 31/12; màn chính gồm pháo hoa, laser và trình chiếu kéo dài khoảng 10 phút từ 00:00."),
+           ["lwt_cd"], "2026-12-11"),
+         S(t5("Lotte World Mall is open as usual until 22:00 on 31 December, then closes; the tower and mall are closed to the public step by step from 23:00 to 00:10.",
+              "モールは12/31も22:00まで営業後に閉鎖。23:00〜0:10はタワー一帯が段階的に立入禁止。",
+              "樂天世界購物中心12月31日照常營業到22:00,之後關閉;23:00到00:10塔與商場一帶分階段禁止進入。",
+              "乐天世界购物中心12月31日照常营业到22:00,之后关闭;23:00到00:10塔与商场一带分阶段禁止进入。",
+              "Lotte World Mall mở bình thường đến 22:00 ngày 31/12 rồi đóng cửa; từ 23:00 đến 00:10 khu tháp và trung tâm thương mại cấm vào theo từng bước."),
+           ["lwt_cd"], "2026-12-11"),
+         S(t5("Part of the east lake path is closed from 22:00 to 00:10 (use the detour on the north side), and the east and west lake paths go one way from 22:00 until the crowds thin.",
+              "東湖の一部は22:00〜0:10通行止め(北側を迂回)、東湖・西湖の散策路は22:00から一方通行。",
+              "東湖步道部分路段22:00到00:10封閉(請走北側替代道路),東湖與西湖步道22:00起單向通行,直到人潮散去。",
+              "东湖步道部分路段22:00到00:10封闭(请走北侧绕行道路),东湖与西湖步道22:00起单向通行,直到人潮散去。",
+              "Một đoạn đường dạo quanh hồ Đông đóng từ 22:00 đến 00:10 (đi đường vòng phía bắc), và đường quanh hồ Đông và hồ Tây đi một chiều từ 22:00 đến khi hết đông."),
+           ["lwt_cd"], "2026-12-11"),
+         S(t5("There are no set viewing areas and the area around the tower gets very crowded; the organizers ask you to watch from a safe spot outside the closed areas and follow staff.",
+              "専用の観覧エリアはなく、タワー周辺は大混雑。主催者は立入禁止区域の外の安全な場所で見て、係員の指示に従うよう呼びかけています。",
+              "沒有設置觀賞區,塔周邊會非常擁擠;主辦單位請大家在管制區外的安全地點觀看,並聽從現場人員指示。",
+              "没有设置观赏区,塔周边会非常拥挤;主办方请大家在管制区外的安全地点观看,并听从现场人员指挥。",
+              "Không có khu xem riêng và quanh tháp sẽ rất đông; ban tổ chức đề nghị xem từ chỗ an toàn ngoài khu cấm và làm theo nhân viên."),
+           ["lwt_cd"], "2026-12-11"),
+         S(t5("Watching from home or far away: a live stream starts at 23:00 on 31 December on the event page, and the show's music plays there at show time.",
+              "家や遠くから見るなら、12/31の23:00からイベントページでライブ配信、ショーの音楽も本番時刻に再生できます。",
+              "在家或遠處觀看:12月31日23:00起活動頁面有直播,表演時也可在頁面播放配樂。",
+              "在家或远处观看:12月31日23:00起活动页面有直播,表演时也可在页面播放配乐。",
+              "Xem ở nhà hoặc từ xa: trang sự kiện phát trực tiếp từ 23:00 ngày 31/12, và nhạc của màn diễn phát trên trang đúng giờ diễn."),
+           ["lwt_cd"], "2026-12-11"),
+     ],
+     "go": [("seoul-new-year-countdown-2027", t5("New Year's Eve in Seoul 2026: Bosingak bell, Gwanghwamun countdown and getting home", "ソウルの大みそか2026: 普信閣と光化門", "2026首爾跨年:普信閣敲鐘、光化門倒數與回程交通", "2026首尔跨年:普信阁敲钟、光化门倒数与回程交通", "Đêm giao thừa ở Seoul 2026: chuông Bosingak, đếm ngược Gwanghwamun và đường về")), ("seoul-sky-lotte-world-tower-tickets", t5("Seoul Sky (Lotte World Tower): tickets and hours", "ソウルスカイ: 料金と営業時間", "首爾天空(樂天世界塔):門票與開放時間", "首尔天空(乐天世界塔):门票与开放时间", "Seoul Sky (tháp Lotte World): vé và giờ mở cửa"))],
+     "cards": [
+         C("석촌호수 가는 길이 어디예요?", "Which way to Seokchon Lake?", "石村湖はどちらですか?", "石村湖怎麼走?", "石村湖怎么走?", "Đường nào đến hồ Seokchon?"),
+         C("잠실역은 어느 쪽이에요?", "Which way is Jamsil Station?", "蚕室駅はどちらですか?", "蠶室站在哪個方向?", "蚕室站在哪个方向?", "Ga Jamsil ở hướng nào?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -4046,7 +4088,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "hangangwinter", "seoulcitytour", "dspass", "ltcm", "hvillage", "shinsegae", "grandsale", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "high1", "seorak", "deogyusan", "sheepfarm", "hwacheon", "trout", "gyeongju", "jeonju", "busancitytour", "busanpass", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "hangangwinter", "seoulcitytour", "dspass", "ltcm", "lwtnye", "hvillage", "shinsegae", "grandsale", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "high1", "seorak", "deogyusan", "sheepfarm", "hwacheon", "trout", "gyeongju", "jeonju", "busancitytour", "busanpass", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
