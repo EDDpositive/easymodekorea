@@ -253,6 +253,10 @@ SRC = {
     "hi1_fee": ("High1 Resort: 2026/27 lift, rental and Snow World prices, grooming break", "https://www.high1.com/ski/contents.do?key=750"),
     "hi1_way": ("High1 Resort: getting there by bus and train", "https://www.high1.com/www/contents.do?key=948"),
     "hi1_shuttle": ("High1 Resort: resort loop shuttle times by stop (Gohan Station)", "https://www.high1.com/www/busSchedule.do?key=2075"),
+    "kgs_info": ("Korea Grand Sale official site: 2027 dates and who can join", "https://en.koreagrandsale.co.kr/kgs"),
+    "kgs_seoul": ("Korea Grand Sale: Myeongdong Welcome Center (hours, place, coupons, receipt event)", "https://en.koreagrandsale.co.kr/welcomecenter_seoul"),
+    "kgs_busan": ("Korea Grand Sale: Busan Welcome Center (place, programmes)", "https://en.koreagrandsale.co.kr/welcomecenter_busan"),
+    "kgs_truck": ("Korea Grand Sale: pop-up welcome centers by city and date", "https://en.koreagrandsale.co.kr/welcomecenter_truck"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3571,6 +3575,47 @@ FLOWS += [
          C("리프트권 어디서 사요?", "Where do I buy a lift ticket?", "リフト券はどこで買えますか?", "纜車票在哪裡買?", "缆车票在哪里买?", "Mua vé cáp ở đâu?"),
          C("고한역 가는 셔틀은 어디서 타요?", "Where do I catch the shuttle to Gohan Station?", "古汗駅行きのシャトルはどこで乗りますか?", "去古汗站的接駁車在哪裡搭?", "去古汗站的接驳车在哪里坐?", "Đón xe đưa đón đi ga Gohan ở đâu?"),
      ]},
+    {"id": "grandsale", "slug": "korea-grand-sale-2027-welcome-center", "icon": "cash",
+     "title": t5("Korea Grand Sale 2027: dates, Myeongdong welcome center and coupons", "コリアグランドセール2027: 期間・明洞ウェルカムセンター・クーポン", "Korea Grand Sale 2027:期間、明洞歡迎中心與優惠券", "Korea Grand Sale 2027:时间、明洞欢迎中心与优惠券", "Korea Grand Sale 2027: thời gian, trung tâm chào đón Myeongdong và phiếu giảm giá"),
+     "seo": t5("Korea Grand Sale 2027 for foreign visitors: 23 Dec 2026 to 13 Feb 2027, Myeongdong Welcome Center at Noon Square daily 11:00 to 20:00 with a coupon package and a gift for a 50,000 won receipt, Busan center at Gwangbok-ro, pop-up centers by city", "コリアグランドセール2027: 2026年12月23日〜2027年2月13日、明洞ウェルカムセンター(ヌーンスクエア)毎日11:00〜20:00、クーポン配布、50,000ウォン以上のレシートで記念品、釜山は光復路、移動式センター", "Korea Grand Sale 2027:2026/12/23到2027/2/13,明洞歡迎中心(Noon Square)每天11:00到20:00,領優惠券包,收據滿50,000韓元送禮,釜山光復路,流動中心", "Korea Grand Sale 2027:2026/12/23到2027/2/13,明洞欢迎中心(Noon Square)每天11:00到20:00,领优惠券包,小票满50,000韩元送礼,釜山光复路,流动中心", "Korea Grand Sale 2027: 23/12/2026 đến 13/2/2027, trung tâm chào đón Myeongdong ở Noon Square mở 11:00 đến 20:00, phát phiếu giảm giá, quà cho hóa đơn 50.000 won, trung tâm Busan ở Gwangbok-ro, trung tâm lưu động"),
+     "lede": t5("Korea's winter discount festival for foreign visitors.", "外国人向けの韓国の冬のセール。", "韓國冬季給外國旅客的折扣活動。", "韩国冬季给外国游客的折扣活动。", "Lễ hội giảm giá mùa đông của Hàn Quốc dành cho khách nước ngoài."),
+     "steps": [
+         S(t5("Korea Grand Sale 2027, the government discount festival for foreign visitors, runs from 23 December 2026 to 13 February 2027.",
+              "コリアグランドセール2027(外国人向け政府セール)は2026/12/23〜2027/2/13。",
+              "政府為外國旅客舉辦的折扣活動Korea Grand Sale 2027,期間為2026年12月23日到2027年2月13日。",
+              "政府为外国游客举办的折扣活动Korea Grand Sale 2027,时间为2026年12月23日到2027年2月13日。",
+              "Korea Grand Sale 2027, lễ hội giảm giá của chính phủ dành cho khách nước ngoài, diễn ra từ 23/12/2026 đến 13/2/2027."),
+           ["kgs_info"], "2026-12-11"),
+         S(t5("The Myeongdong Welcome Center, on the ground floor of Noon Square (14 Myeongdong-gil), is open daily 11:00 to 20:00 and hands out the coupon package.",
+              "明洞ウェルカムセンター(ヌーンスクエア1階)は毎日11:00〜20:00、クーポン配布。",
+              "明洞歡迎中心在Noon Square 1樓(明洞街14),每天11:00到20:00,可領優惠券包。",
+              "明洞欢迎中心在Noon Square 1楼(明洞街14),每天11:00到20:00,可领优惠券包。",
+              "Trung tâm chào đón ở Myeongdong, tầng 1 Noon Square (14 Myeongdong-gil), mở mỗi ngày 11:00 đến 20:00 và phát gói phiếu giảm giá."),
+           ["kgs_seoul"], "2026-12-11"),
+         S(t5("Show a receipt of 50,000 won or more from a Myeongdong shop at the center to claim a gift.",
+              "明洞で5万ウォン以上のレシートを見せると記念品。",
+              "在明洞消費滿50,000韓元,把收據拿到中心出示可領禮物。",
+              "在明洞消费满50,000韩元,把小票拿到中心出示可领礼物。",
+              "Đưa hóa đơn mua từ 50.000 won trở lên ở Myeongdong cho trung tâm để nhận quà."),
+           ["kgs_seoul"], "2026-12-11"),
+         S(t5("In Busan the Welcome Center is at Gwangbok-ro Fountain Square in Nampo-dong; its hours were not out on 11 December.",
+              "釜山は南浦洞の光復路噴水広場、時間は12月11日時点で未発表。",
+              "釜山歡迎中心在南浦洞光復路噴水廣場,12月11日時還沒公布開放時間。",
+              "釜山欢迎中心在南浦洞光复路喷水广场,12月11日时还没公布开放时间。",
+              "Ở Busan, trung tâm chào đón đặt tại quảng trường đài phun nước Gwangbok-ro, Nampo-dong; đến 11/12 chưa công bố giờ mở."),
+           ["kgs_busan"], "2026-12-11"),
+         S(t5("Pop-up centers visit Myeongdong Theater on 23 to 25 December and Uridul Park in Daejeon on 2 and 3 January, then Jeonju, the Hwacheon ice festival and Gyeongju later in January.",
+              "移動式センターは12/23〜25明洞芸術劇場、1/2〜3大田、1月に全州・華川・慶州。",
+              "流動歡迎中心12月23到25日在明洞藝術劇場、1月2到3日在大田Uridul公園,之後1月到全州、華川冰祭和慶州。",
+              "流动欢迎中心12月23到25日在明洞艺术剧场、1月2到3日在大田Uridul公园,之后1月到全州、华川冰节和庆州。",
+              "Trung tâm lưu động có mặt ở Nhà hát Myeongdong ngày 23 đến 25/12, công viên Uridul ở Daejeon ngày 2 và 3/1, rồi đến Jeonju, lễ hội băng Hwacheon và Gyeongju trong tháng 1."),
+           ["kgs_truck"], "2026-12-11"),
+     ],
+     "go": [("shinsegae-christmas-media-facade-myeongdong", t5("Shinsegae Christmas screen in Myeongdong: show times and where to watch", "明洞・新世界のクリスマス映像: 時間と見る場所", "明洞新世界聖誕螢幕:播放時間與觀賞位置", "明洞新世界圣诞屏幕:播放时间与观赏位置", "Màn hình Giáng sinh Shinsegae ở Myeongdong: giờ chiếu và chỗ xem")), ("hwacheon-sancheoneo-ice-fishing-festival-2027", t5("Hwacheon ice fishing festival 2027: dates, foreigner price and the bus", "華川ヤマメ氷上釣り祭り2027: 日程・外国人料金・バス", "2027華川山鱒魚冰釣節:日期、外國人價格與巴士", "2027华川山鳟鱼冰钓节:日期、外国人价格与大巴", "Lễ hội câu cá trên băng Hwacheon 2027: ngày, giá cho người nước ngoài và xe buýt"))],
+     "cards": [
+         C("쿠폰 패키지는 어디서 받아요?", "Where do I get the coupon package?", "クーポンパッケージはどこでもらえますか?", "優惠券包在哪裡領?", "优惠券包在哪里领?", "Nhận gói phiếu giảm giá ở đâu?"),
+         C("영수증 이벤트에 참여하고 싶어요.", "I'd like to join the receipt event.", "レシートイベントに参加したいです。", "我想參加收據活動。", "我想参加小票活动。", "Tôi muốn tham gia sự kiện hóa đơn."),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3800,7 +3845,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "hangangwinter", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "high1", "seorak", "sheepfarm", "hwacheon", "trout", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "hangangwinter", "seoulcitytour", "hvillage", "shinsegae", "grandsale", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "high1", "seorak", "sheepfarm", "hwacheon", "trout", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
