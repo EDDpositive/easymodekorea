@@ -226,6 +226,9 @@ SRC = {
     "sbp_main": ("Seoul Botanic Park (official): winter hours, Monday closing, fares, free outdoor parks", "https://botanicpark.seoul.go.kr/front/main.do"),
     "sbp_winter": ("Seoul Botanic Park notice (29 Oct 2026): November to February hours, last entry 16:00, subway stations", "https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20761"),
     "sbp_night": ("Seoul Botanic Park notice (27 Nov 2026): December greenhouse night opening, online booking only", "https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=21121"),
+    "nmk_hours": ("National Museum of Korea: viewing hours, free admission, closed days, free coat storage", "https://www.museum.go.kr/ENG/contents/E0101010000.do"),
+    "nmk_reno": ("National Museum of Korea notice (15 Jun 2026): galleries closed for renovation until 28 Jan 2027", "https://www.museum.go.kr/ENG/contents/E0606010000.do?schM=view&catCustomType=united&arcId=23711"),
+    "nmk_way": ("National Museum of Korea: directions by subway (Ichon Station exit 2)", "https://www.museum.go.kr/ENG/contents/E0105010000.do"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3216,6 +3219,47 @@ FLOWS += [
          C("오늘 입장 마감이 몇 시예요?", "What time is the last entry today?", "今日の入場締め切りは何時ですか?", "今天最後入場是幾點?", "今天最后入场是几点?", "Hôm nay mấy giờ ngừng cho vào?"),
          C("야간개장 예약했어요. 신분증 여기 있어요.", "I booked the night opening. Here is my ID.", "夜間開放を予約しました。身分証はこちらです。", "我預約了夜間開放,這是我的證件。", "我预约了夜间开放,这是我的证件。", "Tôi đã đặt vé mở cửa đêm. Đây là giấy tờ của tôi."),
      ]},
+    {"id": "nmk", "slug": "national-museum-of-korea-hours-closed-galleries", "icon": "maps",
+     "title": t5("National Museum of Korea: free entry, hours, closed galleries and coat check", "国立中央博物館: 無料・開館時間・休室中の展示室・コート預かり", "國立中央博物館:免費、開放時間、休館展廳與寄衣", "国立中央博物馆:免费、开放时间、闭馆展厅与寄衣", "Bảo tàng Quốc gia Hàn Quốc: miễn phí, giờ mở, phòng đóng cửa và gửi áo"),
+     "seo": t5("National Museum of Korea 2026: free, 09:30 to 17:30 (Wed and Sat to 21:00), closed 1 Jan and 7 Feb 2027, galleries 301 and 302 closed to 28 Jan, free coat storage, Ichon exit 2", "国立中央博物館2026: 無料、9:30〜17:30(水土21:00)、1/1と2027/2/7休館、301・302室は1/28まで休室、無料コート預かり、二村駅2番出口", "國立中央博物館2026:免費、9:30到17:30(週三六到21:00)、1/1和2027/2/7休館、301和302室休到1/28、免費寄衣、二村站2號出口", "国立中央博物馆2026:免费、9:30到17:30(周三六到21:00)、1/1和2027/2/7闭馆、301和302室闭到1/28、免费寄衣、二村站2号出口", "Bảo tàng Quốc gia Hàn Quốc 2026: miễn phí, 09:30 đến 17:30 (thứ Tư, thứ Bảy đến 21:00), nghỉ 1/1 và 7/2/2027, phòng 301 và 302 đóng đến 28/1, gửi áo miễn phí, ga Ichon lối 2"),
+     "lede": t5("Korea's national history and art museum in Yongsan, Seoul.", "ソウル・龍山にある韓国の国立歴史・美術博物館。", "位於首爾龍山的韓國國立歷史與藝術博物館。", "位于首尔龙山的韩国国立历史与艺术博物馆。", "Bảo tàng lịch sử và nghệ thuật quốc gia ở Yongsan, Seoul."),
+     "steps": [
+         S(t5("The National Museum of Korea is free (except special exhibitions) and open 09:30 to 17:30, or until 21:00 on Wednesdays and Saturdays, with last entry 30 minutes before closing.",
+              "国立中央博物館は無料(特別展を除く)、9:30〜17:30、水・土曜は21:00まで、入場は閉館30分前まで。",
+              "國立中央博物館免費(特展除外),開放9:30到17:30,週三和週六到21:00,閉館前30分鐘停止入場。",
+              "国立中央博物馆免费(特展除外),开放9:30到17:30,周三和周六到21:00,闭馆前30分钟停止入场。",
+              "Bảo tàng Quốc gia Hàn Quốc miễn phí (trừ triển lãm đặc biệt), mở 09:30 đến 17:30, thứ Tư và thứ Bảy đến 21:00, vào cửa trước giờ đóng 30 phút."),
+           ["nmk_hours"], "2026-12-11"),
+         S(t5("It is closed on 1 January and on Seollal day, which is 7 February in 2027.",
+              "1月1日とソルラル当日(2027年は2月7日)は休館。",
+              "1月1日和春節當天(2027年為2月7日)休館。",
+              "1月1日和春节当天(2027年为2月7日)闭馆。",
+              "Bảo tàng đóng cửa ngày 1/1 và ngày Tết Seollal (năm 2027 là 7/2)."),
+           ["nmk_hours", "kasa27"], "2026-12-11"),
+         S(t5("Several galleries, including Buddhist sculpture (Room 301) and metal crafts (Room 302), are closed for renovation until 28 January 2027.",
+              "仏教彫刻(301室)や金属工芸(302室)など一部の展示室は2027年1月28日まで改修で休室。",
+              "佛教雕塑(301室)、金屬工藝(302室)等部分展廳整修休館到2027年1月28日。",
+              "佛教雕塑(301室)、金属工艺(302室)等部分展厅整修闭馆到2027年1月28日。",
+              "Một số phòng, gồm điêu khắc Phật giáo (phòng 301) và đồ kim loại (phòng 302), đóng cửa sửa chữa đến 28/1/2027."),
+           ["nmk_reno"], "2026-12-11"),
+         S(t5("Leave your winter coat at the free coat storage on the west side of the main gate.",
+              "冬のコートは正門西側の無料コート預かり所へ。",
+              "冬天的大衣可寄放在正門西側的免費寄衣處。",
+              "冬天的大衣可寄存在正门西侧的免费寄衣处。",
+              "Áo khoác mùa đông có thể gửi miễn phí ở quầy gửi áo phía tây cổng chính."),
+           ["nmk_hours"], "2026-12-11"),
+         S(t5("Take Line 4 or the Gyeongui-Jungang Line to Ichon Station, go out exit 2 and walk 150 m.",
+              "地下鉄4号線か京義・中央線の二村駅2番出口から150m。",
+              "搭4號線或京義中央線到二村站,從2號出口步行150公尺。",
+              "坐4号线或京义中央线到二村站,从2号出口步行150米。",
+              "Đi tuyến 4 hoặc tuyến Gyeongui-Jungang đến ga Ichon, ra lối 2 rồi đi bộ 150 m."),
+           ["nmk_way"], "2026-12-11"),
+     ],
+     "go": [("seoul-palace-hours-tickets", t5("Seoul palaces: hours, closing days and tickets", "ソウルの宮殿: 開館時間・休み・入場料", "首爾古宮:開放時間、休館日與門票", "首尔古宫:开放时间、闭馆日与门票", "Các cung điện Seoul: giờ mở, ngày nghỉ và vé")), ("n-seoul-tower-hours-tickets-bus", t5("N Seoul Tower: hours, tickets and the bus up Namsan", "Nソウルタワー: 営業時間・料金・南山へのバス", "N首爾塔:開放時間、門票與上南山的公車", "N首尔塔:开放时间、门票与上南山的公交", "Tháp N Seoul: giờ mở cửa, vé và xe buýt lên Namsan"))],
+     "cards": [
+         C("외투 보관소가 어디예요?", "Where is the coat storage?", "コート預かり所はどこですか?", "寄衣處在哪裡?", "寄衣处在哪里?", "Chỗ gửi áo khoác ở đâu?"),
+         C("사유의 방은 어디예요?", "Where is the Room of Quiet Contemplation?", "「思惟の部屋」はどこですか?", "「思惟之室」在哪裡?", "“思惟之室”在哪里?", "Phòng Suy tưởng ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3445,7 +3489,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {

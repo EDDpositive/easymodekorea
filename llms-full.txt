@@ -1710,6 +1710,20 @@ Korean to show
 - 오늘 입장 마감이 몇 시예요? = What time is the last entry today?
 - 야간개장 예약했어요. 신분증 여기 있어요. = I booked the night opening. Here is my ID.
 
+## National Museum of Korea: free entry, hours, closed galleries and coat check
+URL: https://easymodekorea.com/national-museum-of-korea-hours-closed-galleries.html
+Last checked: 2026-12-11
+
+1. The National Museum of Korea is free (except special exhibitions) and open 09:30 to 17:30, or until 21:00 on Wednesdays and Saturdays, with last entry 30 minutes before closing. (checked 2026-12-11; source: National Museum of Korea: viewing hours, free admission, closed days, free coat storage https://www.museum.go.kr/ENG/contents/E0101010000.do)
+2. It is closed on 1 January and on Seollal day, which is 7 February in 2027. (checked 2026-12-11; source: National Museum of Korea: viewing hours, free admission, closed days, free coat storage https://www.museum.go.kr/ENG/contents/E0101010000.do; Korea AeroSpace Administration: 2027 official calendar (29 Jun 2026) https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474)
+3. Several galleries, including Buddhist sculpture (Room 301) and metal crafts (Room 302), are closed for renovation until 28 January 2027. (checked 2026-12-11; source: National Museum of Korea notice (15 Jun 2026): galleries closed for renovation until 28 Jan 2027 https://www.museum.go.kr/ENG/contents/E0606010000.do?schM=view&catCustomType=united&arcId=23711)
+4. Leave your winter coat at the free coat storage on the west side of the main gate. (checked 2026-12-11; source: National Museum of Korea: viewing hours, free admission, closed days, free coat storage https://www.museum.go.kr/ENG/contents/E0101010000.do)
+5. Take Line 4 or the Gyeongui-Jungang Line to Ichon Station, go out exit 2 and walk 150 m. (checked 2026-12-11; source: National Museum of Korea: directions by subway (Ichon Station exit 2) https://www.museum.go.kr/ENG/contents/E0105010000.do)
+
+Korean to show
+- 외투 보관소가 어디예요? = Where is the coat storage?
+- 사유의 방은 어디예요? = Where is the Room of Quiet Contemplation?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

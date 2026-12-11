@@ -128,7 +128,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "cd148e65c0c2238b",
+"h": "b057c2fd299fa167",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -292,7 +292,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "d518ee8346602109",
+"h": "5be95357d97925ce",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -533,6 +533,10 @@
 },
 "ja/n-seoul-tower-hours-tickets-bus.html": {
 "h": "7cda1debfacdb890",
+"d": "2026-12-11"
+},
+"ja/national-museum-of-korea-hours-closed-galleries.html": {
+"h": "2ffedda4f05c9fe9",
 "d": "2026-12-11"
 },
 "ja/no-pork-halal-card-korean.html": {
@@ -931,6 +935,10 @@
 "h": "30a4ca0065ffb585",
 "d": "2026-12-11"
 },
+"national-museum-of-korea-hours-closed-galleries.html": {
+"h": "1aebc2fc9985cf52",
+"d": "2026-12-11"
+},
 "no-pork-halal-card-korean.html": {
 "h": "ae4640dcb09026b8",
 "d": "2026-11-25"
@@ -1232,7 +1240,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "212cc8b18de52ea0",
+"h": "2598a3ebf2daff12",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1473,6 +1481,10 @@
 },
 "vi/n-seoul-tower-hours-tickets-bus.html": {
 "h": "e71a9631f4f2d6b4",
+"d": "2026-12-11"
+},
+"vi/national-museum-of-korea-hours-closed-galleries.html": {
+"h": "8446e1617b6a8b1e",
 "d": "2026-12-11"
 },
 "vi/no-pork-halal-card-korean.html": {
@@ -1812,7 +1824,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "89b92c7fb71e2ada",
+"h": "e50f2bb1add32892",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2053,6 +2065,10 @@
 },
 "zh-cn/n-seoul-tower-hours-tickets-bus.html": {
 "h": "a22e21e8593dc27e",
+"d": "2026-12-11"
+},
+"zh-cn/national-museum-of-korea-hours-closed-galleries.html": {
+"h": "1da600a606cd6d80",
 "d": "2026-12-11"
 },
 "zh-cn/no-pork-halal-card-korean.html": {
@@ -2364,7 +2380,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "25a93c9f759bc077",
+"h": "7f5e7ab9f90cf819",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2605,6 +2621,10 @@
 },
 "zh-tw/n-seoul-tower-hours-tickets-bus.html": {
 "h": "dcc908fe112a89a0",
+"d": "2026-12-11"
+},
+"zh-tw/national-museum-of-korea-hours-closed-galleries.html": {
+"h": "2e38886c0ac2d9cf",
 "d": "2026-12-11"
 },
 "zh-tw/no-pork-halal-card-korean.html": {
