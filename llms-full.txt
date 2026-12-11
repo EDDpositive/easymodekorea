@@ -1866,6 +1866,21 @@ Korean to show
 - 디스커버서울패스 있어요. 입장권 받을 수 있어요? = I have a Discover Seoul Pass. Can I get a ticket with it?
 - 패스 카드 충전하고 싶어요. = I'd like to top up my pass card.
 
+## Deogyusan gondola in winter: booking, price, hours and the free shuttle
+URL: https://easymodekorea.com/deogyusan-gondola-booking-winter-muju.html
+Last checked: 2026-12-11
+
+1. The tourist gondola to Seolcheonbong (1,520 m) costs 27,000 won return or 22,000 one way (children 22,000 and 18,000); the Hyangjeokbong summit is about 20 minutes on foot from there. (checked 2026-12-11; source: Muju Deogyusan Resort: tourist gondola prices and seasonal hours https://www.mdysresort.com/gondora/intro_gon.asp)
+2. In winter it goes up from 09:00 to 16:00 and the last ride down is at 16:30; strong wind can stop it, and people who booked get a text. (checked 2026-12-11; source: Muju Deogyusan Resort: tourist gondola prices and seasonal hours https://www.mdysresort.com/gondora/intro_gon.asp; Muju Deogyusan Resort: tourist gondola booking (December to February weekends and holidays) https://www.mdysresort.com/gondora/res_gon1.asp)
+3. From December to February, weekend and holiday rides must be booked on the resort's website, up to 5 people; booking opens at 17:00 13 days before, so 25 December opens on 12 December. (checked 2026-12-11; source: Muju Deogyusan Resort: tourist gondola booking (December to February weekends and holidays) https://www.mdysresort.com/gondora/res_gon1.asp)
+4. On weekdays you cannot book: buy at the ticket office, first come. On a weekend without a booking you can only take seats left over that day. (checked 2026-12-11; source: Muju Deogyusan Resort: tourist gondola booking (December to February weekends and holidays) https://www.mdysresort.com/gondora/res_gon1.asp)
+5. Collect a booked ticket at the gondola ticket office from 30 minutes before your slot, or it is cancelled as a no-show; return riders book only the ride up. (checked 2026-12-11; source: Muju Deogyusan Resort: tourist gondola booking (December to February weekends and holidays) https://www.mdysresort.com/gondora/res_gon1.asp)
+6. A free resort shuttle, a 15-seat van, leaves the P1 car park above Muju town's tourist information center at 05:00, 07:20, 10:30 and 16:30, and leaves the resort at 09:30, 15:30, 18:30 and 21:10; it can turn riders away when full. (checked 2026-12-11; source: Muju Deogyusan Resort: free shuttle bus from Muju town https://www.mdysresort.com/guide/shuttle_bus.asp)
+
+Korean to show
+- 곤도라 예약했어요. 표 받으러 왔어요. = I booked the gondola. I'm here for my ticket.
+- 왕복 표 두 장 주세요. = Two return tickets, please.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
