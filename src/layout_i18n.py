@@ -47,7 +47,7 @@ AT_TX = {
     "data": [{"ja": "出発前にネットでeSIM、または空港の通信会社カウンター", "zh-tw": "出發前在網路買eSIM,或到機場電信櫃台", "vi": "Mua eSIM trên mạng trước chuyến bay, hoặc ở quầy nhà mạng tại sân bay"},
              {"ja": "データ専用eSIMでは韓国のSMS認証コードを受け取れません", "zh-tw": "純上網eSIM收不到韓國的簡訊驗證碼", "vi": "eSIM chỉ có dữ liệu không nhận được mã SMS Hàn Quốc"}],
     "airport": [{"ja": "AREX: 到着ロビーから「Train」の案内へ", "zh-tw": "AREX:從入境大廳跟著「Train」指標走", "vi": "Tàu AREX: theo biển Train từ sảnh đến"},
-                {"ja": "直通でソウル駅まで約43分(T1)・51分(T2)", "zh-tw": "直達車到首爾站約43分(T1)、51分(T2)", "vi": "Express đến ga Seoul: khoảng 43 phút (T1), 51 phút (T2)"},
+                {"ja": "ソウル駅まで直通43分(T1)・51分(T2)", "zh-tw": "直達車到首爾站約43分(T1)、51分(T2)", "vi": "Express đến ga Seoul: khoảng 43 phút (T1), 51 phút (T2)"},
                 {"ja": "直通13,000ウォン、一般4,750(T1)・5,350ウォン(T2)", "zh-tw": "直達車13,000韓元;普通車4,750(T1)、5,350韓元(T2)", "vi": "Express 13.000 won; tàu thường 4.750 (T1), 5.350 won (T2)"}],
     "gimpo": [{"ja": "金浦空港駅。どちらのターミナルからも歩いてすぐ", "zh-tw": "金浦機場站,兩個航廈走過去都很近", "vi": "Ga Sân bay Gimpo, cách cả hai nhà ga một đoạn đi bộ ngắn"},
               {"ja": "AREXでソウル駅まで約20〜25分", "zh-tw": "搭AREX到首爾站約20到25分鐘", "vi": "AREX đến ga Seoul: khoảng 20 đến 25 phút"},
