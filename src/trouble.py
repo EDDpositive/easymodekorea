@@ -241,6 +241,11 @@ SRC = {
     "sf_way": ("Starfield COEX Mall: directions by subway (Samseong Station exits 5 and 6)", "https://www.starfield.co.kr/coexmall/about/directions.do?type=metro"),
     "sea_hours": ("SEA LIFE COEX Aquarium: opening hours (open every day, last entry 19:00)", "https://www.visitsealife.com/coex-seoul/plan-your-visit/before-you-visit/opening-hours/"),
     "sea_tix": ("SEA LIFE COEX Aquarium: official tickets (online and regular prices)", "https://www.visitsealife.com/coex-seoul/tickets-passes/"),
+    "hgw_bomon": ("Seoul, Hangang River Festival Winter 2026: Bom ON Hangang (19 to 27 Dec, Yeouido, free)", "https://www.seoul.go.kr/festa/hangang/y2026/programs?article=47348"),
+    "hgw_market": ("Hangang Park (Seoul): Romantic Hangang Christmas Market 2026 (24 to 27 Dec, Ttukseom)", "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=495&mid=538"),
+    "hgw_sauna": ("Seoul Winter Festival notice (10 Dec 2026): Hangang Night Sauna, dates, booking and what to bring", "https://www.winta.co.kr/event-news-view?idx=20"),
+    "hgw_sauna2": ("Hangang Park (Seoul): Hangang Night Sauna, leftover sessions open on site", "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=497&mid=538"),
+    "hgw_ice": ("Seoul, Hangang River Festival Winter 2026: Seoul Battleship Park 'Ice Kingdom' exhibition", "https://www.seoul.go.kr/festa/hangang/y2026/programs?article=47346"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3430,6 +3435,47 @@ FLOWS += [
          C("별마당도서관은 어느 쪽이에요?", "Which way is Starfield Library?", "ピョルマダン図書館はどちらですか?", "星空圖書館往哪邊走?", "星空图书馆往哪边走?", "Thư viện Starfield đi hướng nào?"),
          C("아쿠아리움 입구가 어디예요?", "Where is the aquarium entrance?", "アクアリウムの入口はどこですか?", "水族館入口在哪裡?", "水族馆入口在哪里?", "Lối vào thủy cung ở đâu?"),
      ]},
+    {"id": "hangangwinter", "slug": "hangang-river-winter-christmas-market-night-sauna", "icon": "maps",
+     "title": t5("Hangang River this winter: Christmas market, night sauna, Ice Kingdom", "冬の漢江: クリスマスマーケット・ナイトサウナ・氷の王国", "冬季漢江:聖誕市集、夜間桑拿、冰雪王國", "冬季汉江:圣诞市集、夜间桑拿、冰雪王国", "Sông Hàn mùa đông: chợ Giáng sinh, sauna đêm, Vương quốc băng"),
+     "seo": t5("Hangang River winter 2026: Bom ON Hangang 19 to 27 Dec, Christmas market at Ttukseom 24 to 27 Dec 13:00 to 21:00, Hangang Night Sauna 24 to 31 Dec 16:00 to 22:00 (Naver booking, Jayang exit 2), Ice Kingdom at Seoul Battleship Park to 31 Jan", "漢江の冬2026: ボムON漢江12/19〜27、トゥクソムのクリスマスマーケット12/24〜27 13:00〜21:00、漢江ナイトサウナ12/24〜31 16:00〜22:00(Naver予約、紫陽駅2番出口)、ソウル艦公園の氷の王国1/31まで", "漢江冬季2026:Bom ON漢江12/19到27、纛島聖誕市集12/24到27 13:00到21:00、漢江夜間桑拿12/24到31 16:00到22:00(Naver預約、紫陽站2號出口)、首爾艦公園冰雪王國到1/31", "汉江冬季2026:Bom ON汉江12/19到27、纛岛圣诞市集12/24到27 13:00到21:00、汉江夜间桑拿12/24到31 16:00到22:00(Naver预约、紫阳站2号出口)、首尔舰公园冰雪王国到1/31", "Sông Hàn mùa đông 2026: Bom ON Hangang 19 đến 27/12, chợ Giáng sinh Ttukseom 24 đến 27/12 13:00 đến 21:00, Hangang Night Sauna 24 đến 31/12 16:00 đến 22:00 (Naver Booking, ga Jayang lối 2), Vương quốc băng ở công viên tàu Seoul đến 31/1"),
+     "lede": t5("What is on at the Hangang River parks this December.", "12月に漢江公園で開かれるもの。", "12月漢江公園有哪些活動。", "12月汉江公园有哪些活动。", "Những gì diễn ra ở các công viên sông Hàn tháng 12 này."),
+     "steps": [
+         S(t5("Bom ON Hangang, a free Christmas photo and rest space at Yeouido Hangang Park, is open 13:00 to 20:00 from 19 to 27 December.",
+              "汝矣島漢江公園の無料クリスマス空間「ボムON漢江」は12/19〜27、13:00〜20:00。",
+              "汝矣島漢江公園的免費聖誕空間「Bom ON漢江」於12月19到27日13:00到20:00開放。",
+              "汝矣岛汉江公园的免费圣诞空间“Bom ON汉江”于12月19到27日13:00到20:00开放。",
+              "Bom ON Hangang, khu Giáng sinh miễn phí ở công viên Hangang Yeouido, mở 13:00 đến 20:00 từ 19 đến 27/12."),
+           ["hgw_bomon"], "2026-12-11"),
+         S(t5("The Romantic Hangang Christmas Market runs 24 to 27 December, 13:00 to 21:00, at Ttukseom Hangang Park, linked to Jayang Station (Line 7).",
+              "クリスマスマーケットは12/24〜27の13:00〜21:00、トゥクソム漢江公園(紫陽駅直結)。",
+              "浪漫漢江聖誕市集12月24到27日13:00到21:00,在纛島漢江公園(與7號線紫陽站相連)。",
+              "浪漫汉江圣诞市集12月24到27日13:00到21:00,在纛岛汉江公园(与7号线紫阳站相连)。",
+              "Chợ Giáng sinh Romantic Hangang mở 24 đến 27/12, 13:00 đến 21:00, ở công viên Hangang Ttukseom, nối với ga Jayang (tuyến 7)."),
+           ["hgw_market"], "2026-12-11"),
+         S(t5("The new Hangang Night Sauna runs 24 to 31 December, 16:00 to 22:00, under Cheongdam Bridge by Jayang Station exit 2.",
+              "漢江ナイトサウナ(新)は12/24〜31の16:00〜22:00、紫陽駅2番出口前の清潭大橋下。",
+              "全新的「漢江夜間桑拿」12月24到31日16:00到22:00,在紫陽站2號出口前的清潭大橋下。",
+              "全新的“汉江夜间桑拿”12月24到31日16:00到22:00,在紫阳站2号出口前的清潭大桥下。",
+              "Hangang Night Sauna mới mở 24 đến 31/12, 16:00 đến 22:00, dưới cầu Cheongdam trước lối 2 ga Jayang."),
+           ["hgw_sauna"], "2026-12-11"),
+         S(t5("Book it with Naver Booking from the Seoul Winter Festival site, or join a session with free places on the day; bring a swimsuit, slippers and a warm coat.",
+              "予約は公式サイトからNaver予約、空きは当日も可。水着・スリッパ・上着を持参。",
+              "從首爾冬季慶典官網用Naver預約,有空位的場次也可當天報名;請帶泳衣、拖鞋和保暖外套。",
+              "从首尔冬季庆典官网用Naver预约,有空位的场次也可当天报名;请带泳衣、拖鞋和保暖外套。",
+              "Đặt qua Naver Booking từ trang Seoul Winter Festival, hoặc vào suất còn chỗ ngay trong ngày; mang đồ bơi, dép và áo ấm."),
+           ["hgw_sauna", "hgw_sauna2"], "2026-12-11"),
+         S(t5("The 'Ice Kingdom' winter exhibition at Seoul Battleship Park in Mangwon Hangang Park is open until 31 January, 10:00 to 18:00, closed Mondays and 1 January.",
+              "ソウル艦公園(望遠)の「氷の王国」展は1/31まで10:00〜18:00、月曜と1/1休み。",
+              "望遠漢江公園首爾艦公園的「冰雪王國」冬季特展到1月31日,10:00到18:00,週一和1月1日休館。",
+              "望远汉江公园首尔舰公园的“冰雪王国”冬季特展到1月31日,10:00到18:00,周一和1月1日闭馆。",
+              "Triển lãm mùa đông 'Vương quốc băng' ở công viên tàu Seoul, công viên Hangang Mangwon, mở đến 31/1, 10:00 đến 18:00, nghỉ thứ Hai và 1/1."),
+           ["hgw_ice"], "2026-12-11"),
+     ],
+     "go": [("seoul-winter-festival-lanterns-ice-rink", t5("Seoul Winter Festival 2026: lanterns, market, ice rink and New Year bell", "ソウル冬祭り2026: ランタン、マーケット、スケート、除夜の鐘", "2026首爾冬季慶典:燈節、市集、溜冰場與跨年敲鐘", "2026首尔冬季庆典:灯节、市集、滑冰场与跨年敲钟", "Lễ hội mùa đông Seoul 2026: đèn lồng, chợ, sân trượt băng và chuông năm mới")), ("seoul-plaza-ice-skating-rink-2026", t5("Seoul Plaza ice rink 2026-27: 1,000 won, hours and how to book", "ソウル広場スケートリンク2026〜27: 1,000ウォン、時間と予約", "2026-27首爾廣場溜冰場:1,000韓元、時間與預約", "2026-27首尔广场滑冰场:1,000韩元、时间与预约", "Sân trượt băng Quảng trường Seoul 2026-27: 1.000 won, giờ mở và cách đặt"))],
+     "cards": [
+         C("크리스마스 마켓은 어느 쪽이에요?", "Which way is the Christmas market?", "クリスマスマーケットはどちらですか?", "聖誕市集往哪邊走?", "圣诞市集往哪边走?", "Chợ Giáng sinh đi hướng nào?"),
+         C("사우나 빈자리가 있어요?", "Are there free places for the sauna?", "サウナに空きはありますか?", "桑拿還有空位嗎?", "桑拿还有空位吗?", "Sauna còn chỗ trống không?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3659,7 +3705,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "hangangwinter", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
