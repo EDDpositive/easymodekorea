@@ -4087,8 +4087,15 @@ OTHER = ("lost", "sick", "train", "card", "taxi", "keta", "ketaweb")
 assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
-# Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "hangangwinter", "seoulcitytour", "dspass", "ltcm", "lwtnye", "hvillage", "shinsegae", "grandsale", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "high1", "seorak", "deogyusan", "sheepfarm", "hwacheon", "trout", "gyeongju", "jeonju", "busancitytour", "busanpass", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+# Places fold, by area: Seoul, near Seoul, Gangwon, Jeonbuk, Gyeongju and Busan, Jeju.
+# Each place page links the next two places in its area ("Nearby"), so no place page hangs off the hub alone.
+AREAS = (("namsan", "rink", "hangangwinter", "seoulcitytour", "dspass", "ltcm", "lwtnye", "hvillage", "shinsegae", "grandsale", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic"),
+         ("dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi"),
+         ("yongpyong", "high1", "seorak", "sheepfarm", "hwacheon", "trout"),
+         ("jeonju", "deogyusan"),
+         ("gyeongju", "busancitytour", "busanpass", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli"),
+         ("hallasan", "seongsan"))
+PLACES = sum(AREAS, ())
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {
@@ -4102,6 +4109,7 @@ TX = {
     "trip_h": t5("Airports and transport", "空港・入国・交通", "機場、入境與交通", "机场、入境与交通", "Sân bay và đi lại"),
     "places_h": t5("Places and day trips", "観光地・日帰り旅行", "景點與一日遊", "景点与一日游", "Điểm tham quan và đi trong ngày"),
     "other_h": t5("Other problems", "ほかのトラブル", "其他狀況", "其他状况", "Sự cố khác"),
+    "near_h": t5("Nearby", "近くのスポット", "附近景點", "附近景点", "Gần đây"),
 }
 
 # Yearly holiday table. Update each December: dates from the official calendar, examples from the year just ended.

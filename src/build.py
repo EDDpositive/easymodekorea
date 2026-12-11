@@ -908,14 +908,20 @@ def build_flow(lang, flow):
         acts = f"<div class=actions>{acts}</div>" if acts else ""
         steps.append(f'<li>{line}{acts}</li>')
     cards = "".join(say_row(lang, ko, m[lang]) for ko, m in flow_cards(flow))
-    others = "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if f["id"] != flow["id"] and f["id"] in TR.OTHER)
+    others = "".join(f'<li><a href="{f["slug"]}.html"><span class="ic">{icon(f["icon"])}</span><span>{e(f["title"][lang])}</span></a></li>' for f in TR.FLOWS if f["id"] != flow["id"] and f["id"] in TR.OTHER
+                     and not (flow["id"] in TR.PLACES and f["id"] in TR.TRIP))  # a place page skips the K-ETA links: its visitor is past entry
     go = "".join(f'<li><a href="{href}.html"><span class="ic">{icon("entry")}</span><span>{e(lbl[lang])}</span></a></li>' for href, lbl in flow.get("go", []))
     go = f'<section class="sec"><ul class="glist">{go}</ul></section>' if go else ""
+    area = next((x for x in TR.AREAS if flow["id"] in x), ())
+    by_id = {f["id"]: f for f in TR.FLOWS}
+    near = "".join(f'<li><a href="{by_id[i]["slug"]}.html"><span class="ic">{icon(by_id[i]["icon"])}</span><span>{e(by_id[i]["title"][lang].split(":")[0].strip())}</span></a></li>'
+                   for i in dict.fromkeys(area[(area.index(flow["id"]) + k) % len(area)] for k in ((1, 2) if area else ())) if i != flow["id"])
+    near = f'<section class="sec" aria-labelledby="nb-h"><h2 id="nb-h">{e(tx_["near_h"][lang])}</h2><ul class="glist">{near}</ul></section>' if near else ""
     inner = f"""<section class="sec flow" aria-labelledby="fl-h"><h2 id="fl-h" class="sr">{e(tx_['steps_h'][lang])}</h2><ol class="flow-steps">{''.join(steps)}</ol></section>
 {go}<section class="sec says" aria-labelledby="fc-h"><h2 id="fc-h">{e(tx_['cards_h'][lang])}</h2>{cards}</section>
 {addr_card(lang) if flow['id'] in ('train', 'taxi') else ''}
 {ready_cta(lang)}
-<section class="sec" aria-labelledby="fo-h"><h2 id="fo-h">{e(tx_['other_h'][lang])}</h2><ul class="glist">{others}<li><a href="help.html"><span class="ic">{A.IC['help']}</span><span>{e(A.T[lang]['help_title'])}</span></a></li></ul></section>"""
+{near}<section class="sec" aria-labelledby="fo-h"><h2 id="fo-h">{e(tx_['other_h'][lang])}</h2><ul class="glist">{others}<li><a href="help.html"><span class="ic">{A.IC['help']}</span><span>{e(A.T[lang]['help_title'])}</span></a></li></ul></section>"""
     dates = [s["d"] for s in flow["steps"] if s["d"]]
     cites = [{"@type": "WebPage", "name": TR.SRC[k][0], "url": TR.SRC[k][1]} for k in dict.fromkeys(k for s in flow["steps"] for k in s["src"] if not k.startswith("guide:"))]
     path = L["dir"] + flow["slug"] + ".html"
