@@ -1851,6 +1851,21 @@ Korean to show
 - 비짓부산패스 있어요. 무료 입장 되나요? = I have a Visit Busan Pass. Is entry free with it?
 - 패스 카드 충전하고 싶어요. = I'd like to top up my pass card.
 
+## Discover Seoul Pass: prices, where to buy and what's new
+URL: https://easymodekorea.com/discover-seoul-pass-price-where-to-buy.html
+Last checked: 2026-12-11
+
+1. The pass costs 90,000 won for 72 hours, 130,000 for 120, 49,000 for Pick 3 Basic or 70,000 for Pick 3 Theme Park, one entry per attraction. (checked 2026-12-11; source: Discover Seoul Pass official site: pass types, prices, card and mobile versions https://www.discoverseoulpass.com/app/main)
+2. Every pass includes a 5-day data eSIM, but only the card version also works on the subway and buses once topped up. (checked 2026-12-11; source: Discover Seoul Pass official site: pass types, prices, card and mobile versions https://www.discoverseoulpass.com/app/main)
+3. Pick 3 passes work only with the app's QR code, shown at the ticket booth. (checked 2026-12-11; source: Discover Seoul Pass official site: pass types, prices, card and mobile versions https://www.discoverseoulpass.com/app/main)
+4. Buy or collect the card at the Myeongdong Tourist Information Center (66 Eulji-ro, 09:00 to 18:00), Dongdaemun (10:00 to 01:00) or Seoul Tourism Plaza (09:00 to 18:00); airport bookstores take cash only. (checked 2026-12-11; source: Discover Seoul Pass: where to buy offline (hours, cash-only airport shops, refunds) https://www.discoverseoulpass.com/app/guide/index/buy/offline)
+5. A pass bought offline can be refunded within 30 days where you bought it, but not once you have used an attraction or topped it up. (checked 2026-12-11; source: Discover Seoul Pass: where to buy offline (hours, cash-only airport shops, refunds) https://www.discoverseoulpass.com/app/guide/index/buy/offline)
+6. New from 1 December 2026: a free Korean tea set at Solhyangjae Culture House and a free one-way Hangang Bus ride from Mangwon to Yeouido. (checked 2026-12-11; source: Discover Seoul Pass notice: 16 new partners from 1 Dec 2026 https://www.discoverseoulpass.com/app/cs/index/notice/view/208)
+
+Korean to show
+- 디스커버서울패스 있어요. 입장권 받을 수 있어요? = I have a Discover Seoul Pass. Can I get a ticket with it?
+- 패스 카드 충전하고 싶어요. = I'd like to top up my pass card.
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
