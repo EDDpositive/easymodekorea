@@ -237,6 +237,10 @@ SRC = {
     "smh_info": ("Seoul Museum of History (Korean): visitor info, hours from December 2026, closed days, free admission, audio guide", "https://museum.seoul.go.kr/www/guide/vis/infomation.jsp"),
     "smh_eng": ("Seoul Museum of History (English): visitor's information, still listing Friday evenings to 22:00", "https://museum.seoul.go.kr/eng/visit/visInfo.jsp"),
     "smh_way": ("Seoul Museum of History (English): directions by subway", "https://museum.seoul.go.kr/eng/visit/location/locSubway.jsp"),
+    "sf_lib": ("Starfield COEX Mall: Starfield Library (free, 10:30 to 22:00, books and magazines)", "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do"),
+    "sf_way": ("Starfield COEX Mall: directions by subway (Samseong Station exits 5 and 6)", "https://www.starfield.co.kr/coexmall/about/directions.do?type=metro"),
+    "sea_hours": ("SEA LIFE COEX Aquarium: opening hours (open every day, last entry 19:00)", "https://www.visitsealife.com/coex-seoul/plan-your-visit/before-you-visit/opening-hours/"),
+    "sea_tix": ("SEA LIFE COEX Aquarium: official tickets (online and regular prices)", "https://www.visitsealife.com/coex-seoul/tickets-passes/"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3385,6 +3389,47 @@ FLOWS += [
          C("음성안내기를 빌릴 수 있어요?", "Can I borrow an audio guide?", "音声ガイドを借りられますか?", "可以借語音導覽機嗎?", "可以借语音导览机吗?", "Tôi mượn máy thuyết minh được không?"),
          C("짐을 맡길 수 있어요?", "Can I leave my bag here?", "荷物を預けられますか?", "可以寄放行李嗎?", "可以寄存行李吗?", "Tôi gửi túi ở đây được không?"),
      ]},
+    {"id": "coex", "slug": "starfield-library-coex-aquarium-hours-prices", "icon": "maps",
+     "title": t5("COEX: Starfield Library hours and SEA LIFE Aquarium tickets", "COEX: ピョルマダン図書館の時間とSEA LIFEアクアリウムのチケット", "COEX:星空圖書館時間與SEA LIFE水族館門票", "COEX:星空图书馆时间与SEA LIFE水族馆门票", "COEX: giờ mở Thư viện Starfield và vé thủy cung SEA LIFE"),
+     "seo": t5("COEX 2026: Starfield Library free 10:30 to 22:00, 70,000 books, SEA LIFE COEX Aquarium 10:00 to 20:00 (last entry 19:00), two adults 53,000 won online vs 70,000, Samseong exits 5 and 6", "COEX2026: ピョルマダン図書館無料10:30〜22:00、本7万冊、SEA LIFE COEX 10:00〜20:00(入場19:00まで)、大人2人オンライン53,000ウォン(通常70,000)、三成駅5・6番出口", "COEX 2026:星空圖書館免費10:30到22:00、7萬本書、SEA LIFE COEX 10:00到20:00(19:00截止)、2位成人線上53,000韓元(原價70,000)、三成站5、6號出口", "COEX 2026:星空图书馆免费10:30到22:00、7万本书、SEA LIFE COEX 10:00到20:00(19:00截止)、2位成人线上53,000韩元(原价70,000)、三成站5、6号出口", "COEX 2026: Thư viện Starfield miễn phí 10:30 đến 22:00, 70.000 cuốn sách, thủy cung SEA LIFE COEX 10:00 đến 20:00 (vào trước 19:00), 2 người lớn online 53.000 won thay vì 70.000, ga Samseong lối 5 và 6"),
+     "lede": t5("The big underground mall in Gangnam with the famous library.", "有名な図書館がある江南の大型地下モール。", "江南有著名圖書館的大型地下購物中心。", "江南有著名图书馆的大型地下购物中心。", "Trung tâm thương mại ngầm lớn ở Gangnam có thư viện nổi tiếng."),
+     "steps": [
+         S(t5("Starfield Library in COEX Mall is free and open 10:30 to 22:00, the same hours as the mall.",
+              "COEXモールのピョルマダン図書館は無料、10:30〜22:00(モールと同じ)。",
+              "COEX購物中心的星空圖書館免費,開放10:30到22:00(與購物中心相同)。",
+              "COEX购物中心的星空图书馆免费,开放10:30到22:00(与购物中心相同)。",
+              "Thư viện Starfield trong COEX Mall miễn phí, mở 10:30 đến 22:00, cùng giờ với trung tâm."),
+           ["sf_lib"], "2026-12-11"),
+         S(t5("It holds about 70,000 books and 600 magazines, with tables that have power outlets for laptops.",
+              "本は約7万冊、雑誌は約600種、ノートPC用のコンセント付きテーブルもある。",
+              "約有7萬本書和600種雜誌,也有附插座、可用筆電的桌子。",
+              "约有7万本书和600种杂志,也有带插座、可用笔记本的桌子。",
+              "Có khoảng 70.000 cuốn sách, 600 loại tạp chí và bàn có ổ cắm cho laptop."),
+           ["sf_lib"], "2026-12-11"),
+         S(t5("SEA LIFE COEX Aquarium is open every day 10:00 to 20:00, with last entry at 19:00.",
+              "SEA LIFE COEXアクアリウムは毎日10:00〜20:00、入場は19:00まで。",
+              "SEA LIFE COEX水族館每天10:00到20:00,19:00截止入場。",
+              "SEA LIFE COEX水族馆每天10:00到20:00,19:00截止入场。",
+              "Thủy cung SEA LIFE COEX mở mỗi ngày 10:00 đến 20:00, vào cửa trước 19:00."),
+           ["sea_hours"], "2026-12-11"),
+         S(t5("Buy online on the official site to save: two adults pay 53,000 won instead of the regular 70,000 won.",
+              "公式サイトのオンライン購入が安く、大人2人で通常70,000ウォンが53,000ウォン。",
+              "在官網線上買比較便宜:2位成人53,000韓元,原價70,000韓元。",
+              "在官网线上买比较便宜:2位成人53,000韩元,原价70,000韩元。",
+              "Mua online trên trang chính thức rẻ hơn: 2 người lớn 53.000 won thay vì giá thường 70.000 won."),
+           ["sea_tix"], "2026-12-11"),
+         S(t5("From Samseong Station (Line 2), exits 5 and 6 lead straight into the mall underground.",
+              "2号線三成駅5・6番出口から地下でそのままモールへ。",
+              "從2號線三成站5、6號出口可經地下通道直接進入購物中心。",
+              "从2号线三成站5、6号出口可经地下通道直接进入购物中心。",
+              "Từ ga Samseong (tuyến 2), lối 5 và 6 dẫn thẳng vào trung tâm qua lối ngầm."),
+           ["sf_way"], "2026-12-11"),
+     ],
+     "go": [("seoul-sky-lotte-world-tower-tickets", t5("Seoul Sky (Lotte World Tower): tickets and hours", "ソウルスカイ(ロッテワールドタワー): 料金と営業時間", "首爾天空(樂天世界塔):門票與開放時間", "首尔天空(乐天世界塔):门票与开放时间", "Seoul Sky (tháp Lotte World): vé và giờ mở cửa")), ("lotte-world-tickets-hours", t5("Lotte World Adventure: tickets, hours and getting there", "ロッテワールド・アドベンチャー: 料金・営業時間・行き方", "樂天世界探險公園:門票、開放時間與交通", "乐天世界探险公园:门票、开放时间与交通", "Lotte World Adventure: vé, giờ mở cửa và cách đi"))],
+     "cards": [
+         C("별마당도서관은 어느 쪽이에요?", "Which way is Starfield Library?", "ピョルマダン図書館はどちらですか?", "星空圖書館往哪邊走?", "星空图书馆往哪边走?", "Thư viện Starfield đi hướng nào?"),
+         C("아쿠아리움 입구가 어디예요?", "Where is the aquarium entrance?", "アクアリウムの入口はどこですか?", "水族館入口在哪裡?", "水族馆入口在哪里?", "Lối vào thủy cung ở đâu?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3614,7 +3659,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "seoulhistory", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "seoulhistory", "coex", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {

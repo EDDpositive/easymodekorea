@@ -1765,6 +1765,20 @@ Korean to show
 - 음성안내기를 빌릴 수 있어요? = Can I borrow an audio guide?
 - 짐을 맡길 수 있어요? = Can I leave my bag here?
 
+## COEX: Starfield Library hours and SEA LIFE Aquarium tickets
+URL: https://easymodekorea.com/starfield-library-coex-aquarium-hours-prices.html
+Last checked: 2026-12-11
+
+1. Starfield Library in COEX Mall is free and open 10:30 to 22:00, the same hours as the mall. (checked 2026-12-11; source: Starfield COEX Mall: Starfield Library (free, 10:30 to 22:00, books and magazines) https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do)
+2. It holds about 70,000 books and 600 magazines, with tables that have power outlets for laptops. (checked 2026-12-11; source: Starfield COEX Mall: Starfield Library (free, 10:30 to 22:00, books and magazines) https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do)
+3. SEA LIFE COEX Aquarium is open every day 10:00 to 20:00, with last entry at 19:00. (checked 2026-12-11; source: SEA LIFE COEX Aquarium: opening hours (open every day, last entry 19:00) https://www.visitsealife.com/coex-seoul/plan-your-visit/before-you-visit/opening-hours/)
+4. Buy online on the official site to save: two adults pay 53,000 won instead of the regular 70,000 won. (checked 2026-12-11; source: SEA LIFE COEX Aquarium: official tickets (online and regular prices) https://www.visitsealife.com/coex-seoul/tickets-passes/)
+5. From Samseong Station (Line 2), exits 5 and 6 lead straight into the mall underground. (checked 2026-12-11; source: Starfield COEX Mall: directions by subway (Samseong Station exits 5 and 6) https://www.starfield.co.kr/coexmall/about/directions.do?type=metro)
+
+Korean to show
+- 별마당도서관은 어느 쪽이에요? = Which way is Starfield Library?
+- 아쿠아리움 입구가 어디예요? = Where is the aquarium entrance?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11
