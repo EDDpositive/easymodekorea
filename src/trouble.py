@@ -232,6 +232,8 @@ SRC = {
     "wm_info": ("War Memorial of Korea: hours, free admission, Monday and holiday closures, visitor rules", "https://www.warmemo.or.kr:8443/Home/H10000/H10100/html"),
     "wm_dec": ("War Memorial of Korea notice (21 Nov 2026): open on 25 December, closed Mondays, 09:30 to 17:40", "https://www.warmemo.or.kr:8443/Home/H40000/H40200/H40201/boardView?board_key=5601"),
     "wm_way": ("War Memorial of Korea: directions (Samgakji Station exits 12 and 1, buses)", "https://www.warmemo.or.kr:8443/Home/H10000/H10500/H10501/html"),
+    "lm_visit": ("Leeum Museum of Art: visitor info (hours, closed days, free and paid exhibitions, prices, directions)", "https://www.leeumhoam.org/leeum/info/visit"),
+    "lm_exh": ("Leeum Museum of Art: current and upcoming exhibitions", "https://www.leeumhoam.org/leeum/exhibition?state=2"),
     "icn_taxi": ("Incheon Airport: taxi stands, base fares and night surcharges (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1514/subview.do"),
     "icn_night1": ("Incheon Airport: Seoul late-night buses from Terminal 1, fares and times (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1507/subview.do"),
     "icn_night2": ("Incheon Airport: Seoul late-night buses from Terminal 2, times and stop (read 11 Dec 2026)", "https://www.airport.kr/ap_en/1510/subview.do"),
@@ -3298,6 +3300,47 @@ FLOWS += [
          C("영어 해설 시간이 있어요?", "Is there an English guided tour today?", "英語の解説ツアーはありますか?", "今天有英文導覽嗎?", "今天有英文导览吗?", "Hôm nay có tour hướng dẫn tiếng Anh không?"),
          C("삼각지역은 어느 쪽이에요?", "Which way is Samgakji Station?", "三角地駅はどちらですか?", "三角地站往哪邊走?", "三角地站往哪边走?", "Ga Samgakji đi hướng nào?"),
      ]},
+    {"id": "leeum", "slug": "leeum-museum-of-art-hours-free-tickets", "icon": "maps",
+     "title": t5("Leeum Museum of Art: hours, closed days, what is free", "リウム美術館: 開館時間・休館日・無料の展示", "Leeum美術館:開放時間、休館日與免費展區", "Leeum美术馆:开放时间、闭馆日与免费展区", "Bảo tàng Leeum: giờ mở, ngày nghỉ, phần miễn phí"),
+     "seo": t5("Leeum Museum of Art 2026: Tue to Sun 10:00 to 18:00, closed Mon, 1 Jan, 7 Feb 2027, traditional art and Orozco garden free, Koo Jeong A 18,000 won to 27 Dec, Hangangjin exit 1", "リウム美術館2026: 火〜日10:00〜18:00、月曜・1/1・2027/2/7休館、古美術とオロスコの庭は無料、ク・ジョンア展18,000ウォン12/27まで、漢江鎮駅1番出口", "Leeum美術館2026:週二到週日10:00到18:00、週一、1/1、2027/2/7休館、古美術與Orozco花園免費、具廷雅展18,000韓元到12/27、漢江鎮站1號出口", "Leeum美术馆2026:周二到周日10:00到18:00、周一、1/1、2027/2/7闭馆、古美术与Orozco花园免费、具廷雅展18,000韩元到12/27、汉江镇站1号出口", "Bảo tàng Leeum 2026: thứ Ba đến Chủ nhật 10:00 đến 18:00, nghỉ thứ Hai, 1/1, 7/2/2027, mỹ thuật cổ và vườn Orozco miễn phí, Koo Jeong A 18.000 won đến 27/12, ga Hangangjin lối 1"),
+     "lede": t5("Samsung's art museum in Hannam-dong, near Itaewon.", "梨泰院に近い漢南洞のサムスンの美術館。", "位於梨泰院附近漢南洞的三星美術館。", "位于梨泰院附近汉南洞的三星美术馆。", "Bảo tàng nghệ thuật của Samsung ở Hannam-dong, gần Itaewon."),
+     "steps": [
+         S(t5("Leeum Museum of Art is open Tuesday to Sunday, 10:00 to 18:00, and stops selling tickets at 17:30.",
+              "リウム美術館は火〜日曜10:00〜18:00、チケット販売は17:30まで。",
+              "Leeum美術館週二到週日10:00到18:00開放,17:30停止售票。",
+              "Leeum美术馆周二到周日10:00到18:00开放,17:30停止售票。",
+              "Bảo tàng Leeum mở thứ Ba đến Chủ nhật, 10:00 đến 18:00, ngừng bán vé lúc 17:30."),
+           ["lm_visit"], "2026-12-11"),
+         S(t5("It is closed on Mondays, 1 January, and on Seollal day (7 February 2027) and Chuseok day.",
+              "月曜、1月1日、ソルラル当日(2027年2月7日)、秋夕当日は休館。",
+              "週一、1月1日、春節當天(2027年2月7日)和中秋當天休館。",
+              "周一、1月1日、春节当天(2027年2月7日)和中秋当天闭馆。",
+              "Đóng cửa thứ Hai, ngày 1/1, ngày Tết Seollal (7/2/2027) và ngày Chuseok."),
+           ["lm_visit", "kasa27"], "2026-12-11"),
+         S(t5("The traditional art collection and the Gabriel Orozco garden are free.",
+              "古美術の常設展とガブリエル・オロスコの庭は無料。",
+              "古美術常設展和Gabriel Orozco花園免費。",
+              "古美术常设展和Gabriel Orozco花园免费。",
+              "Phòng mỹ thuật cổ thường trực và khu vườn Gabriel Orozco miễn phí."),
+           ["lm_visit", "lm_exh"], "2026-12-11"),
+         S(t5("The paid Koo Jeong A show (18,000 won, 9,000 won for ages 7 to 24 and 65+) ends on 27 December, and the next paid shows open on 2 March 2027.",
+              "有料のク・ジョンア展(18,000ウォン、7〜24歳と65歳以上9,000ウォン)は12月27日まで、次の有料展は2027年3月2日から。",
+              "付費的具廷雅展(18,000韓元,7到24歲和65歲以上9,000韓元)到12月27日,下一個付費展2027年3月2日開始。",
+              "付费的具廷雅展(18,000韩元,7到24岁和65岁以上9,000韩元)到12月27日,下一个付费展2027年3月2日开始。",
+              "Triển lãm trả phí Koo Jeong A (18.000 won, 9.000 won cho 7 đến 24 tuổi và từ 65 tuổi) kết thúc 27/12, triển lãm trả phí kế tiếp mở 2/3/2027."),
+           ["lm_visit", "lm_exh"], "2026-12-11"),
+         S(t5("Take Line 6 to Hangangjin Station, walk 100 m from exit 1 toward Itaewon, then turn right up the hill for about 5 minutes.",
+              "6号線漢江鎮駅1番出口から梨泰院方向へ100m、右の路地の坂を約5分。",
+              "搭6號線到漢江鎮站,從1號出口往梨泰院方向走100公尺,右轉上坡約5分鐘。",
+              "坐6号线到汉江镇站,从1号出口往梨泰院方向走100米,右转上坡约5分钟。",
+              "Đi tuyến 6 đến ga Hangangjin, từ lối 1 đi 100 m về phía Itaewon rồi rẽ phải lên dốc khoảng 5 phút."),
+           ["lm_visit"], "2026-12-11"),
+     ],
+     "go": [("national-museum-of-korea-hours-closed-galleries", t5("National Museum of Korea: free entry, hours, closed galleries and coat check", "国立中央博物館: 無料・開館時間・休室中の展示室・コート預かり", "國立中央博物館:免費、開放時間、休館展廳與寄衣", "国立中央博物馆:免费、开放时间、闭馆展厅与寄衣", "Bảo tàng Quốc gia Hàn Quốc: miễn phí, giờ mở, phòng đóng cửa và gửi áo")), ("n-seoul-tower-hours-tickets-bus", t5("N Seoul Tower: hours, tickets and the bus up Namsan", "Nソウルタワー: 営業時間・料金・南山へのバス", "N首爾塔:開放時間、門票與上南山的公車", "N首尔塔:开放时间、门票与上南山的公交", "Tháp N Seoul: giờ mở cửa, vé và xe buýt lên Namsan"))],
+     "cards": [
+         C("무료 전시는 어디예요?", "Which galleries are free?", "無料の展示はどこですか?", "免費展區在哪裡?", "免费展区在哪里?", "Phòng nào miễn phí?"),
+         C("디지털 가이드를 빌릴 수 있어요?", "Can I borrow the digital guide?", "デジタルガイドを借りられますか?", "可以借數位導覽嗎?", "可以借数字导览吗?", "Tôi mượn máy hướng dẫn được không?"),
+     ]},
     {"id": "icnnight", "slug": "incheon-airport-late-night-bus", "icon": "transit",
      "title": t5("Landing late at Incheon: night buses and the last train", "仁川空港に深夜着: 深夜バスと終電", "深夜抵達仁川機場:深夜巴士與末班車", "深夜抵达仁川机场:夜间巴士与末班车", "Đến Incheon lúc khuya: xe buýt đêm và chuyến tàu cuối"),
      "seo": t5("Incheon Airport late night arrival (2026): last AREX train 23:38, night buses N6000, N6002, N6701, N6703 to Seoul", "仁川空港に深夜到着(2026年): AREX終電23:38、ソウル行き深夜バスN6000・N6002・N6701・N6703", "深夜抵達仁川機場(2026):AREX末班車23:38,往首爾深夜巴士N6000、N6002、N6701、N6703", "深夜抵达仁川机场(2026):AREX末班车23:38,往首尔夜间巴士N6000、N6002、N6701、N6703", "Đến sân bay Incheon lúc khuya (2026): tàu AREX cuối 23:38, xe buýt đêm N6000, N6002, N6701, N6703 về Seoul"),
@@ -3527,7 +3570,7 @@ assert set(OTHER) <= {f["id"] for f in FLOWS}
 # Help hub: airport and entry problems sit in one fold under the in-Korea list, so the hub stays short as flows are added.
 TRIP = ("keta", "ketaweb", "ses", "customs", "terminal", "citycheckin", "powerbank", "icnbus", "icnnight", "icnearly", "seoulicn", "icnbusback", "gimpoicn", "transittour", "seoullast", "hgbus", "gimhae", "busangmh", "busanhae", "jejuair")
 # Places fold, shown in this order: Seoul, near Seoul, Gangwon, Gyeongju and Jeonju, Busan, Jeju.
-PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
+PLACES = ("namsan", "rink", "seoulcitytour", "hvillage", "shinsegae", "nmk", "warmemo", "leeum", "botanic", "dmz", "gmcave", "suwon", "folkvillage", "everland", "nami", "railbike", "morningcalm", "herbisland", "elysian", "vivaldi", "yongpyong", "seorak", "sheepfarm", "hwacheon", "gyeongju", "jeonju", "busancitytour", "gamcheon", "taejongdae", "songdo", "blueline", "xsky", "spaland", "busanluge", "lwbusan", "yonggungsa", "busanlights", "gwangalli", "hallasan", "seongsan")
 assert set(TRIP) <= {f["id"] for f in FLOWS}
 
 TX = {

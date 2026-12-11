@@ -1737,6 +1737,20 @@ Korean to show
 - 영어 해설 시간이 있어요? = Is there an English guided tour today?
 - 삼각지역은 어느 쪽이에요? = Which way is Samgakji Station?
 
+## Leeum Museum of Art: hours, closed days, what is free
+URL: https://easymodekorea.com/leeum-museum-of-art-hours-free-tickets.html
+Last checked: 2026-12-11
+
+1. Leeum Museum of Art is open Tuesday to Sunday, 10:00 to 18:00, and stops selling tickets at 17:30. (checked 2026-12-11; source: Leeum Museum of Art: visitor info (hours, closed days, free and paid exhibitions, prices, directions) https://www.leeumhoam.org/leeum/info/visit)
+2. It is closed on Mondays, 1 January, and on Seollal day (7 February 2027) and Chuseok day. (checked 2026-12-11; source: Leeum Museum of Art: visitor info (hours, closed days, free and paid exhibitions, prices, directions) https://www.leeumhoam.org/leeum/info/visit; Korea AeroSpace Administration: 2027 official calendar (29 Jun 2026) https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474)
+3. The traditional art collection and the Gabriel Orozco garden are free. (checked 2026-12-11; source: Leeum Museum of Art: visitor info (hours, closed days, free and paid exhibitions, prices, directions) https://www.leeumhoam.org/leeum/info/visit; Leeum Museum of Art: current and upcoming exhibitions https://www.leeumhoam.org/leeum/exhibition?state=2)
+4. The paid Koo Jeong A show (18,000 won, 9,000 won for ages 7 to 24 and 65+) ends on 27 December, and the next paid shows open on 2 March 2027. (checked 2026-12-11; source: Leeum Museum of Art: visitor info (hours, closed days, free and paid exhibitions, prices, directions) https://www.leeumhoam.org/leeum/info/visit; Leeum Museum of Art: current and upcoming exhibitions https://www.leeumhoam.org/leeum/exhibition?state=2)
+5. Take Line 6 to Hangangjin Station, walk 100 m from exit 1 toward Itaewon, then turn right up the hill for about 5 minutes. (checked 2026-12-11; source: Leeum Museum of Art: visitor info (hours, closed days, free and paid exhibitions, prices, directions) https://www.leeumhoam.org/leeum/info/visit)
+
+Korean to show
+- 무료 전시는 어디예요? = Which galleries are free?
+- 디지털 가이드를 빌릴 수 있어요? = Can I borrow the digital guide?
+
 ## Landing late at Incheon: night buses and the last train
 URL: https://easymodekorea.com/incheon-airport-late-night-bus.html
 Last checked: 2026-12-11

@@ -128,7 +128,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "76bb64c4c9f87b38",
+"h": "a1de92954c581b1d",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -292,7 +292,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "4e5962b7ca6ecb5a",
+"h": "7b5020c52e75831e",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -493,6 +493,10 @@
 },
 "ja/ktx-train-booking.html": {
 "h": "f5c4b4ba8af6d72a",
+"d": "2026-12-11"
+},
+"ja/leeum-museum-of-art-hours-free-tickets.html": {
+"h": "7ffa1d0b1d5e3dd2",
 "d": "2026-12-11"
 },
 "ja/lost-phone-wallet-passport.html": {
@@ -899,6 +903,10 @@
 "h": "f631bc84239f5d26",
 "d": "2026-12-11"
 },
+"leeum-museum-of-art-hours-free-tickets.html": {
+"h": "c7fb48f8be4e5ae0",
+"d": "2026-12-11"
+},
 "lost-phone-wallet-passport.html": {
 "h": "4fb23edc70a146b5",
 "d": "2026-12-09"
@@ -1244,7 +1252,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "4ba221695b2ca4b4",
+"h": "46170552a1d20671",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1445,6 +1453,10 @@
 },
 "vi/ktx-train-booking.html": {
 "h": "a4548f963faf5b99",
+"d": "2026-12-11"
+},
+"vi/leeum-museum-of-art-hours-free-tickets.html": {
+"h": "01171312d917a774",
 "d": "2026-12-11"
 },
 "vi/lost-phone-wallet-passport.html": {
@@ -1836,7 +1848,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "86ba3bd8581330a7",
+"h": "6314aa10d94fe91d",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2037,6 +2049,10 @@
 },
 "zh-cn/ktx-train-booking.html": {
 "h": "543fa5bc15a1f891",
+"d": "2026-12-11"
+},
+"zh-cn/leeum-museum-of-art-hours-free-tickets.html": {
+"h": "1f8ef247f2f77de9",
 "d": "2026-12-11"
 },
 "zh-cn/lost-phone-wallet-passport.html": {
@@ -2396,7 +2412,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "b973e3cc7d2ae895",
+"h": "29232b9a0b578f66",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2597,6 +2613,10 @@
 },
 "zh-tw/ktx-train-booking.html": {
 "h": "77c99efdbd705bc3",
+"d": "2026-12-11"
+},
+"zh-tw/leeum-museum-of-art-hours-free-tickets.html": {
+"h": "4e36667669ac588c",
 "d": "2026-12-11"
 },
 "zh-tw/lost-phone-wallet-passport.html": {
