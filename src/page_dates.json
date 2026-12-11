@@ -132,7 +132,7 @@
 "d": "2026-12-11"
 },
 "help.html": {
-"h": "4d7ffc9d23004a13",
+"h": "4c8ada823a0bb13b",
 "d": "2026-12-11"
 },
 "herb-island-pocheon-light-festival-bus.html": {
@@ -304,7 +304,7 @@
 "d": "2026-12-11"
 },
 "ja/help.html": {
-"h": "02faead178255e37",
+"h": "b6316c460e30f941",
 "d": "2026-12-11"
 },
 "ja/herb-island-pocheon-light-festival-bus.html": {
@@ -482,6 +482,10 @@
 "ja/korea-flight-power-bank-rules.html": {
 "h": "d9cecf4ce719bd1e",
 "d": "2026-12-09"
+},
+"ja/korea-grand-sale-2027-welcome-center.html": {
+"h": "42b32040d8d091c0",
+"d": "2026-12-11"
 },
 "ja/korea-power-plug-voltage.html": {
 "h": "39856e64eeb40391",
@@ -903,6 +907,10 @@
 "h": "3271606ea3990e83",
 "d": "2026-12-09"
 },
+"korea-grand-sale-2027-welcome-center.html": {
+"h": "b9f0e03885a5c652",
+"d": "2026-12-11"
+},
 "korea-power-plug-voltage.html": {
 "h": "0cebf09f24a87194",
 "d": "2026-12-11"
@@ -1296,7 +1304,7 @@
 "d": "2026-12-11"
 },
 "vi/help.html": {
-"h": "aa40d624cd16b3ed",
+"h": "49bb5f0fcbbaacdf",
 "d": "2026-12-11"
 },
 "vi/herb-island-pocheon-light-festival-bus.html": {
@@ -1474,6 +1482,10 @@
 "vi/korea-flight-power-bank-rules.html": {
 "h": "899b61231da7f1f7",
 "d": "2026-12-09"
+},
+"vi/korea-grand-sale-2027-welcome-center.html": {
+"h": "2ab65da2ba7f2b4c",
+"d": "2026-12-11"
 },
 "vi/korea-power-plug-voltage.html": {
 "h": "5fdc34247cd0d787",
@@ -1912,7 +1924,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/help.html": {
-"h": "9138338ba04ff9b4",
+"h": "1717638e0ea77aeb",
 "d": "2026-12-11"
 },
 "zh-cn/herb-island-pocheon-light-festival-bus.html": {
@@ -2090,6 +2102,10 @@
 "zh-cn/korea-flight-power-bank-rules.html": {
 "h": "e7eae6b8f4eff066",
 "d": "2026-12-09"
+},
+"zh-cn/korea-grand-sale-2027-welcome-center.html": {
+"h": "54182d81859cd611",
+"d": "2026-12-11"
 },
 "zh-cn/korea-power-plug-voltage.html": {
 "h": "cb66c479786b9cdd",
@@ -2496,7 +2512,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/help.html": {
-"h": "0a7b335974cbc43b",
+"h": "bbc16eef09cbcddd",
 "d": "2026-12-11"
 },
 "zh-tw/herb-island-pocheon-light-festival-bus.html": {
@@ -2674,6 +2690,10 @@
 "zh-tw/korea-flight-power-bank-rules.html": {
 "h": "f98de95a54e01c77",
 "d": "2026-12-09"
+},
+"zh-tw/korea-grand-sale-2027-welcome-center.html": {
+"h": "e197bd75bcba15c6",
+"d": "2026-12-11"
 },
 "zh-tw/korea-power-plug-voltage.html": {
 "h": "55f5653ca772bef2",
