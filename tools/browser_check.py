@@ -458,6 +458,14 @@ def main():
         ics = b.js("""(() => { let blob; URL.createObjectURL = x => { blob = x; return 'blob:x'; }; window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; window.__ev = [];
           const btn = document.querySelector('.ar-bell'), shown = !btn.hidden; btn.click(); return blob.text().then(t => shown + '|' + /DTSTART:20300107T030000Z/.test(t) + '|' + /TRIGGER:PT0S/.test(t) + '|' + window.__ev.join(',')); })()""")
         check(bell and ics == "true|true|true|arrival-remind", "the arrival helper's reminder rings when the window opens, in UTC, and counts once", f"{bell} / {ics}")
+
+        # Dated facts expire on the phone: a step with a last day is hidden from the next day, and an ended event says so.
+        b.go(srv.url + "christmas-in-seoul-2026-markets-lights-by-date.html", wait=0.5)
+        dated = b.js("""(() => { const li = [...document.querySelectorAll('.flow-steps > li[data-until]')], end = document.querySelector('[data-after]');
+          if (li.length < 2 || !end) return 'missing';
+          li[0].dataset.until = '2000-01-01'; li[1].dataset.until = '2999-01-01'; end.dataset.after = '2000-01-01'; window.emkDated();
+          const a = [li[0].hidden, li[1].hidden, end.hidden].join(); end.dataset.after = '2999-01-01'; window.emkDated(); return a + '|' + end.hidden; })()""")
+        check(dated == "true,false,false|true", "a dated step is hidden after its last day and an ended event says so", dated)
         b.js("localStorage.removeItem('emk-landing')")
         # Passport picker and 2027 holidays: the reader's own pick, trip dates and calendar file count once each as help done; the stored pick shown on load does not.
         spy = "window.goatcounter = {count: o => (window.__ev = window.__ev || []).push(o.path)}; true"

@@ -624,6 +624,14 @@ APP_JS = r"""/* EasyModeKorea app shell: offline, install, save, share, notices.
     else if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(copied, function () {}); }
     count("share" + location.pathname, "share");
   });
+  /* Dated facts expire on the phone, so an old offline copy never shows a passed date: a step is hidden after its
+     last day (data-until) and an ended event says so (data-after). The day is the phone's own date. */
+  window.emkDated = function () {
+    var day = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+    [].forEach.call(d.querySelectorAll("[data-until]"), function (n) { n.hidden = day > n.getAttribute("data-until"); });
+    [].forEach.call(d.querySelectorAll("[data-after]"), function (n) { n.hidden = day <= n.getAttribute("data-after"); });
+  };
+  window.emkDated();
 })();
 """
 
