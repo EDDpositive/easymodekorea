@@ -194,7 +194,9 @@ DEEP["maps"] = {
 DEEP["transit"] = {
     "cites": [["T-money (official site)", "https://www.t-money.co.kr"],
               ["SBS Biz: foreign-card top-up for Mobile T-money (Mar 2026)", "https://biz.sbs.co.kr/amp/article/20000298518"],
-              ["Seoul city: clarification on T-money and Apple Pay (Mar 2026)", "https://mediahub.seoul.go.kr/archives/2017356"]],
+              ["Seoul city: clarification on T-money and Apple Pay (Mar 2026)", "https://mediahub.seoul.go.kr/archives/2017356"],
+              ["Seoul city: open-loop payment plan, subway gate readers on Lines 1 to 8 in 2027 (16 Oct 2025)", "https://news.seoul.go.kr/traffic/archives/515573"],
+              ["Seoul city: foreign cards at 440 new ticket machines in 273 stations from 17 Mar 2026 (16 Mar 2026)", "https://www.seoul.go.kr/news/news_report.do?nttNo=454185"]],
     "en": {
         "steps": [["Buy a T-money card at a convenience store (CU, GS25, 7-Eleven, emart24) or a station machine. The card costs a few thousand won and the card price is not refundable.", "tmoney-store"],
                   ["Top up with cash: give the card and cash to the convenience store staff and say \"T-money charge, please\", or use the top-up machine in any subway station. Station machines take cash.", "tmoney-machine"],
@@ -211,7 +213,8 @@ DEEP["transit"] = {
         "faq": [["How much should I top up?", "A Seoul subway ride starts at 1,550 won by card (the base fare since June 2025). 10,000 to 20,000 won lasts a few days for most visitors; add more when the balance gets low."],
                 ["Does T-money work outside Seoul?", "Yes. It works on subways and buses in most cities, including Busan, Daegu and Jeju."],
                 ["Can two people share one card?", "Use one card per person. Each rider needs their own tap at the subway gates."],
-                ["Is a tourist pass better than T-money?", "Only if you ride a lot inside Seoul. See our Seoul tourist transit pass guide to compare."]],
+                ["Is a tourist pass better than T-money?", "Only if you ride a lot inside Seoul. See our Seoul tourist transit pass guide to compare."],
+                ["Can I tap my foreign credit card at the subway gate?", "Seoul has not announced it as running. Its open-loop plan (16 Oct 2025) replaces the gate readers on Lines 1 to 8 in 2027; bus readers were to be prepared in 2025 to 2026, and on 12 Dec 2026 we found no start date. Today a foreign Visa or Mastercard buys a single-journey ticket or a Climate Card at the new ticket machines in 273 stations on Lines 1 to 8 (since 17 Mar 2026, with a service fee of about 3.7%), or you tap a T-money card."]],
     },
     "ja": {
         "steps": [["コンビニ(CU、GS25、セブン-イレブン、emart24)か駅の券売機でT-moneyカードを買います。カード代は数千ウォンで、カード代は返金されません。", "tmoney-store"],
@@ -229,7 +232,8 @@ DEEP["transit"] = {
         "faq": [["いくらチャージすればいいですか?", "ソウルの地下鉄はカードで1回1,550ウォンから(2025年6月からの基本運賃)。多くの旅行者は1万〜2万ウォンで数日もちます。残高が減ったら追加しましょう。"],
                 ["T-moneyはソウル以外でも使えますか?", "使えます。釜山、大邱、済州など、ほとんどの都市の地下鉄とバスで使えます。"],
                 ["2人で1枚を使えますか?", "1人1枚にしましょう。地下鉄の改札では1人ずつタッチが必要です。"],
-                ["観光客向けパスとT-money、どちらが得ですか?", "ソウル市内でたくさん乗る場合だけパスが得です。比べ方はソウル観光客向け交通パスのガイドをご覧ください。"]],
+                ["観光客向けパスとT-money、どちらが得ですか?", "ソウル市内でたくさん乗る場合だけパスが得です。比べ方はソウル観光客向け交通パスのガイドをご覧ください。"],
+                ["海外のクレジットカードをそのまま地下鉄の改札にタッチして乗れますか?", "始まったという発表はまだありません。ソウル市の計画(2025年10月16日発表)では、1〜8号線の改札の読み取り機を2027年に交換します。バスは2025〜2026年に読み取り機を準備するとされ、2026年12月12日の確認では開始日は出ていませんでした。今は、海外発行のVisa・Mastercardで、1〜8号線273駅の新型券売機から1回用の乗車券や気候同行カードを買えます(2026年3月17日から、サービス利用料は平均約3.7%)。またはT-moneyカードをタッチします。"]],
     },
     "zh-tw": {
         "steps": [["在便利商店(CU、GS25、7-Eleven、emart24)或車站售票機買T-money卡。卡片本身幾千韓元,卡片費用不能退。", "tmoney-store"],
@@ -247,7 +251,8 @@ DEEP["transit"] = {
         "faq": [["要儲值多少?", "首爾地鐵用卡搭一趟1,550韓元起(2025年6月起的基本票價)。大部分旅客儲1萬到2萬韓元可以用好幾天,餘額變少再加。"],
                 ["T-money在首爾以外能用嗎?", "可以。釜山、大邱、濟州等大部分城市的地鐵和公車都能用。"],
                 ["兩個人可以共用一張卡嗎?", "請一人一張。地鐵閘門每個人都要各自嗶卡。"],
-                ["觀光客交通票券和T-money哪個划算?", "只有在首爾市內搭很多趟時,票券才划算。比較方法請看我們的首爾觀光客交通票券指南。"]],
+                ["觀光客交通票券和T-money哪個划算?", "只有在首爾市內搭很多趟時,票券才划算。比較方法請看我們的首爾觀光客交通票券指南。"],
+                ["可以直接刷國外信用卡過地鐵閘門嗎?", "首爾市還沒有宣布開始。依市府計畫(2025年10月16日發布),1到8號線閘門的讀卡機在2027年更換;公車是2025到2026年準備讀卡機,2026年12月12日查詢時還沒有啟用日期。目前可以用國外發行的Visa、Mastercard,在1到8號線273個站的新型售票機買單程票或氣候同行卡(2026年3月17日起,服務費平均約3.7%),或是刷T-money卡搭車。"]],
     },
     "vi": {
         "steps": [["Mua thẻ T-money ở cửa hàng tiện lợi (CU, GS25, 7-Eleven, emart24) hoặc máy bán vé ở ga. Thẻ giá vài nghìn won và tiền thẻ không được hoàn lại.", "tmoney-store"],
@@ -265,7 +270,8 @@ DEEP["transit"] = {
         "faq": [["Nên nạp bao nhiêu?", "Một chuyến tàu điện ngầm ở Seoul từ 1.550 won khi trả bằng thẻ (giá cơ bản từ tháng 6/2025). Phần lớn du khách nạp 10.000 đến 20.000 won là đủ vài ngày; số dư thấp thì nạp thêm."],
                 ["T-money có dùng được ngoài Seoul không?", "Có. Dùng được cho tàu điện ngầm và xe buýt ở hầu hết các thành phố, gồm Busan, Daegu và Jeju."],
                 ["Hai người dùng chung một thẻ được không?", "Mỗi người một thẻ. Ở cổng tàu điện ngầm, mỗi người phải chạm thẻ riêng."],
-                ["Thẻ du lịch có lợi hơn T-money không?", "Chỉ khi bạn đi rất nhiều trong Seoul. Xem hướng dẫn thẻ đi lại du lịch Seoul của chúng tôi để so sánh."]],
+                ["Thẻ du lịch có lợi hơn T-money không?", "Chỉ khi bạn đi rất nhiều trong Seoul. Xem hướng dẫn thẻ đi lại du lịch Seoul của chúng tôi để so sánh."],
+                ["Có chạm thẻ tín dụng nước ngoài trực tiếp ở cổng tàu điện ngầm được không?", "Seoul chưa công bố là đã áp dụng. Theo kế hoạch của thành phố (công bố 16/10/2025), đầu đọc ở cổng các tuyến 1 đến 8 sẽ được thay trong năm 2027; đầu đọc trên xe buýt được chuẩn bị trong 2025 đến 2026, và ngày 12/12/2026 chúng tôi chưa thấy ngày bắt đầu. Hiện tại, thẻ Visa hoặc Mastercard phát hành ở nước ngoài mua được vé một lượt hoặc Climate Card tại máy bán vé kiểu mới ở 273 ga thuộc tuyến 1 đến 8 (từ 17/3/2026, phí dịch vụ trung bình khoảng 3,7%), hoặc bạn chạm thẻ T-money."]],
     },
 }
 
