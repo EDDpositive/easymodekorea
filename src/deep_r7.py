@@ -74,7 +74,7 @@ DEEP["power"] = {
         "faq": [["Hàn Quốc dùng loại phích cắm nào?", "Type C và F: hai chân tròn, 220V, 60Hz."],
                 ["Điện thoại, laptop có cần bộ đổi điện áp không?", "Thường là không. Bộ sạc điện thoại và laptop hầu như đều hỗ trợ 100-240V, nên chỉ cần đầu chuyển."],
                 ["Đồ điện từ Việt Nam có dùng được không?", "Việt Nam cũng dùng 220V, nên phần lớn thiết bị dùng được. Ổ cắm Hàn Quốc chỉ nhận chân tròn, nên phích dẹt cần đầu chuyển."],
-                ["Khách sạn có cổng USB không?", "Nhiều khách sạn mới có, nhưng đừng trông chờ; hãy mang bộ sạc và đầu chuyển."]],
+                ["Ổ cắm điện ở khách sạn Hàn Quốc là loại nào? Có cổng USB không?", "Khách sạn cũng dùng ổ cắm hai chân tròn (Type C và F), 220V. Nhiều khách sạn mới có cổng USB, nhưng đừng trông chờ; hãy mang bộ sạc và đầu chuyển."]],
     },
 }
 

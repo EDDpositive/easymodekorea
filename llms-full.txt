@@ -105,7 +105,7 @@ Sources
 
 ## Can I call a taxi in Korea without a Korean number?
 URL: https://easymodekorea.com/taxi.html
-Last checked: 2026-11-20
+Last checked: 2026-12-12
 
 ### With a home number or data-only eSIM
 Use the taxi apps built for visitors. They take a foreign number and card.
@@ -128,7 +128,7 @@ If that fails: Street hailing works everywhere in big cities.
 
 Key facts
 - k.ride or Uber app, or a taxi rank (checked 2026-11-17)
-- Seoul: from 4,800 won, plus 20% from 22:00 to 04:00 and 40% from 23:00 to 02:00 (checked 2026-11-20)
+- Seoul: from 4,800 won, plus 20% from 22:00 to 04:00 and 40% from 23:00 to 02:00 (checked 2026-12-12)
 
 Questions
 - Does Uber work in Korea? Yes. Uber works in Seoul and other big cities with your existing account and sends regular metered taxis.
@@ -142,6 +142,7 @@ Sources
 - Asia Economy: Seoul late-night surcharge up to 40%: https://www.asiae.co.kr/en/article/2022120109574990744
 - Asia Economy: Kakao Mobility launches k.ride for visitors: https://www.asiae.co.kr/en/article/2024060408155574996
 - International Taxi (Seoul-designated): book 48 hours ahead, customer centre 1644-2255 (read 12 Dec 2026): https://www.intltaxi.co.kr/
+- Seoul Tourism Organization: taxi base fare 4,800 won for 1.6 km and late-night rates (read 12 Dec 2026): https://english.visitseoul.net/transportation
 
 ## Can I top up T-money with a foreign card?
 URL: https://easymodekorea.com/tmoney-subway-bus.html
@@ -486,7 +487,7 @@ Sources
 
 ## How do I get a tax refund when shopping in Korea?
 URL: https://easymodekorea.com/tax-free-shopping.html
-Last checked: 2026-11-20
+Last checked: 2026-12-12
 
 ### With a home number or data-only eSIM
 Tax refunds work for visitors. Show your passport at the till and the tax comes off right away at many stores.
@@ -511,7 +512,7 @@ If that fails: If you've been in Korea less than 6 months, ask the store whether
 
 Key facts
 - Stores with a TAX FREE sign; show your passport at the till (checked 2026-11-17)
-- Purchases from 15,000 won qualify (checked 2026-11-20)
+- Purchases from 15,000 won qualify (checked 2026-12-12)
 
 Questions
 - Do cosmetics count? Cosmetic products bought in shops do. Cosmetic and skin clinic treatments no longer qualify from 2026.
@@ -523,6 +524,7 @@ Sources
 - Korea.kr: instant tax refunds for visitors (government policy news): https://www.korea.kr/news/policyNewsView.do?newsId=148803831
 - Korea Tax Refund guide (2026): https://www.haniseoul.com/travels/korea/tax-free-korea
 - Creatrip: how to get a tax refund in Korea: https://creatrip.com/en/blog/414/How-to-get-a-tax-refund-in-Korea
+- Korea Tourism Organization: tax refund from 15,000 won, instant under 1 million won per purchase (read 12 Dec 2026): https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765
 
 ## Where can I store luggage in Seoul?
 URL: https://easymodekorea.com/luggage-storage.html
@@ -1484,7 +1486,7 @@ URL: https://easymodekorea.com/gwangalli-drone-show-times.html
 Last checked: 2026-12-11
 
 1. The drone show runs every Saturday at 19:00 and 21:00 from October to February, and at 20:00 and 22:00 from March to September. Each show lasts about 12 minutes and is free. (checked 2026-12-11; source: Gwangalli M Drone Light Show (Suyeong-gu): overview and show times by season https://www.gwangallimdrone.co.kr/en/overview; Busan city: Gwangalli M Drone Light Show event page, with the live stream https://www.busan.go.kr/eng/bsevents/1713160)
-2. December 2026 shows: Frozen Kingdom on 12 December, Anpanman on 19 December, Santa & Friends on 26 December, and a 2027 Countdown special on Thursday 31 December. (checked 2026-12-11; source: Gwangalli M Drone Light Show: December 2026 programme (26 Nov 2026) https://www.gwangallimdrone.co.kr/notice-en/gwangalli-m-drone-light-show-september-performance-program-announcement-2-copy-2)
+2. December 2026 shows: Anpanman on 19 December, Santa & Friends on 26 December, and a 2027 Countdown special on Thursday 31 December. (checked 2026-12-11; source: Gwangalli M Drone Light Show: December 2026 programme (26 Nov 2026) https://www.gwangallimdrone.co.kr/notice-en/gwangalli-m-drone-light-show-september-performance-program-announcement-2-copy-2)
 3. Shows are cancelled the day before or on the day for rain or strong wind, as on 5 December. Check the notices on the official site before you go. (checked 2026-12-11; source: Gwangalli M Drone Light Show: December 2026 programme (26 Nov 2026) https://www.gwangallimdrone.co.kr/notice-en/gwangalli-m-drone-light-show-september-performance-program-announcement-2-copy-2; Gwangalli M Drone Light Show: notices, including cancellations https://www.gwangallimdrone.co.kr/en/notice)
 4. About 1,100 drones fly over the sea in front of Gwangan Bridge, with lasers added in the first and third weeks of each month. You can watch from anywhere along Gwangalli Beach. (checked 2026-12-11; source: Gwangalli M Drone Light Show (Suyeong-gu): overview and show times by season https://www.gwangallimdrone.co.kr/en/overview)
 5. Take Busan Metro Line 2 to Gwangan Station, exit 3 or 5, and walk to the beach. (checked 2026-12-11; source: Busan city: Gwangalli Beach, directions https://www.busan.go.kr/eng/beaches/1326145)
@@ -1705,7 +1707,7 @@ Last checked: 2026-12-11
 1. From November to February the greenhouse and theme gardens open 09:30 to 17:00, and ticket sales and entry end at 16:00. (checked 2026-12-11; source: Seoul Botanic Park notice (29 Oct 2026): November to February hours, last entry 16:00, subway stations https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20761)
 2. The paid area is closed on Mondays, but the outdoor lake, wetland and forest parks are free and open every day. (checked 2026-12-11; source: Seoul Botanic Park notice (29 Oct 2026): November to February hours, last entry 16:00, subway stations https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20761; Seoul Botanic Park (official): winter hours, Monday closing, fares, free outdoor parks https://botanicpark.seoul.go.kr/front/main.do)
 3. Tickets are 5,000 won for adults, 3,000 won for teenagers and 2,000 won for children. (checked 2026-12-11; source: Seoul Botanic Park (official): winter hours, Monday closing, fares, free outdoor parks https://botanicpark.seoul.go.kr/front/main.do)
-4. The greenhouse opens at night from 18:30 to 20:30 on 11 to 12 and 24 to 27 December, for 5,000 won, booked online only with no tickets on site. (checked 2026-12-11; source: Seoul Botanic Park notice (27 Nov 2026): December greenhouse night opening, online booking only https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=21121)
+4. The greenhouse opens at night from 18:30 to 20:30 on 24 to 27 December, for 5,000 won, booked online only with no tickets on site. (checked 2026-12-11; source: Seoul Botanic Park notice (27 Nov 2026): December greenhouse night opening, online booking only https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=21121)
 5. Take Line 9 or the Airport Railroad (AREX) to Magongnaru Station, or Line 9 to Yangcheon Hyanggyo Station. (checked 2026-12-11; source: Seoul Botanic Park notice (29 Oct 2026): November to February hours, last entry 16:00, subway stations https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20761)
 
 Korean to show

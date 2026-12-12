@@ -37,7 +37,8 @@ DEEP["taxi"] = {
     "cites": [["Korea Herald: guide to choosing a taxi and checking the bill", "https://www.koreaherald.com/article/10915844"],
               ["Asia Economy: Seoul late-night surcharge up to 40%", "https://www.asiae.co.kr/en/article/2022120109574990744"],
               ["Asia Economy: Kakao Mobility launches k.ride for visitors", "https://www.asiae.co.kr/en/article/2024060408155574996"],
-              ["International Taxi (Seoul-designated): book 48 hours ahead, customer centre 1644-2255 (read 12 Dec 2026)", "https://www.intltaxi.co.kr/"]],
+              ["International Taxi (Seoul-designated): book 48 hours ahead, customer centre 1644-2255 (read 12 Dec 2026)", "https://www.intltaxi.co.kr/"],
+              ["Seoul Tourism Organization: taxi base fare 4,800 won for 1.6 km and late-night rates (read 12 Dec 2026)", "https://english.visitseoul.net/transportation"]],
     "en": {
         "steps": [["Before you fly, install k.ride (by Kakao Mobility) or Uber and sign up on home Wi-Fi. k.ride takes an email, Google or Apple account, so no Korean number is needed.", "taxi-kride-signup"],
                   ["Add a payment card in the app and confirm it is accepted before you land. If it fails, try another card at home rather than at the curb.", "taxi-kride-card"],
