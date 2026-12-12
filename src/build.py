@@ -561,8 +561,10 @@ RELATED = {
     "transitpass": ["transit", "airport", "maps"],
 }
 # Help pages (trouble.py flows) listed first under a guide's related links, so a searcher who lands on the guide finds the step-by-step page.
-GUIDE_FLOWS = {"airport": ["icnbus", "icnnight", "icnearly", "transittour"], "ktx": ["gyeongju", "jeonju"], "busan": ["busanhae", "gimhae"], "jeju": ["jejuair", "hallasan"], "entry": ["ketaweb", "ses", "customs"],
-               "transit": ["train", "seoullast", "hgbus"], "luggage": ["citycheckin"], "power": ["powerbank"], "taxi": ["taxi"], "cash": ["card"], "gimpo": ["gimpoicn"]}
+GUIDE_FLOWS = {"airport": ["icnbus", "icnnight", "icnearly", "transittour"], "ktx": ["gyeongju", "jeonju"], "busan": ["busanhae", "gimhae", "busanlights", "busanpass", "gwangalli"], "jeju": ["jejuair", "hallasan", "seongsan"], "entry": ["ketaweb", "ses", "customs"],
+               "transit": ["train", "seoullast", "hgbus", "nye"], "luggage": ["citycheckin"], "power": ["powerbank"], "taxi": ["taxi", "train", "icnnight"], "cash": ["card"], "gimpo": ["gimpoicn"],
+               # 12 Dec 2026: Google shows only the guides, so the guides with impressions point at the help pages it has not indexed yet.
+               "shopping": ["grandsale"], "transitpass": ["dspass", "seoullast"], "dmz": ["dmz"], "health": ["sick"]}
 assert all(f in {x["id"] for x in TR.FLOWS} for fs in GUIDE_FLOWS.values() for f in fs)
 
 
