@@ -12,7 +12,8 @@ SHOTS.update({
 DEEP["shopping"] = {
     "cites": [["Korea.kr: instant tax refunds for visitors (government policy news)", "https://www.korea.kr/news/policyNewsView.do?newsId=148803831"],
               ["Korea Tax Refund guide (2026)", "https://www.haniseoul.com/travels/korea/tax-free-korea"],
-              ["Creatrip: how to get a tax refund in Korea", "https://creatrip.com/en/blog/414/How-to-get-a-tax-refund-in-Korea"]],
+              ["Creatrip: how to get a tax refund in Korea", "https://creatrip.com/en/blog/414/How-to-get-a-tax-refund-in-Korea"],
+              ["Korea Tourism Organization: tax refund from 15,000 won, instant under 1 million won per purchase (read 12 Dec 2026)", "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"]],
     "en": {
         "steps": [["Shop where you see a TAX FREE or TAX REFUND sign, and carry your actual passport. A photo of it is usually not accepted.", "shop-taxfree-sign"],
                   "Spend at least 15,000 won in one payment at one store. Receipts from separate payments can't be added together.",
@@ -43,7 +44,8 @@ DEEP["shopping"] = {
         "faq": [["化粧品は対象ですか?", "店で買った化粧品は対象です。美容外科や皮膚科の施術は2026年から対象外になりました。"],
                 ["外国人登録証のある在住者も還付を受けられますか?", "基本的に受けられません。旅行者向けの還付は滞在6か月未満の人が対象です。"],
                 ["いくら戻ってきますか?", "10%の税金の大部分です。還付会社と金額によって手数料が引かれます。"],
-                ["クルーズ船の乗客も対象ですか?", "対象です。2026年4月から、国際クルーズの乗客も即時還付と市内還付を受けられるようになりました。"]],
+                ["クルーズ船の乗客も対象ですか?", "対象です。2026年4月から、国際クルーズの乗客も即時還付と市内還付を受けられるようになりました。"],
+                ["オリーブヤングやダイソーで「免税できない」と言われたら?", "対象は「TAX FREE」の表示がある店舗だけで、1回の支払いが15,000ウォン以上、パスポートの現物が必要です。その場で差し引けない店では還付伝票をもらい、市内か空港の還付キオスクで申請します。"]],
     },
     "zh-tw": {
         "steps": [["在有TAX FREE或TAX REFUND標示的店購物,並帶著護照正本。通常不接受護照照片。", "shop-taxfree-sign"],
@@ -59,7 +61,8 @@ DEEP["shopping"] = {
         "faq": [["化妝品可以退稅嗎?", "在店裡買的化妝品可以。醫美和皮膚科療程從2026年起不能退稅。"],
                 ["有居留證的居民可以退稅嗎?", "通常不行。觀光客退稅只適用停留未滿6個月的旅客。"],
                 ["可以退多少?", "10%稅金的大部分,會依退稅公司和金額扣除手續費。"],
-                ["郵輪旅客可以退稅嗎?", "可以。2026年4月起,國際郵輪旅客也能申請即時退稅和市區退稅。"]],
+                ["郵輪旅客可以退稅嗎?", "可以。2026年4月起,國際郵輪旅客也能申請即時退稅和市區退稅。"],
+                ["在Olive Young或大創被告知不能退稅怎麼辦?", "只有貼著「TAX FREE」標示的門市能辦,而且要單筆消費滿15,000韓元並出示護照正本。店裡不能當場扣稅時,拿退稅單到市區或機場的退稅機辦理。"]],
     },
     "vi": {
         "steps": [["Mua sắm ở cửa hàng có biển TAX FREE hoặc TAX REFUND, và mang theo hộ chiếu thật. Ảnh chụp hộ chiếu thường không được chấp nhận.", "shop-taxfree-sign"],
@@ -75,7 +78,8 @@ DEEP["shopping"] = {
         "faq": [["Mỹ phẩm có được hoàn thuế không?", "Mỹ phẩm mua ở cửa hàng thì có. Dịch vụ thẩm mỹ và da liễu không còn được hoàn thuế từ năm 2026."],
                 ["Người cư trú có ARC có được hoàn không?", "Thường là không. Hoàn thuế du lịch dành cho người lưu trú dưới 6 tháng."],
                 ["Được hoàn lại bao nhiêu?", "Phần lớn khoản thuế 10%, trừ phí dịch vụ tùy công ty hoàn thuế và số tiền."],
-                ["Khách đi tàu du lịch biển có được hoàn không?", "Có. Từ tháng 4/2026, khách tàu du lịch quốc tế được hoàn thuế ngay và hoàn thuế trong thành phố."]],
+                ["Khách đi tàu du lịch biển có được hoàn không?", "Có. Từ tháng 4/2026, khách tàu du lịch quốc tế được hoàn thuế ngay và hoàn thuế trong thành phố."],
+                ["Olive Young hoặc Daiso báo không hoàn thuế được thì sao?", "Chỉ cửa hàng có biển TAX FREE mới làm được, mỗi lần thanh toán phải từ 15.000 won và cần hộ chiếu bản gốc. Nếu cửa hàng không trừ thuế ngay, hãy xin phiếu hoàn thuế rồi làm thủ tục ở ki-ốt trong thành phố hoặc ở sân bay."]],
     },
 }
 
