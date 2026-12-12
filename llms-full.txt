@@ -193,11 +193,14 @@ Questions
 - Does T-money work outside Seoul? Yes. It works on subways and buses in most cities, including Busan, Daegu and Jeju.
 - Can two people share one card? Use one card per person. Each rider needs their own tap at the subway gates.
 - Is a tourist pass better than T-money? Only if you ride a lot inside Seoul. See our Seoul tourist transit pass guide to compare.
+- Can I tap my foreign credit card at the subway gate? Seoul has not announced it as running. Its open-loop plan (16 Oct 2025) replaces the gate readers on Lines 1 to 8 in 2027; bus readers were to be prepared in 2025 to 2026, and on 12 Dec 2026 we found no start date. Today a foreign Visa or Mastercard buys a single-journey ticket or a Climate Card at the new ticket machines in 273 stations on Lines 1 to 8 (since 17 Mar 2026, with a service fee of about 3.7%), or you tap a T-money card.
 
 Sources
 - T-money (official site): https://www.t-money.co.kr
 - SBS Biz: foreign-card top-up for Mobile T-money (Mar 2026): https://biz.sbs.co.kr/amp/article/20000298518
 - Seoul city: clarification on T-money and Apple Pay (Mar 2026): https://mediahub.seoul.go.kr/archives/2017356
+- Seoul city: open-loop payment plan, subway gate readers on Lines 1 to 8 in 2027 (16 Oct 2025): https://news.seoul.go.kr/traffic/archives/515573
+- Seoul city: foreign cards at 440 new ticket machines in 273 stations from 17 Mar 2026 (16 Mar 2026): https://www.seoul.go.kr/news/news_report.do?nttNo=454185
 
 ## Is the Seoul Climate Card tourist pass worth buying?
 URL: https://easymodekorea.com/seoul-tourist-transit-pass.html
