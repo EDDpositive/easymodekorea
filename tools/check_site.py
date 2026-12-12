@@ -56,6 +56,7 @@ def main():
         h = rd(f)
         tabs = re.search(r'<nav class="tabbar".*?</nav>', h, re.S)
         if 'rel="manifest" href="/manifest.webmanifest"' not in h: probs.append(f + ": no manifest link")
+        if "[[+2" in h or "[[-2" in h: probs.append(f + ": a dated-phrase marker shows as text")
         if f"app.js?v={app_v}" not in h or f"style.css?v={css_v}" not in h: probs.append(f + ": stale script or stylesheet link")
         if "window.EMK=" not in h: probs.append(f + ": no app settings")
         if not tabs or tabs.group(0).count("<a ") != 4 or tabs.group(0).count('aria-current="page"') > 1: probs.append(f + ": bottom tabs wrong")

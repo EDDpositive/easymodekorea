@@ -885,6 +885,13 @@ def first_line(text):
     return text[:cut[k]].strip(), text[cut[k]:].strip()
 
 
+# A phrase inside a step that stops being true on a known day: "[[-2026-12-18|35% off until 18 December]]" shows through that day,
+# "[[+2026-12-18|25% off]]" shows from the next day. The page ships both; app.js (emkDated) flips them by the phone's date, so the build stays date-free.
+PHRASE = re.compile(r"\[\[([+-])(\d{4}-\d{2}-\d{2})\|(.*?)\]\]")
+def dated(html_text): return PHRASE.sub(lambda m: f'<span data-until="{m[2]}">{m[3]}</span>' if m[1] == "-" else f'<span data-after="{m[2]}" hidden>{m[3]}</span>', html_text)
+def undated(text): return PHRASE.sub(lambda m: m[3] if m[1] == "-" else "", text)  # as it reads before the day, for JSON-LD
+
+
 def tap_line(text, tail=""):
     """First sentence as the line; the rest (and any tail, e.g. sources) opens with a tap."""
     head, rest = first_line(text)
@@ -904,9 +911,10 @@ def build_flow(lang, flow):
             acts += f'<a class="btn call-btn" href="tel:{tel}">{A.IC["phone"]}{e(tx_["call"][lang])} {e(s["call"])}</a>'
         if s["guide"]: acts += f'<a class="btn ghost" href="{slug_of[s["guide"]]}.html">{e(SHORT[lang]["tasks"][s["guide"]])}</a>'
         head, rest = first_line(s["t"][lang])
+        assert head.count("[[") == head.count("]]") == len(PHRASE.findall(head)), (flow["id"], lang, head)  # a dated phrase must not straddle the first sentence
         ck = f' <time class="ck" datetime="{s["d"]}">✓ {e(fmt_date(s["d"], lang))}</time>' if s["d"] else ""
-        more = (f'<p>{e(rest)}</p>' if rest else "") + (f'<p class="fact-src">{src_links(lang, s["src"])}</p>' if s["d"] else "")
-        line = f'<details><summary>{e(head)}{ck}</summary>{more}</details>' if more else f'<p>{e(head)}</p>'
+        more = (f'<p>{dated(e(rest))}</p>' if rest else "") + (f'<p class="fact-src">{src_links(lang, s["src"])}</p>' if s["d"] else "")
+        line = f'<details><summary>{dated(e(head))}{ck}</summary>{more}</details>' if more else f'<p>{dated(e(head))}</p>'
         acts = f"<div class=actions>{acts}</div>" if acts else ""
         until = f' data-until="{s["until"]}"' if s.get("until") else ""  # app.js hides the step after this day
         steps.append(f'<li{until}>{line}{acts}</li>')
@@ -930,7 +938,7 @@ def build_flow(lang, flow):
     cites = [{"@type": "WebPage", "name": TR.SRC[k][0], "url": TR.SRC[k][1]} for k in dict.fromkeys(k for s in flow["steps"] for k in s["src"] if not k.startswith("guide:"))]
     path = L["dir"] + flow["slug"] + ".html"
     ld = [{"@context": "https://schema.org", "@type": "HowTo", "name": flow["title"][lang], "description": flow["lede"][lang], "inLanguage": L["html_lang"], "url": SITE + path,
-           "step": [{"@type": "HowToStep", "position": i, "text": s["t"][lang]} for i, s in enumerate(flow["steps"], 1)], "citation": cites},
+           "step": [{"@type": "HowToStep", "position": i, "text": undated(s["t"][lang])} for i, s in enumerate(flow["steps"], 1)], "citation": cites},
           {"@context": "https://schema.org", "@type": "WebPage", "@id": SITE + path, "url": SITE + path, "name": flow["title"][lang], "inLanguage": L["html_lang"], "lastReviewed": max(dates),
            "reviewedBy": {"@type": "Organization", "name": BRAND, "url": SITE + L["dir"] + "about.html"}}]
     return app_page(lang, flow["slug"], (flow["title"][lang], flow["lede"][lang]), flow.get("seo", flow["title"])[lang], flow["lede"][lang], inner, "help", ld=ld, back_to="help.html")
@@ -1796,7 +1804,7 @@ def llms_files():
         full += ["", f"## {f['title']['en']}", f"URL: {SITE}{f['slug']}.html", f"Last checked: {max(s['d'] for s in f['steps'] if s['d'])}", ""]
         for i, s in enumerate(f["steps"], 1):
             src = "; ".join((TR.SRC[k][0] + " " + TR.SRC[k][1]) if not k.startswith("guide:") else f"{SITE}{next(sl for tid, sl, _ in TASK_META if tid == k[6:])}.html" for k in s["src"])
-            full.append(f"{i}. {s['t']['en']}" + (f" (checked {s['d']}; source: {src})" if s["d"] else ""))
+            full.append(f"{i}. {undated(s['t']['en'])}" + (f" (checked {s['d']}; source: {src})" if s["d"] else ""))
         full += ["", "Korean to show"] + [f"- {ko} = {m['en']}" for ko, m in flow_cards(f)]
     at = A.T["en"]  # the e-Arrival Card helper's dated facts (on the K-ETA guide and in My trip)
     full += ["", f"## {at['arr_h']}", f"URL: {SITE}{next(sl for tid, sl, _ in TASK_META if tid == 'entry')}.html#arrive", f"{at['arr_need_h']}: " + "; ".join(at["arr_need"].split("|")) + ".", f"{at['arr_72']} {at['arr_group']} (checked {ARRIVAL_GUIDE[1]}; source: {ARRIVAL_GUIDE[0]})"]
