@@ -36,7 +36,8 @@ DEEP = {}
 DEEP["taxi"] = {
     "cites": [["Korea Herald: guide to choosing a taxi and checking the bill", "https://www.koreaherald.com/article/10915844"],
               ["Asia Economy: Seoul late-night surcharge up to 40%", "https://www.asiae.co.kr/en/article/2022120109574990744"],
-              ["Asia Economy: Kakao Mobility launches k.ride for visitors", "https://www.asiae.co.kr/en/article/2024060408155574996"]],
+              ["Asia Economy: Kakao Mobility launches k.ride for visitors", "https://www.asiae.co.kr/en/article/2024060408155574996"],
+              ["International Taxi (Seoul-designated): book 48 hours ahead, customer centre 1644-2255 (read 12 Dec 2026)", "https://www.intltaxi.co.kr/"]],
     "en": {
         "steps": [["Before you fly, install k.ride (by Kakao Mobility) or Uber and sign up on home Wi-Fi. k.ride takes an email, Google or Apple account, so no Korean number is needed.", "taxi-kride-signup"],
                   ["Add a payment card in the app and confirm it is accepted before you land. If it fails, try another card at home rather than at the curb.", "taxi-kride-card"],
@@ -53,7 +54,8 @@ DEEP["taxi"] = {
         "faq": [["Does Uber work in Korea?", "Yes. Uber works in Seoul and other big cities with your existing account and sends regular metered taxis."],
                 ["Do I tip taxi drivers in Korea?", "No. Tipping is not expected in Korean taxis."],
                 ["Can I hail a taxi on the street?", "Yes. A lit sign on the roof or windscreen means the taxi is free. In busy areas at night, an app is usually faster than hailing."],
-                ["Can I take a taxi from Incheon Airport to Seoul?", "Yes, from the taxi stand outside arrivals or by app. It costs far more than the AREX train, and tolls are added to the fare."]],
+                ["Can I take a taxi from Incheon Airport to Seoul?", "Yes, from the taxi stand outside arrivals or by app. It costs far more than the AREX train, and tolls are added to the fare."],
+                ["Can I call a taxi by phone, without an app?", "Seoul's International Taxi has a phone line for visitors: its drivers speak English, Chinese or Japanese, you book on intltaxi.co.kr at least 48 hours ahead, and the customer centre is 1644-2255. For a ride right now without an app, walk to a taxi rank, hail a taxi with a lit sign, or ask your hotel front desk to call one."]],
     },
     "ja": {
         "steps": [["出発前に、自宅のWi-Fiでk.ride(Kakao Mobility提供)かUberを入れて登録します。k.rideはメール、Google、Appleのアカウントで登録でき、韓国の番号はいりません。", "taxi-kride-signup"],
@@ -71,7 +73,8 @@ DEEP["taxi"] = {
         "faq": [["韓国でUberは使えますか?", "使えます。ソウルなど大都市で今のアカウントのまま使え、一般のメーター制タクシーが来ます。"],
                 ["韓国のタクシーでチップは必要ですか?", "いりません。韓国のタクシーではチップの習慣はありません。"],
                 ["道でタクシーを拾えますか?", "拾えます。屋根やフロントガラスの表示が点いていれば空車です。夜の繁華街ではアプリのほうが早いことが多いです。"],
-                ["仁川空港からソウルまでタクシーで行けますか?", "行けます。到着ロビー外のタクシー乗り場か、アプリで呼びます。AREX(空港鉄道)よりずっと高く、高速道路料金も加算されます。"]],
+                ["仁川空港からソウルまでタクシーで行けますか?", "行けます。到着ロビー外のタクシー乗り場か、アプリで呼びます。AREX(空港鉄道)よりずっと高く、高速道路料金も加算されます。"],
+                ["アプリなしで、電話でタクシーを呼べますか?", "旅行者向けの電話窓口があるのは、ソウル市指定のインターナショナルタクシーです。運転手は英語・中国語・日本語のいずれかを話し、乗車の48時間前までに intltaxi.co.kr で予約します。カスタマーセンターは1644-2255です。アプリなしで今すぐ乗りたいときは、タクシー乗り場へ行くか、ランプが点いた空車を止めるか、ホテルのフロントに呼んでもらいます。"]],
     },
     "zh-tw": {
         "steps": [["出發前,在家用Wi-Fi安裝k.ride(Kakao Mobility推出)或Uber並完成註冊。k.ride可用電子郵件、Google或Apple帳號註冊,不需要韓國電話號碼。", "taxi-kride-signup"],
@@ -89,7 +92,8 @@ DEEP["taxi"] = {
         "faq": [["韓國可以用Uber嗎?", "可以。在首爾等大城市用你原本的帳號就能叫車,來的是一般跳表計程車。"],
                 ["在韓國搭計程車要給小費嗎?", "不用。韓國計程車沒有給小費的習慣。"],
                 ["可以在路邊招計程車嗎?", "可以。車頂或擋風玻璃的燈亮著就是空車。晚上在熱鬧的地方,用App通常比招手快。"],
-                ["可以從仁川機場搭計程車到首爾嗎?", "可以,在入境大廳外的計程車招呼站搭,或用App叫車。費用比機場鐵路AREX貴很多,還會另加過路費。"]],
+                ["可以從仁川機場搭計程車到首爾嗎?", "可以,在入境大廳外的計程車招呼站搭,或用App叫車。費用比機場鐵路AREX貴很多,還會另加過路費。"],
+                ["不用App,可以打電話叫計程車嗎?", "有旅客電話窗口的是首爾市指定的International Taxi:司機會說英語、中文或日語,要在搭車48小時前到 intltaxi.co.kr 預約,客服電話是1644-2255。沒有App又想馬上搭車,就走到計程車招呼站、攔下亮著燈的空車,或請飯店櫃台幫忙叫車。"]],
     },
     "vi": {
         "steps": [["Trước khi bay, cài k.ride (của Kakao Mobility) hoặc Uber và đăng ký bằng Wi-Fi ở nhà. k.ride nhận tài khoản email, Google hoặc Apple, không cần số Hàn Quốc.", "taxi-kride-signup"],
@@ -107,7 +111,8 @@ DEEP["taxi"] = {
         "faq": [["Uber có dùng được ở Hàn Quốc không?", "Có. Uber dùng được ở Seoul và các thành phố lớn với tài khoản hiện có của bạn, và gọi taxi thường có đồng hồ tính tiền."],
                 ["Đi taxi ở Hàn Quốc có cần tip không?", "Không. Ở Hàn Quốc không có thói quen tip cho tài xế taxi."],
                 ["Có vẫy taxi ngoài đường được không?", "Được. Đèn trên nóc hoặc kính chắn gió sáng nghĩa là xe đang trống. Buổi tối ở khu đông người, gọi qua ứng dụng thường nhanh hơn."],
-                ["Có đi taxi từ sân bay Incheon về Seoul được không?", "Được, ở điểm đón taxi ngoài sảnh đến hoặc gọi qua ứng dụng. Giá đắt hơn nhiều so với tàu AREX, và phí cầu đường được cộng thêm."]],
+                ["Có đi taxi từ sân bay Incheon về Seoul được không?", "Được, ở điểm đón taxi ngoài sảnh đến hoặc gọi qua ứng dụng. Giá đắt hơn nhiều so với tàu AREX, và phí cầu đường được cộng thêm."],
+                ["Không dùng ứng dụng, có gọi taxi bằng điện thoại được không?", "International Taxi do thành phố Seoul chỉ định có tổng đài cho du khách: tài xế nói tiếng Anh, tiếng Trung hoặc tiếng Nhật, bạn đặt xe trên intltaxi.co.kr ít nhất 48 giờ trước chuyến đi, và tổng đài chăm sóc khách hàng là 1644-2255. Cần xe ngay mà không có ứng dụng thì ra điểm đón taxi, vẫy xe đang sáng đèn, hoặc nhờ lễ tân khách sạn gọi giúp."]],
     },
 }
 
@@ -301,7 +306,7 @@ DEEP["entry"] = {
                    ["K-ETAが不許可になった。", "そのパスポートではビザなしで入国できません。韓国大使館・総領事館でビザを申請します。"],
                    ["名前やパスポート番号を間違えた。", "パスポートの表記どおりに、新しく申請し直します。"],
                    ["飛行機が遅れて72時間を過ぎた。", "72時間以内に到着しないと電子到着カードは無効になります。もう一度提出します。"]],
-        "faq": [["自分の国は免除です。何か必要ですか?", "電子到着カードが必要です。任意でK-ETAを申請することもでき(手数料あり)、その場合は電子到着カードが不要になります。"],
+        "faq": [["自分の国は免除です。何か必要ですか?K-ETAを取るメリットは?", "電子到着カードが必要です。任意でK-ETAを申請することもでき(手数料1万ウォン)、メリットは電子到着カードが不要になることです。承認されたK-ETAは3年間使えます。"],
                 ["K-ETAの承認にはどれくらいかかりますか?", "72時間以内のことが多いですが、もっとかかる場合もあるので、出発の1週間以上前に申請しましょう。"],
                 ["子どもにもK-ETAは必要ですか?", "入国日に17歳以下なら不要です。ビザなしで入国できる人のうち、17歳以下と65歳以上は申請しません。入国日に18歳になる人は必要です。それ以外の人は1人ずつ申請します。"],
                 ["2027年はどうなりますか?", "2026年11月23日、法務部が今免除されている国の免除を2027年12月31日まで延長しました。取得済みのK-ETAは有効期限まで使えます。手数料は返金されません。"],
