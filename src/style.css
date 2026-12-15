@@ -368,6 +368,10 @@ body.has-tabs { padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px)); }
 .install-bar span { flex: 1; min-width: 0; }
 .install-bar .btn { flex: none; background: var(--easy); color: #0e1430; padding: 10px 14px; min-height: 40px; }
 .install-bar .x { flex: none; width: 36px; height: 36px; background: none; border: 0; padding: 0; color: inherit; font: 400 18px var(--body); cursor: pointer; opacity: .8; }
+/* The bar sits above the tab bar and the page gets room for it, so it covers neither tabs nor text. */
+@media (min-width: 800px) { .install-bar { bottom: 96px; } }
+body.has-tabs:has(.install-bar) { padding-bottom: calc(140px + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 800px) { body.has-tabs:has(.install-bar) { padding-bottom: 170px; } }
 /* App pages: Korean cards, My trip, help */
 .app-main { display: grid; gap: 22px; margin-top: 4px; }
 .app-main > * { margin: 0; }
@@ -625,7 +629,7 @@ html.offline .install-bar { display: none; }
 @media (max-width: 339px) { .rd-top { grid-template-columns: 1fr; } #rd-card { display: none; } }
 /* Round 7 (critique 27차): an app frame. One bar on top and the title under it, a colour per situation,
    one list of guides with the status for the reader's phone setup, quiet footer. */
-.hero { padding: 0 0 18px; position: relative; overflow: hidden; }
+.hero { padding: 0 0 18px; position: relative; }
 .hero .wrap { position: relative; z-index: 1; }
 .appbar { display: flex; align-items: center; gap: 6px; min-height: 60px; padding-top: 8px; padding-bottom: 6px; }
 .appbar .top-actions { margin-left: auto; gap: 4px; }
