@@ -377,6 +377,25 @@ VI = {
 "Busan trip": "Đi Busan",
 "How do I get from Seoul to Busan, and what is the K-Tour Pass?": "Từ Seoul đến Busan thế nào, và K-Tour Pass là gì?",
 "I'd like to buy a train ticket to Busan.": "Tôi muốn mua vé tàu đi Busan.",
+"Opening a Korean bank account": "Mở tài khoản ngân hàng ở Hàn Quốc",
+"Korean bank account for foreigners (2026): ARC, 1 million won limit, Toss, KakaoBank, K Bank": "Mở tài khoản ngân hàng Hàn Quốc cho người nước ngoài (2026): thẻ cư trú, hạn mức 1 triệu won, Toss, KakaoBank, K Bank",
+"A full Korean bank account needs a residence card (ARC). New accounts start as limited accounts: 1 million won a day by app or ATM, 3 million won at the counter. Toss Bank, KakaoBank and K Bank open accounts in the app for foreign residents with an ARC.": "Muốn mở tài khoản ngân hàng đầy đủ ở Hàn Quốc cần thẻ cư trú (ARC). Tài khoản mới ban đầu là tài khoản giới hạn: 1 triệu won mỗi ngày qua ứng dụng hoặc ATM, 3 triệu won tại quầy. Toss Bank, KakaoBank và K Bank cho người nước ngoài có thẻ cư trú mở tài khoản ngay trong ứng dụng.",
+"A Korean bank account is not open to short-trip visitors. Pay with a foreign card and use Global ATMs for cash.": "Du khách ngắn ngày không mở được tài khoản ngân hàng Hàn Quốc. Hãy trả bằng thẻ nước ngoài và rút tiền ở ATM có chữ Global.",
+"A Korean prepaid 010 number does not get you a bank account. Banks and the app banks ask for a residence card (ARC).": "Có số trả trước 010 của Hàn Quốc vẫn không mở được tài khoản. Ngân hàng và ngân hàng trên ứng dụng đều yêu cầu thẻ cư trú (ARC).",
+"Use a foreign card that works abroad, and keep some cash as a backup.": "Dùng thẻ nước ngoài dùng được ở nước ngoài, và giữ ít tiền mặt để dự phòng.",
+"Withdraw won at ATMs marked Global. The Cash and ATMs guide lists where.": "Rút won ở ATM có chữ Global. Xem nơi có ATM trong hướng dẫn Tiền mặt và ATM.",
+"Card keeps failing? Woori Bank issues a prepaid card for tourists at Incheon Airport that works like a Korean card.": "Thẻ cứ bị từ chối? Woori Bank phát hành thẻ trả trước cho du khách ở sân bay Incheon, dùng như thẻ Hàn Quốc.",
+"You can open an account, but it starts as a limited account: 1 million won a day by app or ATM, 3 million won at the counter.": "Bạn mở được tài khoản, nhưng ban đầu là tài khoản giới hạn: 1 triệu won mỗi ngày qua ứng dụng hoặc ATM, 3 triệu won tại quầy.",
+"Get a Korean number first. KT sells a prepaid line on your passport alone, valid 90 days. A postpaid plan needs your ARC plus a Korean bank account or card in your name.": "Làm số Hàn Quốc trước. KT bán sim trả trước chỉ cần hộ chiếu, dùng 90 ngày. Gói trả sau cần thẻ cư trú và tài khoản hoặc thẻ ngân hàng Hàn Quốc đứng tên bạn.",
+"At a branch, bring your ARC (or mobile ARC), passport, and a paper that shows why you are in Korea, such as an employment certificate or a school enrollment certificate.": "Đến chi nhánh, mang thẻ cư trú (hoặc thẻ cư trú di động), hộ chiếu và giấy tờ cho biết lý do bạn ở Hàn Quốc, như giấy xác nhận công việc hoặc giấy xác nhận đang học.",
+"Or open one in an app: Toss Bank, KakaoBank and K Bank take foreign residents with an ARC.": "Hoặc mở trong ứng dụng: Toss Bank, KakaoBank và K Bank nhận người nước ngoài có thẻ cư trú.",
+"To raise the daily limit, show your bank proof of income or purpose, such as pay slips or an employment certificate. What counts differs by bank.": "Muốn nâng hạn mức mỗi ngày, hãy đưa ngân hàng giấy tờ chứng minh thu nhập hoặc mục đích, như phiếu lương hoặc giấy xác nhận công việc. Mỗi ngân hàng chấp nhận giấy tờ khác nhau.",
+"Limits on limited accounts rose on 2 May 2024: 1 million won a day each for transfers and ATM withdrawals, 3 million won at the counter.": "Hạn mức của tài khoản giới hạn tăng từ ngày 2/5/2024: chuyển khoản và rút ATM mỗi loại 1 triệu won một ngày, tại quầy 3 triệu won.",
+"The mobile ARC (issued since January 2025) is accepted for opening accounts at Shinhan, Hana, iM Bank, Busan, Jeonbuk and Jeju banks since 21 March 2025.": "Thẻ cư trú di động (cấp từ tháng 1/2025) được chấp nhận để mở tài khoản ở các ngân hàng Shinhan, Hana, iM Bank, Busan, Jeonbuk và Jeju từ ngày 21/3/2025.",
+"KakaoBank (October 2026) and K Bank (December 2026) app sign-up for foreign residents is from press reports. Check the app for the current rules.": "Việc KakaoBank (tháng 10/2026) và K Bank (tháng 12/2026) cho người nước ngoài mở tài khoản trong ứng dụng là theo báo chí. Hãy xem điều kiện mới nhất trong ứng dụng.",
+"Bank account": "Tài khoản ngân hàng",
+"Can a foreigner open a bank account in Korea?": "Người nước ngoài có mở được tài khoản ngân hàng ở Hàn Quốc không?",
+"I'd like to open an account. I brought my residence card and passport.": "Tôi muốn mở tài khoản. Tôi mang theo thẻ cư trú và hộ chiếu.",
 "Power plugs and voltage": "Ổ cắm và điện áp",
 "Korea plug and voltage: do you need an adapter? (2026)": "Ổ cắm và điện áp ở Hàn Quốc: có cần đầu chuyển không? Loại C và F, 220V (2026)",
 "Korea uses two-round-pin sockets at 220 volts. Most phone and laptop chargers need only a plug adapter, but check the label first.": "Hàn Quốc dùng ổ cắm hai chân tròn, điện áp 220 volt. Sạc điện thoại và laptop thường chỉ cần đầu chuyển phích cắm, nhưng hãy xem nhãn trước.",
@@ -510,7 +529,7 @@ for name in ("X", "SHORT", "UX", "PLAN", "QUESTION", "HELP", "FEEDBACK"):
 for lst in x.PHRASES.values():
     for ko, m in lst: m["vi"] = tr(m["en"])
 for ko, m in x.HELP_PHRASES: m["vi"] = tr(m["en"])
-VI_KW = {"data": "điện thoại sim esim số data mạng", "airport": "sân bay incheon xe buýt tàu", "maps": "bản đồ chỉ đường", "taxi": "taxi gọi xe",
+VI_KW = {"bank": "ngân hàng tài khoản mở thẻ cư trú lương chuyển tiền", "data": "điện thoại sim esim số data mạng", "airport": "sân bay incheon xe buýt tàu", "maps": "bản đồ chỉ đường", "taxi": "taxi gọi xe",
          "transit": "tàu điện ngầm xe buýt nạp thẻ", "ktx": "tàu ktx vé tàu", "food-booking": "nhà hàng đặt bàn xếp hàng", "delivery": "giao đồ ăn gọi món",
          "translate": "dịch thực đơn", "shopping": "mua sắm hoàn thuế miễn thuế mỹ phẩm", "luggage": "gửi hành lý vali tủ khóa", "entry": "nhập cảnh k-eta visa thị thực hộ chiếu tờ khai", "cash": "tiền mặt atm rút tiền thẻ đổi tiền", "power": "ổ cắm phích cắm đầu chuyển điện áp sạc", "busan": "busan seoul đến busan ktx k-tour pass thẻ du lịch điểm tham quan", "krpass": "kr pass korail thẻ tàu ktx du khách", "dmz": "dmz jsa panmunjom tour đặt tour hộ chiếu imjingak", "jeju": "jeju thuê xe giấy phép lái xe quốc tế xe buýt taxi đi lại", "transitpass": "climate card seoul thẻ du lịch tàu điện ngầm xe buýt k-pass t-money", "health": "ốm bệnh viện hiệu thuốc thuốc cấp cứu sốt", "gimpo": "sân bay gimpo vào seoul tàu điện ngầm tuyến 9 tốc hành arex chuyến bay nội địa"}
 for k, v in VI_KW.items(): x.KEYWORDS[k] += " " + v

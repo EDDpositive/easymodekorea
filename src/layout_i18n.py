@@ -88,6 +88,7 @@ AT_TX = {
     "health": [{"ja": "119(救急車・医療相談・近くの救急外来)。通訳は1330", "zh-tw": "打119(救護車、醫療諮詢、最近的急診室)。1330可以口譯", "vi": "Gọi 119 (xe cứu thương, tư vấn y tế, phòng cấp cứu gần nhất). 1330 phiên dịch."},
                {"ja": "119への通話は無料", "zh-tw": "撥打119免費", "vi": "Gọi 119 miễn phí"},
                {"ja": "薬局は「약」の看板が目印", "zh-tw": "藥局看「약」字招牌", "vi": "Hiệu thuốc có biển chữ 약"}],
+    "bank": [{"ja": "限度制限口座:アプリ・ATMは1日100万ウォン、窓口300万ウォン", "zh-tw": "限額帳戶:App和ATM每天100萬韓元,臨櫃300萬韓元", "vi": "Tài khoản giới hạn: 1 triệu won/ngày qua ứng dụng hoặc ATM, 3 triệu won tại quầy"}, {"ja": "登録証とパスポートを持って銀行の窓口へ。またはToss銀行・カカオバンク・Kバンクのアプリ", "zh-tw": "帶外國人登錄證和護照去銀行分行,或用Toss銀行、KakaoBank、K Bank的App", "vi": "Chi nhánh ngân hàng với thẻ cư trú và hộ chiếu, hoặc ứng dụng Toss Bank, KakaoBank, K Bank"}, {"ja": "先に韓国の番号を:KTのプリペイドはパスポートだけでOK", "zh-tw": "先辦韓國號碼:KT預付卡只要護照", "vi": "Làm số Hàn Quốc trước: sim trả trước KT chỉ cần hộ chiếu"}],
     "cash": [{"ja": "「Global」表示のATM、CU・GS25・セブン-イレブンなどのコンビニ", "zh-tw": "標示Global的ATM,以及CU、GS25、7-Eleven等便利商店", "vi": "ATM có chữ Global, và cửa hàng tiện lợi như CU, GS25, 7-Eleven"},
              {"ja": "機械の手数料と自分の銀行の手数料。通貨はKRWを選ぶ", "zh-tw": "機器手續費加上你銀行的手續費。幣別選KRW", "vi": "Phí của máy cộng phí ngân hàng của bạn. Chọn KRW, không chọn tiền nước bạn."}],
 }
@@ -111,6 +112,10 @@ COPY_TX = {
     "SIM card": ["SIMカード", "SIM卡", "Thẻ SIM"],
     "Data roaming": ["データローミング", "數據漫遊", "Chuyển vùng dữ liệu"],
     "Global ATM": ["Global ATM", "Global ATM", "ATM Global"],
+    "Residence card (ARC)": ["外国人登録証", "外國人登錄證", "Thẻ cư trú (ARC)"],
+    "Limited account": ["限度制限口座", "限額帳戶", "Tài khoản giới hạn"],
+    "Employment certificate": ["在職証明書", "在職證明", "Giấy xác nhận công việc"],
+    "Certificate of enrollment": ["在学証明書", "在學證明", "Giấy xác nhận đang học"],
     "Currency exchange": ["両替所", "換匯處", "Quầy đổi tiền"],
     "Travel plug adapter": ["旅行用変換プラグ", "旅行轉接頭", "Đầu chuyển phích cắm du lịch"],
     "Busan Station": ["釜山駅", "釜山站", "Ga Busan"],
