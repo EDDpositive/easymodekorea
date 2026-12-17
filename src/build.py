@@ -552,6 +552,7 @@ RELATED = {
     "health": ["translate", "data", "entry"],
     "entry": ["data", "airport", "cash", "power"],
     "cash": ["transit", "shopping", "entry"],
+    "bank": ["data", "cash", "entry"],
     "power": ["data", "entry", "airport"],
     "gimpo": ["transit", "taxi", "jeju", "airport"],
     "busan": ["ktx", "luggage", "cash", "krpass"],

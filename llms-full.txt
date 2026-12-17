@@ -39,6 +39,42 @@ Sources
 - Alchera: why a Korean SIM alone fails identity checks: https://www.alchera.ai/resource/blog/ekyc-short-term-resident-foreigner-passport-authentication
 - LG U+: travel app guide for visitors: https://lguplus.com/korea-sim/eng/pc/support/blog/korea_travel_essential_apps_guide
 
+## Can a foreigner open a bank account in Korea?
+URL: https://easymodekorea.com/korea-bank-account-foreigner.html
+Last checked: 2026-12-17
+
+### With a home number or data-only eSIM
+A Korean bank account is not open to short-trip visitors. Pay with a foreign card and use Global ATMs for cash.
+1. Use a foreign card that works abroad, and keep some cash as a backup.
+2. Withdraw won at ATMs marked Global. The Cash and ATMs guide lists where.
+If that fails: Card keeps failing? Woori Bank issues a prepaid card for tourists at Incheon Airport that works like a Korean card.
+
+### With a Korean prepaid 010 number
+A Korean prepaid 010 number does not get you a bank account. Banks and the app banks ask for a residence card (ARC).
+1. Use a foreign card that works abroad, and keep some cash as a backup.
+2. Withdraw won at ATMs marked Global. The Cash and ATMs guide lists where.
+If that fails: Card keeps failing? Woori Bank issues a prepaid card for tourists at Incheon Airport that works like a Korean card.
+
+### With a Korean number in your name (ARC)
+You can open an account, but it starts as a limited account: 1 million won a day by app or ATM, 3 million won at the counter.
+1. Get a Korean number first. KT sells a prepaid line on your passport alone, valid 90 days. A postpaid plan needs your ARC plus a Korean bank account or card in your name.
+2. At a branch, bring your ARC (or mobile ARC), passport, and a paper that shows why you are in Korea, such as an employment certificate or a school enrollment certificate.
+3. Or open one in an app: Toss Bank, KakaoBank and K Bank take foreign residents with an ARC.
+If that fails: To raise the daily limit, show your bank proof of income or purpose, such as pay slips or an employment certificate. What counts differs by bank.
+
+Key facts
+- Limited account: 1 million won a day by app or ATM, 3 million won at the counter (checked 2026-12-17)
+- A bank branch with your ARC and passport, or the Toss Bank, KakaoBank and K Bank apps (checked 2026-12-17)
+- Get a Korean number first: KT prepaid needs only a passport (checked 2026-12-17)
+
+Sources
+- Financial Services Commission: limited-account limits raised to 1 million won from 2 May 2024 (Korean): https://fsc.go.kr/no010101/82205
+- Financial Services Commission: mobile ARC accepted for opening accounts at six banks (20 Mar 2025, Korean): https://www.fsc.go.kr/edu/news/84342
+- KT Global Shop: what you need to sign up (prepaid on a passport, postpaid with an ARC): https://globalshop.kt.com/support/supportNeed.do
+- JoongAng Daily: KakaoBank opens remote account opening to foreign residents (12 Oct 2026): https://www.koreajoongangdaily.com/business/kakaobank-opens-app-to-foreign-residents-enabling-remote-account-opening/12914315
+- Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
+- Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
+
 ## How do I get from Incheon Airport to Seoul?
 URL: https://easymodekorea.com/incheon-airport-to-seoul.html
 Last checked: 2026-12-11
