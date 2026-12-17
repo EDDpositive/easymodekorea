@@ -1,6 +1,6 @@
 {
 "": {
-"h": "c0368831f7cdd210",
+"h": "c61469e99b5873fb",
 "d": "2026-12-17"
 },
 "about.html": {
@@ -12,7 +12,7 @@
 "d": "2026-12-11"
 },
 "atm-foreign-card-cash.html": {
-"h": "d416e4dda9863f51",
+"h": "a6022c5cef83a2b9",
 "d": "2026-12-17"
 },
 "bukchon-hanok-village-visiting-hours.html": {
@@ -68,7 +68,7 @@
 "d": "2026-12-11"
 },
 "dmz-jsa-tour-booking.html": {
-"h": "80647f8e6b07239e",
+"h": "4800e16bfea0b563",
 "d": "2026-12-17"
 },
 "egg-milk-allergy-card-korean.html": {
@@ -80,7 +80,7 @@
 "d": "2026-12-12"
 },
 "food-delivery.html": {
-"h": "13e7ace44e8ae018",
+"h": "b802bd881e8f3c10",
 "d": "2026-12-17"
 },
 "foreign-card-declined-korea.html": {
@@ -100,7 +100,7 @@
 "d": "2026-12-11"
 },
 "gimpo-airport-to-seoul.html": {
-"h": "2f2e264dbbf35882",
+"h": "5535ec67ae4ca642",
 "d": "2026-12-17"
 },
 "gimpo-to-incheon-airport-transfer.html": {
@@ -180,11 +180,11 @@
 "d": "2026-12-09"
 },
 "incheon-airport-to-seoul.html": {
-"h": "910c42f08915e11f",
+"h": "ececb017b7a13a5b",
 "d": "2026-12-17"
 },
 "ja/": {
-"h": "43ba0ac6ef2550c0",
+"h": "e1059bf3685726d2",
 "d": "2026-12-17"
 },
 "ja/about.html": {
@@ -196,7 +196,7 @@
 "d": "2026-12-11"
 },
 "ja/atm-foreign-card-cash.html": {
-"h": "9141ddae7c2bd8ff",
+"h": "c1312bf6de31a0da",
 "d": "2026-12-17"
 },
 "ja/bukchon-hanok-village-visiting-hours.html": {
@@ -252,7 +252,7 @@
 "d": "2026-12-11"
 },
 "ja/dmz-jsa-tour-booking.html": {
-"h": "2f8c8319cf9ab0e1",
+"h": "8e518fa72cdfec3e",
 "d": "2026-12-17"
 },
 "ja/egg-milk-allergy-card-korean.html": {
@@ -264,7 +264,7 @@
 "d": "2026-12-12"
 },
 "ja/food-delivery.html": {
-"h": "13ceee005e36edc1",
+"h": "0b95920707b21760",
 "d": "2026-12-17"
 },
 "ja/foreign-card-declined-korea.html": {
@@ -284,7 +284,7 @@
 "d": "2026-12-11"
 },
 "ja/gimpo-airport-to-seoul.html": {
-"h": "ed62ff41cc1572e0",
+"h": "fc332f13fd74dc70",
 "d": "2026-12-17"
 },
 "ja/gimpo-to-incheon-airport-transfer.html": {
@@ -360,7 +360,7 @@
 "d": "2026-12-11"
 },
 "ja/incheon-airport-to-seoul.html": {
-"h": "aaf9a6e894a6af23",
+"h": "c18fd8c977c7b81e",
 "d": "2026-12-17"
 },
 "ja/jeju-airport-to-seogwipo.html": {
@@ -368,7 +368,7 @@
 "d": "2026-12-10"
 },
 "ja/jeju-getting-around.html": {
-"h": "48cd88d29297498d",
+"h": "6d0691cd5577644a",
 "d": "2026-12-17"
 },
 "ja/jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
@@ -384,11 +384,11 @@
 "d": "2026-12-11"
 },
 "ja/k-eta-entry-requirements.html": {
-"h": "b8898ec8d5908d70",
+"h": "77eb66801dbf87d6",
 "d": "2026-12-17"
 },
 "ja/korea-bank-account-foreigner.html": {
-"h": "fc77a20776e1b77f",
+"h": "28da97ab12a4eb8a",
 "d": "2026-12-17"
 },
 "ja/korea-customs-duty-free-allowance.html": {
@@ -515,8 +515,12 @@
 "h": "7c47b65bbf86df8d",
 "d": "2026-12-12"
 },
+"ja/korea-identity-verification-pass.html": {
+"h": "e8e7adc365c2f58a",
+"d": "2026-12-17"
+},
 "ja/korea-power-plug-voltage.html": {
-"h": "e245c0fdeabfaa8d",
+"h": "9061991864e30f57",
 "d": "2026-12-17"
 },
 "ja/korea-public-holidays-2027.html": {
@@ -536,11 +540,11 @@
 "d": "2026-12-12"
 },
 "ja/kr-pass-korail-pass.html": {
-"h": "77cd887c605a3e9e",
+"h": "e8fadd6176088afb",
 "d": "2026-12-17"
 },
 "ja/ktx-train-booking.html": {
-"h": "13c337f130891229",
+"h": "0345ac563dbe7b37",
 "d": "2026-12-17"
 },
 "ja/leeum-museum-of-art-hours-free-tickets.html": {
@@ -568,11 +572,11 @@
 "d": "2026-12-12"
 },
 "ja/luggage-storage.html": {
-"h": "44bb1219ce996b7c",
+"h": "86d441cebdad63b3",
 "d": "2026-12-17"
 },
 "ja/maps.html": {
-"h": "4321c243db1ad853",
+"h": "549704faea6bb490",
 "d": "2026-12-17"
 },
 "ja/missed-last-train-seoul.html": {
@@ -580,7 +584,7 @@
 "d": "2026-12-12"
 },
 "ja/mobile-data-sim.html": {
-"h": "3f8e493b2b4cf25b",
+"h": "607768b13de5d60a",
 "d": "2026-12-17"
 },
 "ja/my-card.html": {
@@ -612,11 +616,11 @@
 "d": "2026-12-12"
 },
 "ja/pharmacy-hospital.html": {
-"h": "77fb5ec8b9f72935",
+"h": "915c0600586adfb1",
 "d": "2026-12-17"
 },
 "ja/phrases.html": {
-"h": "547e38dda1d4fca7",
+"h": "691b9c59a116bce3",
 "d": "2026-12-17"
 },
 "ja/privacy.html": {
@@ -628,7 +632,7 @@
 "d": "2026-12-12"
 },
 "ja/ready.html": {
-"h": "9e1c4cf104eaa8b3",
+"h": "5d43a4d5b77569f0",
 "d": "2026-12-17"
 },
 "ja/refused.html": {
@@ -636,7 +640,7 @@
 "d": "2026-11-25"
 },
 "ja/restaurant-reservations.html": {
-"h": "5d955a6cea3a6642",
+"h": "16ed32db345d3206",
 "d": "2026-12-17"
 },
 "ja/seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
@@ -688,7 +692,7 @@
 "d": "2026-12-11"
 },
 "ja/seoul-to-busan-k-tour-pass.html": {
-"h": "db2aa914209c5321",
+"h": "9f6611da8e8bf430",
 "d": "2026-12-17"
 },
 "ja/seoul-to-everland.html": {
@@ -704,7 +708,7 @@
 "d": "2026-12-11"
 },
 "ja/seoul-tourist-transit-pass.html": {
-"h": "6fdcf4bf3c8f8b2c",
+"h": "b5673f707c3645f9",
 "d": "2026-12-17"
 },
 "ja/seoul-winter-festival-lanterns-ice-rink.html": {
@@ -756,7 +760,7 @@
 "d": "2026-12-11"
 },
 "ja/tax-free-shopping.html": {
-"h": "c37f29335da6efc9",
+"h": "7fd9bd4566efb44c",
 "d": "2026-12-17"
 },
 "ja/taxi-problem-overcharge-korea.html": {
@@ -764,7 +768,7 @@
 "d": "2026-12-11"
 },
 "ja/taxi.html": {
-"h": "03bd0d11f438e16e",
+"h": "70770e1ce71729f9",
 "d": "2026-12-17"
 },
 "ja/the-hyundai-seoul-christmas-village-booking.html": {
@@ -772,11 +776,11 @@
 "d": "2026-12-12"
 },
 "ja/tmoney-subway-bus.html": {
-"h": "0d288e3e0efad78e",
+"h": "5f27324a5439ee25",
 "d": "2026-12-17"
 },
 "ja/translation.html": {
-"h": "7f3073902f01755c",
+"h": "e4deb6c6cc63aa1b",
 "d": "2026-12-17"
 },
 "ja/vegetarian-vegan-card-korean.html": {
@@ -804,7 +808,7 @@
 "d": "2026-12-10"
 },
 "jeju-getting-around.html": {
-"h": "e06ec81216da1e14",
+"h": "da5cc97437476ca8",
 "d": "2026-12-17"
 },
 "jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
@@ -820,7 +824,7 @@
 "d": "2026-12-09"
 },
 "k-eta-entry-requirements.html": {
-"h": "b0f8a71e01e5f245",
+"h": "b309cf82533f9955",
 "d": "2026-12-17"
 },
 "ko/japan-tax-refund.html": {
@@ -828,7 +832,7 @@
 "d": "2026-12-01"
 },
 "korea-bank-account-foreigner.html": {
-"h": "41fa10773b810987",
+"h": "5cb556ae2af5f1c6",
 "d": "2026-12-17"
 },
 "korea-customs-duty-free-allowance.html": {
@@ -955,8 +959,12 @@
 "h": "7b8271426d2d29d1",
 "d": "2026-12-12"
 },
+"korea-identity-verification-pass.html": {
+"h": "15ea2c0578a4422b",
+"d": "2026-12-17"
+},
 "korea-power-plug-voltage.html": {
-"h": "a4803310714dadf8",
+"h": "7925190d719e484d",
 "d": "2026-12-17"
 },
 "korea-public-holidays-2027.html": {
@@ -976,11 +984,11 @@
 "d": "2026-12-12"
 },
 "kr-pass-korail-pass.html": {
-"h": "01f7f024b0cfc59c",
+"h": "9a31eaf69a3f79c8",
 "d": "2026-12-17"
 },
 "ktx-train-booking.html": {
-"h": "75ff634cd535bde5",
+"h": "8583034bf0131bf5",
 "d": "2026-12-17"
 },
 "leeum-museum-of-art-hours-free-tickets.html": {
@@ -1008,11 +1016,11 @@
 "d": "2026-12-12"
 },
 "luggage-storage.html": {
-"h": "ad39b4bf32b35f2a",
+"h": "426f4f2a5ec7b71a",
 "d": "2026-12-17"
 },
 "maps.html": {
-"h": "ab385e5db6c9c757",
+"h": "98682afd0ffdb602",
 "d": "2026-12-17"
 },
 "missed-last-train-seoul.html": {
@@ -1020,7 +1028,7 @@
 "d": "2026-12-12"
 },
 "mobile-data-sim.html": {
-"h": "c226efad5e09c9df",
+"h": "5faa2f88bea031cd",
 "d": "2026-12-17"
 },
 "my-card.html": {
@@ -1052,11 +1060,11 @@
 "d": "2026-12-12"
 },
 "pharmacy-hospital.html": {
-"h": "e75cda57ee447e3e",
+"h": "78cedcbd469ec71f",
 "d": "2026-12-17"
 },
 "phrases.html": {
-"h": "8a152604ca1d8b23",
+"h": "23784fbbdbb2db6f",
 "d": "2026-12-17"
 },
 "privacy.html": {
@@ -1068,7 +1076,7 @@
 "d": "2026-12-12"
 },
 "ready.html": {
-"h": "c5b1fa0ecda66ec8",
+"h": "ae77456205bfd1c7",
 "d": "2026-12-17"
 },
 "refused.html": {
@@ -1076,7 +1084,7 @@
 "d": "2026-11-25"
 },
 "restaurant-reservations.html": {
-"h": "37cbeee202694f03",
+"h": "2723689f09044668",
 "d": "2026-12-17"
 },
 "seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
@@ -1128,7 +1136,7 @@
 "d": "2026-12-11"
 },
 "seoul-to-busan-k-tour-pass.html": {
-"h": "77d3d90ff9340a91",
+"h": "fb7371794562f644",
 "d": "2026-12-17"
 },
 "seoul-to-everland.html": {
@@ -1144,7 +1152,7 @@
 "d": "2026-12-11"
 },
 "seoul-tourist-transit-pass.html": {
-"h": "b23a5c24d68cd4a8",
+"h": "0cae7a23e717814f",
 "d": "2026-12-17"
 },
 "seoul-winter-festival-lanterns-ice-rink.html": {
@@ -1196,7 +1204,7 @@
 "d": "2026-12-11"
 },
 "tax-free-shopping.html": {
-"h": "a8d2ce7c6e23fb20",
+"h": "ceb4b52754869630",
 "d": "2026-12-17"
 },
 "taxi-problem-overcharge-korea.html": {
@@ -1204,7 +1212,7 @@
 "d": "2026-12-09"
 },
 "taxi.html": {
-"h": "cac17ba67574beed",
+"h": "1d2da543ba0ef533",
 "d": "2026-12-17"
 },
 "the-hyundai-seoul-christmas-village-booking.html": {
@@ -1212,11 +1220,11 @@
 "d": "2026-12-12"
 },
 "tmoney-subway-bus.html": {
-"h": "dda21232af6e0bec",
+"h": "686071a01c913044",
 "d": "2026-12-17"
 },
 "translation.html": {
-"h": "5370b336d8d818f7",
+"h": "a3b1413a31ce4001",
 "d": "2026-12-17"
 },
 "vegetarian-vegan-card-korean.html": {
@@ -1224,7 +1232,7 @@
 "d": "2026-11-25"
 },
 "vi/": {
-"h": "6a82424d2e3af33e",
+"h": "2f28c572268a0f46",
 "d": "2026-12-17"
 },
 "vi/about.html": {
@@ -1236,7 +1244,7 @@
 "d": "2026-12-11"
 },
 "vi/atm-foreign-card-cash.html": {
-"h": "7f375b66bf9aeca2",
+"h": "206d6fca4ad21309",
 "d": "2026-12-17"
 },
 "vi/bukchon-hanok-village-visiting-hours.html": {
@@ -1292,7 +1300,7 @@
 "d": "2026-12-11"
 },
 "vi/dmz-jsa-tour-booking.html": {
-"h": "41553f36f6c993f3",
+"h": "fc53a9c0082e045d",
 "d": "2026-12-17"
 },
 "vi/egg-milk-allergy-card-korean.html": {
@@ -1304,7 +1312,7 @@
 "d": "2026-12-12"
 },
 "vi/food-delivery.html": {
-"h": "500815e7906ad226",
+"h": "40c39277fca4c6b9",
 "d": "2026-12-17"
 },
 "vi/foreign-card-declined-korea.html": {
@@ -1324,7 +1332,7 @@
 "d": "2026-12-11"
 },
 "vi/gimpo-airport-to-seoul.html": {
-"h": "894f64b5a1bd9032",
+"h": "d387cdf372978af9",
 "d": "2026-12-17"
 },
 "vi/gimpo-to-incheon-airport-transfer.html": {
@@ -1400,7 +1408,7 @@
 "d": "2026-12-09"
 },
 "vi/incheon-airport-to-seoul.html": {
-"h": "2acf722b2f0c2a2d",
+"h": "de2d891700b582e7",
 "d": "2026-12-17"
 },
 "vi/jeju-airport-to-seogwipo.html": {
@@ -1408,7 +1416,7 @@
 "d": "2026-12-10"
 },
 "vi/jeju-getting-around.html": {
-"h": "6795c11947cceee2",
+"h": "8964a5f793609e76",
 "d": "2026-12-17"
 },
 "vi/jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
@@ -1424,11 +1432,11 @@
 "d": "2026-12-09"
 },
 "vi/k-eta-entry-requirements.html": {
-"h": "c3e3b0f1f9eaa2d3",
+"h": "ae044c12e4a42f4c",
 "d": "2026-12-17"
 },
 "vi/korea-bank-account-foreigner.html": {
-"h": "4aa8d1c5ce42e89d",
+"h": "c2df05ebce5cc9b3",
 "d": "2026-12-17"
 },
 "vi/korea-customs-duty-free-allowance.html": {
@@ -1555,8 +1563,12 @@
 "h": "5576642370aa77b5",
 "d": "2026-12-12"
 },
+"vi/korea-identity-verification-pass.html": {
+"h": "b9f2416dfe57855a",
+"d": "2026-12-17"
+},
 "vi/korea-power-plug-voltage.html": {
-"h": "ef8d19425a7b479f",
+"h": "04185d34e70fc2dd",
 "d": "2026-12-17"
 },
 "vi/korea-public-holidays-2027.html": {
@@ -1576,11 +1588,11 @@
 "d": "2026-12-12"
 },
 "vi/kr-pass-korail-pass.html": {
-"h": "c18fe873407ffb8b",
+"h": "47b794f4f2fc9e78",
 "d": "2026-12-17"
 },
 "vi/ktx-train-booking.html": {
-"h": "a33f942f8e5daae8",
+"h": "3d46cb91cf2131e8",
 "d": "2026-12-17"
 },
 "vi/leeum-museum-of-art-hours-free-tickets.html": {
@@ -1608,11 +1620,11 @@
 "d": "2026-12-12"
 },
 "vi/luggage-storage.html": {
-"h": "f2720119fb7eaae8",
+"h": "08355a86d2608217",
 "d": "2026-12-17"
 },
 "vi/maps.html": {
-"h": "f5d1be3b58930d19",
+"h": "3b36bd8734866972",
 "d": "2026-12-17"
 },
 "vi/missed-last-train-seoul.html": {
@@ -1620,7 +1632,7 @@
 "d": "2026-12-12"
 },
 "vi/mobile-data-sim.html": {
-"h": "d76f32adf8aeb0a7",
+"h": "1ae540e9217d58c6",
 "d": "2026-12-17"
 },
 "vi/my-card.html": {
@@ -1652,11 +1664,11 @@
 "d": "2026-12-12"
 },
 "vi/pharmacy-hospital.html": {
-"h": "9ca83b87ca8e8575",
+"h": "1084cc094450b476",
 "d": "2026-12-17"
 },
 "vi/phrases.html": {
-"h": "5d16f4ad322f73ee",
+"h": "b4e32848eb6878e6",
 "d": "2026-12-17"
 },
 "vi/privacy.html": {
@@ -1668,7 +1680,7 @@
 "d": "2026-12-12"
 },
 "vi/ready.html": {
-"h": "4a33e12613f43cc3",
+"h": "5d4ab3c9d12e9c45",
 "d": "2026-12-17"
 },
 "vi/refused.html": {
@@ -1676,7 +1688,7 @@
 "d": "2026-11-25"
 },
 "vi/restaurant-reservations.html": {
-"h": "32186adf501e3a65",
+"h": "6520ccf764b215bd",
 "d": "2026-12-17"
 },
 "vi/seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
@@ -1728,7 +1740,7 @@
 "d": "2026-12-11"
 },
 "vi/seoul-to-busan-k-tour-pass.html": {
-"h": "a7748c884f2aa818",
+"h": "8a5a3db2dec43052",
 "d": "2026-12-17"
 },
 "vi/seoul-to-everland.html": {
@@ -1744,7 +1756,7 @@
 "d": "2026-12-11"
 },
 "vi/seoul-tourist-transit-pass.html": {
-"h": "dcf5dcfeca7866c3",
+"h": "d053e5964aa90845",
 "d": "2026-12-17"
 },
 "vi/seoul-winter-festival-lanterns-ice-rink.html": {
@@ -1796,7 +1808,7 @@
 "d": "2026-12-11"
 },
 "vi/tax-free-shopping.html": {
-"h": "f5e9c85bc710e49e",
+"h": "5a492d8d023f081c",
 "d": "2026-12-17"
 },
 "vi/taxi-problem-overcharge-korea.html": {
@@ -1804,7 +1816,7 @@
 "d": "2026-12-09"
 },
 "vi/taxi.html": {
-"h": "7745435eeddc5836",
+"h": "56a8a80092f0f76a",
 "d": "2026-12-17"
 },
 "vi/the-hyundai-seoul-christmas-village-booking.html": {
@@ -1812,11 +1824,11 @@
 "d": "2026-12-12"
 },
 "vi/tmoney-subway-bus.html": {
-"h": "b118615bb48da883",
+"h": "ee1c843aef23e0b1",
 "d": "2026-12-17"
 },
 "vi/translation.html": {
-"h": "2fa44003cd0c5937",
+"h": "83a4c1901d5dbcf5",
 "d": "2026-12-17"
 },
 "vi/vegetarian-vegan-card-korean.html": {
@@ -1876,7 +1888,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/": {
-"h": "cc9bc2f89ec37a6c",
+"h": "948ee860a06a344d",
 "d": "2026-12-17"
 },
 "zh-cn/about.html": {
@@ -1888,7 +1900,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/atm-foreign-card-cash.html": {
-"h": "17ab2ee431bb37d6",
+"h": "a359bb748dbf0576",
 "d": "2026-12-17"
 },
 "zh-cn/bukchon-hanok-village-visiting-hours.html": {
@@ -1944,7 +1956,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/dmz-jsa-tour-booking.html": {
-"h": "2fe9e0969e459e77",
+"h": "e8810aef54a081a2",
 "d": "2026-12-17"
 },
 "zh-cn/egg-milk-allergy-card-korean.html": {
@@ -1956,7 +1968,7 @@
 "d": "2026-12-12"
 },
 "zh-cn/food-delivery.html": {
-"h": "515405eaf2570884",
+"h": "2d9eefe33910b1a8",
 "d": "2026-12-17"
 },
 "zh-cn/foreign-card-declined-korea.html": {
@@ -1976,7 +1988,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/gimpo-airport-to-seoul.html": {
-"h": "135465a0a4ccdc34",
+"h": "bd89895b0eac0d5a",
 "d": "2026-12-17"
 },
 "zh-cn/gimpo-to-incheon-airport-transfer.html": {
@@ -2052,7 +2064,7 @@
 "d": "2026-12-09"
 },
 "zh-cn/incheon-airport-to-seoul.html": {
-"h": "6826fa470a8fdc48",
+"h": "9e52c6dc7689c04a",
 "d": "2026-12-17"
 },
 "zh-cn/jeju-airport-to-seogwipo.html": {
@@ -2060,7 +2072,7 @@
 "d": "2026-12-10"
 },
 "zh-cn/jeju-getting-around.html": {
-"h": "39e63cf3d9658cb5",
+"h": "c25d3daabf4ee286",
 "d": "2026-12-17"
 },
 "zh-cn/jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
@@ -2076,11 +2088,11 @@
 "d": "2026-12-09"
 },
 "zh-cn/k-eta-entry-requirements.html": {
-"h": "a6aab08857d3140c",
+"h": "288241379ebc0fcb",
 "d": "2026-12-17"
 },
 "zh-cn/korea-bank-account-foreigner.html": {
-"h": "2d8b1e238cbb2ddb",
+"h": "3c809f97279ca620",
 "d": "2026-12-17"
 },
 "zh-cn/korea-customs-duty-free-allowance.html": {
@@ -2207,8 +2219,12 @@
 "h": "034e1d42960851ea",
 "d": "2026-12-12"
 },
+"zh-cn/korea-identity-verification-pass.html": {
+"h": "81429af79d2b377b",
+"d": "2026-12-17"
+},
 "zh-cn/korea-power-plug-voltage.html": {
-"h": "d7b8488b4f4468f7",
+"h": "0d13c1b4ac53da78",
 "d": "2026-12-17"
 },
 "zh-cn/korea-public-holidays-2027.html": {
@@ -2228,11 +2244,11 @@
 "d": "2026-12-12"
 },
 "zh-cn/kr-pass-korail-pass.html": {
-"h": "cadfbb92ceba3059",
+"h": "752efa83d4e3d63b",
 "d": "2026-12-17"
 },
 "zh-cn/ktx-train-booking.html": {
-"h": "4570c2e88ddbe7d7",
+"h": "024a1ddeaa55502d",
 "d": "2026-12-17"
 },
 "zh-cn/leeum-museum-of-art-hours-free-tickets.html": {
@@ -2260,11 +2276,11 @@
 "d": "2026-12-12"
 },
 "zh-cn/luggage-storage.html": {
-"h": "87022521b1f81dca",
+"h": "473f22771a405757",
 "d": "2026-12-17"
 },
 "zh-cn/maps.html": {
-"h": "9765ea14fb411f6b",
+"h": "cc6055be4e950508",
 "d": "2026-12-17"
 },
 "zh-cn/missed-last-train-seoul.html": {
@@ -2272,7 +2288,7 @@
 "d": "2026-12-12"
 },
 "zh-cn/mobile-data-sim.html": {
-"h": "d0e0e68df295b733",
+"h": "0ee3ee085fd216b3",
 "d": "2026-12-17"
 },
 "zh-cn/my-card.html": {
@@ -2304,11 +2320,11 @@
 "d": "2026-12-12"
 },
 "zh-cn/pharmacy-hospital.html": {
-"h": "81c2daea828cd691",
+"h": "02984a2c0d065244",
 "d": "2026-12-17"
 },
 "zh-cn/phrases.html": {
-"h": "46ff78845b9b0364",
+"h": "b5aa4d85becf1848",
 "d": "2026-12-17"
 },
 "zh-cn/privacy.html": {
@@ -2320,7 +2336,7 @@
 "d": "2026-12-12"
 },
 "zh-cn/ready.html": {
-"h": "f208bf5df8fa631a",
+"h": "e7dac3a39608a17e",
 "d": "2026-12-17"
 },
 "zh-cn/refused.html": {
@@ -2328,7 +2344,7 @@
 "d": "2026-11-25"
 },
 "zh-cn/restaurant-reservations.html": {
-"h": "5bf690386abbbc20",
+"h": "1a6f4a66c9974a29",
 "d": "2026-12-17"
 },
 "zh-cn/seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
@@ -2380,7 +2396,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/seoul-to-busan-k-tour-pass.html": {
-"h": "b8bf97e8268729eb",
+"h": "287a9d1ac97bee40",
 "d": "2026-12-17"
 },
 "zh-cn/seoul-to-everland.html": {
@@ -2396,7 +2412,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/seoul-tourist-transit-pass.html": {
-"h": "df030bb8b80d6a45",
+"h": "093aee55b07338ec",
 "d": "2026-12-17"
 },
 "zh-cn/seoul-winter-festival-lanterns-ice-rink.html": {
@@ -2448,7 +2464,7 @@
 "d": "2026-12-11"
 },
 "zh-cn/tax-free-shopping.html": {
-"h": "7bb5eacf33b4a6c9",
+"h": "d80512613f0b5e18",
 "d": "2026-12-17"
 },
 "zh-cn/taxi-problem-overcharge-korea.html": {
@@ -2456,7 +2472,7 @@
 "d": "2026-12-09"
 },
 "zh-cn/taxi.html": {
-"h": "f0db670d40fb2454",
+"h": "1860dfdee53c8a48",
 "d": "2026-12-17"
 },
 "zh-cn/the-hyundai-seoul-christmas-village-booking.html": {
@@ -2464,11 +2480,11 @@
 "d": "2026-12-12"
 },
 "zh-cn/tmoney-subway-bus.html": {
-"h": "e661d68673ffe110",
+"h": "0b3ae613c07fcdcb",
 "d": "2026-12-17"
 },
 "zh-cn/translation.html": {
-"h": "278a41ff39683804",
+"h": "c69a58bf3dfa3d9a",
 "d": "2026-12-17"
 },
 "zh-cn/vegetarian-vegan-card-korean.html": {
@@ -2492,7 +2508,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/": {
-"h": "420cbf96331309af",
+"h": "3a5947ef2cf1754a",
 "d": "2026-12-17"
 },
 "zh-tw/about.html": {
@@ -2504,7 +2520,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/atm-foreign-card-cash.html": {
-"h": "62e5c2774e253708",
+"h": "77b9f6af3fcc38b7",
 "d": "2026-12-17"
 },
 "zh-tw/bukchon-hanok-village-visiting-hours.html": {
@@ -2560,7 +2576,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/dmz-jsa-tour-booking.html": {
-"h": "caa0f13ff81322ae",
+"h": "d5517513fe934c15",
 "d": "2026-12-17"
 },
 "zh-tw/egg-milk-allergy-card-korean.html": {
@@ -2572,7 +2588,7 @@
 "d": "2026-12-12"
 },
 "zh-tw/food-delivery.html": {
-"h": "458fe29bcc7eb8d1",
+"h": "a3e4b24d608349bc",
 "d": "2026-12-17"
 },
 "zh-tw/foreign-card-declined-korea.html": {
@@ -2592,7 +2608,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/gimpo-airport-to-seoul.html": {
-"h": "7d13973d2e12be76",
+"h": "f3c399d5075989bc",
 "d": "2026-12-17"
 },
 "zh-tw/gimpo-to-incheon-airport-transfer.html": {
@@ -2668,7 +2684,7 @@
 "d": "2026-12-09"
 },
 "zh-tw/incheon-airport-to-seoul.html": {
-"h": "dbf687f5e7a6ef6a",
+"h": "66d590b8eac85fd5",
 "d": "2026-12-17"
 },
 "zh-tw/jeju-airport-to-seogwipo.html": {
@@ -2676,7 +2692,7 @@
 "d": "2026-12-10"
 },
 "zh-tw/jeju-getting-around.html": {
-"h": "d3539107f614b8dc",
+"h": "3f06b6f1193031db",
 "d": "2026-12-17"
 },
 "zh-tw/jeonju-hanok-village-bus-gyeonggijeon-hours.html": {
@@ -2692,11 +2708,11 @@
 "d": "2026-12-09"
 },
 "zh-tw/k-eta-entry-requirements.html": {
-"h": "80c3795cf465d1cc",
+"h": "3b9394b4a1030d27",
 "d": "2026-12-17"
 },
 "zh-tw/korea-bank-account-foreigner.html": {
-"h": "a635f845867e065b",
+"h": "42e7948249ebd435",
 "d": "2026-12-17"
 },
 "zh-tw/korea-customs-duty-free-allowance.html": {
@@ -2823,8 +2839,12 @@
 "h": "2049844c368caa24",
 "d": "2026-12-12"
 },
+"zh-tw/korea-identity-verification-pass.html": {
+"h": "3f617154ef14f602",
+"d": "2026-12-17"
+},
 "zh-tw/korea-power-plug-voltage.html": {
-"h": "732022c6b311c1a4",
+"h": "faf4427d9fa30f4f",
 "d": "2026-12-17"
 },
 "zh-tw/korea-public-holidays-2027.html": {
@@ -2844,11 +2864,11 @@
 "d": "2026-12-12"
 },
 "zh-tw/kr-pass-korail-pass.html": {
-"h": "4d6d8058cff270d0",
+"h": "89751801c310e04e",
 "d": "2026-12-17"
 },
 "zh-tw/ktx-train-booking.html": {
-"h": "d9829f4004d773f1",
+"h": "2d215c9030ac1fee",
 "d": "2026-12-17"
 },
 "zh-tw/leeum-museum-of-art-hours-free-tickets.html": {
@@ -2876,11 +2896,11 @@
 "d": "2026-12-12"
 },
 "zh-tw/luggage-storage.html": {
-"h": "6533b2628da23035",
+"h": "57a8c3bc52dcff50",
 "d": "2026-12-17"
 },
 "zh-tw/maps.html": {
-"h": "d42eb5e807fba910",
+"h": "3819af2fd1990a53",
 "d": "2026-12-17"
 },
 "zh-tw/missed-last-train-seoul.html": {
@@ -2888,7 +2908,7 @@
 "d": "2026-12-12"
 },
 "zh-tw/mobile-data-sim.html": {
-"h": "9f3483cedbdfa873",
+"h": "5310a23ba52a51de",
 "d": "2026-12-17"
 },
 "zh-tw/my-card.html": {
@@ -2920,11 +2940,11 @@
 "d": "2026-12-12"
 },
 "zh-tw/pharmacy-hospital.html": {
-"h": "7458b797734843ad",
+"h": "7f5de925802cb9fc",
 "d": "2026-12-17"
 },
 "zh-tw/phrases.html": {
-"h": "5eeead8b93e7adfa",
+"h": "6296db167d647b76",
 "d": "2026-12-17"
 },
 "zh-tw/privacy.html": {
@@ -2936,7 +2956,7 @@
 "d": "2026-12-12"
 },
 "zh-tw/ready.html": {
-"h": "90cc09cdf61d23ca",
+"h": "deaa485bd06d89ea",
 "d": "2026-12-17"
 },
 "zh-tw/refused.html": {
@@ -2944,7 +2964,7 @@
 "d": "2026-11-25"
 },
 "zh-tw/restaurant-reservations.html": {
-"h": "f2d4207686b5c7c9",
+"h": "7c95a49e68ceeb3b",
 "d": "2026-12-17"
 },
 "zh-tw/seongsan-ilchulbong-sunrise-manjanggul-winter.html": {
@@ -2996,7 +3016,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/seoul-to-busan-k-tour-pass.html": {
-"h": "8116305011f43ab4",
+"h": "48ac257d4603f51d",
 "d": "2026-12-17"
 },
 "zh-tw/seoul-to-everland.html": {
@@ -3012,7 +3032,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/seoul-tourist-transit-pass.html": {
-"h": "479959a99f58cfd7",
+"h": "50fef792247f9d68",
 "d": "2026-12-17"
 },
 "zh-tw/seoul-winter-festival-lanterns-ice-rink.html": {
@@ -3064,7 +3084,7 @@
 "d": "2026-12-11"
 },
 "zh-tw/tax-free-shopping.html": {
-"h": "ebfea91b8b45db53",
+"h": "5d3304b0c7859f9b",
 "d": "2026-12-17"
 },
 "zh-tw/taxi-problem-overcharge-korea.html": {
@@ -3072,7 +3092,7 @@
 "d": "2026-12-09"
 },
 "zh-tw/taxi.html": {
-"h": "3e7fa2751ce4d4cb",
+"h": "0d5a90e3e6d11536",
 "d": "2026-12-17"
 },
 "zh-tw/the-hyundai-seoul-christmas-village-booking.html": {
@@ -3080,11 +3100,11 @@
 "d": "2026-12-12"
 },
 "zh-tw/tmoney-subway-bus.html": {
-"h": "6250676746792d03",
+"h": "632d69b27d8fb66c",
 "d": "2026-12-17"
 },
 "zh-tw/translation.html": {
-"h": "ff37202e2af2f7a6",
+"h": "58168621d6ceb898",
 "d": "2026-12-17"
 },
 "zh-tw/vegetarian-vegan-card-korean.html": {

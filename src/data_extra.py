@@ -161,6 +161,7 @@ PHRASES = {
     "luggage": [["여기 짐 맡길 수 있어요?", {"en": "Can I leave my luggage here?", "ja": "ここに荷物を預けられますか?", "zh-tw": "這裡可以寄放行李嗎?"}]],
     "health": [["열이 나요. 약 있어요?", {"en": "I have a fever. Do you have medicine for it?", "ja": "熱があります。薬はありますか?", "zh-tw": "我發燒了,有藥嗎?"}]],
     "entry": [["이 서류 작성하는 것 좀 도와주세요.", {"en": "Could you help me fill in this form?", "ja": "この書類の記入を手伝ってもらえますか?", "zh-tw": "可以幫我填這份表格嗎?"}]],
+    "idcheck": [["외국인등록증으로 제 명의 휴대폰을 개통하고 싶어요.", {"en": "I'd like to open a phone line in my name with my residence card.", "ja": "外国人登録証で、自分名義の携帯を開通したいです。", "zh-tw": "我想用外國人登錄證辦本人名下的手機門號。"}]],
     "bank": [["계좌를 만들고 싶어요. 외국인등록증과 여권을 가져왔어요.", {"en": "I'd like to open an account. I brought my residence card and passport.", "ja": "口座を作りたいです。外国人登録証とパスポートを持ってきました。", "zh-tw": "我想開帳戶。我帶了外國人登錄證和護照。"}]],
     "cash": [["외국 카드 되는 ATM이 어디 있어요?", {"en": "Where is an ATM that takes foreign cards?", "ja": "外国のカードが使えるATMはどこですか?", "zh-tw": "哪裡有能用外國卡的ATM?"}]],
     "power": [["여기 충전할 수 있는 콘센트 있어요?", {"en": "Is there an outlet here where I can charge my phone?", "ja": "ここに充電できるコンセントはありますか?", "zh-tw": "這裡有可以充電的插座嗎?"}]],
@@ -175,15 +176,15 @@ PHRASES = {
 
 # Short tile labels, short setup labels and section labels for the compact layout.
 SHORT = {
-    "en": {"tasks": {"data": "Phone & data", "airport": "Airport to city", "maps": "Maps", "taxi": "Taxi", "transit": "Subway & bus", "ktx": "KTX trains", "food-booking": "Restaurant booking", "delivery": "Food delivery", "translate": "Translation", "shopping": "Shopping & tax refund", "luggage": "Luggage", "health": "Sick or hurt", "entry": "Entry rules", "cash": "Cash & ATMs", "bank": "Bank account", "transitpass": "Transit pass", "jeju": "Jeju transport", "dmz": "DMZ tour", "krpass": "KR Pass", "busan": "Busan trip", "power": "Power plugs", "gimpo": "Gimpo Airport"},
+    "en": {"tasks": {"data": "Phone & data", "airport": "Airport to city", "maps": "Maps", "taxi": "Taxi", "transit": "Subway & bus", "ktx": "KTX trains", "food-booking": "Restaurant booking", "delivery": "Food delivery", "translate": "Translation", "shopping": "Shopping & tax refund", "luggage": "Luggage", "health": "Sick or hurt", "entry": "Entry rules", "cash": "Cash & ATMs", "idcheck": "ID check (PASS)", "bank": "Bank account", "transitpass": "Transit pass", "jeju": "Jeju transport", "dmz": "DMZ tour", "krpass": "KR Pass", "busan": "Busan trip", "power": "Power plugs", "gimpo": "Gimpo Airport"},
            "prof": {"visitor": "No Korean number", "krsim": "Korean SIM (010)", "arc": "Resident (ARC)"},
            "show": "Show staff", "show_driver": "Show driver", "close": "Close", "guide": "Full guide",
            "tap": "Tap any row to see how", "before": "Before you fly", "details": "Sources and notes", "setup_q": "Your setup"},
-    "ja": {"tasks": {"data": "電話・データ", "airport": "空港から市内", "maps": "地図", "taxi": "タクシー", "transit": "地下鉄・バス", "ktx": "KTX", "food-booking": "飲食店の予約", "delivery": "デリバリー", "translate": "翻訳", "shopping": "買い物と免税", "luggage": "荷物の預け", "health": "病気・けが", "entry": "入国ルール", "cash": "現金・ATM", "bank": "銀行口座", "transitpass": "交通パス", "jeju": "済州の移動", "dmz": "DMZツアー", "krpass": "KRパス", "busan": "釜山旅行", "power": "電源プラグ", "gimpo": "金浦空港"},
+    "ja": {"tasks": {"data": "電話・データ", "airport": "空港から市内", "maps": "地図", "taxi": "タクシー", "transit": "地下鉄・バス", "ktx": "KTX", "food-booking": "飲食店の予約", "delivery": "デリバリー", "translate": "翻訳", "shopping": "買い物と免税", "luggage": "荷物の預け", "health": "病気・けが", "entry": "入国ルール", "cash": "現金・ATM", "idcheck": "本人認証", "bank": "銀行口座", "transitpass": "交通パス", "jeju": "済州の移動", "dmz": "DMZツアー", "krpass": "KRパス", "busan": "釜山旅行", "power": "電源プラグ", "gimpo": "金浦空港"},
            "prof": {"visitor": "韓国の番号なし", "krsim": "韓国SIM(010)", "arc": "在住(登録証あり)"},
            "show": "スタッフに見せる", "show_driver": "運転手に見せる", "close": "閉じる", "guide": "詳しいガイド",
            "tap": "項目をタップすると方法が出ます", "before": "出発前", "details": "出典とメモ", "setup_q": "あなたの状況"},
-    "zh-tw": {"tasks": {"data": "電話與上網", "airport": "機場到市區", "maps": "地圖", "taxi": "計程車", "transit": "地鐵與公車", "ktx": "KTX火車", "food-booking": "餐廳訂位", "delivery": "叫外送", "translate": "翻譯", "shopping": "購物與退稅", "luggage": "寄放行李", "health": "生病或受傷", "entry": "入境規定", "cash": "現金與ATM", "bank": "銀行帳戶", "transitpass": "交通票券", "jeju": "濟州交通", "dmz": "DMZ導覽", "krpass": "KR Pass", "busan": "釜山之旅", "power": "插頭與電壓", "gimpo": "金浦機場"},
+    "zh-tw": {"tasks": {"data": "電話與上網", "airport": "機場到市區", "maps": "地圖", "taxi": "計程車", "transit": "地鐵與公車", "ktx": "KTX火車", "food-booking": "餐廳訂位", "delivery": "叫外送", "translate": "翻譯", "shopping": "購物與退稅", "luggage": "寄放行李", "health": "生病或受傷", "entry": "入境規定", "cash": "現金與ATM", "idcheck": "身分認證", "bank": "銀行帳戶", "transitpass": "交通票券", "jeju": "濟州交通", "dmz": "DMZ導覽", "krpass": "KR Pass", "busan": "釜山之旅", "power": "插頭與電壓", "gimpo": "金浦機場"},
               "prof": {"visitor": "沒有韓國號碼", "krsim": "韓國SIM(010)", "arc": "居民(有登錄證)"},
               "show": "給店員看", "show_driver": "給司機看", "close": "關閉", "guide": "完整指南",
               "tap": "點一下就能看做法", "before": "出發前", "details": "資料來源與備註", "setup_q": "你的狀況"},
@@ -213,6 +214,7 @@ ICONS = {
     "luggage": '<rect x="6" y="7" width="12" height="13" rx="2"/><path d="M9 7V4h6v3M9 11v6M15 11v6"/>',
     "health": '<path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/><path d="M12 10v5M9.5 12.5h5"/>',
     "entry": '<rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/>',
+    "idcheck": '<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 12l2 2 4-4"/>',
     "bank": '<path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20h18"/>',
     "cash": '<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9v.01M18 15v.01"/>',
     "power": '<path d="M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z"/><path d="M12 16v5"/>',
@@ -282,6 +284,7 @@ KEYWORDS = {
     "luggage": "luggage bag suitcase locker storage delivery t-locker t-luggage 荷物 ロッカー コインロッカー 行李 寄放 置物櫃",
     "health": "sick hospital pharmacy doctor medicine er emergency ambulance 119 1339 fever 病院 薬局 薬 救急 醫院 藥局 藥 急診 發燒",
     "entry": "k-eta keta visa entry arrival card e-arrival immigration passport customs 入国 ビザ 到着カード 入境 簽證 入境卡",
+    "idcheck": "identity verification 본인인증 pass app phone number in my name arc sms code korean number sign up verify 本人認証 身分認證 實名認證 開通 門號",
     "bank": "bank account open arc residence card limited account toss kakaobank kbank k bank salary 口座 銀行 開設 帳戶 開戶",
     "cash": "cash money atm withdraw foreign card debit credit exchange won currency global atm 現金 ATM 両替 提款 換錢",
     "power": "power plug adapter voltage 220v outlet charger socket converter type c type f",
@@ -390,13 +393,13 @@ PLAN = {
 QUESTION = {
     "en": {"data": "Do I need a Korean phone number in Korea?", "airport": "How do I get from Incheon Airport to Seoul?", "maps": "Does Google Maps work in Korea?", "taxi": "Can I call a taxi in Korea without a Korean number?",
            "transit": "Can I top up T-money with a foreign card?", "ktx": "How do I book a KTX train as a foreigner?", "food-booking": "Can I book restaurants in Korea without a Korean number?",
-           "delivery": "Can I order food delivery in Korea as a tourist?", "translate": "What is the best translation app for Korea?", "shopping": "How do I get a tax refund when shopping in Korea?", "luggage": "Where can I store luggage in Seoul?", "health": "What do I do if I get sick in Korea?", "entry": "Do I need K-ETA to visit Korea?", "cash": "Can I withdraw cash in Korea with a foreign card?", "bank": "Can a foreigner open a bank account in Korea?", "transitpass": "Is the Seoul Climate Card tourist pass worth buying?", "jeju": "How do I get around Jeju as a tourist?", "dmz": "How do I book a DMZ or JSA tour in Korea?", "krpass": "Is the KR Pass (Korail pass) worth it?", "busan": "How do I get from Seoul to Busan, and what is the K-Tour Pass?", "power": "Do I need a plug adapter in Korea?", "gimpo": "How do I get from Gimpo Airport to Seoul?"},
+           "delivery": "Can I order food delivery in Korea as a tourist?", "translate": "What is the best translation app for Korea?", "shopping": "How do I get a tax refund when shopping in Korea?", "luggage": "Where can I store luggage in Seoul?", "health": "What do I do if I get sick in Korea?", "entry": "Do I need K-ETA to visit Korea?", "cash": "Can I withdraw cash in Korea with a foreign card?", "idcheck": "Can a foreigner pass Korean identity verification (본인인증)?", "bank": "Can a foreigner open a bank account in Korea?", "transitpass": "Is the Seoul Climate Card tourist pass worth buying?", "jeju": "How do I get around Jeju as a tourist?", "dmz": "How do I book a DMZ or JSA tour in Korea?", "krpass": "Is the KR Pass (Korail pass) worth it?", "busan": "How do I get from Seoul to Busan, and what is the K-Tour Pass?", "power": "Do I need a plug adapter in Korea?", "gimpo": "How do I get from Gimpo Airport to Seoul?"},
     "ja": {"data": "韓国で韓国の電話番号は必要?", "airport": "仁川空港からソウル市内への行き方は?", "maps": "韓国でGoogleマップは使える?", "taxi": "韓国の番号なしでタクシーを呼べる?",
            "transit": "T-moneyに海外カードでチャージできる?", "ktx": "外国人がKTXを予約するには?", "food-booking": "韓国の番号なしでレストランを予約できる?",
-           "delivery": "旅行者でも韓国でデリバリーを頼める?", "translate": "韓国旅行におすすめの翻訳アプリは?", "shopping": "韓国で買い物の免税(タックスリファンド)を受けるには?", "luggage": "ソウルで荷物を預けられる場所は?", "health": "韓国旅行中に体調を崩したらどうする?", "entry": "韓国旅行にK-ETAは必要?", "cash": "韓国で外国のカードで現金を下ろせる?", "bank": "外国人が韓国で銀行口座を作れる?", "transitpass": "ソウルの気候同行カード(観光客向け)は買う価値がある?", "jeju": "済州島はどうやって回る?", "dmz": "韓国のDMZやJSAツアーはどう予約する?", "krpass": "KRパス(KORAILパス)は買う価値がある?", "busan": "ソウルから釜山への行き方と、K-Tour Passとは?", "power": "韓国旅行で変換プラグは必要?", "gimpo": "金浦空港からソウル市内へはどう行く?"},
+           "delivery": "旅行者でも韓国でデリバリーを頼める?", "translate": "韓国旅行におすすめの翻訳アプリは?", "shopping": "韓国で買い物の免税(タックスリファンド)を受けるには?", "luggage": "ソウルで荷物を預けられる場所は?", "health": "韓国旅行中に体調を崩したらどうする?", "entry": "韓国旅行にK-ETAは必要?", "cash": "韓国で外国のカードで現金を下ろせる?", "idcheck": "外国人は韓国の本人認証(본인인증)を通せる?", "bank": "外国人が韓国で銀行口座を作れる?", "transitpass": "ソウルの気候同行カード(観光客向け)は買う価値がある?", "jeju": "済州島はどうやって回る?", "dmz": "韓国のDMZやJSAツアーはどう予約する?", "krpass": "KRパス(KORAILパス)は買う価値がある?", "busan": "ソウルから釜山への行き方と、K-Tour Passとは?", "power": "韓国旅行で変換プラグは必要?", "gimpo": "金浦空港からソウル市内へはどう行く?"},
     "zh-tw": {"data": "在韓國需要韓國電話號碼嗎?", "airport": "仁川機場怎麼到首爾市區?", "maps": "Google地圖在韓國能用嗎?", "taxi": "沒有韓國號碼能在韓國叫計程車嗎?",
               "transit": "T-money可以用國外信用卡儲值嗎?", "ktx": "外國人怎麼訂KTX?", "food-booking": "沒有韓國號碼能在韓國訂餐廳嗎?",
-              "delivery": "觀光客能在韓國叫外送嗎?", "translate": "去韓國用哪個翻譯App最好?", "shopping": "在韓國購物怎麼退稅?", "luggage": "在首爾哪裡可以寄放行李?", "health": "在韓國生病了怎麼辦?", "entry": "去韓國需要申請K-ETA嗎?", "cash": "在韓國能用外國卡領現金嗎?", "bank": "外國人能在韓國開銀行帳戶嗎?", "transitpass": "首爾氣候同行卡觀光客票券值得買嗎?", "jeju": "在濟州島怎麼玩比較方便?", "dmz": "怎麼預約韓國的DMZ或JSA導覽?", "krpass": "KR Pass(Korail通票)值得買嗎?", "busan": "從首爾怎麼去釜山?K-Tour Pass是什麼?", "power": "去韓國需要轉接頭嗎?", "gimpo": "從金浦機場怎麼到首爾市區?"},
+              "delivery": "觀光客能在韓國叫外送嗎?", "translate": "去韓國用哪個翻譯App最好?", "shopping": "在韓國購物怎麼退稅?", "luggage": "在首爾哪裡可以寄放行李?", "health": "在韓國生病了怎麼辦?", "entry": "去韓國需要申請K-ETA嗎?", "cash": "在韓國能用外國卡領現金嗎?", "idcheck": "外國人能通過韓國的身分認證(본인인증)嗎?", "bank": "外國人能在韓國開銀行帳戶嗎?", "transitpass": "首爾氣候同行卡觀光客票券值得買嗎?", "jeju": "在濟州島怎麼玩比較方便?", "dmz": "怎麼預約韓國的DMZ或JSA導覽?", "krpass": "KR Pass(Korail通票)值得買嗎?", "busan": "從首爾怎麼去釜山?K-Tour Pass是什麼?", "power": "去韓國需要轉接頭嗎?", "gimpo": "從金浦機場怎麼到首爾市區?"},
 }
 
 
