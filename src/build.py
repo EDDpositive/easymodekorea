@@ -569,6 +569,7 @@ RELATED = {
     "mobilearc": ["idcheck", "arclost", "residence"],
     "injury": ["wages", "health", "insurance"],
     "lost": ["transit", "taxi", "airport"],
+    "trash": ["rent", "residence", "jeonse"],
     "power": ["data", "entry", "airport"],
     "gimpo": ["transit", "taxi", "jeju", "airport"],
     "busan": ["ktx", "luggage", "cash", "krpass"],
