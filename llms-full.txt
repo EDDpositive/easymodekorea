@@ -75,6 +75,38 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## Can I drive in Korea with a foreign licence?
+URL: https://easymodekorea.com/korea-driving-foreign-licence.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+Bring an International Driving Permit from home. With it you can drive for 1 year from the day you enter Korea.
+1. Get the permit at home before you fly. Korea accepts permits under the Geneva or Vienna road traffic conventions, or a mutual recognition deal.
+2. Check your country on the foreign ministry's safe travel site, 0404.go.kr. You may drive only the vehicle types written on the permit.
+If that fails: No permit? Use trains, buses and taxis. Your home licence alone is not enough to drive.
+
+### With a Korean prepaid 010 number
+Bring an International Driving Permit from home. With it you can drive for 1 year from the day you enter Korea.
+1. Get the permit at home before you fly. Korea accepts permits under the Geneva or Vienna road traffic conventions, or a mutual recognition deal.
+2. Check your country on the foreign ministry's safe travel site, 0404.go.kr. You may drive only the vehicle types written on the permit.
+If that fails: No permit? Use trains, buses and taxis. Your home licence alone is not enough to drive.
+
+### With a Korean number in your name (ARC)
+With a residence card you can swap your foreign licence for a Korean ordinary class 2 licence at a driving licence test center.
+1. Your licence must be a full one, not temporary or learner, and taken while you lived more than 90 days in the country that issued it.
+2. Bring the licence and the papers the center asks for, such as an embassy confirmation. They check the papers first.
+3. Then take the physical check. If your country does not recognize Korean licences, you also take a written test.
+If that fails: Want a Korean licence from scratch? Registered foreigners can take the full test; people who have not registered cannot.
+
+Key facts
+- Visitors: International Driving Permit, valid 1 year from entry (checked 2026-12-18)
+- Licence exchange: a driving licence test center (Korea Road Traffic Authority) (checked 2026-12-18)
+- Home licence alone is not enough to drive (checked 2026-12-18)
+
+Sources
+- Ministry of Government Legislation, Easy Law: getting a Korean licence, test exemptions for foreign licence holders, International Driving Permits (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/47/3-1-3-17/parsed/content.view.html
+- Ministry of Government Legislation, Easy Law: driving as a foreign student, swapping a foreign licence (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/3-3-2-2/parsed/content.view.html
+
 ## What can I do about unpaid wages in Korea?
 URL: https://easymodekorea.com/korea-unpaid-wages-foreign-workers.html
 Last checked: 2026-12-18
