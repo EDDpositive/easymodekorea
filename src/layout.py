@@ -24,7 +24,7 @@ ADDR_GUIDES = {"taxi", "airport", "gimpo", "delivery", "luggage", "maps", "healt
 
 # Home page: situations a visitor is in, each linking to the guides that answer it.
 CARDS = [
-    ("landed", "entry", ["entry", "airport", "gimpo", "power", "residence", "extend", "status", "workchange", "wages", "rent", "jeonse"],
+    ("landed", "entry", ["entry", "airport", "gimpo", "power", "residence", "extend", "status", "workchange", "wages", "rent", "jeonse", "arclost"],
      {"en": ["Just landed", "Entry forms, getting from the airport into the city, plugs."]}),
     ("move", "transit", ["transit", "maps", "taxi", "ktx", "transitpass", "driving"],
      {"en": ["Getting around", "Subway and bus, maps that work, taxis, trains."]}),
@@ -100,6 +100,7 @@ AT = {
     "driving": [["time", {"en": "Visitors: International Driving Permit, valid 1 year from entry"}, "2026-12-18"], ["where", {"en": "Licence exchange: a driving licence test center (Korea Road Traffic Authority)"}, "2026-12-18"], ["note", {"en": "Home licence alone is not enough to drive"}, "2026-12-18"]],
     "rent": [["cost", {"en": "Fixed date stamp: 600 won; address report: free"}, "2026-12-18"], ["where", {"en": "The community center for the home"}, "2026-12-18"], ["note", {"en": "Do both on moving day; protection starts the next day"}, "2026-12-18"]],
     "jeonse": [["time", {"en": "Apply before half of the lease term has passed"}, "2026-12-18"], ["where", {"en": "A HUG branch or a partner bank, in person"}, "2026-12-18"], ["note", {"en": "Deposit cap: 700 million won (Seoul area), 500 million elsewhere"}, "2026-12-18"]],
+    "arclost": [["cost", {"en": "35,000 won, plus passport and 1 photo"}, "2026-12-18"], ["where", {"en": "The immigration office for your area, by booking"}, "2026-12-18"], ["time", {"en": "About 2 to 3 weeks right now"}, "2026-12-18"]],
     "extend": [["cost", {"en": "60,000 won in person, 50,000 won online (F-6: 30,000 won)"}, "2026-12-18"], ["where", {"en": "HiKorea online, or the immigration office for where you live"}, "2026-12-18"], ["note", {"en": "Apply from 4 months before your stay ends; about 10 days to process"}, "2026-12-18"]],
     "residence": [["cost", {"en": "Fee 35,000 won. Reporting a new address is free"}, "2026-12-18"], ["where", {"en": "The immigration office for where you live, within 90 days of arrival"}, "2026-12-18"], ["note", {"en": "Moved? Report the new address within 15 days"}, "2026-12-18"]],
     "insurance": [["cost", {"en": "Students (D-2) in 2026: 79,320 won a month. Others: by income and assets, at least the national average"}, "2026-12-18"], ["where", {"en": "Automatic after 6 months in Korea; workers join through their employer"}, "2026-12-18"], ["note", {"en": "Pay by the 25th for next month. Unpaid premiums stop your cover and hurt visa extensions"}, "2026-12-18"]],
@@ -125,6 +126,7 @@ COPY = {
     "driving": [["외국면허 교환발급", {"en": "Foreign licence exchange"}], ["국제운전면허증", {"en": "International Driving Permit"}], ["운전면허시험장", {"en": "Driving licence test center"}], ["적성검사", {"en": "Physical check (aptitude test)"}]],
     "rent": [["확정일자", {"en": "Fixed date stamp"}], ["체류지 변경신고", {"en": "Change of address report"}], ["등기사항증명서", {"en": "Registry certificate"}], ["보증금", {"en": "Deposit"}]],
     "jeonse": [["전세보증금반환보증", {"en": "Jeonse deposit return guarantee"}], ["주택도시보증공사(HUG)", {"en": "Housing and Urban Guarantee Corporation"}], ["전입세대확인서", {"en": "Certificate of residents at the address"}], ["선순위채권", {"en": "Earlier mortgage"}]],
+    "arclost": [["분실", {"en": "Lost"}], ["훼손", {"en": "Damaged"}], ["방문 예약", {"en": "Visit booking"}], ["천연색 사진(3.5×4.5cm)", {"en": "Color photo (3.5 x 4.5 cm)"}]],
     "extend": [["체류기간 연장허가", {"en": "Extension of sojourn period"}], ["체류지 입증서류", {"en": "Proof of address"}], ["하이코리아 전자민원", {"en": "HiKorea e-application"}], ["고용계약서", {"en": "Employment contract"}]],
     "residence": [["외국인등록", {"en": "Alien registration"}], ["체류지 변경신고", {"en": "Report of change of address"}], ["통합신청서", {"en": "Integrated application form"}], ["출입국·외국인청", {"en": "Immigration office"}]],
     "insurance": [["국민건강보험", {"en": "National Health Insurance"}], ["지역가입자", {"en": "Self-employed (local) insured"}], ["직장가입자", {"en": "Workplace insured"}], ["보험료", {"en": "Insurance premium"}]],
