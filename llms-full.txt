@@ -75,6 +75,39 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## What can I do about unpaid wages in Korea?
+URL: https://easymodekorea.com/korea-unpaid-wages-foreign-workers.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+Visitors may not work in Korea. If you did work and were not paid, you can still report it.
+1. File an unpaid wage complaint on the labor ministry's Labor Portal (labor.moel.go.kr), or at the labor office for the workplace.
+2. For advice in your language, call the foreign workers' counseling line at 1577-0071.
+If that fails: From 6 Nov 2025 the Ministry of Justice waived the duty to notify immigration for foreigners owed wages, so they need not fear removal for reporting it.
+
+### With a Korean prepaid 010 number
+Visitors may not work in Korea. If you did work and were not paid, you can still report it.
+1. File an unpaid wage complaint on the labor ministry's Labor Portal (labor.moel.go.kr), or at the labor office for the workplace.
+2. For advice in your language, call the foreign workers' counseling line at 1577-0071.
+If that fails: From 6 Nov 2025 the Ministry of Justice waived the duty to notify immigration for foreigners owed wages, so they need not fear removal for reporting it.
+
+### With a Korean number in your name (ARC)
+File a free complaint with the labor ministry first. With its confirmation you can claim up to 4 million won from the employer's guarantee insurance.
+1. File an unpaid wage complaint on the Labor Portal (labor.moel.go.kr), or at the labor office for your workplace after a short consultation.
+2. E-9 or H-2 worker? Get the labor office's confirmation of unpaid wages, then claim from Seoul Guarantee Insurance: up to 4 million won.
+3. Not covered by that insurance? Claim the unpaid wage payment from the Korea Workers' Compensation and Welfare Service.
+If that fails: Need a lawyer? The Korea Legal Aid Corporation (132) gives free help if your average pay over the last 3 months was under 4 million won.
+
+Key facts
+- Complaint: free; guarantee insurance pays up to 4 million won (checked 2026-12-18)
+- Labor Portal online, or the labor office for your workplace (checked 2026-12-18)
+- Owed wages? The duty to notify immigration is waived (since 6 Nov 2025) (checked 2026-12-18)
+
+Sources
+- Ministry of Government Legislation, Easy Law: wages, unpaid wages and severance for foreign workers (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-4-6/parsed/content.view.html
+- Ministry of Justice: no immigration notice for foreigners owed wages, from 6 Nov 2025 (Korean): https://www.moj.go.kr/bbs/moj/182/600290/artclView.do
+- Korea.kr (29 Dec 2025): labor inspectors visit detention centers for unpaid wage cases (Korean): https://www.korea.kr/news/policyNewsView.do?newsId=148957259
+
 ## How do I change workplace on an E-9 visa?
 URL: https://easymodekorea.com/korea-e9-change-workplace.html
 Last checked: 2026-12-18
