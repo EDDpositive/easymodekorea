@@ -24,7 +24,7 @@ ADDR_GUIDES = {"taxi", "airport", "gimpo", "delivery", "luggage", "maps", "healt
 
 # Home page: situations a visitor is in, each linking to the guides that answer it.
 CARDS = [
-    ("landed", "entry", ["entry", "airport", "gimpo", "power", "residence", "extend", "status", "workchange", "wages", "rent", "jeonse", "arclost", "reentry", "mobilearc", "injury"],
+    ("landed", "entry", ["entry", "airport", "gimpo", "power", "residence"],
      {"en": ["Just landed", "Entry forms, getting from the airport into the city, plugs."]}),
     ("move", "transit", ["transit", "maps", "taxi", "ktx", "transitpass", "driving"],
      {"en": ["Getting around", "Subway and bus, maps that work, taxis, trains."]}),
@@ -40,6 +40,8 @@ CARDS = [
      {"en": ["Sick or hurt", "Who to call, pharmacies, hospitals with English."]}),
     ("trips", "busan", ["busan", "jeju", "dmz", "krpass", "ktx"],
      {"en": ["Day trips", "Busan, Jeju, the DMZ, rail passes."]}),
+    ("live", "residence", ["residence", "arclost", "mobilearc", "extend", "status", "reentry", "rent", "jeonse", "workchange", "wages", "injury", "pension"],
+     {"en": ["Living in Korea", "Residence card, visa, housing deposit, work and pay."]}),
 ]
 
 D17, D20, D30 = "2026-11-17", "2026-11-20", "2026-11-30"
