@@ -24,7 +24,7 @@ ADDR_GUIDES = {"taxi", "airport", "gimpo", "delivery", "luggage", "maps", "healt
 
 # Home page: situations a visitor is in, each linking to the guides that answer it.
 CARDS = [
-    ("landed", "entry", ["entry", "airport", "gimpo", "power", "residence", "extend"],
+    ("landed", "entry", ["entry", "airport", "gimpo", "power", "residence", "extend", "status"],
      {"en": ["Just landed", "Entry forms, getting from the airport into the city, plugs."]}),
     ("move", "transit", ["transit", "maps", "taxi", "ktx", "transitpass"],
      {"en": ["Getting around", "Subway and bus, maps that work, taxis, trains."]}),
@@ -93,6 +93,7 @@ AT = {
     "health": [["where", {"en": "Call 119 (ambulance, medical advice, nearest ER). 1330 interprets."}, D20],
                ["cost", {"en": "Calling 119 is free"}, D17],
                ["note", {"en": "Pharmacies have a 약 sign"}, D17]],
+    "status": [["cost", {"en": "130,000 won in person, 114,000 won online (new card included)"}, "2026-12-18"], ["where", {"en": "HiKorea online, or the immigration office for where you live"}, "2026-12-18"], ["note", {"en": "Get permission before the new activity starts; 3 weeks to 3 months"}, "2026-12-18"]],
     "extend": [["cost", {"en": "60,000 won in person, 50,000 won online (F-6: 30,000 won)"}, "2026-12-18"], ["where", {"en": "HiKorea online, or the immigration office for where you live"}, "2026-12-18"], ["note", {"en": "Apply from 4 months before your stay ends; about 10 days to process"}, "2026-12-18"]],
     "residence": [["cost", {"en": "Fee 35,000 won. Reporting a new address is free"}, "2026-12-18"], ["where", {"en": "The immigration office for where you live, within 90 days of arrival"}, "2026-12-18"], ["note", {"en": "Moved? Report the new address within 15 days"}, "2026-12-18"]],
     "insurance": [["cost", {"en": "Students (D-2) in 2026: 79,320 won a month. Others: by income and assets, at least the national average"}, "2026-12-18"], ["where", {"en": "Automatic after 6 months in Korea; workers join through their employer"}, "2026-12-18"], ["note", {"en": "Pay by the 25th for next month. Unpaid premiums stop your cover and hurt visa extensions"}, "2026-12-18"]],
@@ -111,6 +112,7 @@ COPY = {
     "maps": [["네이버 지도", {"en": "Naver Map"}]],
     "entry": [["전자도착카드", {"en": "e-Arrival Card"}]],
     "data": [["유심", {"en": "SIM card"}], ["데이터 로밍", {"en": "Data roaming"}]],
+    "status": [["체류자격 변경허가", {"en": "Change of status of stay"}], ["체류자격", {"en": "Status of stay"}], ["외국인종합안내센터", {"en": "Immigration Contact Center"}], ["외국인등록증 재발급", {"en": "Residence card reissue"}]],
     "extend": [["체류기간 연장허가", {"en": "Extension of sojourn period"}], ["체류지 입증서류", {"en": "Proof of address"}], ["하이코리아 전자민원", {"en": "HiKorea e-application"}], ["고용계약서", {"en": "Employment contract"}]],
     "residence": [["외국인등록", {"en": "Alien registration"}], ["체류지 변경신고", {"en": "Report of change of address"}], ["통합신청서", {"en": "Integrated application form"}], ["출입국·외국인청", {"en": "Immigration office"}]],
     "insurance": [["국민건강보험", {"en": "National Health Insurance"}], ["지역가입자", {"en": "Self-employed (local) insured"}], ["직장가입자", {"en": "Workplace insured"}], ["보험료", {"en": "Insurance premium"}]],

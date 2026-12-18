@@ -75,6 +75,37 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## How do I change my visa status in Korea?
+URL: https://easymodekorea.com/korea-change-visa-status.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+Changing status is a process for registered foreigners. On a short stay, ask 1345 before you plan around it.
+1. Call the immigration contact center at 1345 and describe what you want to do in Korea.
+2. Don't start working or studying until you hold a status that allows it.
+If that fails: Many long-term statuses are given as a visa before you come, at a Korean embassy or consulate.
+
+### With a Korean prepaid 010 number
+Changing status is a process for registered foreigners. On a short stay, ask 1345 before you plan around it.
+1. Call the immigration contact center at 1345 and describe what you want to do in Korea.
+2. Don't start working or studying until you hold a status that allows it.
+If that fails: Many long-term statuses are given as a visa before you come, at a Korean embassy or consulate.
+
+### With a Korean number in your name (ARC)
+Get the change of status permit before you start the new activity. It takes 3 weeks to 3 months, so apply early.
+1. Check which status fits your new activity and which papers it needs: call 1345 or look it up on HiKorea.
+2. Apply online on HiKorea (weekdays 07:00 to 22:00) for 114,000 won, or book a visit and pay 130,000 won. Some statuses accept visits only.
+3. Have ready the application form, passport, residence card and the papers for the new status. The fee includes a new residence card.
+If that fails: Your current stay ends while you wait? Apply before it ends, and ask the office or 1345 what you may do in the meantime.
+
+Key facts
+- 130,000 won in person, 114,000 won online (new card included) (checked 2026-12-18)
+- HiKorea online, or the immigration office for where you live (checked 2026-12-18)
+- Get permission before the new activity starts; 3 weeks to 3 months (checked 2026-12-18)
+
+Sources
+- Gov24 foreigner services: change of address and change of status, fees and processing time (Korean): https://www.gov.kr/portal/foreigner/ko/m010103
+
 ## How do I extend my stay in Korea?
 URL: https://easymodekorea.com/korea-visa-extension-stay.html
 Last checked: 2026-12-18
