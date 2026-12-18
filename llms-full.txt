@@ -75,6 +75,38 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## How do I change workplace on an E-9 visa?
+URL: https://easymodekorea.com/korea-e9-change-workplace.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+This is only for workers on an E-9 visa. Visitors may not work in Korea.
+1. Want to work in Korea later? E-9 workers are chosen through the Employment Permit System in their home country.
+2. Questions about work rules: call the immigration contact center at 1345.
+If that fails: The official workers' site is eps.go.kr.
+
+### With a Korean prepaid 010 number
+This is only for workers on an E-9 visa. Visitors may not work in Korea.
+1. Want to work in Korea later? E-9 workers are chosen through the Employment Permit System in their home country.
+2. Questions about work rules: call the immigration contact center at 1345.
+If that fails: The official workers' site is eps.go.kr.
+
+### With a Korean number in your name (ARC)
+Left your job? Apply to change workplace at the job center within 1 month, and find a new one within 3 months, or you must leave Korea.
+1. Within 1 month of leaving, hand in the workplace change application at your job center.
+2. Look for work through the job center. You can move up to 3 times, and only for set reasons such as closure or unpaid wages.
+3. Once the job center approves the new job, get the workplace change permit from immigration: 99,000 won, done within 14 days, online on HiKorea or by visit.
+If that fails: Trouble at work, such as unpaid wages or violence? HRD Korea's support line 1577-0071 is free and can help settle it.
+
+Key facts
+- Job center: free; immigration permit: 99,000 won (checked 2026-12-18)
+- Your job center first, then immigration or HiKorea (checked 2026-12-18)
+- Apply within 1 month of leaving; find work within 3 months (checked 2026-12-18)
+
+Sources
+- Gov24 foreigner services: Employment Permit System and E-9 workplace change permit (Korean): https://www.gov.kr/portal/foreigner/ko/m020101
+- Gov24 foreigner services: employment and stay support from HRD Korea, 1577-0071 (Korean): https://www.gov.kr/portal/foreigner/ko/m020201
+
 ## Can I get my Korean pension back when I leave?
 URL: https://easymodekorea.com/korea-national-pension-refund-leaving.html
 Last checked: 2026-12-18
