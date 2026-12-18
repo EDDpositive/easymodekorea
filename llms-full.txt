@@ -75,6 +75,28 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## How do I join KIIP Korean classes?
+URL: https://easymodekorea.com/korea-kiip-immigration-integration-program.html
+Last checked: 2026-12-18
+
+### All visitors
+Join Socinet, get placed at a level (start at level 0, or take the 38,000 won level test), then sign up for a class during the application period.
+1. Sign up on Socinet (socinet.go.kr) and apply for the program. It is for legal residents with a residence card or residence report card, and people within 3 years of getting Korean nationality.
+2. Pick how you are placed: start at level 0 with no test, or take the level test through kiiptest.org (fee 38,000 won).
+3. Sign up for a class at your level on Socinet. You can apply only during the class application period.
+If that fails: Questions about the program: Immigration Contact Center 1345.
+
+Key facts
+- Apply on Socinet (socinet.go.kr) (checked 2026-12-18)
+- Level test 38,000 won, or start at level 0 with no test (checked 2026-12-18)
+- For residence card holders and new citizens (checked 2026-12-18)
+
+Sources
+- Korea Immigration Service: Korea Immigration and Integration Program, who can join, courses, how to apply (Korean): https://www.immigration.go.kr/immigration/1571/subview.do
+- Ministry of Justice: KIIP, level test through kiiptest.org and its 38,000 won fee (Korean): https://www.moj.go.kr/moj/369/subview.do
+- Seoul Metropolitan Government: Guidebook for Living in Seoul 2026, KIIP course hours (PDF, page 9): https://english.seoul.go.kr/wp-content/uploads/2026/05/2026-Living-in-Seoul.pdf#page=9
+- Ministry of Government Legislation, Easy Law: international students, part-time work, citing the immigration manual of June 2026 (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/3-6-1-3/parsed/content.view.html
+
 ## Can I work part-time on a student visa?
 URL: https://easymodekorea.com/korea-student-part-time-work-d2.html
 Last checked: 2026-12-18
