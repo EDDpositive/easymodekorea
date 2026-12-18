@@ -727,6 +727,7 @@ VI = {
 "Traffic accident": "Tai nạn giao thông",
 "I had a car accident in Korea. What do I do?": "Bị tai nạn xe ở Hàn Quốc thì làm gì?",
 "There has been a traffic accident. Please call the police.": "Có tai nạn giao thông. Làm ơn gọi cảnh sát.",
+"Furniture and big appliances are bulky waste: report it on your district office website or at the community center, pay the fee and stick the receipt on the item. Big appliances can be picked up free if you book with the Home Appliances Disposal Center, 1599-0903.": "Đồ nội thất và đồ điện lớn là rác cồng kềnh: khai báo trên trang web của quận hoặc tại trung tâm phường, trả phí và dán biên nhận lên đồ. Đồ điện có thể được thu gom miễn phí nếu đặt lịch với Trung tâm thu gom đồ điện gia dụng, 1599-0903.",
 "Power plugs and voltage": "Ổ cắm và điện áp",
 "Korea plug and voltage: do you need an adapter? (2026)": "Ổ cắm và điện áp ở Hàn Quốc: có cần đầu chuyển không? Loại C và F, 220V (2026)",
 "Korea uses two-round-pin sockets at 220 volts. Most phone and laptop chargers need only a plug adapter, but check the label first.": "Hàn Quốc dùng ổ cắm hai chân tròn, điện áp 220 volt. Sạc điện thoại và laptop thường chỉ cần đầu chuyển phích cắm, nhưng hãy xem nhãn trước.",
