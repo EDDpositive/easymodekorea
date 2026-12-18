@@ -554,6 +554,7 @@ RELATED = {
     "cash": ["transit", "shopping", "entry"],
     "bank": ["data", "cash", "entry"],
     "idcheck": ["data", "bank", "delivery"],
+    "insurance": ["health", "bank", "idcheck"],
     "power": ["data", "entry", "airport"],
     "gimpo": ["transit", "taxi", "jeju", "airport"],
     "busan": ["ktx", "luggage", "cash", "krpass"],
