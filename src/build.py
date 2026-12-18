@@ -642,7 +642,7 @@ def build_topic(lang, t):
   {EN.entry_links(B, lang) if t['id'] == 'entry' else ''}
   {deep}
   <p class="fb-line"><button type="button" class="linkbtn" data-feedback="{t['id']}">💬 {e(FEEDBACK[lang]['open'])}</button></p>
-  <details class="more"><summary>{e(S['details'])}</summary><div class="in notes"><p>{e(t['intro'])}</p><ul><li>{e(U['checked'])} {e(CHECKED[lang])}</li>{notes}{srcs}</ul></div></details>
+  <details class="more"><summary>{e(S['details'])}</summary><div class="in notes"><p>{e(t['intro'])}</p><ul><li>{e(U['checked'])} {e(fmt_date(max(stamp_date, CHECKED_ISO), lang))}</li>{notes}{srcs}</ul></div></details>
   </main>
   {ready_cta(lang)}
   <section class="related"><h2>{e(x['related'])}</h2><ul class="glist">{related}</ul></section>

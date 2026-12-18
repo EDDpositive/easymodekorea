@@ -408,13 +408,13 @@ VI = {
 "Where a full check is required, use passport verification if the service offers it, or the visitor route in our guides.": "Khi bắt buộc xác minh đầy đủ, dùng xác minh bằng hộ chiếu nếu có, hoặc cách cho du khách trong hướng dẫn của chúng tôi.",
 "Staying long term? Once you get your residence card, take it to a carrier store and get a line in your name on the card. Then PASS works.": "Ở lâu dài? Khi có thẻ cư trú, mang đến cửa hàng nhà mạng để làm số đứng tên bạn theo thẻ. Sau đó PASS dùng được.",
 "With a line opened on your residence card, PASS identity checks (본인인증) work like they do for Koreans.": "Với số mở bằng thẻ cư trú, xác minh danh tính PASS (본인인증) dùng được như người Hàn.",
-"Open a line at a carrier store with your ARC. At KT you need at least 90 days left on your visa, and each person may have one prepaid and one postpaid line. A postpaid plan is paid from a Korean bank account or card.": "Mở số ở cửa hàng nhà mạng bằng thẻ cư trú. Ở KT, visa phải còn ít nhất 90 ngày, mỗi người được một số trả trước và một số trả sau. Gói trả sau thanh toán qua tài khoản hoặc thẻ ngân hàng Hàn Quốc.",
+"Open a line at a carrier store with your ARC. KT's own page asks for at least 90 days left on your visa and allows one prepaid and one postpaid line per person. A postpaid plan is paid from a Korean bank account or card.": "Mở số ở cửa hàng nhà mạng bằng thẻ cư trú. Trang của KT yêu cầu visa còn ít nhất 90 ngày và cho mỗi người một số trả trước và một số trả sau. Gói trả sau thanh toán qua tài khoản hoặc thẻ ngân hàng Hàn Quốc.",
 "Install your carrier's PASS app and sign up with that number. PASS is open to foreigners aged 14 and over who can pass the phone identity check.": "Cài ứng dụng PASS của nhà mạng và đăng ký bằng số đó. Người nước ngoài từ 14 tuổi trở lên qua được xác minh qua điện thoại đều dùng được PASS.",
 "When an app asks for 본인인증, choose your carrier, then confirm in PASS or with the SMS code.": "Khi ứng dụng yêu cầu 본인인증, chọn nhà mạng của bạn rồi xác nhận trong PASS hoặc bằng mã SMS.",
 "Still failing? Ask your carrier to confirm the line is registered to your ARC, with your name exactly as on the card.": "Vẫn lỗi? Nhờ nhà mạng kiểm tra số đã đăng ký theo thẻ cư trú, và tên đúng y như trên thẻ.",
 "The PASS help page says foreigners in Korea can use PASS if they can pass the phone identity check and sign up in the app.": "Trang hỗ trợ PASS ghi rằng người nước ngoài ở Hàn dùng được PASS nếu qua được xác minh qua điện thoại và đăng ký trong ứng dụng.",
-"Opening a phone now includes a face check against your ID: piloted from 23 Dec 2025 and made standard from 23 Mar 2026 for Korean ID cards and driver's licenses, with the residence card to be added later in 2026.": "Mở số điện thoại giờ có bước so khuôn mặt với giấy tờ: thử từ 23/12/2025, chính thức từ 23/3/2026 với CMND Hàn và bằng lái, thẻ cư trú sẽ được thêm vào cuối năm 2026.",
-"Press reports (Dec 2026): since August 2026 foreigners are held to one line per person, ID checks with the residence card are being added this month, and passports follow in 2027. Ask the store for the current rules.": "Theo báo chí (tháng 12/2026): từ tháng 8/2026 người nước ngoài theo nguyên tắc mỗi người một số, kiểm tra bằng thẻ cư trú được thêm trong tháng này, hộ chiếu vào năm 2027. Hãy hỏi cửa hàng quy định mới nhất.",
+"Opening a phone now includes a face check against your ID. It was piloted from 23 Dec 2025 and phased in from 6 Jul 2026, starting with Korean ID cards and driver's licenses. The government plans to add other IDs, including the residence card.": "Mở số điện thoại giờ có bước so khuôn mặt với giấy tờ. Thử từ 23/12/2025 và áp dụng từng bước từ 6/7/2026, bắt đầu với CMND Hàn và bằng lái. Chính phủ dự định mở rộng sang các giấy tờ khác, gồm thẻ cư trú.",
+"On 30 Jun 2026 the government said it will tighten line rules for foreigners around a one-line-per-person principle and improve ID checks with the Ministry of Justice. A store may allow fewer lines than the KT page above, so ask before you sign up.": "Ngày 30/6/2026, chính phủ cho biết sẽ siết điều kiện mở số cho người nước ngoài theo nguyên tắc mỗi người một số, và cùng Bộ Tư pháp tăng kiểm tra giấy tờ. Cửa hàng có thể cho ít số hơn trang KT ở trên, nên hãy hỏi trước khi đăng ký.",
 "The mobile residence card has been issued since 10 Jan 2025 to registered foreigners. Where it can replace the plastic card depends on the service.": "Thẻ cư trú di động được cấp cho người nước ngoài đã đăng ký từ 10/1/2025. Có thay được thẻ nhựa hay không tùy từng dịch vụ.",
 "ID check (PASS)": "Xác minh danh tính",
 "Can a foreigner pass Korean identity verification (본인인증)?": "Người nước ngoài có qua được xác minh danh tính Hàn Quốc (본인인증) không?",
@@ -546,7 +546,8 @@ for _m in sorted(_missing): print("vi: missing translation:", _m[:90], file=sys.
 L = tr(copy.deepcopy(data.LANGS["en"]))
 L.update({"html_lang": "vi", "dir": "vi/", "name": "Tiếng Việt"})
 data.LANGS["vi"] = L
-data.CHECKED["vi"] = "17/11/2026"
+y, m, d = data.CHECKED_ISO.split("-")
+data.CHECKED["vi"] = f"{int(d)}/{int(m)}/{y}"
 for name in ("X", "SHORT", "UX", "PLAN", "QUESTION", "HELP", "FEEDBACK"):
     getattr(x, name)["vi"] = tr(getattr(x, name)["en"])
 for lst in x.PHRASES.values():

@@ -77,7 +77,7 @@ Sources
 
 ## Can a foreigner pass Korean identity verification (본인인증)?
 URL: https://easymodekorea.com/korea-identity-verification-pass.html
-Last checked: 2026-12-17
+Last checked: 2026-12-18
 
 ### With a home number or data-only eSIM
 Without a Korean number and a residence card, Korean identity checks (본인인증) will not work.
@@ -93,7 +93,7 @@ If that fails: Staying long term? Once you get your residence card, take it to a
 
 ### With a Korean number in your name (ARC)
 With a line opened on your residence card, PASS identity checks (본인인증) work like they do for Koreans.
-1. Open a line at a carrier store with your ARC. At KT you need at least 90 days left on your visa, and each person may have one prepaid and one postpaid line. A postpaid plan is paid from a Korean bank account or card.
+1. Open a line at a carrier store with your ARC. KT's own page asks for at least 90 days left on your visa and allows one prepaid and one postpaid line per person. A postpaid plan is paid from a Korean bank account or card.
 2. Install your carrier's PASS app and sign up with that number. PASS is open to foreigners aged 14 and over who can pass the phone identity check.
 3. When an app asks for 본인인증, choose your carrier, then confirm in PASS or with the SMS code.
 If that fails: Still failing? Ask your carrier to confirm the line is registered to your ARC, with your name exactly as on the card.
@@ -101,7 +101,7 @@ If that fails: Still failing? Ask your carrier to confirm the line is registered
 Key facts
 - PASS needs a phone line in your own name, opened with a residence card (checked 2026-12-17)
 - A carrier store with your ARC. KT also sells prepaid lines on a passport (checked 2026-12-17)
-- KT: at least 90 days left on your visa; one prepaid and one postpaid line per person (checked 2026-12-17)
+- KT page: at least 90 days left on your visa; one prepaid and one postpaid line per person. Stores may allow fewer (checked 2026-12-18)
 
 Sources
 - KT Global Shop: what you need to sign up (prepaid on a passport, postpaid with an ARC): https://globalshop.kt.com/support/supportNeed.do
@@ -109,7 +109,7 @@ Sources
 - Alchera: why a Korean SIM alone fails identity checks: https://www.alchera.ai/resource/blog/ekyc-short-term-resident-foreigner-passport-authentication
 - NAVER: passport verification for visitors: https://www.navercorp.com/media/pressReleasesDetail?seq=10034359
 - Ministry of Science and ICT: face check when opening a phone, standard from 23 Mar 2026 (19 Dec 2025, Korean): https://www.korea.kr/news/policyNewsView.do?newsId=148956798
-- ZDNet Korea: one line per foreigner since Aug 2026, ID checks for residence cards and passports (1 Dec 2026, Korean): https://zdnet.co.kr/view/?no=20261201112728
+- Ministry of Science and ICT: face check phased in from 6 Jul 2026; stricter line rules for foreigners (30 Jun 2026, Korean): https://www.korea.kr/news/policyNewsView.do?newsId=148967396
 - Ministry of Justice: mobile residence card issued from 10 Jan 2025 (Korean): https://www.moj.go.kr/bbs/moj/182/590997/artclView.do
 
 ## How do I get from Incheon Airport to Seoul?
