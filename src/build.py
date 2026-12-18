@@ -572,6 +572,7 @@ RELATED = {
     "trash": ["rent", "residence", "jeonse"],
     "parttime": ["workchange", "wages", "injury"],
     "kiip": ["residence", "extend", "parttime"],
+    "accident": ["driving", "health", "injury"],
     "power": ["data", "entry", "airport"],
     "gimpo": ["transit", "taxi", "jeju", "airport"],
     "busan": ["ktx", "luggage", "cash", "krpass"],
