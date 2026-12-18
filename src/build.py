@@ -558,6 +558,7 @@ RELATED = {
     "residence": ["idcheck", "bank", "insurance"],
     "extend": ["residence", "insurance", "entry"],
     "status": ["extend", "residence", "insurance"],
+    "pension": ["bank", "insurance", "airport"],
     "power": ["data", "entry", "airport"],
     "gimpo": ["transit", "taxi", "jeju", "airport"],
     "busan": ["ktx", "luggage", "cash", "krpass"],
