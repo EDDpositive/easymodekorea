@@ -75,6 +75,39 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## How do I put my residence card on my phone in Korea?
+URL: https://easymodekorea.com/korea-mobile-residence-card.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+The mobile card is only for registered foreigners who hold a residence card.
+1. As a visitor, your passport is your ID: keep it with you.
+2. Questions about registration: call the immigration contact center at 1345.
+If that fails: Staying longer than 90 days? Register first; see the residence card guide.
+
+### With a Korean prepaid 010 number
+The mobile card is only for registered foreigners who hold a residence card.
+1. As a visitor, your passport is your ID: keep it with you.
+2. Questions about registration: call the immigration contact center at 1345.
+If that fails: Staying longer than 90 days? Register first; see the residence card guide.
+
+### With a Korean number in your name (ARC)
+Install the Mobile ID app and issue the card with your IC residence card, or with a QR code shown at the immigration office. You need a smartphone in your own name.
+1. Install the Ministry of the Interior and Safety's Mobile ID app (모바일 신분증).
+2. IC card way: hold your residence card with a chip to the phone in the app. If you change phones or delete the app, you can issue it again without visiting an office.
+3. QR way: at the immigration office, scan the QR code they show with the app. With this way, a new phone or a deleted app means another visit.
+If that fails: Your card has no chip? Cards with a chip have been issued since 1 January 2025. Asking for one before your card needs replacing costs 35,000 won.
+
+Key facts
+- The Mobile ID app (Ministry of the Interior and Safety) (checked 2026-12-18)
+- Phone in your own name; age 14 and over (checked 2026-12-18)
+- Available since 10 January 2025 (checked 2026-12-18)
+
+Sources
+- Korea.kr policy briefing (interior and justice ministries, 9 Jan 2025): mobile residence card, who can get it and how (Korean): https://www.korea.kr/news/policyNewsView.do?newsId=148938418
+- Ministry of Justice: mobile residence card issued from 10 Jan 2025 (Korean): https://www.moj.go.kr/bbs/moj/182/590997/artclView.do
+- Ministry of Justice: residence card fee rises to 35,000 won from 1 January 2025 (Korean): https://www.moj.go.kr/bbs/moj/184/590301/artclView.do
+
 ## Do I need a re-entry permit to leave Korea and come back?
 URL: https://easymodekorea.com/korea-re-entry-permit-exemption.html
 Last checked: 2026-12-18
