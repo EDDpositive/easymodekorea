@@ -561,6 +561,7 @@ RELATED = {
     "pension": ["bank", "insurance", "airport"],
     "workchange": ["status", "pension", "residence"],
     "wages": ["workchange", "pension", "bank"],
+    "driving": ["jeju", "residence", "transit"],
     "power": ["data", "entry", "airport"],
     "gimpo": ["transit", "taxi", "jeju", "airport"],
     "busan": ["ktx", "luggage", "cash", "krpass"],
