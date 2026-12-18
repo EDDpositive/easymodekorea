@@ -24,7 +24,7 @@ ADDR_GUIDES = {"taxi", "airport", "gimpo", "delivery", "luggage", "maps", "healt
 
 # Home page: situations a visitor is in, each linking to the guides that answer it.
 CARDS = [
-    ("landed", "entry", ["entry", "airport", "gimpo", "power", "residence", "extend", "status", "workchange", "wages", "rent", "jeonse", "arclost", "reentry", "mobilearc"],
+    ("landed", "entry", ["entry", "airport", "gimpo", "power", "residence", "extend", "status", "workchange", "wages", "rent", "jeonse", "arclost", "reentry", "mobilearc", "injury"],
      {"en": ["Just landed", "Entry forms, getting from the airport into the city, plugs."]}),
     ("move", "transit", ["transit", "maps", "taxi", "ktx", "transitpass", "driving"],
      {"en": ["Getting around", "Subway and bus, maps that work, taxis, trains."]}),
@@ -103,6 +103,7 @@ AT = {
     "arclost": [["cost", {"en": "35,000 won, plus passport and 1 photo"}, "2026-12-18"], ["where", {"en": "The immigration office for your area, by booking"}, "2026-12-18"], ["time", {"en": "About 2 to 3 weeks right now"}, "2026-12-18"]],
     "reentry": [["time", {"en": "Back within 1 year of leaving: no permit (F-5: 2 years)"}, "2026-12-18"], ["where", {"en": "Longer away: permit on HiKorea or at the office, before you leave"}, "2026-12-18"], ["note", {"en": "Not back in time: your registration can be cancelled"}, "2026-12-18"]],
     "mobilearc": [["where", {"en": "The Mobile ID app (Ministry of the Interior and Safety)"}, "2026-12-18"], ["note", {"en": "Phone in your own name; age 14 and over"}, "2026-12-18"], ["time", {"en": "Available since 10 January 2025"}, "2026-12-18"]],
+    "injury": [["where", {"en": "KCOMWEL branch for your workplace's area, or online"}, "2026-12-18"], ["time", {"en": "Decision within 7 days of applying"}, "2026-12-18"], ["note", {"en": "Claim within 3 years; quitting doesn't end your right"}, "2026-12-18"]],
     "extend": [["cost", {"en": "60,000 won in person, 50,000 won online (F-6: 30,000 won)"}, "2026-12-18"], ["where", {"en": "HiKorea online, or the immigration office for where you live"}, "2026-12-18"], ["note", {"en": "Apply from 4 months before your stay ends; about 10 days to process"}, "2026-12-18"]],
     "residence": [["cost", {"en": "Fee 35,000 won. Reporting a new address is free"}, "2026-12-18"], ["where", {"en": "The immigration office for where you live, within 90 days of arrival"}, "2026-12-18"], ["note", {"en": "Moved? Report the new address within 15 days"}, "2026-12-18"]],
     "insurance": [["cost", {"en": "Students (D-2) in 2026: 79,320 won a month. Others: by income and assets, at least the national average"}, "2026-12-18"], ["where", {"en": "Automatic after 6 months in Korea; workers join through their employer"}, "2026-12-18"], ["note", {"en": "Pay by the 25th for next month. Unpaid premiums stop your cover and hurt visa extensions"}, "2026-12-18"]],
@@ -131,6 +132,7 @@ COPY = {
     "arclost": [["분실", {"en": "Lost"}], ["훼손", {"en": "Damaged"}], ["방문 예약", {"en": "Visit booking"}], ["천연색 사진(3.5×4.5cm)", {"en": "Color photo (3.5 x 4.5 cm)"}]],
     "reentry": [["재입국허가", {"en": "Re-entry permit"}], ["재입국허가 면제", {"en": "Re-entry permit exemption"}], ["잔여 체류기간", {"en": "Remaining period of stay"}], ["외국인등록 말소", {"en": "Cancellation of foreigner registration"}]],
     "mobilearc": [["모바일 외국인등록증", {"en": "Mobile residence card"}], ["모바일 신분증 앱", {"en": "Mobile ID app"}], ["IC 외국인등록증", {"en": "Residence card with an IC chip"}], ["본인 명의 스마트폰", {"en": "Smartphone in your own name"}]],
+    "injury": [["산재보험", {"en": "Industrial accident insurance"}], ["근로복지공단", {"en": "Korea Workers' Compensation and Welfare Service"}], ["요양급여신청서", {"en": "Medical care benefit application"}], ["초진소견서", {"en": "First-visit medical opinion"}]],
     "extend": [["체류기간 연장허가", {"en": "Extension of sojourn period"}], ["체류지 입증서류", {"en": "Proof of address"}], ["하이코리아 전자민원", {"en": "HiKorea e-application"}], ["고용계약서", {"en": "Employment contract"}]],
     "residence": [["외국인등록", {"en": "Alien registration"}], ["체류지 변경신고", {"en": "Report of change of address"}], ["통합신청서", {"en": "Integrated application form"}], ["출입국·외국인청", {"en": "Immigration office"}]],
     "insurance": [["국민건강보험", {"en": "National Health Insurance"}], ["지역가입자", {"en": "Self-employed (local) insured"}], ["직장가입자", {"en": "Workplace insured"}], ["보험료", {"en": "Insurance premium"}]],
