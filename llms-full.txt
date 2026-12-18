@@ -75,6 +75,39 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## I got hurt at work in Korea. What do I do?
+URL: https://easymodekorea.com/korea-work-injury-insurance-foreign-workers.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+This insurance covers injuries at work, not on a trip.
+1. Hurt or sick on your trip? In an emergency call 119; see the pharmacy and hospital guide for the rest.
+2. Travel questions in your language: call the travel helpline 1330.
+If that fails: Working in Korea? You need a status that allows work; the residence card guide explains registering.
+
+### With a Korean prepaid 010 number
+This insurance covers injuries at work, not on a trip.
+1. Hurt or sick on your trip? In an emergency call 119; see the pharmacy and hospital guide for the rest.
+2. Travel questions in your language: call the travel helpline 1330.
+If that fails: Working in Korea? You need a status that allows work; the residence card guide explains registering.
+
+### With a Korean number in your name (ARC)
+Hurt at work? Apply to KCOMWEL for treatment benefits. The labor ministry says this insurance does not treat workers differently by nationality or legal stay.
+1. Get treated, and have the doctor write the first-visit medical opinion on the application. A hospital designated for this insurance can file it for you with your consent.
+2. Send the application to the KCOMWEL branch for your workplace's area, or online on its Total Service site. If your employer won't sign, attach a short note saying so and send it anyway.
+3. KCOMWEL decides within 7 days, not counting time for investigations. Until then you can be treated under health insurance and claim back your share later.
+If that fails: Claim within 3 years from the day after treatment. Your right to benefits does not end if you leave the job.
+
+Key facts
+- KCOMWEL branch for your workplace's area, or online (checked 2026-12-18)
+- Decision within 7 days of applying (checked 2026-12-18)
+- Claim within 3 years; quitting doesn't end your right (checked 2026-12-18)
+
+Sources
+- Ministry of Government Legislation, Easy Law: applying for industrial accident medical care benefits (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/575/2-2-2-1/parsed/content.view.html
+- Ministry of Government Legislation, Easy Law: social insurance for E-9 and H-2 workers (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-2-2/parsed/content.view.html
+- Ministry of Employment and Labor explanation (12 Oct 2022): industrial accident insurance for foreign workers (Korean): https://www.moel.go.kr/news/enews/explain/enewsView.do?news_seq=14067
+
 ## How do I put my residence card on my phone in Korea?
 URL: https://easymodekorea.com/korea-mobile-residence-card.html
 Last checked: 2026-12-18
