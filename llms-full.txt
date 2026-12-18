@@ -75,6 +75,40 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## Do foreigners have to join Korea's national health insurance?
+URL: https://easymodekorea.com/korea-health-insurance-foreigner.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+Visitors can't join Korea's national health insurance. Bring travel insurance that covers medical costs.
+1. Buy travel insurance with medical cover before you fly.
+2. If you see a doctor, pay at the hospital, then ask for a receipt and a medical certificate in English for your insurer.
+If that fails: No insurance? You pay the full bill yourself. In an emergency, call 119 anyway.
+
+### With a Korean prepaid 010 number
+Visitors can't join Korea's national health insurance. Bring travel insurance that covers medical costs.
+1. Buy travel insurance with medical cover before you fly.
+2. If you see a doctor, pay at the hospital, then ask for a receipt and a medical certificate in English for your insurer.
+If that fails: No insurance? You pay the full bill yourself. In an emergency, call 119 anyway.
+
+### With a Korean number in your name (ARC)
+Living here 6 months or more? You are enrolled automatically, and paying the monthly premium is up to you.
+1. Working for a company? You join through your employer's workplace insurance, and the premium comes out of your pay.
+2. Otherwise NHIS enrolls you after 6 months in Korea, with no form to file. E-9, F-5 and F-6 visas are enrolled from the day you arrive, students on D-2 from entry, and D-4 language students after 6 months.
+3. Pay next month's premium by the 25th of each month: automatic transfer, virtual account, bank or convenience store. Keep your address on your ARC up to date so the bill reaches you.
+If that fails: Missed a payment? Insurance stops covering you from the 1st of the next month until you pay, and a visa extension can get harder. Call NHIS at 1577-1000.
+
+Key facts
+- Students (D-2) in 2026: 79,320 won a month. Others: by income and assets, at least the national average (checked 2026-12-18)
+- Automatic after 6 months in Korea; workers join through their employer (checked 2026-12-18)
+- Pay by the 25th for next month. Unpaid premiums stop your cover and hurt visa extensions (checked 2026-12-18)
+
+Sources
+- NHIS policy center: health insurance for foreigners, payment and unpaid premiums: https://www.nhis.or.kr/nhis/policy/wbhada02410m01.do
+- NHIS: guidance for foreigners (English): https://www.nhis.or.kr/english/wbheaa02900m01.do
+- NHIS: guidance for foreigners (Chinese), student premium cut: https://www.nhis.or.kr/nhis/policy/wbhada02420m01.do
+- Sungshin Women's University: 2026 health insurance premium for international students: https://www.sungshin.ac.kr/bbs/main_eng/4941/152421/artclView.do
+
 ## Can a foreigner pass Korean identity verification (본인인증)?
 URL: https://easymodekorea.com/korea-identity-verification-pass.html
 Last checked: 2026-12-18
