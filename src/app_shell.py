@@ -378,6 +378,7 @@ JUMP = {
     "shop": {"en": "Shopping", "ja": "買い物", "zh-tw": "購物", "zh-cn": "购物", "vi": "Mua sắm"},
     "sick": {"en": "Sick", "ja": "病気", "zh-tw": "生病", "zh-cn": "生病", "vi": "Ốm đau"},
     "trips": {"en": "Trips", "ja": "遠出", "zh-tw": "遠行", "zh-cn": "远行", "vi": "Đi xa"},
+    "live": {"en": "Living", "ja": "暮らし", "zh-tw": "生活", "zh-cn": "生活", "vi": "Sinh sống"},
 }
 
 # Strings the shared script needs on every page (the rest are only used at build time).

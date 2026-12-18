@@ -35,6 +35,7 @@ CARD_TX = {
     "eat": {"ja": ["食事", "飲食店の予約と順番待ち、デリバリー。"], "zh-tw": ["吃飯", "餐廳訂位和候位、叫外送。"], "vi": ["Ăn uống", "Đặt bàn và xếp hàng chờ, gọi đồ ăn."]},
     "shop": {"ja": ["買い物と免税", "レジでの免税、荷物の預け・配送。"], "zh-tw": ["購物與退稅", "結帳時退稅、寄放或寄送行李。"], "vi": ["Mua sắm và hoàn thuế", "Miễn thuế tại quầy, gửi hoặc chuyển hành lý."]},
     "sick": {"ja": ["病気・けが", "連絡先、薬局、英語が通じる病院。"], "zh-tw": ["生病或受傷", "該打哪支電話、藥局、有外語服務的醫院。"], "vi": ["Ốm hoặc bị thương", "Gọi số nào, hiệu thuốc, bệnh viện nói tiếng Anh."]},
+    "live": {"ja": ["韓国で暮らす", "外国人登録証、ビザ、住まいの保証金、仕事と給料。"], "zh-tw": ["在韓國生活", "外國人登錄證、簽證、租屋押金、工作與薪資。"], "vi": ["Sống ở Hàn Quốc", "Thẻ cư trú, thị thực, tiền cọc nhà, việc làm và lương."]},
     "trips": {"ja": ["日帰り・遠出", "釜山、済州、DMZ、鉄道パス。"], "zh-tw": ["一日遊與遠行", "釜山、濟州、DMZ、鐵路通票。"], "vi": ["Đi chơi xa", "Busan, Jeju, DMZ, thẻ đi tàu."]},
 }
 for cid, _, _, m in CARDS: m.update(CARD_TX[cid])
