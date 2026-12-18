@@ -11,6 +11,7 @@
 ## Guides (answer for a visitor with no Korean number)
 - [Do I need a Korean phone number in Korea?](https://easymodekorea.com/mobile-data-sim.html): Data works anywhere. Apps that send a Korean SMS code will not reach you. (checked 2026-11-17)
 - [Can a foreigner open a bank account in Korea?](https://easymodekorea.com/korea-bank-account-foreigner.html): A Korean bank account is not open to short-trip visitors. Pay with a foreign card and use Global ATMs for cash. (checked 2026-12-17)
+- [How do I get a residence card (ARC) in Korea?](https://easymodekorea.com/korea-residence-card-arc-registration.html): Staying 90 days or less? You don't register. Your passport is your ID. (checked 2026-12-18)
 - [Do foreigners have to join Korea's national health insurance?](https://easymodekorea.com/korea-health-insurance-foreigner.html): Visitors can't join Korea's national health insurance. Bring travel insurance that covers medical costs. (checked 2026-12-18)
 - [Can a foreigner pass Korean identity verification (본인인증)?](https://easymodekorea.com/korea-identity-verification-pass.html): Without a Korean number and a residence card, Korean identity checks (본인인증) will not work. (checked 2026-12-18)
 - [How do I get from Incheon Airport to Seoul?](https://easymodekorea.com/incheon-airport-to-seoul.html): Every option works for visitors. The AREX train is the simplest. (checked 2026-12-11)
