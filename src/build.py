@@ -562,6 +562,7 @@ RELATED = {
     "workchange": ["status", "pension", "residence"],
     "wages": ["workchange", "pension", "bank"],
     "driving": ["jeju", "residence", "transit"],
+    "rent": ["residence", "bank", "idcheck"],
     "power": ["data", "entry", "airport"],
     "gimpo": ["transit", "taxi", "jeju", "airport"],
     "busan": ["ktx", "luggage", "cash", "krpass"],
@@ -1047,7 +1048,7 @@ READY_NC = {
 
 
 # Guides only for people with a residence card: a visitor's ready result skips them.
-ARC_ONLY = {"residence", "extend", "status", "pension", "workchange", "wages"}
+ARC_ONLY = {"residence", "extend", "status", "pension", "workchange", "wages", "rent"}
 
 
 def ready_data(lang):

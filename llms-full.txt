@@ -75,6 +75,39 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## How do I protect my rental deposit in Korea?
+URL: https://easymodekorea.com/korea-rental-deposit-protection-foreigner.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+Deposit protection works through the address report that registered foreigners make. Without a residence card you cannot make it.
+1. Staying longer than 90 days? Register as a foreigner first; then the steps for residents apply.
+2. Short stays such as guesthouses and monthly rentals are outside this guide.
+If that fails: Questions about registering: call the immigration contact center at 1345.
+
+### With a Korean prepaid 010 number
+Deposit protection works through the address report that registered foreigners make. Without a residence card you cannot make it.
+1. Staying longer than 90 days? Register as a foreigner first; then the steps for residents apply.
+2. Short stays such as guesthouses and monthly rentals are outside this guide.
+If that fails: Questions about registering: call the immigration contact center at 1345.
+
+### With a Korean number in your name (ARC)
+On moving day, report your new address and get a fixed date stamp on the lease. Your protection starts at midnight after the report.
+1. Before you report, get the building's registry certificate and copy the exact lot, building and unit number. A wrong or missing unit number can void the protection.
+2. Move in and report the change of address with your residence card at the community center or online. It counts as the move-in report Koreans make.
+3. At the community center for the home, show the original lease and your residence card to get a fixed date stamp: 600 won.
+If that fails: Moving out for a while? If you move your address elsewhere, the protection ends, and a new report starts it again only from that day.
+
+Key facts
+- Fixed date stamp: 600 won; address report: free (checked 2026-12-18)
+- The community center for the home (checked 2026-12-18)
+- Do both on moving day; protection starts the next day (checked 2026-12-18)
+
+Sources
+- Land and justice ministries: Housing Lease Protection Act guide (2020), foreign tenants (Korean PDF): https://www.gg.go.kr/uploads/CONTENTS/site/gg/%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95%20%ED%95%B4%EC%84%A4%EC%A7%91%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80-%EB%B2%95%EB%AC%B4%EB%B6%80%29.pdf
+- Ministry of Government Legislation, Easy Law: move-in report and fixed date stamp, 600 won (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/666/4-1-1-18/parsed/content.view.html
+- Ministry of Government Legislation, Easy Law: when a tenant can claim the lease and be repaid first (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/629/2-3-1-12/parsed/content.view.html
+
 ## Can I drive in Korea with a foreign licence?
 URL: https://easymodekorea.com/korea-driving-foreign-licence.html
 Last checked: 2026-12-18
