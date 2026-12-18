@@ -75,6 +75,38 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## Do I need a re-entry permit to leave Korea and come back?
+URL: https://easymodekorea.com/korea-re-entry-permit-exemption.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+A re-entry permit is only for registered foreigners. As a visitor you enter again the usual way, with K-ETA or a visa if you need one.
+1. Before your next trip, check the entry guide for K-ETA and the arrival card.
+2. Questions about stay rules: call the immigration contact center at 1345.
+If that fails: Planning to stay longer than 90 days next time? See the residence card guide.
+
+### With a Korean prepaid 010 number
+A re-entry permit is only for registered foreigners. As a visitor you enter again the usual way, with K-ETA or a visa if you need one.
+1. Before your next trip, check the entry guide for K-ETA and the arrival card.
+2. Questions about stay rules: call the immigration contact center at 1345.
+If that fails: Planning to stay longer than 90 days next time? See the residence card guide.
+
+### With a Korean number in your name (ARC)
+With most statuses you can leave and come back within 1 year without a permit, or by the end of your stay if that comes sooner. Away for longer? Get a re-entry permit before you go.
+1. No permit needed: A-1 to A-3, D-1 to F-3 and F-6 to H-2 holders coming back within 1 year of leaving, or by the end of their stay if that comes sooner.
+2. F-5 permanent residents: back within 2 years of leaving. F-4 overseas Koreans: back within their period of stay.
+3. Staying away longer than that? Apply for a re-entry permit before you leave, online on HiKorea or at the immigration office.
+If that fails: Under an entry ban or a visa restriction? Your case needs a separate review and the permit can be limited, so ask your immigration office before you go.
+
+Key facts
+- Back within 1 year of leaving: no permit (F-5: 2 years) (checked 2026-12-18)
+- Longer away: permit on HiKorea or at the office, before you leave (checked 2026-12-18)
+- Not back in time: your registration can be cancelled (checked 2026-12-18)
+
+Sources
+- Ministry of Justice: re-entry permit exemption restarts from 1 April 2022, who is exempt (Korean): https://www.immigration.go.kr/bbs/immigration/47/557557/artclView.do
+- Ministry of Government Legislation, Easy Law: foreigner registration, carrying the card, cancellation (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/2-3-1-1/parsed/content.view.html
+
 ## I lost my residence card in Korea. What now?
 URL: https://easymodekorea.com/korea-residence-card-lost-reissue.html
 Last checked: 2026-12-18
