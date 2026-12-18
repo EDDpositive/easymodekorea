@@ -75,6 +75,39 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## How do I get a residence card (ARC) in Korea?
+URL: https://easymodekorea.com/korea-residence-card-arc-registration.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+Staying 90 days or less? You don't register. Your passport is your ID.
+1. Carry your passport. Hotels, duty-free shops and phone stores ask for it.
+2. Plans changed and you will stay longer on a long-term visa? Switch this page to Resident (ARC) for the steps.
+If that fails: Not sure if your visa needs registration? Call the immigration contact center at 1345.
+
+### With a Korean prepaid 010 number
+Staying 90 days or less? You don't register. Your passport is your ID.
+1. Carry your passport. Hotels, duty-free shops and phone stores ask for it.
+2. Plans changed and you will stay longer on a long-term visa? Switch this page to Resident (ARC) for the steps.
+If that fails: Not sure if your visa needs registration? Call the immigration contact center at 1345.
+
+### With a Korean number in your name (ARC)
+Register within 90 days of arrival, in person. It takes one visit and 35,000 won.
+1. Go to the immigration office that covers the area where you live. Check on HiKorea (hikorea.go.kr) whether your office needs a reservation.
+2. Bring your passport, two color photos (3 x 4 cm), the papers your visa needs (for students, an admission certificate), and 35,000 won. You fill in the application form there.
+3. Moved? Report your new address within 15 days. It is free: online on HiKorea by yourself, or at immigration, the city or district office, or the community center (주민센터).
+If that fails: Close to or past the 90 days? Go to the immigration office as soon as you can, or call 1345 first.
+
+Key facts
+- Fee 35,000 won. Reporting a new address is free (checked 2026-12-18)
+- The immigration office for where you live, within 90 days of arrival (checked 2026-12-18)
+- Moved? Report the new address within 15 days (checked 2026-12-18)
+
+Sources
+- Gov24: alien registration, in person, 35,000 won, documents (updated 25 Mar 2025, Korean): https://www.gov.kr/main?a=AA020InfoCappViewApp&CappBizCD=12700000025&HighCtgCD=A01010
+- Gov24: report of change of address for foreigners, within 15 days, free (updated 29 Jun 2026, Korean): https://www.gov.kr/main?a=AA020InfoCappViewApp&CappBizCD=12700000026&HighCtgCD=A01010
+- Ministry of Justice: mobile residence card issued from 10 Jan 2025 (Korean): https://www.moj.go.kr/bbs/moj/182/590997/artclView.do
+
 ## Do foreigners have to join Korea's national health insurance?
 URL: https://easymodekorea.com/korea-health-insurance-foreigner.html
 Last checked: 2026-12-18
