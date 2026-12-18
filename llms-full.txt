@@ -75,6 +75,39 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## How do I extend my stay in Korea?
+URL: https://easymodekorea.com/korea-visa-extension-stay.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+A short-term stay can be extended only for a reason you can prove, such as illness or an accident.
+1. Go to the immigration office before your permitted stay ends, with your passport and papers that show why you must stay longer, such as a doctor's note.
+2. The fee is 60,000 won, and the office decides in about 3 days.
+If that fails: Not sure your reason counts? Call the immigration contact center at 1345 before you go.
+
+### With a Korean prepaid 010 number
+A short-term stay can be extended only for a reason you can prove, such as illness or an accident.
+1. Go to the immigration office before your permitted stay ends, with your passport and papers that show why you must stay longer, such as a doctor's note.
+2. The fee is 60,000 won, and the office decides in about 3 days.
+If that fails: Not sure your reason counts? Call the immigration contact center at 1345 before you go.
+
+### With a Korean number in your name (ARC)
+Apply from 4 months before your stay ends. Online on HiKorea costs 50,000 won; in person, 60,000 won.
+1. Check the end date of your stay and apply from 4 months before it, never after it.
+2. Apply online on HiKorea (weekdays 07:00 to 22:00), or book a visit there. Some visa types can apply only in person.
+3. Have ready: the application form, passport, residence card, proof of address, and the papers your visa needs (students: certificate of enrollment; E-2 teachers: employment contract).
+If that fails: A normal case takes about 10 days, and one that needs checking up to 2 months, so apply early. Questions: call 1345.
+
+Key facts
+- 60,000 won in person, 50,000 won online (F-6: 30,000 won) (checked 2026-12-18)
+- HiKorea online, or the immigration office for where you live (checked 2026-12-18)
+- Apply from 4 months before your stay ends; about 10 days to process (checked 2026-12-18)
+
+Sources
+- Gov24 foreigner services: extending your stay, fees and processing time (Korean): https://www.gov.kr/portal/foreigner/ko/m010102
+- Gov24: extension of sojourn period, documents by visa type (updated 29 Jun 2026, Korean): https://www.gov.kr/main?a=AA020InfoCappViewApp&CappBizCD=12700000097&HighCtgCD=A01008
+- Gov24: extension of a short-term stay (Korean): https://www.gov.kr/main?a=AA020InfoCappViewApp&CappBizCD=12700000094&HighCtgCD=A01008
+
 ## How do I get a residence card (ARC) in Korea?
 URL: https://easymodekorea.com/korea-residence-card-arc-registration.html
 Last checked: 2026-12-18

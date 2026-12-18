@@ -456,6 +456,25 @@ VI = {
 "Residence card (ARC)": "Thẻ cư trú (ARC)",
 "How do I get a residence card (ARC) in Korea?": "Làm thẻ cư trú (ARC) ở Hàn Quốc thế nào?",
 "I'm here to apply for alien registration.": "Tôi đến để đăng ký người nước ngoài.",
+"Extending your stay (visa extension)": "Gia hạn thời gian lưu trú",
+"Korea visa extension for foreigners (2026): from 4 months before, 50,000 won online on HiKorea, 60,000 won in person": "Gia hạn lưu trú ở Hàn Quốc (2026): từ 4 tháng trước khi hết hạn, online trên HiKorea 50.000 won, trực tiếp 60.000 won",
+"Registered foreigners can apply to extend their stay from 4 months before it ends: online on HiKorea for 50,000 won, or in person for 60,000 won. A normal case takes about 10 days. Short-term visitors can extend only for a reason they can prove.": "Người nước ngoài đã đăng ký có thể xin gia hạn từ 4 tháng trước khi hết hạn: online trên HiKorea 50.000 won, hoặc trực tiếp 60.000 won. Thường mất khoảng 10 ngày. Du khách ngắn hạn chỉ được gia hạn khi có lý do chứng minh được.",
+"A short-term stay can be extended only for a reason you can prove, such as illness or an accident.": "Thời gian lưu trú ngắn hạn chỉ được gia hạn khi có lý do chứng minh được, như bệnh hoặc tai nạn.",
+"Go to the immigration office before your permitted stay ends, with your passport and papers that show why you must stay longer, such as a doctor's note.": "Đến cơ quan xuất nhập cảnh trước khi hết thời gian được phép ở, mang hộ chiếu và giấy tờ cho thấy lý do phải ở lâu hơn, như giấy của bác sĩ.",
+"The fee is 60,000 won, and the office decides in about 3 days.": "Phí 60.000 won, cơ quan quyết định trong khoảng 3 ngày.",
+"Not sure your reason counts? Call the immigration contact center at 1345 before you go.": "Không chắc lý do có được chấp nhận? Gọi trung tâm tư vấn xuất nhập cảnh 1345 trước khi đi.",
+"Apply from 4 months before your stay ends. Online on HiKorea costs 50,000 won; in person, 60,000 won.": "Nộp đơn từ 4 tháng trước khi hết hạn. Online trên HiKorea 50.000 won; trực tiếp 60.000 won.",
+"Check the end date of your stay and apply from 4 months before it, never after it.": "Xem ngày hết hạn lưu trú và nộp đơn từ 4 tháng trước, không bao giờ để quá hạn.",
+"Apply online on HiKorea (weekdays 07:00 to 22:00), or book a visit there. Some visa types can apply only in person.": "Nộp online trên HiKorea (ngày thường 07:00 đến 22:00), hoặc đặt hẹn đến trực tiếp ở đó. Một số loại visa chỉ nộp trực tiếp.",
+"Have ready: the application form, passport, residence card, proof of address, and the papers your visa needs (students: certificate of enrollment; E-2 teachers: employment contract).": "Chuẩn bị: đơn, hộ chiếu, thẻ cư trú, giấy chứng minh địa chỉ và giấy tờ theo visa (du học sinh: giấy xác nhận đang học; giáo viên E-2: hợp đồng lao động).",
+"A normal case takes about 10 days, and one that needs checking up to 2 months, so apply early. Questions: call 1345.": "Thường mất khoảng 10 ngày, trường hợp cần kiểm tra tới 2 tháng, nên hãy nộp sớm. Thắc mắc: gọi 1345.",
+"The Gov24 foreigner page lists the extension fee as 60,000 won, or 50,000 won online, with about 10 days for normal cases and 2 months for cases that need checking.": "Trang dành cho người nước ngoài của Gov24 ghi phí gia hạn 60.000 won, hoặc 50.000 won online; thường khoảng 10 ngày, trường hợp cần kiểm tra 2 tháng.",
+"Marriage immigrants (F-6) pay 30,000 won (Gov24, updated 29 Jun 2026).": "Người kết hôn nhập cư (F-6) trả 30.000 won (Gov24, cập nhật 29/6/2026).",
+"Finished your studies or job and want to travel before you leave? Registered foreigners can ask for an extension of up to 30 days for departure.": "Học hoặc làm việc xong và muốn đi chơi trước khi về nước? Người nước ngoài đã đăng ký có thể xin gia hạn để xuất cảnh, tối đa 30 ngày.",
+"Unpaid health insurance premiums can count against you when you extend. See the health insurance guide.": "Nợ phí bảo hiểm y tế có thể gây bất lợi khi gia hạn. Xem hướng dẫn bảo hiểm y tế.",
+"Visa extension": "Gia hạn lưu trú",
+"How do I extend my stay in Korea?": "Gia hạn thời gian lưu trú ở Hàn Quốc thế nào?",
+"I'm here to apply for an extension of my stay.": "Tôi đến để xin gia hạn thời gian lưu trú.",
 "Power plugs and voltage": "Ổ cắm và điện áp",
 "Korea plug and voltage: do you need an adapter? (2026)": "Ổ cắm và điện áp ở Hàn Quốc: có cần đầu chuyển không? Loại C và F, 220V (2026)",
 "Korea uses two-round-pin sockets at 220 volts. Most phone and laptop chargers need only a plug adapter, but check the label first.": "Hàn Quốc dùng ổ cắm hai chân tròn, điện áp 220 volt. Sạc điện thoại và laptop thường chỉ cần đầu chuyển phích cắm, nhưng hãy xem nhãn trước.",
@@ -590,7 +609,7 @@ for name in ("X", "SHORT", "UX", "PLAN", "QUESTION", "HELP", "FEEDBACK"):
 for lst in x.PHRASES.values():
     for ko, m in lst: m["vi"] = tr(m["en"])
 for ko, m in x.HELP_PHRASES: m["vi"] = tr(m["en"])
-VI_KW = {"residence": "thẻ cư trú arc đăng ký người nước ngoài xuất nhập cảnh 90 ngày địa chỉ visa", "insurance": "bảo hiểm y tế nhis phí du học sinh bệnh viện 6 tháng", "idcheck": "xác minh danh tính 본인인증 pass số điện thoại đứng tên thẻ cư trú mã sms đăng ký", "bank": "ngân hàng tài khoản mở thẻ cư trú lương chuyển tiền", "data": "điện thoại sim esim số data mạng", "airport": "sân bay incheon xe buýt tàu", "maps": "bản đồ chỉ đường", "taxi": "taxi gọi xe",
+VI_KW = {"extend": "gia hạn visa lưu trú hikorea hết hạn 4 tháng", "residence": "thẻ cư trú arc đăng ký người nước ngoài xuất nhập cảnh 90 ngày địa chỉ visa", "insurance": "bảo hiểm y tế nhis phí du học sinh bệnh viện 6 tháng", "idcheck": "xác minh danh tính 본인인증 pass số điện thoại đứng tên thẻ cư trú mã sms đăng ký", "bank": "ngân hàng tài khoản mở thẻ cư trú lương chuyển tiền", "data": "điện thoại sim esim số data mạng", "airport": "sân bay incheon xe buýt tàu", "maps": "bản đồ chỉ đường", "taxi": "taxi gọi xe",
          "transit": "tàu điện ngầm xe buýt nạp thẻ", "ktx": "tàu ktx vé tàu", "food-booking": "nhà hàng đặt bàn xếp hàng", "delivery": "giao đồ ăn gọi món",
          "translate": "dịch thực đơn", "shopping": "mua sắm hoàn thuế miễn thuế mỹ phẩm", "luggage": "gửi hành lý vali tủ khóa", "entry": "nhập cảnh k-eta visa thị thực hộ chiếu tờ khai", "cash": "tiền mặt atm rút tiền thẻ đổi tiền", "power": "ổ cắm phích cắm đầu chuyển điện áp sạc", "busan": "busan seoul đến busan ktx k-tour pass thẻ du lịch điểm tham quan", "krpass": "kr pass korail thẻ tàu ktx du khách", "dmz": "dmz jsa panmunjom tour đặt tour hộ chiếu imjingak", "jeju": "jeju thuê xe giấy phép lái xe quốc tế xe buýt taxi đi lại", "transitpass": "climate card seoul thẻ du lịch tàu điện ngầm xe buýt k-pass t-money", "health": "ốm bệnh viện hiệu thuốc thuốc cấp cứu sốt", "gimpo": "sân bay gimpo vào seoul tàu điện ngầm tuyến 9 tốc hành arex chuyến bay nội địa"}
 for k, v in VI_KW.items(): x.KEYWORDS[k] += " " + v
