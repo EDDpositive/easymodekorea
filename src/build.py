@@ -558,6 +558,7 @@ RELATED = {
     "residence": ["idcheck", "bank", "insurance"],
     "extend": ["residence", "insurance", "entry"],
     "status": ["extend", "residence", "insurance"],
+    "pension": ["bank", "insurance", "airport"],
     "power": ["data", "entry", "airport"],
     "gimpo": ["transit", "taxi", "jeju", "airport"],
     "busan": ["ktx", "luggage", "cash", "krpass"],
@@ -1042,6 +1043,10 @@ READY_NC = {
 }
 
 
+# Guides only for people with a residence card: a visitor's ready result skips them.
+ARC_ONLY = {"residence", "extend", "status", "pension"}
+
+
 def ready_data(lang):
     """Everything the Korea Ready check needs, taken from data the site already verifies: the answers that differ by
     phone setup (with their check dates), the checklist, and the guides and flows to link."""
@@ -1055,6 +1060,7 @@ def ready_data(lang):
             for dv in (("ios", "android") if x.get("dev") and p != "arc" else ("ios",)):
                 r = resolve(x, p, dv); v[p + "|" + dv] = [r["s"], r["verdict"], r["fallback"]]
         row = {"id": x["id"], "slug": x["slug"], "short": x["short"], "v": v, "d": max([r[2] for r in AT.get(x["id"], [])] or [CHECKED_ISO])}
+        if x["id"] in ARC_ONLY: row["ao"] = 1
         nc = READY_NC.get(x["id"])
         if nc: row["nc"] = {"p": nc["p"], "d": nc["d"], "src": nc["src"], "t": nc["t"][lang]}
         tasks.append(row)
@@ -1139,7 +1145,7 @@ READY_JS = r"""
     const order = { bad: 0, mixed: 1, warn: 2, ok: 3 }, apps = $("rd-apps"); apps.replaceChildren();
     const stamp = (d, src) => el("p", { class: "fact-src" }, [el("time", { class: "ck", datetime: d, text: "✓ " + fmtDate(d) }), src ? " · " : null, src ? el("a", { href: src[1], rel: "noopener", text: src[0] }) : null]);
     D.tasks.map(t => { const v = t.v[P + "|" + DEV] || t.v[P + "|ios"], nc = t.nc && t.nc.p.includes(P) ? t.nc : null; return { t, v, nc, s: nc && v[0] === "ok" ? "mixed" : v[0] }; })
-      .sort((a, b) => order[a.s] - order[b.s]).forEach(({ t, v, nc, s }) => {
+      .filter(x => P === "arc" || !x.t.ao).sort((a, b) => order[a.s] - order[b.s]).forEach(({ t, v, nc, s }) => {
         const box = el("details", { class: "rd-app " + s }, [
           el("summary", {}, [el("b", { text: t.short }), el("span", { class: "pill " + s, text: D.tone[s] })]),
           el("p", { text: v[1] }), v[0] === "ok" ? null : el("p", { class: "rd-fb" }, [el("b", { text: D.fails + ": " }), v[2]]),

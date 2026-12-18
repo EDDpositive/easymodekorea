@@ -75,6 +75,38 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## Can I get my Korean pension back when I leave?
+URL: https://easymodekorea.com/korea-national-pension-refund-leaving.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+This refund is only for people who paid into the National Pension through work in Korea.
+1. Never paid into it? There is nothing to claim.
+2. Paid on an earlier stay? You can still claim from abroad, by post or through someone in Korea.
+If that fails: Ask the pension call center at 1355 (from abroad +82-63-713-6900), weekdays 9:00 to 18:00.
+
+### With a Korean prepaid 010 number
+This refund is only for people who paid into the National Pension through work in Korea.
+1. Never paid into it? There is nothing to claim.
+2. Paid on an earlier stay? You can still claim from abroad, by post or through someone in Korea.
+If that fails: Ask the pension call center at 1355 (from abroad +82-63-713-6900), weekdays 9:00 to 18:00.
+
+### With a Korean number in your name (ARC)
+You get it if your country is on the pension service's list, or if you joined on an E-9 or H-2 visa. Claim within one month before you fly.
+1. Check you qualify: look for your country on the pension service's list, or call 1355.
+2. Within one month of your flight, visit any pension office with your passport, residence card, plane ticket and a bank account.
+3. Flying from Incheon? Ask there for airport payment: cash in foreign money on departure day, at the airport pension desk and the Woori Bank counters.
+If that fails: Already gone? Claim by post from abroad, or through someone in Korea, within 5 years.
+
+Key facts
+- What you paid plus interest; airport cash in foreign money only (checked 2026-12-18)
+- Any National Pension office, within one month of your flight (checked 2026-12-18)
+- Depends on your country or E-9/H-2 visa; claim within 5 years (checked 2026-12-18)
+
+Sources
+- National Pension Service: benefits for foreigners, eligible countries and the airport payment service (Korean): https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0084M0.do
+- National Pension Service: lump-sum refund, claim limits and documents (Korean): https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0079M0.do
+
 ## How do I change my visa status in Korea?
 URL: https://easymodekorea.com/korea-change-visa-status.html
 Last checked: 2026-12-18
