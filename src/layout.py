@@ -93,7 +93,7 @@ AT = {
     "health": [["where", {"en": "Call 119 (ambulance, medical advice, nearest ER). 1330 interprets."}, D20],
                ["cost", {"en": "Calling 119 is free"}, D17],
                ["note", {"en": "Pharmacies have a 약 sign"}, D17]],
-    "idcheck": [["note", {"en": "PASS needs a phone line in your own name, opened with a residence card"}, "2026-12-17"], ["where", {"en": "A carrier store with your ARC. KT also sells prepaid lines on a passport"}, "2026-12-17"], ["note", {"en": "KT: at least 90 days left on your visa; one prepaid and one postpaid line per person"}, "2026-12-17"]],
+    "idcheck": [["note", {"en": "PASS needs a phone line in your own name, opened with a residence card"}, "2026-12-17"], ["where", {"en": "A carrier store with your ARC. KT also sells prepaid lines on a passport"}, "2026-12-17"], ["note", {"en": "KT page: at least 90 days left on your visa; one prepaid and one postpaid line per person. Stores may allow fewer"}, "2026-12-18"]],
     "bank": [["cost", {"en": "Limited account: 1 million won a day by app or ATM, 3 million won at the counter"}, "2026-12-17"], ["where", {"en": "A bank branch with your ARC and passport, or the Toss Bank, KakaoBank and K Bank apps"}, "2026-12-17"], ["note", {"en": "Get a Korean number first: KT prepaid needs only a passport"}, "2026-12-17"]],
     "cash": [["where", {"en": "ATMs marked Global, and convenience stores such as CU, GS25, 7-Eleven"}, D17],
              ["cost", {"en": "A machine fee plus your bank's fee. Choose KRW, not your currency."}, D17]],
