@@ -40,7 +40,7 @@ CARDS = [
      {"en": ["Sick or hurt", "Who to call, pharmacies, hospitals with English."]}),
     ("trips", "busan", ["busan", "jeju", "dmz", "krpass", "ktx"],
      {"en": ["Day trips", "Busan, Jeju, the DMZ, rail passes."]}),
-    ("live", "residence", ["residence", "arclost", "mobilearc", "extend", "status", "reentry", "rent", "jeonse", "workchange", "wages", "injury", "pension"],
+    ("live", "residence", ["residence", "arclost", "mobilearc", "extend", "status", "reentry", "rent", "jeonse", "workchange", "wages", "injury", "pension", "trash"],
      {"en": ["Living in Korea", "Residence card, visa, housing deposit, work and pay."]}),
 ]
 
@@ -107,6 +107,7 @@ AT = {
     "mobilearc": [["where", {"en": "The Mobile ID app (Ministry of the Interior and Safety)"}, "2026-12-18"], ["note", {"en": "Phone in your own name; age 14 and over"}, "2026-12-18"], ["time", {"en": "Available since 10 January 2025"}, "2026-12-18"]],
     "injury": [["where", {"en": "KCOMWEL branch for your workplace's area, or online"}, "2026-12-18"], ["time", {"en": "Decision within 7 days of applying"}, "2026-12-18"], ["note", {"en": "Claim within 3 years; quitting doesn't end your right"}, "2026-12-18"]],
     "lost": [["where", {"en": "Subway: the lost & found center for that line"}, "2026-12-18"], ["time", {"en": "Weekdays 9 AM to 6 PM; kept there up to 7 days"}, "2026-12-18"], ["note", {"en": "Not sure where? Call 120 or the police on 182"}, "2026-12-18"]],
+    "trash": [["where", {"en": "Standard trash bags: supermarket or convenience store"}, "2026-12-18"], ["time", {"en": "Put out after sunset, before midnight, on your district's day"}, "2026-12-18"], ["note", {"en": "Food waste and recyclables go apart from general trash"}, "2026-12-18"]],
     "extend": [["cost", {"en": "60,000 won in person, 50,000 won online (F-6: 30,000 won)"}, "2026-12-18"], ["where", {"en": "HiKorea online, or the immigration office for where you live"}, "2026-12-18"], ["note", {"en": "Apply from 4 months before your stay ends; about 10 days to process"}, "2026-12-18"]],
     "residence": [["cost", {"en": "Fee 35,000 won. Reporting a new address is free"}, "2026-12-18"], ["where", {"en": "The immigration office for where you live, within 90 days of arrival"}, "2026-12-18"], ["note", {"en": "Moved? Report the new address within 15 days"}, "2026-12-18"]],
     "insurance": [["cost", {"en": "Students (D-2) in 2026: 79,320 won a month. Others: by income and assets, at least the national average"}, "2026-12-18"], ["where", {"en": "Automatic after 6 months in Korea; workers join through their employer"}, "2026-12-18"], ["note", {"en": "Pay by the 25th for next month. Unpaid premiums stop your cover and hurt visa extensions"}, "2026-12-18"]],
@@ -137,6 +138,7 @@ COPY = {
     "mobilearc": [["모바일 외국인등록증", {"en": "Mobile residence card"}], ["모바일 신분증 앱", {"en": "Mobile ID app"}], ["IC 외국인등록증", {"en": "Residence card with an IC chip"}], ["본인 명의 스마트폰", {"en": "Smartphone in your own name"}]],
     "injury": [["산재보험", {"en": "Industrial accident insurance"}], ["근로복지공단", {"en": "Korea Workers' Compensation and Welfare Service"}], ["요양급여신청서", {"en": "Medical care benefit application"}], ["초진소견서", {"en": "First-visit medical opinion"}]],
     "lost": [["유실물센터", {"en": "Lost & found center"}], ["분실물", {"en": "Lost item"}], ["호선", {"en": "Subway line"}], ["열차 번호", {"en": "Train number"}]],
+    "trash": [["종량제 봉투", {"en": "Standard trash bag"}], ["음식물 쓰레기", {"en": "Food waste"}], ["재활용품", {"en": "Recyclables"}], ["분리수거", {"en": "Sorting recyclables"}]],
     "extend": [["체류기간 연장허가", {"en": "Extension of sojourn period"}], ["체류지 입증서류", {"en": "Proof of address"}], ["하이코리아 전자민원", {"en": "HiKorea e-application"}], ["고용계약서", {"en": "Employment contract"}]],
     "residence": [["외국인등록", {"en": "Alien registration"}], ["체류지 변경신고", {"en": "Report of change of address"}], ["통합신청서", {"en": "Integrated application form"}], ["출입국·외국인청", {"en": "Immigration office"}]],
     "insurance": [["국민건강보험", {"en": "National Health Insurance"}], ["지역가입자", {"en": "Self-employed (local) insured"}], ["직장가입자", {"en": "Workplace insured"}], ["보험료", {"en": "Insurance premium"}]],
