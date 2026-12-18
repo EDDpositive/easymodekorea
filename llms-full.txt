@@ -75,6 +75,38 @@ Sources
 - Korea Times: internet-only banks compete for foreign customers (2 Dec 2026): https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers
 - Korea Times: Woori Bank prepaid card for tourists (May 2026): https://www.koreatimes.co.kr/amp/business/banking-finance/20260513/woori-bank-targets-foreign-tourists-with-prepaid-card-issued-at-airport
 
+## Can a foreigner get a jeonse deposit guarantee?
+URL: https://easymodekorea.com/korea-jeonse-deposit-return-guarantee-foreigner.html
+Last checked: 2026-12-18
+
+### With a home number or data-only eSIM
+The guarantee needs the address report that registered foreigners make, so you cannot join without a residence card.
+1. Staying longer than 90 days and renting on jeonse? Register as a foreigner first; then the steps for residents apply.
+2. Short stays such as guesthouses and monthly rentals are outside this guide.
+If that fails: Questions about the guarantee: HUG call center 1566-9009 (Korean).
+
+### With a Korean prepaid 010 number
+The guarantee needs the address report that registered foreigners make, so you cannot join without a residence card.
+1. Staying longer than 90 days and renting on jeonse? Register as a foreigner first; then the steps for residents apply.
+2. Short stays such as guesthouses and monthly rentals are outside this guide.
+If that fails: Questions about the guarantee: HUG call center 1566-9009 (Korean).
+
+### With a Korean number in your name (ARC)
+You can join if you live in the home, have made the address report and have a fixed date stamp. Apply before half of the lease term has passed.
+1. Before signing, check: a lease of at least 1 year signed through a licensed agent; a deposit of up to 700 million won in the Seoul area or 500 million elsewhere; and the deposit plus earlier mortgages within 90% of the home's price, with earlier mortgages at most 60%.
+2. On moving day, report your new address with your residence card and get a fixed date stamp on the lease. Our rental deposit guide has the steps.
+3. Apply yourself at a HUG branch or one of its 11 partner banks, such as Shinhan, KB Kookmin, Woori, Hana, IBK and NH. HUG does not accept applications by an agent or by post.
+If that fails: The early limit check in HUG's app before moving in is only for Korean citizens. Foreigners apply after moving in.
+
+Key facts
+- Apply before half of the lease term has passed (checked 2026-12-18)
+- A HUG branch or a partner bank, in person (checked 2026-12-18)
+- Deposit cap: 700 million won (Seoul area), 500 million elsewhere (checked 2026-12-18)
+
+Sources
+- Housing and Urban Guarantee Corporation (HUG): jeonse deposit return guarantee, who can join and the limits (Korean): https://www.khug.or.kr/hug/web/ig/dr/igdr000001.jsp?tabMenu=Y
+- Housing and Urban Guarantee Corporation (HUG): FAQ on foreign tenants and applying in person (Korean): https://www.khug.or.kr/hug/web/ig/dr/igdr000003.jsp?gotoPage=2&tabMenu=Y
+
 ## How do I protect my rental deposit in Korea?
 URL: https://easymodekorea.com/korea-rental-deposit-protection-foreigner.html
 Last checked: 2026-12-18
