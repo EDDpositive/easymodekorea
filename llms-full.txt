@@ -97,6 +97,28 @@ Sources
 - Seoul Metropolitan Government: Guidebook for Living in Seoul 2026, traffic and bicycle accidents (PDF, page 83): https://english.seoul.go.kr/wp-content/uploads/2026/05/2026-Living-in-Seoul.pdf#page=83
 - Seoul Metropolitan Government: Guidebook for Living in Seoul 2026, 119 emergency calls (PDF, page 66): https://english.seoul.go.kr/wp-content/uploads/2026/05/2026-Living-in-Seoul.pdf#page=66
 
+## What is Korea's minimum wage in 2027?
+URL: https://easymodekorea.com/korea-minimum-wage-2027.html
+Last checked: 2026-12-20
+
+### All visitors
+From 1 Jan 2027 you must get at least 10,700 won an hour: 2,236,300 won a month for a 40-hour week.
+1. Work up to 31 Dec 2026 is paid at the 2026 rate, 10,320 won an hour. Work from 1 Jan 2027 is paid at 10,700 won.
+2. Monthly check: 10,700 won × 209 hours (40 hours a week plus paid weekly rest) = 2,236,300 won. Overtime, night and holiday extra pay does not count toward the minimum.
+3. Paid less? Any part of a contract below the minimum wage is void, and the minimum wage applies instead. File a free complaint on the Labor Portal (labor.moel.go.kr) or at the labor office.
+If that fails: Questions: labor ministry 1350, or the foreign workers' counseling line 1577-0071.
+
+Key facts
+- From 1 Jan to 31 Dec 2027 (checked 2026-12-20)
+- 10,700 won an hour, 2,236,300 won a month (209 hours) (checked 2026-12-20)
+- Probation: 90% for up to 3 months, only with a contract of 1 year or more (checked 2026-12-20)
+
+Sources
+- Ministry of Employment and Labor: 2027 minimum wage 10,700 won an hour, decided and announced (press release, 5 Aug 2026, Korean): https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744
+- Minimum Wage Commission: 2027 minimum wage proposal voted, 10,700 won (14 Jul 2026, Korean): https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19659
+- Ministry of Government Legislation, Easy Law: minimum wage, who it covers, what counts, probation (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/1694/1-2-3-1/parsed/content.view.html
+- Ministry of Government Legislation, Easy Law: wages of foreign workers, minimum wage for E-9 and H-2 (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-4-1/parsed/content.view.html
+
 ## How do I join KIIP Korean classes?
 URL: https://easymodekorea.com/korea-kiip-immigration-integration-program.html
 Last checked: 2026-12-18
