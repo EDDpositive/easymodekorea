@@ -139,6 +139,27 @@ Sources
 - Gov24: immigration office visit reservation, how to book and when a booking is void (updated 2 Nov 2026, Korean): https://www.gov.kr/portal/service/serviceInfo/PTR000050543
 - Ministry of Justice: visit reservation at every immigration office from 1 April 2021, tasks that need it and tasks that don't (Korean and English): https://www.moj.go.kr/immigration/1473/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW1taWdyYXRpb24lMkY0NyUyRjU0NDM3OSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
+## Can I sell or lend my Korean bank account?
+URL: https://easymodekorea.com/korea-selling-lending-bank-account-crime.html
+Last checked: 2026-12-20
+
+### All visitors
+Never sell, rent out or hand over your bank account, card or passwords. It can mean up to 5 years in prison or a 30 million won fine.
+1. Banned: giving away or selling a bankbook, debit or cash card, security card, OTP, certificate or password; lending them for money; lending them when you know they may be used for crime.
+2. Also banned: advertising, arranging or urging these deals, and giving out account details to be used for crime. The same penalty applies.
+3. Offered money for your account, or a 'job' that needs your card and password? Refuse. Report account-trading ads to the Financial Supervisory Service at 1332 (extension 3).
+If that fails: Besides the penalty, people caught trading accounts are registered as financial order violators: new loans, cards and even a new bank account can be refused, for up to 12 years.
+
+Key facts
+- Up to 5 years in prison or 30 million won fine (checked 2026-12-20)
+- Up to 12 years of loan, card and account limits (checked 2026-12-20)
+- Report account-trading ads: FSS 1332 (ext. 3) (checked 2026-12-20)
+
+Sources
+- Ministry of Government Legislation, Easy Law: electronic financial transactions, ban on handing over access media, 5 years or 30 million won (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/1771/2-2-1-1/parsed/content.view.html
+- Ministry of Government Legislation, Easy Law: illegal finance ads, account-trading ads and what counts as access media (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/901/1-1-1-1/parsed/content.view.html
+- Financial Supervisory Service via Korea.kr: account trading leads to up to 12 years of financial restrictions, report to 1332 (10 Mar 2016, Korean): https://www.korea.kr/news/examPassView.do?newsId=148810541
+
 ## How do I join KIIP Korean classes?
 URL: https://easymodekorea.com/korea-kiip-immigration-integration-program.html
 Last checked: 2026-12-18
