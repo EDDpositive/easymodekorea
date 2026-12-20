@@ -201,6 +201,29 @@ Sources
 - Financial Supervisory Service: refund of voice phishing losses, 2-month notice and 14 days (Korean): https://fss.or.kr/fss/main/contents.do?menuNo=200571
 - Ministry of Government Legislation, Easy Law: payment stop on fraud accounts under the telecom financial fraud act (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/1592/3-1-2-1/parsed/content.view.html
 
+## Can foreigners get unemployment benefit in Korea?
+URL: https://easymodekorea.com/korea-employment-insurance-unemployment-benefit-foreigners.html
+Last checked: 2026-12-20
+
+### All visitors
+F-2, F-5 and F-6 are covered like Koreans. E-2, E-7, E-9, H-2, F-4 and other work visas only if they applied to join. Check your status before you count on it.
+1. To get the job-seeking benefit you need at least 180 insured paid days in the 18 months before you left, and you must be able and willing to work and actively looking.
+2. The reason you left matters: some reasons, such as leaving on your own without a valid reason, can rule the benefit out.
+3. After you leave, go to the job center near your home without delay, register as unemployed and ask for the benefit. The first 7 days are a waiting period with no pay.
+If that fails: You can be paid only within 12 months after the day you left, so do not wait. Questions: labor ministry 1350, or foreign workers' counseling 1577-0071.
+
+Key facts
+- F-2, F-5, F-6 automatic; other work visas only if they applied (checked 2026-12-20)
+- 180 insured days in the 18 months before leaving (checked 2026-12-20)
+- Job center near your home, within 12 months (checked 2026-12-20)
+
+Sources
+- Ministry of Employment and Labor: employment insurance for foreign workers by visa, automatic, by application or not covered (online counsel answer, Mar 2025, Korean): https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202503181255455430204
+- Ministry of Government Legislation, Easy Law: employment insurance for foreigners, which visas, kinds of unemployment benefit (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/47/3-1-5-1/parsed/content.view.html
+- Ministry of Government Legislation, Easy Law: who can get the job-seeking benefit, 180 days in 18 months (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/722/2-1-1-1/parsed/content.view.html
+- Ministry of Government Legislation, Easy Law: job-seeking benefit period, 12 months after leaving, 7-day waiting period (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/722/2-3-1-1/parsed/content.view.html
+- Ministry of Government Legislation, Easy Law: four social insurances for E-9 and H-2 workers (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-2-1/parsed/content.view.html
+
 ## How do I join KIIP Korean classes?
 URL: https://easymodekorea.com/korea-kiip-immigration-integration-program.html
 Last checked: 2026-12-18
