@@ -119,6 +119,26 @@ Sources
 - Ministry of Government Legislation, Easy Law: minimum wage, who it covers, what counts, probation (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/1694/1-2-3-1/parsed/content.view.html
 - Ministry of Government Legislation, Easy Law: wages of foreign workers, minimum wage for E-9 and H-2 (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-4-1/parsed/content.view.html
 
+## How do I book a visit to the immigration office?
+URL: https://easymodekorea.com/korea-immigration-office-visit-reservation.html
+Last checked: 2026-12-20
+
+### All visitors
+Book a time on HiKorea before you go. You cannot book for today, and a booking is void 5 minutes after its time.
+1. On HiKorea (hikorea.go.kr or the HiKorea app), open visit reservation and pick your office, the task and a date from tomorrow on.
+2. Print or keep the reservation slip: it shows the office, date, time and counter number. Hand it in at the reservation counter.
+3. Be on time. The booking is void if you are more than 5 minutes late, chose the wrong office or counter, or cancel on the day. Cancel by the day before.
+If that fails: Some tasks need no booking: picking up your residence card, certificates such as your entry and exit record, refugee applications and voluntary reports of overstay. Questions: call 1345.
+
+Key facts
+- HiKorea website or app, from tomorrow on (checked 2026-12-20)
+- More than 5 minutes late: booking void (checked 2026-12-20)
+- Cancel by the day before, not on the day (checked 2026-12-20)
+
+Sources
+- Gov24: immigration office visit reservation, how to book and when a booking is void (updated 2 Nov 2026, Korean): https://www.gov.kr/portal/service/serviceInfo/PTR000050543
+- Ministry of Justice: visit reservation at every immigration office from 1 April 2021, tasks that need it and tasks that don't (Korean and English): https://www.moj.go.kr/immigration/1473/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW1taWdyYXRpb24lMkY0NyUyRjU0NDM3OSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+
 ## How do I join KIIP Korean classes?
 URL: https://easymodekorea.com/korea-kiip-immigration-integration-program.html
 Last checked: 2026-12-18
