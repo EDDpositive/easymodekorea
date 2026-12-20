@@ -40,7 +40,7 @@ CARDS = [
      {"en": ["Sick or hurt", "Who to call, pharmacies, hospitals with English."]}),
     ("trips", "busan", ["busan", "jeju", "dmz", "krpass", "ktx"],
      {"en": ["Day trips", "Busan, Jeju, the DMZ, rail passes."]}),
-    ("live", "residence", ["residence", "arclost", "mobilearc", "extend", "status", "reentry", "rent", "jeonse", "workchange", "wages", "injury", "pension", "trash", "parttime", "kiip", "minwage", "visitbook", "lendacct"],
+    ("live", "residence", ["residence", "arclost", "mobilearc", "extend", "status", "reentry", "rent", "jeonse", "workchange", "wages", "injury", "pension", "trash", "parttime", "kiip", "minwage", "visitbook", "lendacct", "returnins"],
      {"en": ["Living in Korea", "Residence card, visa, housing deposit, work and pay."]}),
 ]
 
@@ -114,6 +114,7 @@ AT = {
     "minwage": [["time", {"en": "From 1 Jan to 31 Dec 2027"}, "2026-12-20"], ["cost", {"en": "10,700 won an hour, 2,236,300 won a month (209 hours)"}, "2026-12-20"], ["note", {"en": "Probation: 90% for up to 3 months, only with a contract of 1 year or more"}, "2026-12-20"]],
     "visitbook": [["where", {"en": "HiKorea website or app, from tomorrow on"}, "2026-12-20"], ["time", {"en": "More than 5 minutes late: booking void"}, "2026-12-20"], ["note", {"en": "Cancel by the day before, not on the day"}, "2026-12-20"]],
     "lendacct": [["note", {"en": "Up to 5 years in prison or 30 million won fine"}, "2026-12-20"], ["note", {"en": "Up to 12 years of loan, card and account limits"}, "2026-12-20"], ["where", {"en": "Report account-trading ads: FSS 1332 (ext. 3)"}, "2026-12-20"]],
+    "returnins": [["cost", {"en": "400,000 to 600,000 won, by nationality"}, "2026-12-20"], ["time", {"en": "Claim 1 month to 7 days before your flight"}, "2026-12-20"], ["note", {"en": "Claim within 3 years, even after leaving"}, "2026-12-20"]],
     "extend": [["cost", {"en": "60,000 won in person, 50,000 won online (F-6: 30,000 won)"}, "2026-12-18"], ["where", {"en": "HiKorea online, or the immigration office for where you live"}, "2026-12-18"], ["note", {"en": "Apply from 4 months before your stay ends; about 10 days to process"}, "2026-12-18"]],
     "residence": [["cost", {"en": "Fee 35,000 won. Reporting a new address is free"}, "2026-12-18"], ["where", {"en": "The immigration office for where you live, within 90 days of arrival"}, "2026-12-18"], ["note", {"en": "Moved? Report the new address within 15 days"}, "2026-12-18"]],
     "insurance": [["cost", {"en": "Students (D-2) in 2026: 79,320 won a month. Others: by income and assets, at least the national average"}, "2026-12-18"], ["where", {"en": "Automatic after 6 months in Korea; workers join through their employer"}, "2026-12-18"], ["note", {"en": "Pay by the 25th for next month. Unpaid premiums stop your cover and hurt visa extensions"}, "2026-12-18"]],
@@ -151,6 +152,7 @@ COPY = {
     "minwage": [["최저임금", {"en": "Minimum wage"}], ["시급", {"en": "Hourly wage"}], ["월급", {"en": "Monthly pay"}], ["수습", {"en": "Probation"}]],
     "visitbook": [["방문 예약", {"en": "Visit reservation"}], ["예약 접수증", {"en": "Reservation slip"}], ["출입국·외국인청", {"en": "Immigration office"}], ["하이코리아", {"en": "HiKorea"}]],
     "lendacct": [["통장 양도", {"en": "Account handover"}], ["대포통장", {"en": "Mule account"}], ["보안카드", {"en": "Security card"}], ["비밀번호", {"en": "Password"}]],
+    "returnins": [["귀국비용보험", {"en": "Return cost insurance"}], ["출국만기보험", {"en": "Departure guarantee insurance"}], ["출국예정신고", {"en": "Departure notice"}], ["고용센터", {"en": "Job center"}]],
     "extend": [["체류기간 연장허가", {"en": "Extension of sojourn period"}], ["체류지 입증서류", {"en": "Proof of address"}], ["하이코리아 전자민원", {"en": "HiKorea e-application"}], ["고용계약서", {"en": "Employment contract"}]],
     "residence": [["외국인등록", {"en": "Alien registration"}], ["체류지 변경신고", {"en": "Report of change of address"}], ["통합신청서", {"en": "Integrated application form"}], ["출입국·외국인청", {"en": "Immigration office"}]],
     "insurance": [["국민건강보험", {"en": "National Health Insurance"}], ["지역가입자", {"en": "Self-employed (local) insured"}], ["직장가입자", {"en": "Workplace insured"}], ["보험료", {"en": "Insurance premium"}]],
