@@ -572,6 +572,7 @@ RELATED = {
     "trash": ["rent", "residence", "jeonse"],
     "parttime": ["workchange", "wages", "injury"],
     "kiip": ["residence", "extend", "parttime"],
+    "returnins": ["pension", "wages", "workchange"],
     "lendacct": ["bank", "wages", "parttime"],
     "visitbook": ["residence", "extend", "status"],
     "minwage": ["wages", "parttime", "workchange"],
