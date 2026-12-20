@@ -177,7 +177,7 @@ def main():
         check(home0 == "true,true,true" and lst.startswith("#c=move|true|") and "|true|" in lst and back == ",true,true", "home shows one screen; a tile opens only that situation's guides, and Back returns home", f"{home0} / {lst} / {back}")
         b.js("document.getElementById('all-row').click()"); time.sleep(0.3)
         n_all = b.js("[...document.querySelectorAll('#main li[data-t]')].filter(li => !li.hidden).length")
-        check(n_all == 51, "All guides lists every guide once", str(n_all))
+        check(n_all == 52, "All guides lists every guide once", str(n_all))
 
         # Ask cards: staff tap a Korean answer on the full-screen card and the reader sees it in their language.
         b.go(srv.url + "phrases.html", wait=0.5)
