@@ -40,7 +40,7 @@ CARDS = [
      {"en": ["Sick or hurt", "Who to call, pharmacies, hospitals with English."]}),
     ("trips", "busan", ["busan", "jeju", "dmz", "krpass", "ktx"],
      {"en": ["Day trips", "Busan, Jeju, the DMZ, rail passes."]}),
-    ("live", "residence", ["residence", "arclost", "mobilearc", "extend", "status", "reentry", "rent", "jeonse", "workchange", "wages", "injury", "pension", "trash", "parttime", "kiip", "minwage", "visitbook", "lendacct", "returnins", "phishing", "unemploy", "helplines", "dormfee"],
+    ("live", "residence", ["residence", "arclost", "mobilearc", "extend", "status", "reentry", "rent", "jeonse", "workchange", "wages", "injury", "pension", "trash", "parttime", "kiip", "minwage", "visitbook", "lendacct", "returnins", "phishing", "unemploy", "helplines", "dormfee", "topik27"],
      {"en": ["Living in Korea", "Residence card, visa, housing deposit, work and pay."]}),
 ]
 
@@ -119,6 +119,7 @@ AT = {
     "unemploy": [["note", {"en": "F-2, F-5, F-6 automatic; other work visas only if they applied"}, "2026-12-20"], ["time", {"en": "180 insured days in the 18 months before leaving"}, "2026-12-20"], ["where", {"en": "Job center near your home, within 12 months"}, "2026-12-20"]],
     "helplines": [["where", {"en": "1345 immigration, Danuri 1577-1366"}, "2026-12-20"], ["time", {"en": "1345 weekdays 09:00 to 22:00; Danuri 24 hours"}, "2026-12-20"], ["note", {"en": "From abroad: +82-2-1345"}, "2026-12-20"]],
     "dormfee": [["cost", {"en": "Agreed on real local rent; no fixed % cap since 27 Nov 2023"}, "2026-12-20"], ["note", {"en": "Signed consent form; shown on every payslip"}, "2026-12-20"], ["time", {"en": "Illegal temporary buildings banned from June 2027"}, "2026-12-20"]],
+    "topik27": [["time", {"en": "Register one week, about 2 months before"}, "2026-12-20"], ["cost", {"en": "40,000 to 95,000 won in Korea"}, "2026-12-20"], ["note", {"en": "Original ID only, no mobile ID"}, "2026-12-20"]],
     "extend": [["cost", {"en": "60,000 won in person, 50,000 won online (F-6: 30,000 won)"}, "2026-12-18"], ["where", {"en": "HiKorea online, or the immigration office for where you live"}, "2026-12-18"], ["note", {"en": "Apply from 4 months before your stay ends; about 10 days to process"}, "2026-12-18"]],
     "residence": [["cost", {"en": "Fee 35,000 won. Reporting a new address is free"}, "2026-12-18"], ["where", {"en": "The immigration office for where you live, within 90 days of arrival"}, "2026-12-18"], ["note", {"en": "Moved? Report the new address within 15 days"}, "2026-12-18"]],
     "insurance": [["cost", {"en": "Students (D-2) in 2026: 79,320 won a month. Others: by income and assets, at least the national average"}, "2026-12-18"], ["where", {"en": "Automatic after 6 months in Korea; workers join through their employer"}, "2026-12-18"], ["note", {"en": "Pay by the 25th for next month. Unpaid premiums stop your cover and hurt visa extensions"}, "2026-12-18"]],
@@ -161,6 +162,7 @@ COPY = {
     "unemploy": [["고용보험", {"en": "Employment insurance"}], ["실업급여", {"en": "Unemployment benefit"}], ["구직급여", {"en": "Job-seeking benefit"}], ["고용센터", {"en": "Job center"}]],
     "helplines": [["외국인종합안내센터", {"en": "Immigration Contact Center"}], ["다누리콜센터", {"en": "Danuri Call Center"}], ["통역", {"en": "Interpreter"}], ["상담", {"en": "Counseling"}]],
     "dormfee": [["숙소비", {"en": "Housing fee"}], ["공제 동의서", {"en": "Deduction consent form"}], ["임대차계약서", {"en": "Lease contract"}], ["급여명세서", {"en": "Payslip"}]],
+    "topik27": [["한국어능력시험", {"en": "Korean language proficiency test"}], ["원서 접수기간", {"en": "Registration period"}], ["시험일", {"en": "Test date"}], ["성적 발표", {"en": "Result announcement"}]],
     "extend": [["체류기간 연장허가", {"en": "Extension of sojourn period"}], ["체류지 입증서류", {"en": "Proof of address"}], ["하이코리아 전자민원", {"en": "HiKorea e-application"}], ["고용계약서", {"en": "Employment contract"}]],
     "residence": [["외국인등록", {"en": "Alien registration"}], ["체류지 변경신고", {"en": "Report of change of address"}], ["통합신청서", {"en": "Integrated application form"}], ["출입국·외국인청", {"en": "Immigration office"}]],
     "insurance": [["국민건강보험", {"en": "National Health Insurance"}], ["지역가입자", {"en": "Self-employed (local) insured"}], ["직장가입자", {"en": "Workplace insured"}], ["보험료", {"en": "Insurance premium"}]],
