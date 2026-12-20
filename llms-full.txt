@@ -117,7 +117,7 @@ Sources
 - Ministry of Employment and Labor: 2027 minimum wage 10,700 won an hour, decided and announced (press release, 5 Aug 2026, Korean): https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744
 - Minimum Wage Commission: 2027 minimum wage proposal voted, 10,700 won (14 Jul 2026, Korean): https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19659
 - Ministry of Government Legislation, Easy Law: minimum wage, who it covers, what counts, probation (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/1694/1-2-3-1/parsed/content.view.html
-- Ministry of Government Legislation, Easy Law: wages of foreign workers, minimum wage for E-9 and H-2 (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-4-1/parsed/content.view.html
+- Ministry of Government Legislation, Easy Law: wages of foreign workers, counseling 1577-0071 and legal aid 132 (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-4-1/parsed/content.view.html
 
 ## How do I book a visit to the immigration office?
 URL: https://easymodekorea.com/korea-immigration-office-visit-reservation.html
@@ -223,6 +223,27 @@ Sources
 - Ministry of Government Legislation, Easy Law: who can get the job-seeking benefit, 180 days in 18 months (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/722/2-1-1-1/parsed/content.view.html
 - Ministry of Government Legislation, Easy Law: job-seeking benefit period, 12 months after leaving, 7-day waiting period (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/722/2-3-1-1/parsed/content.view.html
 - Ministry of Government Legislation, Easy Law: four social insurances for E-9 and H-2 workers (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-2-1/parsed/content.view.html
+
+## Which number do foreigners call for help in Korea?
+URL: https://easymodekorea.com/korea-helplines-foreigners-1345-danuri.html
+Last checked: 2026-12-20
+
+### All visitors
+Stay, visa or daily life questions: call 1345. Family trouble, violence or any time of night: call Danuri 1577-1366.
+1. 1345 (Immigration Contact Center): weekdays 09:00 to 22:00 in 20 languages; after 18:00 only Korean, English and Chinese. From abroad: +82-2-1345. After the recording, press your language number, then *.
+2. Danuri 1577-1366: 24 hours, every day, in 13 languages, including Vietnamese, Chinese, Tagalog, Mongolian, Russian, Thai, Khmer, Japanese, Uzbek, Lao, Nepali and English. It also runs emergency shelters for migrant women, children welcome.
+3. Work problems such as pay or contracts: foreign workers' counseling 1577-0071. Need a lawyer for unpaid wages? Korea Legal Aid Corporation 132.
+If that fails: Danger right now: police 112, fire and ambulance 119. Both can join an interpreter to the call.
+
+Key facts
+- 1345 immigration, Danuri 1577-1366 (checked 2026-12-20)
+- 1345 weekdays 09:00 to 22:00; Danuri 24 hours (checked 2026-12-20)
+- From abroad: +82-2-1345 (checked 2026-12-20)
+
+Sources
+- Ministry of Justice: Immigration Contact Center 1345, 20 languages, hours, three-way interpretation (Korean): https://www.immigration.go.kr/immigration/1530/subview.do
+- Gov24: Danuri Call Center 1577-1366, 13 languages, 24 hours, emergency shelter for migrant women (updated 11 May 2026, Korean): https://www.gov.kr/portal/service/serviceInfo/PTR000050680
+- Ministry of Government Legislation, Easy Law: wages of foreign workers, counseling 1577-0071 and legal aid 132 (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-4-1/parsed/content.view.html
 
 ## How do I join KIIP Korean classes?
 URL: https://easymodekorea.com/korea-kiip-immigration-integration-program.html
