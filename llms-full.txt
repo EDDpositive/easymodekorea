@@ -180,6 +180,27 @@ Sources
 - Ministry of Government Legislation, Easy Law: insurance for foreign workers, return cost insurance amounts by country and when it pays (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-1-3-1/parsed/content.view.html
 - Ministry of Government Legislation, Easy Law: leaving Korea, departure notice and claiming departure and return cost insurance (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/4-2-1-1/parsed/content.view.html
 
+## I sent money to a scammer in Korea. What do I do?
+URL: https://easymodekorea.com/korea-voice-phishing-payment-stop-1332.html
+Last checked: 2026-12-20
+
+### All visitors
+Call now: your bank's or the receiving bank's call center, or 112 (police) or 1332 (FSS), and ask for a payment stop. Every minute counts.
+1. Call the call center of the bank you sent from or the bank that received it, report the fraud and ask for a payment stop. 112 and 1332 can connect you too.
+2. Gave out your ID or account number, or installed an app from a link? Turn the phone off or to airplane mode, then from another device register the exposure at pd.fss.or.kr and stop your own accounts at payinfo.or.kr.
+3. Report it at a police station (cyber crime team) and get the incident report. Take it to the bank branch where you asked for the stop and file the damage relief form within 3 business days.
+If that fails: Getting the money back takes time: the FSS posts a notice, and if the account holder does not object within 2 months, it decides the refund within 14 days and the bank pays you.
+
+Key facts
+- Bank call center, police 112, FSS 1332 (checked 2026-12-20)
+- Damage relief form within 3 business days (checked 2026-12-20)
+- Refund: 2-month notice, then decided within 14 days (checked 2026-12-20)
+
+Sources
+- Financial Supervisory Service: what to do after voice phishing, payment stop, exposed personal data, damage relief (Korean): https://fss.or.kr/fss/main/contents.do?menuNo=200365
+- Financial Supervisory Service: refund of voice phishing losses, 2-month notice and 14 days (Korean): https://fss.or.kr/fss/main/contents.do?menuNo=200571
+- Ministry of Government Legislation, Easy Law: payment stop on fraud accounts under the telecom financial fraud act (Korean): https://www.easylaw.go.kr/CSA/template/hwp/csm/1592/3-1-2-1/parsed/content.view.html
+
 ## How do I join KIIP Korean classes?
 URL: https://easymodekorea.com/korea-kiip-immigration-integration-program.html
 Last checked: 2026-12-18
