@@ -572,6 +572,7 @@ RELATED = {
     "trash": ["rent", "residence", "jeonse"],
     "parttime": ["workchange", "wages", "injury"],
     "kiip": ["residence", "extend", "parttime"],
+    "dormfee": ["wages", "minwage", "helplines"],
     "helplines": ["residence", "wages", "phishing"],
     "unemploy": ["wages", "workchange", "minwage"],
     "phishing": ["lendacct", "bank", "idcheck"],
