@@ -572,6 +572,7 @@ RELATED = {
     "trash": ["rent", "residence", "jeonse"],
     "parttime": ["workchange", "wages", "injury"],
     "kiip": ["residence", "extend", "parttime"],
+    "babystay": ["visitbook", "residence", "helplines"],
     "topik27": ["kiip", "residence", "helplines"],
     "dormfee": ["wages", "minwage", "helplines"],
     "helplines": ["residence", "wages", "phishing"],

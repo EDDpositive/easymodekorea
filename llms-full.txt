@@ -287,6 +287,26 @@ Sources
 - Ministry of Education notice 2026-419: 2027 TOPIK I, II and speaking test plan, registration, test and result dates, fees, ID rules (6 Nov 2026, Korean): https://www.niied.go.kr/convert/preview/1794882279397/index.html
 - TOPIK official site (National Institute for International Education): https://www.topik.go.kr/TWMAIN/TWMAIN0010.do
 
+## My baby was born in Korea. What visa does the baby need?
+URL: https://easymodekorea.com/korea-baby-born-in-korea-stay-status-90-days.html
+Last checked: 2026-12-20
+
+### All visitors
+Get the baby's passport from your country's embassy first, then book a visit on HiKorea and apply at your local immigration office before day 90.
+1. Which status depends on the parents: child of an F-5 holder gets F-5 (under 20); child of an F-2 holder gets F-1; child of a D-3, E-9 or H-2 holder gets F-1 for the parents' period of stay.
+2. Bring the application form (Form No. 34), the baby's passport and the documents for that status. It is a visit-only service: book on HiKorea first.
+3. Processing usually takes 3 weeks to 3 months. The fee listed is 80,000 won for F-2 or F-5 status; ask the office about others.
+If that fails: Passport not ready or no reservation slot before day 90? Call 1345 right away and ask what to do; do not let the 90 days pass.
+
+Key facts
+- Within 90 days of birth (checked 2026-12-20)
+- Local immigration office, HiKorea booking (checked 2026-12-20)
+- 80,000 won listed for F-2/F-5 (checked 2026-12-20)
+
+Sources
+- National Law Information Center: Immigration Act Article 23, a foreigner born in Korea must get a stay status within 90 days of birth (Korean): https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900532752
+- Gov24: granting a stay status to a foreigner born in Korea, which status by parent, documents, fee, 3 weeks to 3 months (updated 29 Oct 2026, Korean): https://www.gov.kr/portal/service/serviceInfo/PTR000050538
+
 ## How do I join KIIP Korean classes?
 URL: https://easymodekorea.com/korea-kiip-immigration-integration-program.html
 Last checked: 2026-12-18
