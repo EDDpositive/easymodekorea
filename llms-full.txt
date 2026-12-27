@@ -1111,29 +1111,35 @@ Sources
 
 ## How do I get from Seoul to Busan, and what is the K-Tour Pass?
 URL: https://easymodekorea.com/seoul-to-busan-k-tour-pass.html
-Last checked: 2026-12-11
+Last checked: 2026-12-27
 
 ### All visitors
 Take the KTX and buy the K-Tour Pass online first. For 15,000 won it gives free entry to one Busan attraction and a discount on the trip there.
 1. Book your KTX to Busan on KORAIL's English site. Tickets open two months ahead, so book early for weekends and holidays.
-2. Buy the K-Tour Pass on Klook or HopnHop before you go. Both types cost 15,000 won: Pass 1 gives up to 40% off one trip to Busan by train or bus, Pass 2 a discount on a 2 to 5-day Korail Pass. Both include free entry to one of 35 Busan attractions.
+2. Buy the K-Tour Pass before you go. Both types cost 15,000 won. Pass 1 takes 40% off one trip to Busan, up to 24,000 won: train or bus if you buy it on Klook, train only on HopnHop. Pass 2 takes 24,000 won off a Korail Pass. Both include free entry to one of about 35 attractions.
 3. Buy the pass first, then book the trip to Busan, so the discount applies. Want a card too? A free card from kiosks at Incheon, Gimpo and Gimhae airports and Seoul and Busan stations pays the subway and city buses; top it up with won cash or a foreign credit card.
-If that fails: If the pass is sold out or off sale, a normal KTX ticket still gets you there. The official notice gave no end date for the pilot.
+If that fails: If the pass is sold out or your KTX is full, take the express bus from Seoul Express Bus Terminal: 29,100, 43,300 or 56,200 won by seat class, and 51,900 or 67,400 won for buses leaving from 22:00 to 04:00.
 
 Key facts
 - KTX Seoul to Busan: about 2.5 hours, 54,400 won (checked 2026-12-11)
-- K-Tour Pass: 15,000 won; the official notice of 1 Oct 2026 gives no end date (checked 2026-11-30)
+- K-Tour Pass: 15,000 won, coupons usable until 30 June 2027 (checked 2026-12-27)
+- Express bus Seoul to Busan: about 4 hours, 29,100 to 56,200 won by day (checked 2026-12-27)
 
 Changed in 2026
 - 2026-09-01: SRT was folded into KORAIL. All high-speed trains are now sold as KTX.
 
 Questions
 - How long is the KTX from Seoul to Busan, and how much? About 2.5 hours on the fastest trains. Standard class is 54,400 won since 1 Sep 2026, down from 59,800 (KORAIL, 20 Aug 2026); trains with more stops cost a little less.
+- Is there a bus from Seoul to Busan, and how much is it? Yes. Express buses leave Seoul Express Bus Terminal from early morning to midnight and take about 4 hours. Fares by seat class are 29,100 won (3 buses a day), 43,300 won and 56,200 won. Buses leaving from 22:00 to 04:00 cost 51,900 or 67,400 won (KOBUS, 27 Dec 2026).
+- Is the K-Tour Pass worth it for one trip? With the KTX, yes on paper: 40% of 54,400 won is 21,760 won, more than the 15,000 won pass, and one attraction is free. It covers the trip to Busan, not the way back.
+- Can I get a refund on the K-Tour Pass? Only if nothing on it has been used. Registering a discount coupon, or looking up the code for the card, already ends the refund (Korea Tourism Organization).
 - Is the K-Tour Pass only for foreigners? Yes, it is a pilot for foreign visitors run by the Ministry of Culture, Sports and Tourism and the Korea Tourism Organization.
 - Is the KR Pass better than single tickets for Busan? Only if you add more long trips. See our KR Pass guide.
 - Where do I store bags on a day trip? Lockers at Busan Station, or leave them at your Seoul accommodation. See our luggage guide.
 
 Sources
+- Korea Tourism Organization: K-Tour Pass, what it includes and until when: https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=654&vcontsId=1593470
+- KOBUS (express bus booking): Seoul to Busan times and fares, in Korean: https://www.kobus.co.kr/oprninf/alcninqr/oprnAlcnPage.do
 - Ministry of Culture, Sports and Tourism: K-Tour Pass: https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=668
 - Korea Times: new K-Tour Pass (1 Oct 2026): https://www.koreatimes.co.kr/lifestyle/travel-food/20261001/koreas-new-k-tour-pass-offers-foreign-travelers-gateway-beyond-seoul
 - Korea.net: pilot K-Tour Pass, the two types and where to get the card (1 Oct 2026): https://www.korea.net/NewsFocus/FoodTravel/view?articleId=300427
@@ -1510,6 +1516,7 @@ Questions
 - Do hotels have USB ports? Many newer hotels do, but don't count on it; bring a charger and an adapter.
 
 Sources
+- Institute for Basic Science: electricity in Korea, 220 V, plug types C and F: https://centers.ibs.re.kr/html/living_en/housing/utilities-electric.html
 - Trip.com: South Korea plug types and voltage: https://www.trip.com/guide/info/south-korea-plug.html
 - Remitly: electrical outlets in South Korea: https://www.remitly.com/blog/technology/electrical-outlets-in-south-korea/
 
