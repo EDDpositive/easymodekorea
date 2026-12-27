@@ -57,7 +57,7 @@ AT_TX = {
     "power": [{"ja": "CタイプとFタイプ、220V・60Hz", "zh-tw": "C型和F型插座,220V、60Hz", "vi": "Ổ cắm loại C và F, 220 V, 60 Hz"},
               {"ja": "Cタイプの変換プラグを持参。韓国でも買えます", "zh-tw": "帶C型轉接頭;韓國也買得到", "vi": "Mang đầu chuyển loại C; ở Hàn Quốc cũng có bán"}],
     "transit": [{"ja": "T-moneyはコンビニで購入。駅で現金チャージ", "zh-tw": "T-money在便利商店買,在車站用現金儲值", "vi": "Mua T-money ở cửa hàng tiện lợi; nạp bằng tiền mặt ở ga"},
-                {"ja": "地下鉄はカードで1,550ウォンから", "zh-tw": "地鐵用卡1,550韓元起", "vi": "Tàu điện ngầm từ 1.550 won khi trả bằng thẻ"},
+                {"ja": "地下鉄はカードで1,550ウォン、1回券は1,650ウォンから", "zh-tw": "地鐵用卡1,550韓元起,單程票1,650韓元起", "vi": "Tàu điện ngầm từ 1.550 won bằng thẻ, 1.650 won bằng vé một lượt"},
                 {"ja": "コンビニでの少額残高の払い戻しは手数料500ウォン", "zh-tw": "在便利商店退少額餘額,手續費500韓元", "vi": "Hoàn số dư nhỏ ở cửa hàng tiện lợi mất phí 500 won"}],
     "transitpass": [{"ja": "2026年10月1日からソウルの地下鉄・バスのみ", "zh-tw": "2026年10月1日起只限首爾地鐵和公車", "vi": "Từ 1/10/2026: chỉ tàu điện ngầm và xe buýt Seoul"},
                     {"ja": "1日券5,000〜7日券20,000ウォン、別にカード代3,000ウォン", "zh-tw": "1日券5,000到7日券20,000韓元,另加卡片3,000韓元", "vi": "1 ngày 5.000 won đến 7 ngày 20.000 won, cộng 3.000 won tiền thẻ"}],
