@@ -987,7 +987,7 @@ Sources
 
 ## Can I top up T-money with a foreign card?
 URL: https://easymodekorea.com/tmoney-subway-bus.html
-Last checked: 2026-11-20
+Last checked: 2026-12-27
 
 ### With a home number or data-only eSIM (iPhone)
 On iPhone, Mobile T-money can now top up with some foreign cards. Not every card brand is supported.
@@ -1020,7 +1020,7 @@ If that fails: Physical T-money with cash always works.
 
 Key facts
 - Buy T-money at convenience stores; top up with cash at stations (checked 2026-11-17)
-- Subway from 1,550 won by card (checked 2026-11-20)
+- Subway from 1,550 won by card, 1,650 won by single ticket (checked 2026-12-27)
 - Refunding a small balance at a store costs 500 won (checked 2026-11-20)
 
 Changed in 2026
@@ -1034,10 +1034,14 @@ Questions
 - Does T-money work outside Seoul? Yes. It works on subways and buses in most cities, including Busan, Daegu and Jeju.
 - Can two people share one card? Use one card per person. Each rider needs their own tap at the subway gates.
 - Is a tourist pass better than T-money? Only if you ride a lot inside Seoul. See our Seoul tourist transit pass guide to compare.
-- Can I tap my foreign credit card at the subway gate? Seoul has not announced it as running. Its open-loop plan (16 Oct 2025) replaces the gate readers on Lines 1 to 8 in 2027; bus readers were to be prepared in 2025 to 2026, and on 12 Dec 2026 we found no start date. Today a foreign Visa or Mastercard buys a single-journey ticket or a Climate Card at the new ticket machines in 273 stations on Lines 1 to 8 (since 17 Mar 2026, with a service fee of about 3.7%), or you tap a T-money card.
+- Can I tap my foreign credit card at the subway gate? Not yet. Seoul Metro plans new gate readers on Lines 1 to 8 that can take foreign cards, opening in December 2027, but it said in September 2026 that foreign cards will not start working at the same time: the date depends on talks with the other operators. Today a foreign Visa or Mastercard buys a single-journey ticket or a Climate Card at the new ticket machines in 273 stations on Lines 1 to 8 (since 17 Mar 2026, with a service fee of about 3.7%), or you tap a T-money card.
+- Is there a cheaper fare for early rides or children? Yes. With a transport card, your first ride before 06:30 is 20% off, so the subway starts at 1,240 won. Children aged 6 to 12 start at 550 won. Up to 3 children under 6 ride free with an adult. For the child fare on a T-money card, the card must be registered for the child first.
+- How does the price go up with distance? The base fare covers 10 km. After that each 5 km adds 100 won, and past 50 km each 8 km adds 100 won.
 
 Sources
 - T-money (official site): https://www.t-money.co.kr
+- Seoul Metropolitan Government: subway and bus fares, transfers and early-ride discount (Korean, read 27 Dec 2026): https://news.seoul.go.kr/traffic/traffic_price
+- Eroun.net: Seoul Metro on its new gate system for December 2027 and foreign cards (Korean, 8 Sep 2026): https://www.eroun.net/news/articleView.html?idxno=89563
 - SBS Biz: foreign-card top-up for Mobile T-money (Mar 2026): https://biz.sbs.co.kr/amp/article/20000298518
 - Seoul city: clarification on T-money and Apple Pay (Mar 2026): https://mediahub.seoul.go.kr/archives/2017356
 - Seoul city: open-loop payment plan, subway gate readers on Lines 1 to 8 in 2027 (16 Oct 2025): https://news.seoul.go.kr/traffic/archives/515573
@@ -1045,7 +1049,7 @@ Sources
 
 ## Is the Seoul Climate Card tourist pass worth buying?
 URL: https://easymodekorea.com/seoul-tourist-transit-pass.html
-Last checked: 2026-12-01
+Last checked: 2026-12-27
 
 ### All visitors
 The 1, 2, 3, 5 and 7-day Climate Card passes are still sold, from 5,000 won for 1 day to 20,000 won for 7 days, plus 3,000 won once for the card. Since 1 Oct 2026 they cover only Seoul's subways and buses.
@@ -1055,8 +1059,8 @@ The 1, 2, 3, 5 and 7-day Climate Card passes are still sold, from 5,000 won for 
 If that fails: Not sure it pays off? A T-money card works for every subway and bus ride (see our T-money guide).
 
 Key facts
-- Since 1 Oct 2026: Seoul subways and buses only (checked 2026-12-01)
-- 1 day 5,000 won to 7 days 20,000 won, plus a 3,000 won card (checked 2026-12-01)
+- Since 1 Oct 2026: Seoul subways and buses only (checked 2026-12-27)
+- 1 day 5,000 won to 7 days 20,000 won, plus a 3,000 won card (checked 2026-12-27)
 
 Changed in 2026
 - 2026-10-01: Climate Card short passes now cover Seoul only. Stations in Gimpo city, Goyang, Gwacheon, Guri, Seongnam, Hanam and Namyangju were dropped.
@@ -1067,10 +1071,13 @@ Questions
 - Is a tourist pass cheaper than T-money? Only on days with many rides. At 1,550 won a ride, the 1-day pass (5,000 won) pays off from about the 4th ride. For a few rides a day, T-money is usually cheaper.
 - Does it work on the airport train? Yes, to Incheon Airport: Seoul's rules cover riding from a station in Seoul and getting off at Incheon Airport T1 or T2. They list only getting off there, so carry T-money for the ride from the airport. The AREX Express needs its own ticket.
 - Can visitors use K-Pass? No. K-Pass is for residents; visitors on a tourist stay can't register.
+- Does it cover the Hangang Bus or Ttareungi bikes? No. The short tourist passes leave out both the Hangang river bus and Seoul's public bikes.
+- Can two people share one pass? No, one card is for one person. If staff catch a shared card, the penalty is 30 times the fare on top of the fare.
 
 Sources
-- Seoul Metropolitan Government: Climate Card short-term pass (Korean, updated 30 Nov 2026): https://news.seoul.go.kr/traffic/archives/510651
+- Seoul Metropolitan Government: Climate Card short-term pass (Korean, updated 15 Dec 2026): https://news.seoul.go.kr/traffic/archives/510651
 - Seoul Metropolitan Government: Climate Card short-term pass FAQ (Korean): https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short
+- Seoul Metropolitan Government: foreign cards at the new ticket machines, 3.7% average fee (Korean, 16 Mar 2026): https://news.seoul.go.kr/traffic/archives/516544
 - Seoul Metropolitan Government: 30-day Climate Card end FAQ (Korean): https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop
 - Korea Times: Seoul's transit pass replaced by K-Pass from 1 Sep (Jul 2026): https://koreatimes.co.kr/southkorea/20260730/seouls-transit-pass-to-be-replaced-by-nationwide-k-pass-system-sept-1
 - JoongAng Daily: Seoul's 30-day Climate Card to end: https://www.koreajoongangdaily.com/korea/seouls-30day-climate-card-to-end-what-it-means-for-commuters-kpass-users/12758853
