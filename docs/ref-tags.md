@@ -8,12 +8,10 @@ Use one lowercase tag per channel, exactly as below, so the weekly report can ad
 |---|---|---|
 | Share button on a guide | `share` | automatic (`app.js`) |
 | My trip: stay address and places, QR or link | `trip-share` | automatic (`saved.html`) |
-| Won a Day result | `won-share` | automatic (`won/`) |
 | Korea Ready share card | `ready-share` | automatic (`ready.html`) |
 | Food card "send" | `card-share` | automatic (`my-card.html`) |
 | Play listing "Website" field | `play` | Play Console, value in [store/listing.md](../store/listing.md) |
 | Reddit or forum post and reply | `reddit` | whoever posts the link |
-| Daily game lists (Dailies.games, DLES.gg, Playlin) | `dailies` | the listing form; new entries only |
 | QR letter to a hotel or partner | `qr` | the letter's QR link |
 
 The Play app needs no tag: its first page of each launch arrives with the referrer `android-app://com.easymodekorea.app`.
