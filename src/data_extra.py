@@ -18,7 +18,7 @@ X = {
         "first_title": "Your first 24 hours in Korea, in order",
         "first_lead": "The trip goes wrong in the first few hours: at the airport, in the taxi, at check-in. Do these in order.",
         "first": [
-            ["Before you fly", "Submit the e-Arrival Card online in the 3 days before you land (e-arrivalcard.go.kr). Check whether your nationality needs a K-ETA (k-eta.go.kr)."],
+            ["Before you fly", "Submit the e-Arrival Card online in the 3 days before you land (e-arrivalcard.go.kr). Until 6 Jan 2027 the site is down for maintenance, so fill in a paper card on the plane or at the airport. Check whether your nationality needs a K-ETA (k-eta.go.kr)."],
             ["Before you fly", "Install the apps on your checklist and set them up on home Wi-Fi."],
             ["On landing", "Switch on your eSIM data before you leave the plane, so maps and messages work at immigration."],
             ["At the airport", "Buy a T-money card at an airport convenience store and top it up with cash. On iPhone, Mobile T-money is an option."],
@@ -29,6 +29,7 @@ X = {
         "changes_title": "What changed in 2026",
         "changes_lead": "Korean apps change often, and old guides don't update. This is our public log of changes we've applied.",
         "changes": [
+            ["2026-12-14", "The e-Arrival Card website went down for maintenance until 6 Jan 2027 (the end date may change). Until then, fill in a paper arrival card on the plane or at the airport."],
             ["2026-11-13", "Google's map-data export got final approval. Google driving and walking directions are expected from 2027 at the earliest."],
             ["2026-11-24", "Chinese tour groups of 3 or more can keep entering visa-free for up to 15 days until 31 Dec 2027."],
             ["2026-11-23", "The temporary K-ETA exemption was extended to 31 Dec 2027 for the countries exempt now."],
@@ -64,7 +65,7 @@ X = {
         "first_title": "韓国での最初の24時間、この順番で",
         "first_lead": "旅のつまずきは最初の数時間に集中します。空港、タクシー、チェックイン。この順番で進めましょう。",
         "first": [
-            ["出発前", "到着前3日以内にe-Arrival Cardをオンラインで提出(e-arrivalcard.go.kr)。自分の国籍にK-ETAが必要か確認(k-eta.go.kr)。"],
+            ["出発前", "到着前3日以内にe-Arrival Cardをオンラインで提出(e-arrivalcard.go.kr)。2027年1月6日まではサイトがメンテナンス中なので、機内か空港で紙のカードを書く。自分の国籍にK-ETAが必要か確認(k-eta.go.kr)。"],
             ["出発前", "チェックリストのアプリを入れ、自宅のWi-Fiで設定しておく。"],
             ["着陸したら", "機内でeSIMのデータをオンにして、入国審査のときから地図やメッセージを使えるようにする。"],
             ["空港で", "空港のコンビニでT-moneyカードを買い、現金でチャージ。iPhoneならモバイルT-moneyも使えます。"],
@@ -75,6 +76,7 @@ X = {
         "changes_title": "2026年の変更点",
         "changes_lead": "韓国のアプリはよく変わり、古いガイドは更新されません。私たちが反映した変更を公開しています。",
         "changes": [
+            ["2026-12-14", "電子到着カードのサイトが2027年1月6日までメンテナンスで停止(終了日は変わることも)。それまでは機内か空港で紙の到着カードを書く。"],
             ["2026-11-13", "Googleの地図データ持ち出しが最終承認。車・徒歩の経路案内は早くて2027年から。"],
             ["2026-11-24", "中国人の3人以上の団体ツアーは、2027年12月31日までビザなしで最長15日入国できることに。"],
             ["2026-11-23", "K-ETAの一時免除が、今免除されている国について2027年12月31日まで延長。"],
@@ -110,7 +112,7 @@ X = {
         "first_title": "到韓國的最初24小時,照這個順序",
         "first_lead": "旅行最容易卡關的就是剛到的幾小時:機場、計程車、入住。照這個順序做。",
         "first": [
-            ["出發前", "在抵達前3天內線上填寫e-Arrival Card(e-arrivalcard.go.kr)。確認你的國籍是否需要K-ETA(k-eta.go.kr)。"],
+            ["出發前", "在抵達前3天內線上填寫e-Arrival Card(e-arrivalcard.go.kr)。到2027年1月6日網站維護暫停,請在飛機上或機場填紙本。確認你的國籍是否需要K-ETA(k-eta.go.kr)。"],
             ["出發前", "安裝清單上的App,在家裡的Wi-Fi先設定好。"],
             ["降落時", "下飛機前先開啟eSIM上網,入境時就能用地圖和訊息。"],
             ["在機場", "在機場便利商店買T-money卡,用現金儲值。iPhone也可以用Mobile T-money。"],
@@ -121,6 +123,7 @@ X = {
         "changes_title": "2026年的變動",
         "changes_lead": "韓國App常常變,舊指南卻不會更新。這是我們已反映的變動公開紀錄。",
         "changes": [
+            ["2026-12-14", "電子入境卡網站維護暫停到2027年1月6日(結束日期可能變動),在那之前請在飛機上或機場填紙本入境卡。"],
             ["2026-11-13", "Google地圖資料出口獲最終批准,開車和步行路線最快2027年推出。"],
             ["2026-11-24", "中國大陸3人以上團體免簽入境(最長15天)延長到2027年12月31日。"],
             ["2026-11-23", "K-ETA暫時免除延長到2027年12月31日,適用目前免申請的國家。"],
