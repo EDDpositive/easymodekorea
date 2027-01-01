@@ -962,6 +962,10 @@ VI = {
 "AREX (Airport Railroad) official site": "Trang chính thức của AREX (đường sắt sân bay)",
 "Seoul Metropolitan Government: getting around Gimpo Airport (Korean)": "Chính quyền thành phố Seoul: đi lại ở sân bay Gimpo (tiếng Hàn)",
 "Google's map-data export got final approval. Google driving and walking directions are expected from 2027 at the earliest.": "Việc xuất dữ liệu bản đồ cho Google đã được phê duyệt chính thức. Google chỉ đường lái xe và đi bộ sớm nhất từ năm 2027.",
+"The e-Arrival Card website is down for maintenance from 14 Dec 2026 to 6 Jan 2027, and the end date may change. Until it is back, fill in a paper arrival card on the plane or at the airport.": "Trang web e-Arrival Card tạm ngừng để bảo trì từ 14/12/2026 đến 6/1/2027, và ngày kết thúc có thể thay đổi. Trong lúc chờ, hãy điền tờ khai nhập cảnh giấy trên máy bay hoặc tại sân bay.",
+"The e-Arrival Card website went down for maintenance until 6 Jan 2027 (the end date may change). Until then, fill in a paper arrival card on the plane or at the airport.": "Trang web e-Arrival Card tạm ngừng để bảo trì đến 6/1/2027 (ngày kết thúc có thể thay đổi). Đến lúc đó, hãy điền tờ khai nhập cảnh giấy trên máy bay hoặc tại sân bay.",
+"Submit the e-Arrival Card online in the 3 days before you land (e-arrivalcard.go.kr). Until 6 Jan 2027 the site is down for maintenance, so fill in a paper card on the plane or at the airport. Check whether your nationality needs a K-ETA (k-eta.go.kr).": "Nộp e-Arrival Card trực tuyến trong 3 ngày trước khi đến (e-arrivalcard.go.kr). Đến 6/1/2027 trang web đang bảo trì, nên hãy điền tờ khai giấy trên máy bay hoặc tại sân bay. Kiểm tra xem quốc tịch của bạn có cần K-ETA không (k-eta.go.kr).",
+"VISITKOREA: e-Arrival Card website down for maintenance, 14 Dec 2026 to 6 Jan 2027 (17 Dec 2026)": "VISITKOREA: trang web e-Arrival Card tạm ngừng để bảo trì, 14/12/2026 đến 6/1/2027 (17/12/2026)",
 }
 
 
